@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-agyws-alkdas-alkyrlsa-309",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أجيوس القداس الكيرلسى"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-agyws-alkdas-alkyrlsa-309-s309-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 309,
+            "shapeIndex": 1,
+            "shapeId": 304131,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرشم الكاهن ذاته باللفافة التي على الكأس أولاً والخدام ثانياً ثم الشعب غرباً – وفي كل مرة يقول آجيوس ..ثم يكمل بعد ذلك:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-agyws-alkdas-alkyrlsa-309-s309-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 309,
+            "shapeIndex": 2,
+            "shapeId": 304132,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قدوس قدوس قدوس رب الجنود السماء والأرض مملوءتان من مجدك الأقدس، أيها الرب إلهنا بالحقيقه السماء والارض مملوءتان من مجدك الأقدس.من قبل ابنك الوحيد ربنا والهنا ومخلصنا وملكنا يسوع المسيح.املأ هذه الصعيدة التي لك يارب بالبركة التي من قبلك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

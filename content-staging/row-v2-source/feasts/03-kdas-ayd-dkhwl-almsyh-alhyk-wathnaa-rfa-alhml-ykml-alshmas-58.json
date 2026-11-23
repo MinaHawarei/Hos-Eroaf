@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأثناء رفع الحمل يكمل الشماس"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58-s58-sh0-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 58,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 1286329,
+            "topEmu": 6146799
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يكمل الشماس (و أن يحفظ)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58-s58-sh1-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 58,
+            "shapeIndex": 1,
+            "shapeId": 58373,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 6184900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى حضور الأسقف:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58-s58-sh2-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 58,
+            "shapeIndex": 2,
+            "shapeId": 58374,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيف أي تين إن إمبشا إثرين تشى إيڤول خين تي كينونيا: إنتيه نيــف ميستيريون إثؤواب: إت إسمارؤوت إيبي كو إيڤول إنتيه نين نوڤي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58-s58-sh3-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 58,
+            "shapeIndex": 3,
+            "shapeId": 58375,
+            "paragraphIndex": 0,
+            "leftEmu": 5715000,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يجعلنا مستحقين أن ننال من شركة أسراره المُقدَّسة المباركة لمغفرة خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-wathnaa-rfa-alhml-ykml-alshmas-58-s58-sh5-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 58,
+            "shapeIndex": 5,
+            "shapeId": 58377,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأثناء رفع الحمل يكمل الشماس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

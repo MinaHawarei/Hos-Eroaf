@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-133-456",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "133"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-133-456-s456-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 456,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 133",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-133-456-s456-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 456,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ترنيمَةُ المَصاعِدِ. لداوُدَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-133-456-s456-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 456,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1هوذا ما أحسَنَ وما أجمَلَ أنْ يَسكُنَ الإخوَةُ مَعًا! 2مِثلُ الدُّهنِ الطَّيِّبِ علَى الرّأسِ، النّازِلِ علَى اللِّحيَةِ، لحيَةِ هارونَ، النّازِلِ إلَى طَرَفِ ثيابِهِ. 3مِثلُ نَدَى حَرمونَ النّازِلِ علَى جَبَلِ صِهيَوْنَ. لأنَّهُ هناكَ أمَرَ الرَّبُّ بالبَرَكَةِ، حياةٍ إلَى الأبدِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

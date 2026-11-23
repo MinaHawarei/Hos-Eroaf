@@ -1,0 +1,431 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن البركة و التسريح"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s188-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 188,
+            "shapeIndex": 1,
+            "shapeId": 184323,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 688975
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الله يترأف علينا ويباركنا ويظهر وجهه علينا ويرحمنا يا رب خلص شعبك بارك ميراثك إرعهم وإرفعهم إلى الأبد أرفع شأن المسيحيين بقوة الصليب المحيي بسؤالات وطلبات سيدتنا كلنا والدة الإله القديسة مريم والثلاثة المنيرين الأطهار ميخائيل وغبريال وروفائيل وجميع مصاف الملائكة وكل الطغمات السمائية وصلوات رؤساء الآباء والأنبياء الرسل والشهداء وكل مصاف لباس الصليب الأبرار والصديقين وملاك هذا اليوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 0,
+            "shapeId": 185346,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المبارك وملاك هذه البِيعَة المباركة وبركة العذراء مريم أولًا وآخرًا. بركتهم المقدسة. نعمتهم. قوتهم. هبتهم ومحبتهم ومعونتهم فلتكن معنا كلنا إلى الآبد آمين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh1-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2590800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها المسيح إلهنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh1-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2590800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي إخرستوس بين نوتى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh2-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": -17463,
+            "topEmu": 4267200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يجاوب الشعب"
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh2-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": -17463,
+            "topEmu": 4267200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين يكون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s189-sh2-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": -17463,
+            "topEmu": 4267200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين إس إيشوبى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s190-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 190,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -76200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲧⲉ )ϩⲓⲣⲏⲛⲏ: ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲥⲉⲙⲛⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ. ϫⲉ ;ⲱⲕ ⲧⲉ )ϫⲟⲙ ⲛⲉⲙ ⲡⲓⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲓⲥ̀ⲙⲟⲩ ⲛⲉⲙ ⲡⲓⲁ̀ⲙⲁϩⲓ ϣⲁ ⲉ̀ⲛⲉϩ ⲁ̀ⲙⲏⲛ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s190-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 190,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -76200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ملك السلام. اعطينا سلامك قرر لنا سلامك واغفر لنا خطايانا. لك القوة والمجد والبركة والعزة إلى الآبد آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s190-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 190,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -76200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إب أورو إنتيه تي هيريني: موى نان إنتيك هيريني: سيمني نان إنتيك هيريني: كانين نوڤى نان إيڤول. چى ثوك تى تى جوم نيم بى أوأوو نيم بى إسمو نيم بى أماهى شا إينيه أمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s191-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 191,
+            "shapeIndex": 0,
+            "shapeId": 187394,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر : أبانا الذى فى السموات ..."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s191-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 191,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يصرف الكاهن الشعب: ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s191-sh1-p1",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 191,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والآن محبة الله الآب، ونعمة الابن الوحيد، ربنا وإلهنا وملكنا ومخلصنا يسوع المسيح، وشركة وموهبة الروح القدس تكون مع جميعكم، إمضوا بسلام، سلام الرب مع جميعكم. امين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s191-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 191,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-ykwl-alkahn-albrkh-w-altsryh-188-s191-sh2-p1",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 191,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ومع روحِك (أيضًا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

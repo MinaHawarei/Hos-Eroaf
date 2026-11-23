@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السبت الـ4"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السبت 4",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 128 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 2,
+            "shapeId": 30724,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 152400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 3,
+            "shapeId": 30725,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مرارًا كثيرة حاربوني منذ صباي فليقل اسرائيل مرارًا كثيرة قاتلوني منذ شبابي. وانهم لم يقدروا علىّ."
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 4,
+            "shapeId": 30726,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 4721225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s107-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 107,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s108-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 108,
+            "shapeIndex": 0,
+            "shapeId": 31746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا ( 11 : 17 ـ 23 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s108-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 108,
+            "shapeIndex": 1,
+            "shapeId": 31747,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s108-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 108,
+            "shapeIndex": 2,
+            "shapeId": 31748,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أما هو وهو عارف بأفكارهم قال لهم كل مملكة إذا أنقسمت على ذاتها تخرب. وبيت ينقسم على بيت يسقط فان كان الشيطان أيضاً وحده ينقسم على ذاته فكيف تثبث مملكته. لانكم تقولون أنى ببعلزبول أخرج الشياطين وإن كنت أنا ببعلزبول. اخرج الشياطين فأبناؤكم بمن اخرجوهم. من أجل"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s109-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 109,
+            "shapeIndex": 0,
+            "shapeId": 33794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذا سيكونون قضاتكم وإن كنت أنا بأصبع الله أخرج الشياطين فاذن قد بلغت اليكم ملكوت الله. أنه إذا تسلح القوى ليحافظ على داره فامواله تكون في أمان. فاذا أتاه من هو أقوى منه وغلبه يأخذ سلاحه الذى كان متكلاً عليه ويقسم غنائمه من ليس معي قد عاندني . ومن لا يجمع معي فهو يفرق."
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s109-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 109,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4797425
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al4-107-s109-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 109,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

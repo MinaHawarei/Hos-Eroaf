@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-brmwn-ayd-alghtas-1-197",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-1-197-s197-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 197,
+            "shapeIndex": 1,
+            "shapeId": 192515,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-1-197-s197-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 197,
+            "shapeIndex": 2,
+            "shapeId": 192516,
+            "paragraphIndex": 0,
+            "leftEmu": 173038,
+            "topEmu": 3905250
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-1-197-s197-sh3-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 197,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-1-197-s197-sh4-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 197,
+            "shapeIndex": 4,
+            "shapeId": 192520,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور (4,3:44)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-1-197-s197-sh5-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 197,
+            "shapeIndex": 5,
+            "shapeId": 192521,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2438400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بهيٌّ في حُسنهِ أفضلَ مِن بني البشر. انسَكَبَت النِّعمةُ مِن شَفتيكَ لذلك بارَكَكَ اللهُ إلى الدَّهرِ."
+        }
+      ]
+    }
+  ]
+}

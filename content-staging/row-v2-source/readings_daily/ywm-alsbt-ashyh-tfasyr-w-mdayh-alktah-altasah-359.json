@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "تفاسير و مدائح القطعة التاسعة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359-s359-sh1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 359,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الشيرات الأولى (شيريه ثى اثميه/السلام لك)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359-s359-sh2-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 359,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 369911,
+            "topEmu": 1143000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبو السعد الأبوتيجي 9",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359-s359-sh3-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 359,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 4674530,
+            "topEmu": 1143000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الرومي 9",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359-s359-sh4-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 359,
+            "shapeIndex": 4,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4674530,
+            "topEmu": 2179076
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القبطي المعقب 9",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-altasah-359-s359-sh5-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 359,
+            "shapeIndex": 5,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 369911,
+            "topEmu": 2179075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المعلم غبريال 9",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

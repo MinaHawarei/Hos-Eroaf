@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثوك تيه تي جوم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22-s22-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 0,
+            "leftEmu": 395288,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقال رُبع من داخل الهيكل ، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22-s22-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 1,
+            "leftEmu": 395288,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و الربع الآخر من خارج الهيكل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22-s22-sh1-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 3,
+            "leftEmu": 395288,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إشارة إلى أنه ، بالفداء حدثت المصالحة بين السماء و الارض و أيضاً أن فى هذا الحدث المهيب  التسبيح لله يكون من السمائيين و الارضيين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22-s22-sh1-p4",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 4,
+            "leftEmu": 395288,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و قد أقرّ المجمع المُقدَّس هذا الطقس عام2007",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-thwk-tyh-ty-gwm-22-s22-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2177244,
+            "topEmu": 625624
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثوك تيه تي جوم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

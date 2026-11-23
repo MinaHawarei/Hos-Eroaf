@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-ykwl-alshab-182",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-182-s182-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 182,
+            "shapeIndex": 0,
+            "shapeId": 194562,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-182-s182-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 182,
+            "shapeIndex": 1,
+            "shapeId": 194563,
+            "paragraphIndex": 0,
+            "leftEmu": 1447800,
+            "topEmu": 974725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-182-s182-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 182,
+            "shapeIndex": 2,
+            "shapeId": 194564,
+            "paragraphIndex": 0,
+            "leftEmu": 6129338,
+            "topEmu": 974725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

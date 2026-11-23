@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh0-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 110594,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 1,
+            "shapeId": 110595,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh1-p1",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 1,
+            "shapeId": 110595,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh3-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 3,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3295650
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh4-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 4,
+            "shapeId": 110600,
+            "paragraphIndex": 0,
+            "leftEmu": 60325,
+            "topEmu": 2514600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللغة القبطية و بعدها: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh5-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 5,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 2057400,
+            "topEmu": 5483225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب مرد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh6-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 6,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 1095789,
+            "topEmu": 6204258
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-alkds-almhya-almsawa-lk-alan-w-kl-awan-74-s74-sh8-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 74,
+            "shapeIndex": 8,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 6072410,
+            "topEmu": 6168540
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

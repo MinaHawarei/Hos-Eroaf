@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-44-s44-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اصعدوها على الشاطئ وجلسوا وجمعوا الجياد إلى أوعية وأما الاردياء فطرحوها خارجاً. هكذا يكون في انقضاء الدهر يخرج الملائكة ويفرزون الأشرار من بين الأبرار ويطرحونهم في اتون النار هناك يكون البكاء وصرير الأسنان. قال لهم يسوع أفهمتم هذا كله فقالوا نعم يا سيد. فقال لهم من أجل ذلك كل كاتب متعلم في ملكوت السموات يشبه رجلاً رب بيت يخرج من كنزه جدداً وعتقاء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

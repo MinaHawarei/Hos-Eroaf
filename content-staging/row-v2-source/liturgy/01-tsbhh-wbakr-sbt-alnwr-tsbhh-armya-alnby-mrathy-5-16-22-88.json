@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-armya-alnby-mrathy-5-16-22-88",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "تسبحة أرميا النبي (مراثي 5 : 16 – 22 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-armya-alnby-mrathy-5-16-22-88-s88-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 88,
+            "shapeIndex": 1,
+            "shapeId": 95235,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 806450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويل لنا لأننا أخطأنا. من أجل هذا حزن قلبنا. من أجل هذا أظلمت عيوننا. من أجل جبل صهيون الخرب. الثعالب ماشية فيه. أنت يا رب إلى الأبد تجلس كرسيك إلى دور فدور. لماذا تنسانا إلى الأبد وتتركنا طول الأيام أرددنا يا رب إليك فنرتد جدد أيامنا كالقديم. هل رفضتنا كل الرفض. هل غضبت علينا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-armya-alnby-mrathy-5-16-22-88-s88-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 88,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5478463
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

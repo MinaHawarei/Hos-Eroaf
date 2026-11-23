@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 1,
+            "shapeId": 192515,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بروس إڤ إكساستي إيبرتو آجيو إڤ أنجيليو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 2,
+            "shapeId": 192516,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلُّوا مِن أجل الإنجيلِ المُقدَّس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh4-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 4,
+            "shapeId": 192518,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2862263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh5-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 5,
+            "shapeId": 192519,
+            "paragraphIndex": 0,
+            "leftEmu": 1619250,
+            "topEmu": 3725863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alshmas-202-s202-sh6-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 202,
+            "shapeIndex": 6,
+            "shapeId": 192520,
+            "paragraphIndex": 0,
+            "leftEmu": 6300788,
+            "topEmu": 3725863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

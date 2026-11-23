@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-fy-bywtkm-ma-balkm-tzlmwn-shaby-w-tkhglw-33",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "في بيوتكم ما بالكم تظلمون شعبي و تخجلون وجوه المساكين ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-fy-bywtkm-ma-balkm-tzlmwn-shaby-w-tkhglw-33-s33-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 33,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "في بيوتكم ما بالكم تظلمون شعبي و تخجلون وجوه المساكين ."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-fy-bywtkm-ma-balkm-tzlmwn-shaby-w-tkhglw-33-s33-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 1557338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-127-445",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "127"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-127-445-s445-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 445,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 127",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-127-445-s445-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 445,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ترنيمَةُ المَصاعِدِ. لسُلَيمانَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-127-445-s445-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 445,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1إنْ لم يَبنِ الرَّبُّ البَيتَ، فباطِلًا يتعَبُ البَنّاؤونَ. إنْ لم يَحفَظِ الرَّبُّ المدينةَ، فباطِلًا يَسهَرُ الحارِسُ. 2باطِلٌ هو لكُمْ أنْ تُبَكِّروا إلَى القيامِ، مؤَخِّرينَ الجُلوسَ، آكِلينَ خُبزَ الأتعابِ. لكنهُ يُعطي حَبيبَهُ نَوْمًا. 3هوذا البَنونَ ميراثٌ مِنْ عِندِ الرَّبِّ، ثَمَرَةُ البَطنِ أُجرَةٌ. 4كسِهامٍ بيَدِ جَبّارٍ، هكذا أبناءُ الشَّبيبَةِ. 5طوبَى للّذي مَلأ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-127-445-s446-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 446,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 127",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-127-445-s446-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 446,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جَعبَتَهُ مِنهُمْ. لا يَخزَوْنَ بل يُكلِّمونَ الأعداءَ في البابِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-1-131",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 1,
+            "shapeId": 133123,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 144 : 8 ، 9 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 2,
+            "shapeId": 133124,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh3-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 3,
+            "shapeId": 133125,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وقدِّيسوكَ يُباركونكَ. ومجد مُلكِكَ يَصِفون. وبقوَّتِكَ يَنطقون. ليُظهروا لبني البشر قُدرتكَ."
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 4,
+            "shapeId": 133126,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3436938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh5-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 5334000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-1-131-s131-sh6-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 131,
+            "shapeIndex": 6,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6096000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إذا جاء عيد الرسل يوم أحد تقرأ قراءات الأحد الأول من شهر أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

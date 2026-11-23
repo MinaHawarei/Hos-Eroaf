@@ -1,0 +1,383 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 0,
+            "shapeId": 166914,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 1,
+            "shapeId": 166915,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh1-p1",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 1,
+            "shapeId": 166915,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh3-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 3,
+            "shapeId": 166917,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh4-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4411629
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s162-sh5-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 5,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3657600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية و باكر (ماروثيخى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s164-sh0-r0-c0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 164,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲟⲩ;ⲓϧⲓ ̀ⲛϫⲉ ⲛⲉϥ;̀ⲗⲱⲙ ⲙⲁⲣⲟⲩⲁ̀ϣⲁⲓ ̀ⲛϫⲉ ⲛⲉϥⲟⲩⲧⲁϩ: ̀ⲛϩ̀ⲣⲏⲓ ϧⲉⲛ ⲛⲉϥⲧⲉⲗⲧⲓⲗⲓ ⲉϥⲉ̀ⲟⲩⲛⲟϥ ⲉϥⲛⲁⲣⲱⲧ:"
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s164-sh0-r1-c0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 164,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليروي حرثها ولتكثر أثمارها، وتفرح بقطراتها فتنبت،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s164-sh0-r1-c1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 164,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ماروثيخى إنجيه نيف إثلوم مارو أشاى إنجيه نيف أوطاه: إن إهرى خين نيف تيل تيلى إف ايه أونوف إفناروت:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s164-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 164,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالخور بعد طرح المزمور فى عشية أو باكر عيد النيروز (مزمور 10:65-11)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s165-sh0-r0-c0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 165,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 569913,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲉⲕⲉ̀ⲥ̀ⲙⲟⲩ ̀ⲉⲡⲓ,̀ⲗⲟⲙ ̀ⲛⲧⲉ )ⲣⲟⲙⲡⲓ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧ,̀ⲣⲏⲥⲧⲟⲥ: ⲟⲩⲟϩ ⲛⲉⲕⲙⲉϣϣⲟ) ⲉⲩⲉ̀ⲙⲟϩ ̀ⲉⲃⲟⲗϧⲉⲛ ⲡⲉⲧⲕⲉⲛⲓⲱ̀ⲟⲩⲧ."
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s165-sh0-r1-c0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 165,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 569913,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تبارك إكليل السنة بصلاحك، وبقاعك يمتلئ من الدسم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-alkds-almhya-almsawa-lk-alan-w-kl-awan-162-s165-sh0-r1-c1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/02- باكر عيد النيروز.pptx",
+            "slide": 165,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 569913,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إك اسمو غيه بى إكلوم انتيه تى رومبى خين تيك ميت إخرستوس: أووه نيك ميش شوتى إف ايه موه ايفول خين بيت كيه نى أو أوت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

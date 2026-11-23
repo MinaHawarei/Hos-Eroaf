@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-mty-6-14-18-310",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مُعلمنا متي ( 6 : 14 – 18 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-mty-6-14-18-310-s310-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 310,
+            "shapeIndex": 1,
+            "shapeId": 316419,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-mty-6-14-18-310-s310-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 310,
+            "shapeIndex": 2,
+            "shapeId": 316420,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فان غفرتم للناس خطاياهم يغفر لكم أبوكم السماوى خطاياكم . و إن لم تغفروا للناس سيئاتهم فلا يغفر لكم أبوكم أيضاً خطاياكم . واذا صمتم فلا تكونوا  كالمرائين لأنهم يعبسون وجوههم و يغيرونها لكى يظهروا للناس صائمين. الحق أقول لكم أنهم لقد اخذوا أجرهم ، و أنت اذا صمت فادهن"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-mty-6-14-18-310-s311-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 317442,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رأسك و اغسل وجهك ، لئلا  يظهر للناس صيامك لكن لأبيك الذى فى الخفاء و أبوك الذى ينظر فى الخفاء يجازيك علانية\" "
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-mty-6-14-18-310-s311-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 311,
+            "shapeIndex": 1,
+            "shapeId": 317443,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2162175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

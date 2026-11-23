@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-na-sayf-tyrw-74",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "نى صاڤيف تيرو"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-na-sayf-tyrw-74-s74-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 866775,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲥⲁⲃⲉⲩ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲉ Ⲡⲓⲥⲣⲁⲏⲗ: ⲛⲏⲉ̀ⲧⲉⲣϩⲱⲃ"
+        },
+        {
+          "id": "03-kdas-swm-nynwa-na-sayf-tyrw-74-s74-sh0-r0-c0-p1",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 866775,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲉⲛⲓⲕⲁⲡ ̀ⲛⲛⲟⲩⲃ: ⲙⲁ;ⲁⲙⲓⲟ̀ ̀ⲛⲟⲩϣ̀;ⲏⲛ ̀ⲛⲧⲉ Ⲁⲁⲣⲱⲛ ⲕⲁⲧⲁ ̀ⲡⲧⲁⲓⲟ̀ ⲛ̀)ⲙⲉⲧⲟⲩⲏⲃ:"
+        },
+        {
+          "id": "03-kdas-swm-nynwa-na-sayf-tyrw-74-s74-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 866775,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا كلَ حكماءإسرائيل صناع خيوط الذهب، إصنعوا ثوباً هارونياً لائقاً بكرامة كهنوت،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-na-sayf-tyrw-74-s74-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 866775,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نى صاڤيڤ تيرو إنتيه بي إسرائيل: ني إت إيرهوب إيه ني كاب إن نوب: ماثاميو إن  او إشتين إنتيه آ آرون: كاطا إبطايو إنتيه ميت اوويب:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

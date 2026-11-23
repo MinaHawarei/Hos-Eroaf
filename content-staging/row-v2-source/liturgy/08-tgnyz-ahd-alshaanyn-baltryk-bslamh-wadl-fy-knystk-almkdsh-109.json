@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بسلامة وعدلٍ في كنيستك المقدسة."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109-s109-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 109,
+            "shapeIndex": 0,
+            "shapeId": 113666,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بسلامة وعدلٍ في كنيستك المقدسة.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109-s109-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 109,
+            "shapeIndex": 2,
+            "shapeId": 113668,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هيرينينيم اوذيكيئوسيني خين تيك إككليسيا إثؤواب. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109-s109-sh3-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 109,
+            "shapeIndex": 3,
+            "shapeId": 113669,
+            "paragraphIndex": 0,
+            "leftEmu": 609600,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109-s109-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 109,
+            "shapeIndex": 4,
+            "shapeId": 113670,
+            "paragraphIndex": 0,
+            "leftEmu": 890588,
+            "topEmu": 2286000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-bslamh-wadl-fy-knystk-almkdsh-109-s109-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 109,
+            "shapeIndex": 5,
+            "shapeId": 113671,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 2346325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

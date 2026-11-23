@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-alraba-44",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 36866,
+            "paragraphIndex": 0,
+            "leftEmu": -1524000,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هاتور4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 1,
+            "shapeId": 36867,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1593850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 2:99)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 36868,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 3,
+            "shapeId": 36869,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2451100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أنتَ أيُها الربُ الإلهُ خلقتنا . و ليسَ نحنُ . و نحنُ شعبُكَ . و غنمُ رعيتِكَ. "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 4,
+            "shapeId": 36870,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 3873500
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s44-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 44,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s45-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا مرقس البشير (17:10ـ31)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s45-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 45,
+            "shapeIndex": 1,
+            "shapeId": 37891,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و فيما هو خارجٌ على الطريقِ ، أسرعَ واحدٌ و جثا على رُكبتيهِ و سألهُ : أيُها المُعلمُ الصالحُ ماذا أعملُ لأرثَ الحياة الأبدية . فقالَ لهُ يسوعُ : لماذا تدعوني صالحاً ليسَ أحدٌ صالحاً إلا واحدٌ و هو اللهُ . أنتَ تعرفُ الوصايا : لا تقتلْ لا تزن لا تسرقْ لا تشهدْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s45-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 45,
+            "shapeIndex": 2,
+            "shapeId": 37892,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s46-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 38914,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " بالزور لا تظلمْ ، اكرم أباكَ و أمَّكَ . فقال له : يا مُعلمُ هذه كلها حفظتها منذ حداثتي . فنظر يسوعُ و أحبهُ و قالَ لهُ : أتريدُ أن تكونَ كاملاً يُعوزكَ شئٌ واحدٌ : اذهب بعْ كلَّ مالكَ و أعطهِ للمساكينَ ، فتربحَ كنزاً في السماءِ و تعالَ اتبعني حاملاً الصليب . أما هو فاغتمَّ على القول ، و مضى حزيناً ، لأنه كان ذا أموال كثيرةٍ . فنظرَ يسوعُ و قالَ لتلاميذهِ : ما أعسرَ دخولَ ذوى الأموال إلى ملكوتِ اللهِ . فخافَ التلاميذ من الكلام . فأجابهم يسوعُ أيضاً و قالَ : يا بنيَّ ما أعسرَ دخولَ المُتكلينَ على الأموال",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s47-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 47,
+            "shapeIndex": 0,
+            "shapeId": 39938,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إلى ملكوتِ اللهِ . مرورُ جمل مِن ثقبِ إبرةٍ أيسرُ مِنْ أن يَدخلَ غنيٌ إلى ملكوتِ اللهِ . فبهتوا إلى الغايةِ قائلينَ لهُ : مَن يستطيعُ أنْ يخلصَ فنظرَ إليهمْ يسوعُ و قالَ : عندَ الناس غيرُ مستطاعٍ ، و لكنْ ليسَ عندَ اللهِ . لأنَّ كلَّ شيءٍ مستطاعٌ عندَ اللهِ . و أبتدأ بطرسُ يقولُ له : ها نحنُ قد تركنا كلَّ شيءٍ و تبعناكَ . فأجابَ يسوعُ و قالَ : الحقَّ أقولُ لكم ليسَ أحدٌ تركَ بيتاً أو اخوة أو أخواتٍ أو أباً أو أماً أو امرأة أو أولاداً أو حقولاً لأجلى ولأجل الإنجيل ، إلا و يأخذ مائة ضعفٍ الآنَ في هذا الزمان بُيوتاً و",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s48-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 48,
+            "shapeIndex": 0,
+            "shapeId": 40962,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " اخوة وأخواتٍ وأمهاتٍ و أولاداً و حقولاً مع اضطهاداتٍ و في الدهر الآتي الحياة الأبدية . و لكن كثيرونَ أولونَ يكونون آخرينَ . و الآخرون أولينَ . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s48-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 40963,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2124075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-44-s48-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 48,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

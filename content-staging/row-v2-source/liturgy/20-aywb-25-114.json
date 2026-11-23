@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "20-aywb-25-114",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "25"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "20-aywb-25-114-s114-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/20 أيوب.pptx",
+            "slide": 114,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيوب - الإصحاح الخامس والعشرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "20-aywb-25-114-s114-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/20 أيوب.pptx",
+            "slide": 114,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بلدد الشوحي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "20-aywb-25-114-s114-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/20 أيوب.pptx",
+            "slide": 114,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1فأجابَ بلدَدُ الشّوحيُّ وقالَ: 2«السُّلطانُ والهَيبَةُ عِندَهُ. هو صانِعُ السَّلامِ في أعاليهِ. 3هل مِنْ عَدَدٍ لجُنودِهِ؟ وعلَى مَنْ لا يُشرِقُ نورُهُ؟ 4فكيفَ يتَبَرَّرُ الإنسانُ عِندَ اللهِ؟ وكيفَ يَزكو مَوْلودُ المَرأةِ؟ 5هوذا نَفسُ القَمَرِ لا يُضيءُ، والكَواكِبُ غَيرُ نَقيَّةٍ في عَينَيهِ. 6فكمْ بالحَريِّ الإنسانُ الرِّمَّةُ، وابنُ آدَمَ الدّودُ؟».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

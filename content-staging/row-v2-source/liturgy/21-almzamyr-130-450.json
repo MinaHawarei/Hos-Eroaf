@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-130-450",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "130"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-130-450-s450-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 450,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 130",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-130-450-s450-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 450,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ترنيمَةُ المَصاعِدِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-130-450-s450-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 450,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1مِنَ الأعماقِ صَرَختُ إلَيكَ يا رَبُّ. 2يا رَبُّ، اسمَعْ صوتي. لتَكُنْ أُذُناكَ مُصغيَتَينِ إلَى صوتِ تضَرُّعاتي. 3إنْ كُنتَ تُراقِبُ الآثامَ يا رَبُّ، يا سيِّدُ، فمَنْ يَقِفُ؟ 4لأنَّ عِندَكَ المَغفِرَةَ. لكَيْ يُخافَ مِنكَ. 5انتَظَرتُكَ يا رَبُّ. انتَظَرَتْ نَفسي، وبكلامِهِ رَجَوْتُ. 6نَفسي تنتَظِرُ الرَّبَّ أكثَرَ مِنَ المُراقِبينَ الصُّبحَ. أكثَرَ مِنَ المُراقِبينَ الصُّبحَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-130-450-s451-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 451,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 130",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-130-450-s451-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 451,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "7ليَرجُ إسرائيلُ الرَّبَّ، لأنَّ عِندَ الرَّبِّ الرَّحمَةَ وعِندَهُ فِدًى كثيرٌ، 8وهو يَفدي إسرائيلَ مِنْ كُلِّ آثامِهِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

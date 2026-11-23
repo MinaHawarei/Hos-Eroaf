@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-156",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-156-s156-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 156,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ̀Ⲡϣⲏⲣⲓ ⲙ̀Ⲫ): ⲁϥϣⲉ ̀ⲉϧⲟⲩⲛ ̀ⲉⲒⲉⲣⲟⲩⲥⲁⲗⲏⲙ: ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ"
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-156-s156-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 156,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هلليلويا، يسوع المسيح إبن الله، دخل اورشليم، هلليلويا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-156-s156-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 156,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: إيسوس بخرستوس إبشيرى إمفنوتى: آفشيه إيخون إيه يروساليم: الليلويا الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

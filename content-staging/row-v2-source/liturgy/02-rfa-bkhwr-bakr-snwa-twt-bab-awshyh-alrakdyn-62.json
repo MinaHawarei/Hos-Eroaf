@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-awshyh-alrakdyn-62",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه الراقدين:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-awshyh-alrakdyn-62-s62-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/02 رفع بخور باكر سنوى توت بابه هاتور.pptx",
+            "slide": 62,
+            "shapeIndex": 1,
+            "shapeId": 66563,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 757238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين أون مارين تيهو إى إفنوتى بى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى أووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى أرى إفميفئى إبتشويس إن نى إبسيشى إنتيه نيك إيفى أيك إيطاف إنكوت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-awshyh-alrakdyn-62-s62-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/02 رفع بخور باكر سنوى توت بابه هاتور.pptx",
+            "slide": 62,
+            "shapeIndex": 2,
+            "shapeId": 66564,
+            "paragraphIndex": 0,
+            "leftEmu": 5715000,
+            "topEmu": 757238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب أنفُس عبيدك الذين رقدوا آبائنا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-awshyh-alrakdyn-62-s62-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/02 رفع بخور باكر سنوى توت بابه هاتور.pptx",
+            "slide": 62,
+            "shapeIndex": 4,
+            "shapeId": 66566,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فلنجتمع"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-s269-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 269,
+            "shapeIndex": 0,
+            "shapeId": 330754,
+            "paragraphIndex": 0,
+            "leftEmu": 3810000,
+            "topEmu": 323850
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ✝فلنجتمع نحنُ الشعبَ المحبَ للإله يسوعَ المسيح لنكرِم العذراء و(رئيس الملائكة ميخائيل..)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-s269-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 269,
+            "shapeIndex": 1,
+            "shapeId": 330755,
+            "paragraphIndex": 0,
+            "leftEmu": 1447800,
+            "topEmu": 5238750
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-s270-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 270,
+            "shapeIndex": 0,
+            "shapeId": 330754,
+            "paragraphIndex": 0,
+            "leftEmu": 3886200,
+            "topEmu": 323850
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ✝السلام لك يا عروس القدوس، السلام لك يا ذات الطهارة، السلام لك يا مريم يا من صرت قبة ومنارة"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-s270-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 270,
+            "shapeIndex": 1,
+            "shapeId": 330755,
+            "paragraphIndex": 0,
+            "leftEmu": 1143000,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثوك تيه تي جوم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25-s25-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بتشويس ناى نان الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25-s25-sh0-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " خين افران إمفيوت نيم إبشيرى نيم بى إبنڤما إثؤواب أونوتى إن أوؤوت أمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25-s25-sh0-p2",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذوكسابترى كيه إيو كيه أجيو إبنفماتى: كيه نيه كيه آإى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25-s25-sh0-p3",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 3,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا..",
+          "unresolved": {
+            "text": "تسبحة الساعة الحادية عشر من يوم خميس العهد من البصخة المقدسة بركتها المقدسة تكون معنا أمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-thwk-tyh-ty-gwm-25-s25-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 2177244,
+            "topEmu": 5522168
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثوك تيه تي جوم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

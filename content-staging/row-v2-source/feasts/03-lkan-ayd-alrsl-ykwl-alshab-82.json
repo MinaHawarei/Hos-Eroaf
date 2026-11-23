@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-ykwl-alshab-82",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب :"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-82-s82-sh0-r0-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅,̅ⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁ;ⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲡⲛⲉⲩⲙⲁ ̅ⲉ̅;̅ⲩ: ϫⲉ ⲁⲕⲓ ⲁⲕⲥⲱ) ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-82-s82-sh0-r1-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسجد لك أيها المسيح، مع أبيك الصالح والروح القدس، لأنك أتيت وخلصتنا ارحَمْنا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshab-82-s82-sh0-r1-c1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين أوأوشت إمموك أوبي إخرستوس: نيم بيك يوت إن آغاثوس نيم بي إبنيڤما إثؤواب: چي آكى أكصوتي إممون ناي نان.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

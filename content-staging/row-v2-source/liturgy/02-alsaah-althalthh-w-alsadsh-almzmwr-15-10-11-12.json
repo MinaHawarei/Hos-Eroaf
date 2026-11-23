@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-15-10-11-12",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور (15: 10، 11)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-15-10-11-12-s12-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 13316,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 2895600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-15-10-11-12-s12-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنك لا تترك نفسي في الجحيم ولا تدع قدوسك يرى فسادًا، قد عرفتني طرق الحياة، تملأني فرحًا مع وجهك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

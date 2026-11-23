@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-algmah-alazymh-24",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الجمعة العظيمة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-algmah-alazymh-24-s24-sh1-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-algmah-alazymh-24-s24-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-algmah-alazymh-24-s24-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 4293096
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة السادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-algmah-alazymh-24-s24-sh4-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 2528900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الثالثة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-algmah-alazymh-24-s24-sh5-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 5,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 2528900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-algmah-alazymh-24-s24-sh6-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 24,
+            "shapeIndex": 6,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 4293096
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الثانية عشر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

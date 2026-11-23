@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-awshyh-almsafryn-56",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه المسافرين:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-awshyh-almsafryn-56-s56-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 60419,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين أو مارين تيهو إى إفنوتىبى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى اووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى، آرى إفميفئى إبشويس إن نينوتى نيم نين إسنيو إيطاف شى إى إبشيممو. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-awshyh-almsafryn-56-s56-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 60420,
+            "paragraphIndex": 0,
+            "leftEmu": 5699125,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا وإلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب آبائنا وإخوتنا المسافرين. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-awshyh-almsafryn-56-s56-sh4-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 56,
+            "shapeIndex": 4,
+            "shapeId": 60422,
+            "paragraphIndex": 0,
+            "leftEmu": 3200400,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-awshyh-almsafryn-56-s56-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 56,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 64783
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوشية القرابين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

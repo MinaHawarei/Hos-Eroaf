@@ -1,0 +1,9 @@
+# Unresolved rules and conservative defaults
+
+- Language identification: Unicode Coptic and recognized legacy Coptic fonts establish `co`. Arabic-script runs stay in an `unresolved` record with `ar`/`arCo` candidates when the source column/layout does not establish which field applies. The 60,484 quality flags are retained for manual review; no language is guessed from wording.
+- Alignment: legacy parallel arrays are migrated as separate single-language rows flagged `legacy-alignment-unresolved`. No arrays are zipped by position. Source rows are created only from PPTX shape/paragraph evidence; table cell row and column are part of row identity. No translation is paired across different source elements.
+- Cleanup: only exact empty rows, punctuation-only rows, slide numbers, exact navigation labels, and exact unit-title headers in title-named shapes are removed. Every removal is in `content-staging/row-v2-source/provenance/removed-rows.json`; source letters/marks/digits are invariant-checked.
+- Punctuation, single-word lines, mixed language, and unmatched brackets that are not conclusively safe to repair are preserved and flagged. No liturgical words are moved or rewritten.
+- Hierarchy: root PowerPoint menu and old Laravel service grouping determine top-level families. Nested families are shown under their parent and hidden from home cards. Five index groups are retained: Divine Liturgy, Katameros, Tasbeha, Agpeya, and seasonal liturgical services.
+- Order: PPTX navigation and slide order win. St-Takla and CopticChurch.net corroborate broad St. Basil stages only; no external order fact was used to reorder the app. Where PPTX order is missing or contradictory, the sequence remains failed/unverifiable.
+- Promotion: not performed because content language/alignment flags, coverage, order, provenance, and Windows installer gates have not all passed.

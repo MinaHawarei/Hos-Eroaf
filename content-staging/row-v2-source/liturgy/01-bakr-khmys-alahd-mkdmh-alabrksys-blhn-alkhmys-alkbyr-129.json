@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-mkdmh-alabrksys-blhn-alkhmys-alkbyr-129",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإبركسيس بلحن الخميس الكبير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": "مقدمة الإبركسيس بلحن الخميس الكبير",
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alabrksys-blhn-alkhmys-alkbyr-129-s129-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲡⲣⲁⲝⲉⲱⲛ ⲧⲱⲛ ̀ⲁⲅⲓⲱⲛ ̀ⲛⲁ̀ⲡⲟⲥⲧⲟⲗⲱⲛ ⲧⲟⲁ̀ⲛⲁⲅⲛⲱⲥ̀ⲙⲁ: (̀ⲡⲣⲁⲝⲓⲥ) ̅ⲃ ̀ⲛⲧⲉ ⲛⲉⲛⲓⲟ) ̀ⲛⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ⲉ̅;̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁⲙⲏⲛ."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alabrksys-blhn-alkhmys-alkbyr-129-s129-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الفصل من أعمال الرسل القديسين قصص آبائنا الرسل بركتهم المقدسة تكون معنا آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alabrksys-blhn-alkhmys-alkbyr-129-s129-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبراكسيؤن طون آجيون إن أبوسطولون طو آناغنوزما إبراكسيس: إبراكسيس إنتيه نين يوتى أن أبوسطولوس إيريـبو إسمو إثوواب شوبى نيمان آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-asmaa-268",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اسمعى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-asmaa-268-s268-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 268,
+            "shapeIndex": 0,
+            "shapeId": 329730,
+            "paragraphIndex": 0,
+            "leftEmu": 3657600,
+            "topEmu": 103188
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "✝اسمعى يا ابنة واصغى بسمعك و انسى شعبك و بيت ابيكِ لأن الملك اختار طهركِ فهو ربك و له تسجدين "
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-asmaa-268-s268-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 268,
+            "shapeIndex": 1,
+            "shapeId": 329731,
+            "paragraphIndex": 0,
+            "leftEmu": 3429000,
+            "topEmu": 3276600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس"
+        }
+      ]
+    }
+  ]
+}

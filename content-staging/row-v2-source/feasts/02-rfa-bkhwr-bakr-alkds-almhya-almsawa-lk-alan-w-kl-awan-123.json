@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 0,
+            "shapeId": 118786,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 1,
+            "shapeId": 118787,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh1-p1",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 1,
+            "shapeId": 118787,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 3,
+            "shapeId": 118789,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 4,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4523401
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 5,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3785701
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف باكر (ماريف طونف ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-123-s123-sh6-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/02 رفع بخور باكر .pptx",
+            "slide": 123,
+            "shapeIndex": 6,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3048000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "المزمور قبطياً (ابصالموس تو دافيد",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

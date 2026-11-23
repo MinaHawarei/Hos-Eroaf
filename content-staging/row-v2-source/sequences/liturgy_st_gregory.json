@@ -1,0 +1,40 @@
+{
+  "id": "liturgy_st_gregory",
+  "title_ar": "القداس الإلهي للقديس غريغوريوس الناطق بالإلهيات",
+  "service_type": "liturgy",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": "kdas-almwmnyyn-slah-alslh-36",
+      "label_ar": "صلاة الصلح للابن",
+      "orderSource": "library",
+      "status": "available",
+      "section": "reconciliation"
+    },
+    {
+      "position": 2,
+      "unit_id": "01-alsaah-althalthh-allhm-agalna-msthkyn-an-nkwl-bshkr-55",
+      "label_ar": "الأنافورا الغريغورية",
+      "orderSource": "library",
+      "status": "available",
+      "section": "anaphora"
+    },
+    {
+      "position": 3,
+      "unit_id": "01-alsaah-althalthh-kdws-kdws-kdws-49",
+      "label_ar": "القدوسات وسر التجسد",
+      "orderSource": "library",
+      "status": "available",
+      "section": "sanctus"
+    },
+    {
+      "position": 4,
+      "unit_id": "01-tsbhh-nsf-allyl-ayd-alkyamh-absalyh-ala-almgma-332",
+      "label_ar": "المجمع والقسمة",
+      "orderSource": "library",
+      "status": "available",
+      "section": "commemoration"
+    }
+  ]
+}

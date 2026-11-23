@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-alkrar-kbta-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "القرار قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-s14-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 4952998,
+            "topEmu": 2541588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-s14-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 2541588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آفشيناف إيه إبشوي إنيفيؤوي: أف أوو أورب نان إمبي باراكليتون: بي إبنيڤما إنتيه تي ميثمي. آمين الليلويا. "
+        },
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-s14-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 16389,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 679450
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ̀: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ"
+        },
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-s14-sh3-p1",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 16389,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 679450
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ )ⲙⲉ;ⲙⲏⲓ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-s14-sh6-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 14,
+            "shapeIndex": 6,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

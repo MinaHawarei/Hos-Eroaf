@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الميطانيات"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55-s55-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 52226,
+            "paragraphIndex": 0,
+            "leftEmu": 1,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(كيريى ليسون) (100) مرة فى كل جهة من الجهات الأربع، شرقاً ثم غرباً ثم شمالاً ثم جنوباً (يميناً)، و الغية من الميطانيات فى الجهات الأربع هى: "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55-s55-sh0-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 52226,
+            "paragraphIndex": 1,
+            "leftEmu": 1,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أولاً: ذلك استمطاراً لمراحم الله و رأفته بصوت عال صارخين كيرى ليسون، و يقرعون صدورهم طالبين رحمة من الرب و غفراناً للخطايا، وإعترافاً بأن المسيح الذي تألم وصلب ومات لأجل خلاصنا، وإن يكن مماتاً في الجسد و لكنه محيي في الروح (1بط 3 : 18)"
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55-s55-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 55,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 2876553,
+            "topEmu": 6093296
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الميطانيات (مرقمة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55-s56-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 53250,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 920856
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثانياً: مالئ الكل بقوة لاهوته فى السماء وعلى الأرض وإنه ليس محصوراً فى مكان بل هو موجود فى كل مكان و حيثما إتجهنا فهو هناك وإنه يملأ الكل بلاهوته ولا يحده مكان. وأثناء ترديد هذه الإبتهالات يكون الشعب مشتملاً بالحزن والفرح معاً فالحزن لأجل الذى تألم عنا والفرح لأجل خلاصنا من يد العدو و إعادتنا إلى الفردوس مرة أخرى نسجد لآلام السيد المسيح المحيية، مقدمين توبة عن خطايانا التي علقته على الصليب "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almytanyat-55-s56-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 2876553,
+            "topEmu": 6093296
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الميطانيات (مرقمة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

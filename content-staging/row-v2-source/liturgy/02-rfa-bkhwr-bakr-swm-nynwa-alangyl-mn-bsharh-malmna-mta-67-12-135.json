@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-swm-nynwa-alangyl-mn-bsharh-malmna-mta-67-12-135",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا متى (6:7 -12)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-alangyl-mn-bsharh-malmna-mta-67-12-135-s135-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 135,
+            "shapeIndex": 1,
+            "shapeId": 140291,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لا تُعْطُوا القُدسِ للكِلاب، ولا تطرحوا دُرَرَكُم قُدَّام الخَنَازير، لئلاَّ تَدُوسَهَا بأرجُلِهَا وترجع فتُمَزِّقَكُم. اِسألوا تُعطَوْا. اُطلُبُوا تجدوا. اِقرَعُوا يُفْتَحْ لكُم. لأنَّ كُلَّ مَنْ يَسأل يَأخُذُ، ومَنْ يَطلُبُ يَجدُ. ومَنْ يَقرَعُ يُفتَحُ لهُ. أيُّ إنسانٍ منكم إذا سأله ابنه خُبزاً، فيُعطيه حجراً؟ وإذا سأله سمكةً، يُعطِيهِ حيَّةً؟ فإن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-alangyl-mn-bsharh-malmna-mta-67-12-135-s135-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 135,
+            "shapeIndex": 2,
+            "shapeId": 140292,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-alangyl-mn-bsharh-malmna-mta-67-12-135-s136-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 141314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كنتم وأنتم أشرار تعرِفونَ أن تُعطُوا أولادَكُم العطايا الصَّالحة، فكمْ بالحريِّ أبوكُمُ الذي في السَّمَوات، يَهَبُ الخيرات للذين يسألونه! فكُلُّ ما تُريدُون أن يفعل النَّاس بكُم افعلوا هكذا أنتم أيضاً بهم، لأنَّ هذا هو النَّاموسُ والأنبياءُ. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-alangyl-mn-bsharh-malmna-mta-67-12-135-s136-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 141315,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

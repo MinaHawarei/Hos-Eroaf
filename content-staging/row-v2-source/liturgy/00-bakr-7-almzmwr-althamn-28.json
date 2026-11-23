@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-7-almzmwr-althamn-28",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "(7) المزمور الثامن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-7-almzmwr-althamn-28-s28-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 28,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الرب ربنا، ما أعجب اسمك في الأرض كلها! لأنه قد ارتفع عظم جلالك فوق السموات. من أفواه الأطفال والرضعان هيأت سبحا، من أجل أعدائك، لتسكت عدوا ومنتقما. لأني أرى السموات أعمال أصابعك. القمر والنجوم أنت أسستها. من هو الإنسان حتى تذكره، أو ابن الإنسان حتى تفتقده؟! أنقصته قليلا عن الملائكة. بالمجد والكرامة توجته، وعلى أعمال",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-7-almzmwr-althamn-28-s29-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يديك أقمته. كل شيء أخضعت تحت قدميه، الغنم والبقر جميعا وأيضا بهائم الحقل، وطيور السماء وأسماك البحر السالكة في البحار. أيها الرب ربنا. ما أعجب اسمك في الأرض كلها.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-7-almzmwr-althamn-28-s29-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 29,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3046413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-7-almzmwr-althamn-28-s29-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 29,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-7-almzmwr-althamn-28-s29-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 29,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 6477000,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنثوك غار بي بين اونخ تيرو نيم بين اوجاى تيرو نيم تين هلبيس تيرو نيم بين طالتشو تيرو نيم تين أناسطاسيس تيرين..."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137-s137-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 137,
+            "shapeIndex": 0,
+            "shapeId": 142338,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوك غار بي بين اونخ تيرو نيم بين اوجاى تيرو نيم تين هلبيس تيرو نيم بين طالتشو تيرو نيم تين أناسطاسيس تيرين...",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137-s137-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 137,
+            "shapeIndex": 1,
+            "shapeId": 142339,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنك أنت حياتنا كلنا و خلاصنا كلنا و رجاؤنا كلنا و شفاؤنا كلنا وقيامتنا كلنا... ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137-s137-sh3-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 137,
+            "shapeIndex": 3,
+            "shapeId": 142341,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3379788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137-s137-sh4-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 137,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4868829
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anthwk-ghar-by-byn-awnkh-tyrw-nym-byn-aw-137-s137-sh5-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 137,
+            "shapeIndex": 5,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية و باكر (ماروثيخى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

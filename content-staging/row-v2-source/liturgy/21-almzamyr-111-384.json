@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-111-384",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "111"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-111-384-s384-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 384,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 111",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-111-384-s384-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 384,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1هَلِّلويا. أحمَدُ الرَّبَّ بكُلِّ قَلبي في مَجلِسِ المُستَقيمينَ وجَماعَتِهِمْ. 2عظيمَةٌ هي أعمالُ الرَّبِّ. مَطلوبَةٌ لكُلِّ المَسرورينَ بها. 3جَلالٌ وبَهاءٌ عَمَلُهُ، وعَدلُهُ قائمٌ إلَى الأبدِ. 4صَنَعَ ذِكرًا لعَجائبِهِ. حَنّانٌ ورحيمٌ هو الرَّبُّ. 5أعطَى خائفيهِ طَعامًا. يَذكُرُ إلَى الأبدِ عَهدَهُ. 6أخبَرَ شَعبَهُ بقوَّةِ أعمالِهِ، ليُعطيَهُمْ ميراثَ الأُمَمِ. 7أعمالُ يَدَيهِ أمانَةٌ وحَقٌّ. كُلُّ وصاياهُ أمينَةٌ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-111-384-s385-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 385,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 111",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-111-384-s385-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 385,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "8ثابِتَةٌ مَدَى الدَّهرِ والأبدِ، مَصنوعَةٌ بالحَقِّ والِاستِقامَةِ. 9أرسَلَ فِداءً لشَعبِهِ. أقامَ إلَى الأبدِ عَهدَهُ. قُدّوسٌ ومَهوبٌ اسمُهُ. 10رأسُ الحِكمَةِ مَخافَةُ الرَّبِّ. فِطنَةٌ جَيِّدَةٌ لكُلِّ عامِليها. تسبيحُهُ قائمٌ إلَى الأبدِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

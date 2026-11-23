@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "altwzya-alsnwa-ak-asmarwwt-19",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إك إسماروؤت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s19-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 2224542,
+            "topEmu": 4592460
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕϣ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲍϧⲱϣ : ⲛⲉⲙ ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁⲅⲁϧⲟϣ : ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉϧ?ⲩ? : ϫⲉ ⲁⲕⲓ̀ ⲁⲕϣⲱ; ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s19-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 10244,
+            "paragraphIndex": 0,
+            "leftEmu": 6912077,
+            "topEmu": 5607487
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك أتيت و خلصتنا."
+        },
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s19-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 10245,
+            "paragraphIndex": 0,
+            "leftEmu": 739877,
+            "topEmu": 5607487
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوس : نيم بي إبنيڨما إثؤواب : چى أك إى أكسوتي إممون."
+        },
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s19-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 19,
+            "shapeIndex": 4,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4191001
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s19-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 19,
+            "shapeIndex": 5,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4191001
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-ak-asmarwwt-19-s20-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 1219200,
+            "topEmu": 5029200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بى أويك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

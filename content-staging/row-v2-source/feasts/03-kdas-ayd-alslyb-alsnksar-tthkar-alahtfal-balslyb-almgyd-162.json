@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-alsnksar-tthkar-alahtfal-balslyb-almgyd-162",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار:  تذكار الاحتفال بالصليب المجيد في كنيسة القيامة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-tthkar-alahtfal-balslyb-almgyd-162-s162-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 162,
+            "shapeIndex": 0,
+            "shapeId": 158722,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السنكسار: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-tthkar-alahtfal-balslyb-almgyd-162-s162-sh0-p1",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 162,
+            "shapeIndex": 0,
+            "shapeId": 158722,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تذكار الاحتفال بالصليب المجيد في كنيسة القيامة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-tthkar-alahtfal-balslyb-almgyd-162-s162-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 162,
+            "shapeIndex": 1,
+            "shapeId": 158723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1357313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " في مثل هذا اليوم من سنة 51 للشهداء ( 335م ) احتفل بطاركة الكنائس المسيحية وهم البابا القديس أثناسيوس الرسولي بطريرك الإسكندرية، وبطريرك القسطنطينية، وبطريرك أنطاكية، والقديس مكاريوس بطريرك أورشليم. بأن طافوا بالصليب المجيد في كنيسة القيامة باحتفال عظيم وسجدوا للرب، وأقاموا الصلوات والقداسات، ومجدوا الصليب، ثم وضعوه في الموضع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-tthkar-alahtfal-balslyb-almgyd-162-s163-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 163,
+            "shapeIndex": 0,
+            "shapeId": 159746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المخصص له داخل خزانة من الفضة. ويوافق هذا العيد أيضاً ظهور علامة الصليب المجيد للإمبراطور قسطنطين الكبير، وهو ذاهب لمحاربة الطاغية مكنتيوس بن مكسيميانوس سنة 312م. وذلك أنه رأى أثناء الظهيرة في السماء ومعه الضباط والجنود، علامة الصليب المجيد من نور عظيم أبهي من نور الشمس، وتحت الصليب كلمات: بهذا تغلب فتشجع وتشدد وانتصر في الحرب بقوة الصليب المجيد. مما كان له أبلغ الأثر في قبوله الإيمان المسيحي. بركة الصليب المجيد فلتكن معنا آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

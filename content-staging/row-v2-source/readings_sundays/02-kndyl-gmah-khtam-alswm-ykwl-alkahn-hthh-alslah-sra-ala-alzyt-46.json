@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-ykwl-alkahn-hthh-alslah-sra-ala-alzyt-46",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن هذه الصلاة سراً على الزيت"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alkahn-hthh-alslah-sra-ala-alzyt-46-s46-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الرب الرؤوف الشافي أنفسنا وأجسادنا ، قدس هذا الزيت ليكون لكل الذين يُمسحون به شفاء لهم من أدناس الروح وآلام الجسد، لكي بهذا يتمجد اسمك القدوس، لأن لك المجد والخلاص ونرسل لك إلى فوق التمجيد أيها الآب والابن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

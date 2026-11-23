@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-alsadsh-1-almzmwr-althalth-walkhmswn-12",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(1) المزمور الثالث والخمسون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-1-almzmwr-althalth-walkhmswn-12-s12-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللهم باسمك خلصني، وبقوتك احكم لي. استمع يا الله صلاتي، وأنصت إلى كلام فمي. فإن الغرباء قد قاموا علي، والأقوياء طلبوا نفسي. لم يجعلوا الله أمامهم. هوذا الله عوني، والرب ناصر نفسي، يرد الشرور على أعدائي، بحقك استأصلهم. فأذبح لك طائعا، وأعترف لاسمك يا رب فإنه صالح. لأنك من جميع الشدائد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

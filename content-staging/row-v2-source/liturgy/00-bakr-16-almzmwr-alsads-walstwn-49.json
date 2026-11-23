@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-16-almzmwr-alsads-walstwn-49",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "(16) المزمور السادس والستون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-16-almzmwr-alsads-walstwn-49-s49-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 49,
+            "shapeIndex": 1,
+            "shapeId": 48131,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليتراءف الله علينا ويباركنا، وليظهر وجهه علينا ويرحمنا. لتعرَف في الأرض طريقك، وفى جميع الأمم خلاصك. فلتعترف لك الشعوب يا الله، فلتعترف لك الشعوب كلها. لتفرح الأمم وتبتهج، لأنك تحكم في الشعوب بالاستقامة، وتهدى الأمم في الأرض. فلتعترف لك الشعوب يا الله، فلتعترف لك الشعوب جميعا. الأرض أعطت ثمرتها، فليباركنا الله إلهنا. ليباركنا الله، ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

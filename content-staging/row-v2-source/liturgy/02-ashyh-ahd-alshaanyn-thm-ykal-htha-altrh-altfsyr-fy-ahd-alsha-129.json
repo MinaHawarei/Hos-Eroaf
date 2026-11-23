@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-altfsyr-fy-ahd-alsha-129",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقال هذا الطرح ( التفسير ) في أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-altfsyr-fy-ahd-alsha-129-s129-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 129,
+            "shapeIndex": 0,
+            "shapeId": 133122,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إصعد إلي الجبال العالية يا مبشر صهيون. إرفع صوتك بقوة وبشر أورشليم. وقل لمدن يهوذا ملك يأتيك و أجرته معه. مثل الراعي الذى يرعى قطيع غنمه و بذراعه العالية يجمع الحملان. قومي زيني أبوابك لأنه سيأتي أبن الله. وهو الذى بالطهارة والسلامة ينجيك. هوذا كل بنيك يقبلون إليه بفرح و يصرخون قائلين أوصنا لأبن داود. ولما قرب من بيت فاجي عند جبل الزيتون أرسل يسوع أثنين من تلاميذه. و قال أمضيا إلى هذه القرية التي أمامكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-altfsyr-fy-ahd-alsha-129-s130-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 130,
+            "shapeIndex": 0,
+            "shapeId": 134146,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فتجدان أتانًا وجحشًا أبن أتان فحلاهما وأتياني بهما فأن قال لكما أحد شيئًا فقولا له أن الرب يحتاج إليهما فلما جاء التلميذان كما أمرهما وجد الأتان والجحش مربوطين. فحلاهما وأتيا بهما إليه كي يكمل ما قاله الرب من قبل النبي قولوا لأبنة صهيون هوذا ملكك يأتيك راكبًا على أتان وجحش أبن أتان فيا لعظم هذه الأعجوبة الجالس على الشاروبيم ركب على جحش أتان كالتدبير. هوجالس على الأرض ولم يترك عنه السموات جالس في حضن أبيه وحاضر في أورشليم. أولاد",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-altfsyr-fy-ahd-alsha-129-s131-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 131,
+            "shapeIndex": 0,
+            "shapeId": 135170,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "العبرانيين فرشوا ثيابهم قدامه. والشاروبيم معًا يسترون وجوههم بأجنحتهم. وكانوا يمجدون بأستحقاق بشفاه غير ساكتة و يقولون تبارك مجد الرب في سلمون جبل قدسه. وكان هؤلاء يسبحون ويقولون أوصنا لأبن داود. مبارك الرب يسوع المسيح الذى أتى ليخلصنا. له المجد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

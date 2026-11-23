@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدء قداس الكلمة (قداس الموعوظين)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية:",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p2",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم تبدأ صلوات الأجبية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5784850,
+            "topEmu": 3432810
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن البركة (تين أوأوشت)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 3498850,
+            "topEmu": 3432810
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيريه ماريا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 3432810
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلامُ لمريم الملكة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 5,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5941540
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثالثة وسادسة وتاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh6-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 6,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 5943600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثالثة و سادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh7-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 7,
+            "shapeId": 18451,
+            "paragraphIndex": 0,
+            "leftEmu": 4729163,
+            "topEmu": 5005388
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى السبوت و الأحاد:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh8-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 18,
+            "shapeIndex": 8,
+            "shapeId": 18452,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 5005388
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى باقى أيام الأسبوع:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

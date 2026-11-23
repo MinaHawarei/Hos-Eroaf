@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للأنبا أنطونيوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31-s31-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ⲛⲇⲓⲕⲉⲟⲥ: ⲡⲓⲛⲓϣ) ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ."
+        },
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31-s31-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة أبينا الصديق العظيم أنبا أنطونيوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31-s31-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أڤا أنطونيوس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31-s31-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ختام اللحن (إڤ إيه إي إهري)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

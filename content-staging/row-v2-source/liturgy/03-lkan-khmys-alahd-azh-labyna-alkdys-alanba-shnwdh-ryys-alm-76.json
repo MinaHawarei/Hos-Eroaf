@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-azh-labyna-alkdys-alanba-shnwdh-ryys-alm-76",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عظة لأبينا القديس الأنبا شنودة رئيس المتوحدين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-azh-labyna-alkdys-alanba-shnwdh-ryys-alm-76-s76-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 77826,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلنستح الآن يا إخواتى من الذى تألم عنا ، و لنخف من الذى إشتد بمنديل و صب الماء في المغسل و غسل أرجل تلاميذه بيديه الطاهرتين ، و لنصنع ثماراً تستحق هذا الإتضاع العظيم الذى صار فيه من أجلنا. لكى نتوب سريعاً من خطايانا التى ارتكبناها. لأننا إن لم نتب فسيقال عنا في السموات إننا محبون للخطايا ، فماذا يكون رجاؤنا بعد إذا طردنا من السماء و طرحنا إلى الحكم و رفضنا لأجل خطايانا و ندان دينوية مضاعفة ، لا لأننا"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-azh-labyna-alkdys-alanba-shnwdh-ryys-alm-76-s77-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 77,
+            "shapeIndex": 0,
+            "shapeId": 79874,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": 44450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أخطأنا بغير معرفة فقط ، بل لأن ما عملناه بمعرفة كان أرادأ مما عملناه بغير معرفة ، و لا لكوننا أخطأنا فقط بل لكوننا لم نتب .لماذا لم تعرف الخراف صوت الراعى الحقيقى المحيى و تلتجىء إليه ؟ ذلك الذى إشتراها بدمه و أعالها و أسلم ذاته فداء عنا ، الذى أعطانا جسده لنأكله و دمه لنشربه، يسوع المسيح ربنا و مخلصنا يسوع الإله إبن الإله العلى الكائن في الأعالى إلى الأبد ."
+        },
+        {
+          "id": "03-lkan-khmys-alahd-azh-labyna-alkdys-alanba-shnwdh-ryys-alm-76-s77-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 77,
+            "shapeIndex": 1,
+            "shapeId": 79875,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5314950
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنختم عظة أبينا القديس الأنبا شنودة رئيس المتوحدين الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

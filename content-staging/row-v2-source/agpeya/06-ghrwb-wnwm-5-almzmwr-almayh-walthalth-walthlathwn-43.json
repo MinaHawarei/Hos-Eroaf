@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-ghrwb-wnwm-5-almzmwr-almayh-walthalth-walthlathwn-43",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(5) المزمور المائة والثالث والثلاثون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-5-almzmwr-almayh-walthalth-walthlathwn-43-s43-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 43,
+            "shapeIndex": 1,
+            "shapeId": 160771,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ها باركوا الربَّ يا عبيدَ الرب، القائمين في بيت الرب في ديار إلهنا. في الليالي ارفعوا أيديكم إلى القدس وباركوا الرب. يبارككم الرب من صهيون الذي خلق السماء والأرض.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-5-almzmwr-almayh-walthalth-walthlathwn-43-s43-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 43,
+            "shapeIndex": 2,
+            "shapeId": 160772,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3709988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-5-almzmwr-almayh-walthalth-walthlathwn-43-s43-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 43,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-5-almzmwr-almayh-walthalth-walthlathwn-43-s43-sh4-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 43,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير غروب و نوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

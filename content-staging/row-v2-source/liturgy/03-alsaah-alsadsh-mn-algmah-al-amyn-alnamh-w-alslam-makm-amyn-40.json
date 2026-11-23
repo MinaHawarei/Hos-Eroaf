@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-amyn-alnamh-w-alslam-makm-amyn-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أمين. النعمة و السلام معكم أمين."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-amyn-alnamh-w-alslam-makm-amyn-40-s40-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 46038
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أمين. النعمة و السلام معكم أمين."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-amyn-alnamh-w-alslam-makm-amyn-40-s40-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 28675,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 855663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعمة الله الآب فلتحل على جميعنا آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

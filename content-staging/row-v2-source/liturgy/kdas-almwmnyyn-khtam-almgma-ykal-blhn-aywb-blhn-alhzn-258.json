@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-khtam-almgma-ykal-blhn-aywb-blhn-alhzn-258",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "ختام المجمع يقال بلحن أيوب (بلحن الحزن)"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": "ختام المجمع يقال بلحن أيوب (بلحن الحزن)",
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-khtam-almgma-ykal-blhn-aywb-blhn-alhzn-258-s258-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 258,
+            "shapeIndex": 0,
+            "shapeId": 251906,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صموئيل المعترف وكل مصاف قديسيك ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-khtam-almgma-ykal-blhn-aywb-blhn-alhzn-258-s258-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 258,
+            "shapeIndex": 1,
+            "shapeId": 251907,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1417638
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إننا يا سيدنا لسنا أهلاً أن نتشفع في طوباوية اولئك القديسين بل هم القيام أمام منبر إبنك الوحيد ليكونوا هم عوضاً عنا يتشفعون في مسكنتنا وضعفنا (يصرخ هنا ويقول) كن غافراً لخطايانا تاركاً لآثامنا من أجل طلباتهم المقدسة ومن أجل إسمك العظيم المبارك الذي دعي علينا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-khtam-almgma-ykal-blhn-aywb-blhn-alhzn-258-s259-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 259,
+            "shapeIndex": 0,
+            "shapeId": 252930,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: القارئون فليقولوا أسماء آبائنا البطاركة القديسين الذين رقدوا  الرب ينح نفوسهم أجمعين ويغفر لنا خطايانا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

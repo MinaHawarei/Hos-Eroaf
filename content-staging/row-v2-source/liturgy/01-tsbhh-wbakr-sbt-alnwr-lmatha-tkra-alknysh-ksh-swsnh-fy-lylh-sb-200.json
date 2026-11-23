@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-lmatha-tkra-alknysh-ksh-swsnh-fy-lylh-sb-200",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "لماذا تقرأ الكنيسة قصة سوسنة في ليلة سبت الفرح ؟"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lmatha-tkra-alknysh-ksh-swsnh-fy-lylh-sb-200-s200-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 200,
+            "shapeIndex": 1,
+            "shapeId": 210947,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "✠ خلاص سوسنة من الموت بحسد الشيخين كان رمزاً للخلاص العظيم الذي صنعه الرب للبشرية... اذ خلصنا من الموت الذي دخل الي العالم بحسد ابليس... و نقلنا الي الحياة الابدية معه ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lmatha-tkra-alknysh-ksh-swsnh-fy-lylh-sb-200-s200-sh1-p1",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 200,
+            "shapeIndex": 1,
+            "shapeId": 210947,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "✠ اما دانيال الذي ارسله الرب لخلاص سوسنة العفيفة فهو رمز للرب يسوع المسيح الذي تجسد في ملئ الزمان ليعطينا الخلاص .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lmatha-tkra-alknysh-ksh-swsnh-fy-lylh-sb-200-s200-sh1-p2",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 200,
+            "shapeIndex": 1,
+            "shapeId": 210947,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "✠ وكما انه بحكم دانيال قبض على الشيخين وسُلما للهلاك هكذا ايضاً قبض الرب بصلبه على الشيطان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "للقديس يوحنا المثلث الطوبي(عال فوق كل قوة النطق)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42-s42-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 42,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 76204,
+            "topEmu": 228600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "للقديس يوحنا المثلث الطوبي(عال فوق كل قوة النطق) ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42-s42-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 42,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76203,
+            "topEmu": 1143000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة صلح القداس الغريغوري (أيها الكائن الذي كان) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42-s42-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 42,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76199,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة صلح القداس الغريغوري للابن للبطريرك ساويرس (أيها المسيح إلهنا القوة المخوفة ) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42-s42-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 42,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76204,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة صلح ليوحنا المثلث الطوبي (يا إله المحبة ومعطي وحدانية القلب) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-llkdys-ywhna-almthlth-altwbyaal-fwk-kl-k-42-s42-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 42,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76203,
+            "topEmu": 3505200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة الصلح لقداس القديس مرقس للبطريرك ساويرس للآب (يا رئيس الحياة وملك الدهور) ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

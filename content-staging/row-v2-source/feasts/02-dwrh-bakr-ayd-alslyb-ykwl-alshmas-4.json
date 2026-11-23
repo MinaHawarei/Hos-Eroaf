@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 5123,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بروس إڤ إكساستي إيبرتو آجيو إڤ أنجيليو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 2,
+            "shapeId": 5124,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلُّوا مِن أجل الإنجيلِ المُقدَّس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 4,
+            "shapeId": 5126,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2862263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh5-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 5,
+            "shapeId": 5127,
+            "paragraphIndex": 0,
+            "leftEmu": 1619250,
+            "topEmu": 3725863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-ykwl-alshmas-4-s4-sh6-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 4,
+            "shapeIndex": 6,
+            "shapeId": 5128,
+            "paragraphIndex": 0,
+            "leftEmu": 6300788,
+            "topEmu": 3725863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

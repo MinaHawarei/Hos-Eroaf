@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alnyrwz-alsnksar-145",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alnyrwz-alsnksar-145-s145-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/03- قداس عيد النيروز.pptx",
+            "slide": 145,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alnyrwz-alsnksar-145-s145-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/03- قداس عيد النيروز.pptx",
+            "slide": 145,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن أوران انشوشو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alnyrwz-alsnksar-145-s145-sh3-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/03- قداس عيد النيروز.pptx",
+            "slide": 145,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1706336,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سنكسار",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

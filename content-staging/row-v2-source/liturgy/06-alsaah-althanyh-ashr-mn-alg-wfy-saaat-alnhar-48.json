@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-wfy-saaat-alnhar-48",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وفي ساعات النهار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-wfy-saaat-alnhar-48-s48-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁ ⲫ̀ⲙⲏⲓ: ⲫⲏ ⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ: ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ: ⲉ;ⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-wfy-saaat-alnhar-48-s48-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أيها النور الحقيقى، الذى ينير، لكل انسان، آت الىالعالم. "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-wfy-saaat-alnhar-48-s48-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بى أؤوينى إنتا افمى:ڨى ايت اير اؤوينى: ايرومى نيڨين:اثنيو إيبى كوزموس."
+        }
+      ]
+    }
+  ]
+}

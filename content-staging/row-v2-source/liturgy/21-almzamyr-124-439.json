@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-124-439",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "124"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-124-439-s439-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 439,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 124",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-124-439-s439-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 439,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ترنيمَةُ المَصاعِدِ. لداوُدَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-124-439-s439-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 439,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1«لولا الرَّبُّ الّذي كانَ لنا». ليَقُلْ إسرائيلُ: 2«لولا الرَّبُّ الّذي كانَ لنا عندما قامَ النّاسُ علَينا، 3إذًا لَابتَلَعونا أحياءً عِندَ احتِماءِ غَضَبِهِمْ علَينا، 4إذًا لَجَرَفَتنا المياهُ، لَعَبَرَ السَّيلُ علَى أنفُسِنا. 5إذًا لَعَبَرَتْ علَى أنفُسِنا المياهُ الطّاميَةُ». 6مُبارَكٌ الرَّبُّ الّذي لم يُسلِمنا فريسَةً لأسنانِهِمْ. 7انفَلَتَتْ أنفُسُنا مِثلَ العُصفورِ مِنْ فخِّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-124-439-s440-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 440,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 124",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-124-439-s440-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 440,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصَّيّادينَ. الفَخُّ انكَسَرَ، ونَحنُ انفَلَتنا. 8عَوْنُنا باسمِ الرَّبِّ، الصّانِعِ السماواتِ والأرضَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

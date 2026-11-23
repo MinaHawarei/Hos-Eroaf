@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-150-503",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "150"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-150-503-s503-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 503,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 150",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-150-503-s503-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 503,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1هَلِّلويا. سبِّحوا اللهَ في قُدسِهِ. سبِّحوهُ في فلكِ قوَّتِهِ. 2سبِّحوهُ علَى قوّاتِهِ. سبِّحوهُ حَسَبَ كثرَةِ عَظَمَتِهِ. 3سبِّحوهُ بصوتِ الصّورِ. سبِّحوهُ برَبابٍ وعودٍ. 4سبِّحوهُ بدُفٍّ ورَقصٍ. سبِّحوهُ بأوتارٍ ومِزمارٍ. 5سبِّحوهُ بصُنوجِ التَّصويتِ. سبِّحوهُ بصُنوجِ الهُتافِ. 6كُلُّ نَسَمَةٍ فلتُسَبِّحِ الرَّبَّ. هَلِّلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

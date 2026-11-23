@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-bakr-ayd-alghtas-almgyd-w-almgd-llh-dayma-235",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-bakr-ayd-alghtas-almgyd-w-almgd-llh-dayma-235-s235-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/05 باكر عيد الغطاس المجيد.pptx",
+            "slide": 235,
+            "shapeIndex": 0,
+            "shapeId": 240642,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " اللَّهِ نَازِلاًمِثْلَ حَمَامَةٍ وَآتِياًعَلَيْهِ.وَصَوْتٌ مِنَ السَّمَاوَاتِ قَائِلاً:«هَذَا هُوَ ابْنِي الْحَبِيبُ الَّذِي بِهِ سُرِرْتُ».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

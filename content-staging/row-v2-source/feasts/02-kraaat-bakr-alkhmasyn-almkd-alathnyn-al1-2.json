@@ -1,0 +1,330 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الاثنين الـ1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2050,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الاثنين 1",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 2051,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 96 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 2052,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 152400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 3,
+            "shapeId": 2053,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الرب قد ملك فلتتهلل الارض. ولتفرح الجزائر الكثيرة. سحاب وضباب حوله. العدل والحكم قوام كرسيه."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 4,
+            "shapeId": 2054,
+            "paragraphIndex": 0,
+            "leftEmu": 163513,
+            "topEmu": 4572000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s2-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 2,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s3-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 3074,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2054225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من لوقا ( 24 : 1 ـ 13 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s3-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 3075,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s3-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 3076,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وفى الأحد من السبوت باكراً جداً اتين الى القبر حاملات الطيب الذى أعددنه ومعهن بعض نسوة أخر. فوجدن الحجر مدحرجًا عن القبر. فدخلن ولم يجدن جسد الرب يسوع. وفيما هن متحيرات من أجل هذا واذا رجلان قد وقفا فوقًا منهن بثياب براقة. فصرن خائفات ونكسن"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s4-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وجوههن الى الارض فقالا لهن لماذا تطلبن الحي مع الاموات ليس هو ههنا لكنه قد قام أذكرن كيف كلمكن وهو في الجليل. قائلاً أنه ينبغي أن يسلم ابن الانسان إلى أيدى أناس خطاة ويصلب وفى اليوم الثالث يقوم. فتذكرن كلامه ورجعن من القبر واخبرن الاحد عشر بهذه كلها وجميع الباقين. وكانت مريم المجدلية ويونا ومريم أم يعقوب وسائر من معهن هن اللواتي قلن هذا للرسل. فبدا لهم هذا الكلام كالهذيان وكانوا غير مصدقين أما بطرس فقام وأسرع إلى القبر وتأمل داخلًا ونظر"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s5-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الثياب وحدها فمضى إلي بيته متعجبًا مما كان."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s5-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 5,
+            "shapeIndex": 1,
+            "shapeId": 4099,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alathnyn-al1-2-s5-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

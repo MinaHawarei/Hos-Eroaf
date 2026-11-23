@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "العظة\u000bيقول الكاهن الجديد العظة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225-s225-sh0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 225,
+            "shapeIndex": 0,
+            "shapeId": 168962,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2590800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "العظةيقول الكاهن الجديد العظة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225-s225-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 225,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الخمس أواشي الصغار",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225-s226-sh0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 226,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى فى السموات..."
+        }
+      ]
+    }
+  ]
+}

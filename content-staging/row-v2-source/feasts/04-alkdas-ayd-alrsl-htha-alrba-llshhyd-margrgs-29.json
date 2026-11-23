@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للشهيد مارجرجس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29-s29-sh0-r0-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ"
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29-s29-sh0-r0-c0-p1",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲙⲙⲁⲣⲧⲩⲣⲟⲥ: ⲡⲁ̅ⲟ̅ⲥ ̀ⲡⲟⲩⲣⲟ Ⲅⲉⲱ̀ⲣⲅⲓⲟⲥ"
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29-s29-sh0-r1-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة الشهيد المجاهد، سيدي الملك جاورجيوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29-s29-sh0-r1-c1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريه بي إسمو إنتيه بي أثلوڤوروس إممارتيروس : باتشويس إبؤرو جيؤرجيوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-htha-alrba-llshhyd-margrgs-29-s29-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 29,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ختام اللحن (إڤ إيه إي إهري)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

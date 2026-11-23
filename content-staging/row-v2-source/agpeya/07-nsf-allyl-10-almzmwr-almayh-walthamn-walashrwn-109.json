@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(10) المزمور المائة والثامن والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109-s109-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 109,
+            "shapeIndex": 1,
+            "shapeId": 105475,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مرارا كثيرة حاربوني منذ صباي - ليقل إسرائيل ـ مرارا كثيرة قاتلوني منذ شبابي، وإنهم لم يقدروا علي. على ظهري جلدني الخطاة وأطالوا إثمهم. الرب صدّيق هو، يقطع أعناق الخطاة. فليخز وليرتد إلى الوراء كل الذين يبغضون صهيون، وليكونوا مثل عشب السطوح الذي ييبَس قبل أن يقطع، الذي لم يملأ الحاصد منه يده، ولا الذي يجمع الغمورَ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109-s110-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 110,
+            "shapeIndex": 0,
+            "shapeId": 106498,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حضنه. ولم يقلْ المجتازون إن بركة الرب عليكم. باركناكم باسم الرب.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109-s110-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 110,
+            "shapeIndex": 1,
+            "shapeId": 106499,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1570038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109-s110-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 110,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير الخدمة الثانية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walthamn-walashrwn-109-s110-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 110,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل الخدمة الثانية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

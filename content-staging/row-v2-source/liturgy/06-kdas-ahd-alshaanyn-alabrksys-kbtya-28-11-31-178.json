@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإبركسيس قبطيا  28 : 11 - 31"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-s178-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 178,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲉⲛⲉⲛⲥⲁ ϣⲟⲙⲧ ⲇⲉ ⲛ̀ⲁ̀ⲃⲟⲧ ⲁ̀ ⲛⲓϩⲓⲟⲩϫⲓ ⲛ̀ⲧⲉ Ⲣⲁⲕⲟ): ⲉϥⲉ̀ⲟⲩⲟⲛ ϩⲁⲛⲉ̀ⲙⲏⲓⲛⲓ ϩⲓⲱⲧϥ ⲛ̀ⲧⲉ ϩⲁⲛⲆⲓⲟⲥⲕⲟⲣⲟⲥ "
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-s178-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 178,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وَبَعْدَ ثَلاَثَةِ أَشْهُرٍ أَقْلَعْنَا فِي سَفِينَةٍ إِسْكَنْدَرِيَّةٍ مَوْسُومَةٍ بِعَلاَمَةِ الْجَوْزَاءِ،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-s178-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 178,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مينينسا شومت ذيه إن أفوت أه نى هيوجى إنتيه راكوتى: ايف أيه أو أون هان إيمينى هيوتس انتيه هان ذيوسكوروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

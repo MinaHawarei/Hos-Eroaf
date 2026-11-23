@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(8) المزمور المائة والعاشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27-s27-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعترف لك يا رب من كل قلبي. في مجلس المستقيمين وفي مجمعهم. عظيمة هي أعمال الرب، ومشيئاته كلها مفحوصة، جلال وبهاء عمله، وعدله دائم إلى أبد الأبد. صنع ذكرا لجميع عجائبه. رحيم هو الرب ورؤوف، أعطى طعامه لأتقيائه، يذكر إلى الدهر ميثاقه. خبَّر شعبَه بقوة أعماله، ليعطيهم ميراث الأمم. أعمال يديه حق وعدل. كل وصاياه صادقة،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27-s28-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 28,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ثابتة إلى دهر الدهور، مصنوعة بالحق والاستقامة. أرسل خلاصا لشعبه، أمر بعهده إلى الأبد. اسمه قدوس ومرهوب. رأس الحكمة مخافة الرب، والفهم صالح لكل من يعمل به، وتسبحته دائمة إلى الأبد.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27-s28-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 28,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3581400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27-s28-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 28,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-8-almzmwr-almayh-walaashr-27-s28-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 28,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

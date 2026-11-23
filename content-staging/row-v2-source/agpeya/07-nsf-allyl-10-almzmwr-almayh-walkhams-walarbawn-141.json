@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(10) المزمور المائة والخامس والأربعون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141-s141-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 141,
+            "shapeIndex": 1,
+            "shapeId": 136195,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحي يا نفسي الربَّ، أسبح الرب في حياتي وأرتل لإلهي ما دمت موجودا. لا تتكلوا على الرؤساء ولا على بني البشر الذين ليس عندهم خلاص. تخرج روحهم فيعودون إلى ترابهم. في ذلك اليوم تهلك كافة أفكارهم. طوبى لمن إله يعقوب معينه. واتكاله على الرب إلهه، الذي صنع السماء والأرض والبحر وكل ما فيها. الحافظ العدل إلى الدهر، الصانع الحكم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141-s142-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 142,
+            "shapeIndex": 0,
+            "shapeId": 137218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "للمظلومين المعطي الطعام للجياع. الرب يحل المربوطين الرب يقيم الساقطين. الرب يُحَكِّم العميان. الرب يحب الصديقين. الرب يحفظ الغرباء، ويعضد اليتيم والأرملة. ويبيد طرق الخطاة. يملك الرب إلى الدهر، وإلهك يا صهيون من جيل إلى جيل.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141-s142-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 142,
+            "shapeIndex": 1,
+            "shapeId": 137219,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141-s142-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 142,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير الخدمة الثالثة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-10-almzmwr-almayh-walkhams-walarbawn-141-s142-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 142,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل الخدمة الثالثة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-mn-30-kyhk-ala-5-twba-12",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من 30 كيهك إلى 5 طوبى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh1-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 2124075,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4- شهر طوبه و أمشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 836713
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 3,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 836713
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh4-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 4,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 836713
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh5-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 5,
+            "shapeId": 13325,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "6 طوبى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh5-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 5,
+            "shapeId": 13325,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " عيد الختان",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh6-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 6,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 2276873
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh7-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 7,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 2276873
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh8-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 8,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 2276873
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh10-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 10,
+            "shapeId": 13336,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 3567113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "9،8،7",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh10-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 10,
+            "shapeId": 13336,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 3567113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " طوبى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh11-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 11,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 3717033
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh12-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 12,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 3717033
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh13-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 13,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 3717033
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh16-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 16,
+            "shapeId": 13348,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 5006975
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "10 طوبه برمون الغطاس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh17-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 17,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 5157192
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh18-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 18,
+            "shapeId": 27,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 5157192
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-mn-30-kyhk-ala-5-twba-12-s12-sh19-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 12,
+            "shapeIndex": 19,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 5157192
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

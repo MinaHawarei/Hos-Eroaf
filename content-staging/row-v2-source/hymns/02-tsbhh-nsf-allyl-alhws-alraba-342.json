@@ -1,0 +1,3461 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-tsbhh-nsf-allyl-alhws-alraba-342",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "الهوس الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s342-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 342,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1295400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲙⲏⲛ ̅ⲁ̅ⲗ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s342-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 342,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1295400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين.هلليلويا.يارب ارحم يارب ارحم يارب ارحم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s342-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 342,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1295400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين.الليلويا.كيرياليسون كيرياليسون كيرياليسون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s343-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 343,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1156141,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲠ̀(ⲟⲓⲥ ̀ⲉⲃⲟⲗ ϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ̀ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ⲛⲏⲉⲧ(ⲟⲥⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s343-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 343,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1156141,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوا الربمن السموات هلليلويا، سبحوه في الأعالي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s343-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 343,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1156141,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إىَ إبشويس ايڤول خيَن نيفيؤّي الليلويا: إسمُّـوإيَروف خيَن ني إتتشوسي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s344-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 344,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲛⲉϥⲁⲅⲅⲉⲗⲟⲥ ⲧⲏⲣⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲛⲉϥⲇⲩⲛⲁⲙⲓⲥ ⲧⲏⲣⲟⲩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s344-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 344,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه يا جميع ملائكته هلليلويا، سبحوه يا جميع جنوده.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s344-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 344,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيروف نـيَف أنجيَلوس تيرو الليلويا: إسمو إيَروف نيَف ذيناميس تيرو.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s345-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 345,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲡⲓⲣⲏ ⲛⲉⲙ ⲡⲓⲓⲟϩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲛⲓⲥⲓⲟⲩ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲟⲩⲱⲓⲛⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s345-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 345,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحيه أيتها الشمس والقمر هلليلويا، سبحيه يا جميع كواكب النور.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s345-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 345,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف بي ري نيَم بيُّوه الليلويا: إسمو إيروف ني سِيُّو تيرو إنتىَ بي أووأويني.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s346-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 346,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲛⲓⲫⲏⲟⲩⲓ̀ ̀ⲛⲧⲉ ⲛⲓⲫⲏⲟⲩⲓ̀ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲉⲙ ⲛⲓⲕⲉⲙⲱⲟⲩ ⲉⲧⲥⲁ ̀ⲡϣⲱⲓ ̀ⲛⲛⲓⲫⲏⲟⲩⲓ̀."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s346-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 346,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحيه يا سماء السموات هلليلويا، ويا أيتها المياه التي فوق السموات.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s346-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 346,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف ني فيؤّي إنتىَ ني فيؤّي الليلويا: نيَم ني كيَموؤو إتسا إبشوي إن ني فيؤّي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s347-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 347,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ⲧⲏⲣⲟⲩ ̀ⲉⲫ̀ⲣⲁⲛ ̀ⲙⲠ̀(ⲟⲓⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϫⲉ ̀ⲛ;ⲟϥ ⲁϥϫⲟⲥ ⲟⲩⲟϩ ⲁⲩϣⲱⲡⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s347-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 347,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لتسبح جميعها لإسم الرب هلليلويا، لأنه قال فكانت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s347-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 347,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارو إسمُّو تيرو إىَ إفران إمبشويس الليلويا: چىَ إنثوف أفجوس أووه أفشوبى.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s348-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 348,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲛ;ⲟϥ ⲁϥϩⲟⲛϩⲉⲛ ⲟⲩⲟϩ ⲁⲩⲥⲱⲛⲧ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲁϥⲧⲁϩⲱⲟ̀ ̀ⲉⲣⲁⲧⲟⲩ ϣⲁ ̀ⲉⲛⲉϩ ⲛⲉⲙ ϣⲁ ̀ⲉⲛⲉϩ ̀ⲛⲧⲉ ⲡⲓⲉ̀ⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s348-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 348,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأمر فخلقت هلليلويا، أقامها إلى الأبد وإلى أبد الأبد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s348-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 348,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوف أفهون هيَن أووه أفسونت الليلويا: أفطا هوؤو إيرا تو شا إينيه نيَم شا إينيه إنتىَ بي إيَنيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s349-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 349,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥ,ⲱ ̀ⲛⲟⲩϩⲱⲛ ⲟⲩⲟϩ ̀ⲛⲛⲉϥⲥⲓⲛⲓ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ⲥⲙⲟⲩ ̀ⲉⲠ̀(ⲟⲓⲥ ̀ⲉⲃⲟⲗ ϧⲉⲛ ̀ⲡⲕⲁϩⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s349-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 349,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وضع لها أمراً فلن تتجاوزه هلليلويا، سبحي الرب من الأرض.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s349-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 349,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكو إن أُوهون أووه إن نيَف سيني الليلويا: إسمَّو إىَ إبشويس ايڤول خيَن إبكاهي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s350-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 350,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 17463,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲇ̀ⲣⲁⲕⲱⲛ ⲛⲉⲙ ⲛⲓⲛⲟⲩⲛ ⲧⲏⲣⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲟⲩ,̀ⲣⲱⲙ ⲟⲩⲁⲗ ⲟⲩ,ⲓⲱⲛ ⲟⲩ,̀ⲣⲩⲥⲧⲁⲗⲗⲟⲥ ⲟⲩⲡ̀ⲛⲉⲩⲙⲁ ̀ⲛⲥⲁⲣⲁ;ⲏⲟⲩ ⲛⲏⲉⲧⲓ̀ⲣⲓ ̀ⲙⲡⲉϥⲥⲁϫⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s350-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 350,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 17463,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيتها التنانين وجميع الأعماق هلليلويا، النار والبرد والثلج والجليد والريح العاصفة الصانعة كلمته",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s350-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 350,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 17463,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إذراكون نيَم ني نون تيرو الليلويا: أُوإكروم أُو آل أُو شيُّون أُو إخريس تاللوس أُو إپنفما إن ساراثيّو ني إتئيري امبيَف صاچي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s351-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 351,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲧⲱⲟⲩ ⲉⲧ(ⲟⲥⲓ ⲛⲉⲙ ⲛⲓⲕⲁⲗⲁⲙⲫⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲓϣ̀ϣⲏⲛ ̀ⲙϥⲁⲓⲟⲩⲧⲁϩ ⲛⲉⲙ ⲛⲓϣⲉⲛⲥⲓϥⲓ ⲧⲏⲣⲟⲩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s351-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 351,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الجبال العالية وجميع الآكام هلليلويا، الأشجار المثمره وكل الأرز.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s351-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 351,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نى توؤو إتتشوسي نيَم ني كالامفوؤو تيرو الليلويا: ني إش شين إمفاي أوطاه نيَم ني شيَن سيفي تيرو.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s352-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 352,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓ;ⲏⲣⲓⲟⲛ ⲛⲉⲙ ⲛⲓⲧⲉⲃⲛⲱⲟⲩⲓ̀ ⲧⲏⲣⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲓ(ⲁⲧϥⲓ ⲛⲉⲙ ⲛⲓϩⲁⲗⲁ) ⲉⲧⲟⲓ ̀ⲛⲧⲉⲛϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s352-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 352,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الوحوش وكل البهائم هلليلويا، الهوام وكل الطيور ذات الأجنحة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s352-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 352,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني ثيرّيون نيَم ني تيَبنوؤّي تيرو الليلويا: ني إتشاتفي نيَم ني هالاتي إتؤي إن تينه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s353-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 353,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲟⲩⲣⲱⲟⲩ ̀ⲛⲧⲉ ̀ⲡⲕⲁϩⲓ ⲛⲉⲙ ⲛⲓⲗⲁⲟⲥ ⲧⲏⲣⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲓⲁⲣ,ⲱⲛ ⲛⲉⲙ ⲛⲓⲣⲉϥ)ϩⲁⲡ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲉ ̀ⲡⲕⲁϩⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s353-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 353,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ملوك الأرض وكل الشعوب هلليلويا، الرؤساء وكل حكام الأرض.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s353-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 353,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نى أوروأوو إنتىَ إبكاهي نيَم ني لاؤس تيرو الليلويا: ني أرخون نيَم ني ريفتي هاب تيرو إنتىَ إبكاهي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s354-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 354,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϩⲁⲛϧⲉⲗϣⲓⲣⲓ ⲛⲉⲙ ϩⲁⲛⲡⲁⲣ;ⲉⲛⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϩⲁⲛϧⲉⲗⲗⲟⲓ ⲛⲉⲙ ϩⲁⲛⲁ̀ⲗⲱⲟⲩⲓ̀."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s354-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 354,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الشبان والعذارى هلليلويا، الشيوخ والصبيان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s354-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 354,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هان خيَلشيري نيَم هان پارثيَنوس الليلويا: هان خيللوّي نيَم هان آلوؤّوي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s355-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 355,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ⲧⲏⲣⲟⲩ ̀ⲉⲫ̀ⲣⲁⲛ ̀ⲙⲠ̀(ⲟⲓⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϫⲉ ⲁϥ(ⲓⲥⲓ ̀ⲛϫⲉ ⲡⲉϥⲣⲁⲛ ̀ⲙⲙⲁⲩⲁⲧϥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s355-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 355,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليسبحوا جميعاً إسم الرب هلليلويا، لأنه قد تعالى إسمه وحده.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s355-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 355,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارو إسمُّو تيرو إىَ إفران إم إبشويس الليلويا: چىَ أفتشيسي إنچىَ بيَف ران إممَّافاطف.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s356-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 356,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲉϥⲟⲩⲱⲛϩ ̀ⲉⲃⲟⲗ ϣⲟⲡ ϩⲓϫⲉⲛ ̀ⲡⲕⲁϩⲓ ⲛⲉⲙ ̀ⲛϩ̀ⲣⲏⲓ ϧⲉⲛ ̀ⲧⲫⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ϥⲛⲁ(ⲓⲥⲓ ̀ⲙⲡ̀ⲧⲁⲡ ̀ⲛⲧⲉ ⲡⲉϥⲗⲁⲟⲥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s356-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 356,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شكره كائن على الأرض وفي السماء هلليلويا، ويرفع قرن شعبه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s356-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 356,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيَف أُوأونه ايڤول شوب هيچيَن إبكاهي نيَم إن إهري خيَن إتفىَ الليلويا: إفنا إتشيسي إم إبطاب إنتىَ بيَف لاؤس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲁϥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲉⲛϣⲏⲣⲓ ̀ⲙⲠⲓⲥⲣⲁⲏⲗ: ⲡⲓⲗⲁⲟⲥ ⲉⲧ ϧⲉⲛⲧ ̀ⲉⲣⲟϥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سُبحاً لجميع قديسيه هلليلويا.بني إسرائيل، الشعب القريب إليه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أُو إسمُّو إنتىَ ني إثؤواب تيرو إنتاف الليلويا: نيَن شيري إم بي إسرائيل بي لاؤس إتخينت إيَروف.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5424488,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5424488,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا،هلليلويا،هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s357-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 357,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5424488,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا،الليلويا،الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s358-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 358,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲱ ̀ⲙⲠ̀(ⲟⲓⲥ ϧⲉⲛ ⲟⲩϫⲱ ̀ⲙⲃⲉⲣⲓ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϫⲉ ⲁ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ϧⲉⲛ ̀ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ̀ⲛⲧⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s358-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 358,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنشدوا للرب نشيداً جديداً هلليلويا، لأن تسبحته في بيعة القديسين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s358-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 358,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جو إم إبشويس خيَن أُو جو إمفيَري الليلويا: چىَ آرىَ بيَف إسُّمو خيَن إت إكّليسيَّـا إنتَى ني إثؤواب.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s359-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 359,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉϥⲟⲩⲛⲟϥ ̀ⲛϫⲉ Ⲡⲓⲥⲣⲁⲏⲗ ̀ⲉϫⲉⲛ ⲫⲏⲉ̀ⲧⲁϥ;ⲁⲙⲓⲟϥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲉⲛϣⲏⲣⲓ ̀ⲛⲤⲓⲱⲛ ⲙⲁⲣⲟⲩ;ⲉⲗⲏⲗ ̀ⲉϫⲉⲛ Ⲡⲟⲩⲟⲩⲣⲟ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s359-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 359,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليفرح إسرئيل بخالقه هلليلويا، وبنوا صهيون فليتهللوا بملكهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s359-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 359,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ماريَف أُونوف إنچىَ بي إسرائيل إيَچيَن فيئيطاف ثاميوف الليلويا: نيَن شيري إنسيُّون مارو ثيَليل إيَچيَن بُو أُورو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s360-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 360,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ̀ⲉⲡⲉϥⲣⲁⲛ ⲉ;ⲟⲩⲁⲃ ϧⲉⲛ ⲟⲩ,ⲟⲣⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϧⲉⲛ ⲟⲩⲕⲉⲙⲕⲉⲙ ⲛⲉⲙ ⲟⲩ'ⲁⲗⲧⲏⲣⲓⲟⲛ ⲙⲁⲣⲟⲩⲉⲣ'ⲁⲗⲓⲛ ̀ⲉⲣⲟϥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s360-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 360,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليسِّبحوا إسمه القدوس بصفِ هلليلويا، بدف ومزمار فليرتلوا له.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s360-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 360,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارو إسمُّو إىَ بيَف ران إثؤواب خيَن أُوخوروس الليلويا: خيَن أُوكيَم كيَم نيَم أُو إبسالتيريون مارو إربسالين إيَروف.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s361-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 361,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ Ⲡ̀(ⲟⲓⲥ ⲛⲁ)ⲙⲁ) ̀ⲉϫⲉⲛ ⲡⲉϥⲗⲁⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.̀Ϥⲛⲁ(ⲓⲥⲓ ̀ⲛⲛⲓⲣⲉⲙⲣⲁⲩϣ ϧⲉⲛ ⲟⲩⲟⲩϫⲁⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s361-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 361,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأن الرب يُسر بشعبه هلليلويا، يعلي الودعاء بالخلاص.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s361-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 361,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "چىَ إبشويس ناتي ماتي إيَچين بيَف لاؤس الليلويا: إفنا إتشيسي إن نيِّ ريَم رافش خيَن أُو أُو جاي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s362-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 362,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲩⲉ̀ϣⲟⲩϣⲟⲩ ̀ⲙⲙⲱⲟⲩ ̀ⲛϫⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ ϧⲉⲛ ⲟⲩⲱ̀ⲟⲩ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲉⲩⲉ̀;ⲉⲗⲏⲗ ̀ⲙⲙⲱⲟⲩ ϩⲓϫⲉⲛ ⲛⲟⲩⲙⲁⲛⲉⲛⲕⲟⲧ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s362-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 362,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يفتخر القديسون بمجد هلليلويا.ويتهللون على مضاجعهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s362-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 362,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إف إىَ شُوشُو إممُّوؤو إنچىَ ني إثؤواب خيَن أُووأوأُوو الليلويا: إف إيثيَليل إممُّوؤ هيچيَن نوما إن إنكوت.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s363-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 363,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓ(ⲓⲥⲓ ̀ⲛⲧⲉ ̀Ⲫⲛⲟⲩ) ⲉⲧ,ⲏ ϧⲉⲛ ⲧⲟⲩϣ̀ⲃⲱⲃⲓ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ϩⲁⲛⲥⲏϥⲓ ̀ⲛⲣⲟⲥ̀ⲛⲁⲩ ⲉⲧ,ⲏ ϧⲉⲛ ⲛⲟⲩϫⲓϫ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s363-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 363,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعليات الله في حناجرهم هلليلويا، وسيوف ذات حدين في أيديهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s363-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 363,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إتشيسي إنتىَ إفنوتي إتكي خيَن تو إشفوفي الليلويا: هان سيفي إن رو إسناف إتكي خيَن نوچيج.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s364-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 364,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲉⲡ̀ϫⲓⲛⲓ̀ⲣⲓ ̀ⲛⲟⲩ(ⲓⲙ̀ⲡ̀ϣⲓϣ ϧⲉⲛ ⲛⲓⲉ;ⲛⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲉⲙ ϩⲁⲛⲥⲟϩⲓ ϧⲉⲛ ⲛⲓⲗⲁⲟⲥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s364-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 364,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليصنعوا نقمة في الأمم هلليلويا، وتوبيخات في الشعوب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s364-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 364,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إىَ إبچين إيري إن أُوإتشي إم إبشيش خيَن ني إثنوس الليلويا: نيَم هان سوهي خيَن ني لاؤس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s365-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 365,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲡ̀ϫⲓⲛⲥⲱⲛϩ ̀ⲛϩⲁⲛⲟⲩⲣⲱⲟⲩ ϧⲉⲛ ϩⲁⲛⲡⲉⲇⲏⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲛⲉⲙ ⲛⲏⲉⲧⲧⲁⲓⲏⲟⲩⲧ ̀ⲛⲧⲱⲟⲩ ϧⲉⲛ ϩⲁⲛⲡⲉⲇⲏⲥ ̀ⲛϫⲓϫ ̀ⲙⲃⲉⲛⲓⲡⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s365-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 365,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليوثقوا ملوكهم بقيود هلليلويا، وإشرافهم بأغلال للأيدي من حديد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s365-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 365,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إىَ إبچين سونه إن هان أُوروأُو خيَن هان بيَذيس الليلويا: نيَم ني إطَّايوت إن توؤ خيَن هان بيَذيس إنچيج إم فيَنيـبي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲉⲡ̀ϫⲓⲛⲓ̀ⲣⲓ ̀ⲛϧⲏⲧⲟⲩ ̀ⲛⲟⲩϩⲁⲡ ⲉϥⲥ̀ϧⲏⲟⲩⲧ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.Ⲡⲁⲓⲱ̀ⲟⲩ ⲫⲁⲓ ⲁϥϣⲟⲡ ϧⲉⲛ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲁϥ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليصنعوا بهم حُكماً مكتوباً هلليلويا، هذا المجد كائن في جميع قديسيه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إىَ إبچين إيري إنخيتو إن أُو هاب إف إسخِّيوت الليلويا: باي أوأُوو فاي أفشوب خيَن ني إثؤواب تيرو إنطاف.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5426075,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5426075,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا،هلليلويا،هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s366-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 366,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5426075,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا،الليلويا،الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 103188,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲪ̀ⲛⲟⲩ) ϧⲉⲛ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ ̀ⲛⲧⲁϥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 103188,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوا الله في جميع قديسيه هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 103188,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إىَ إفنوتي خيَن ني إثؤواب تيرو إنطاف الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3379788,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ⲡⲓⲧⲁϫⲣⲟ ̀ⲛⲧⲉ ⲧⲉϥϫⲟⲙ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3379788,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه في جلد قوته هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s367-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 367,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3379788,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف خيَن بي طاجرو إنتىَ تيَف جوم الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ̀ⲉϩ̀ⲣⲏⲓ ϩⲓϫⲉⲛ ⲧⲉϥⲙⲉⲧϫⲱⲣⲓ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه على مقدرته هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف إى إهري هيچيَن تيَف ميَت جوري الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ⲕⲁⲧⲁ ̀ⲡⲁ̀ϣⲁⲓ ̀ⲛⲧⲉ ⲧⲉϥⲙⲉⲧⲛⲓϣ) ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه ككثرة عظمته هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s368-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 368,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسُّمو إيَروف كاطا إب آشاي إنتىَ تيَف ميَت نيشتي الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ̀ⲛⲥⲁⲗⲡⲓⲅⲅⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصوت البوق هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف خيَن أُو إسمي إنسالبين غوس الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ⲟⲩ'ⲁⲗⲧⲏⲣⲓⲟⲛ ⲛⲉⲙ ⲟⲩⲕⲩ;ⲁⲣⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بالمزمار والقيثار هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s369-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 369,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف خيَن أو إبسالتيريون نيَم أُوكيثاراالليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲉⲙⲕⲉⲙ ⲛⲉⲙ ϩⲁⲛ,ⲟⲣⲟⲥ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بدفوف وصفوف هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمُّو إيَروف خيَن هان كيَم كيَم نيَم هان خوروس الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲁⲡ ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بأوتار وأرغن هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s370-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 370,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسُّموإيَروف خيَن هان كَاب نيَم أُو اورغانون الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ⲉ̀ⲛⲉⲥⲉ ⲧⲟⲩⲥ̀ⲙⲏ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصنوج حسنة الصوت هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسُّمو إيَروف خيَن هان كيم فالون إنىَ سِيتو إسمي الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ̀ⲛⲧⲉ ⲟⲩⲉϣⲗⲏⲗⲟⲩⲓ̀ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصنوج التهليل هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s371-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 371,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسُّمو إيَروف خين هان كيم فالون إنتىَ أُو إإشليلُّوي الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓϥⲓ ⲛⲓⲃⲉⲛ ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ⲧⲏⲣⲟⲩ ⲉ̀ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̀(ⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩ) ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كل نسمة فلتسبح إسم الرب الهنا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيفي نيفيَن مارو إسمُّو تيرو إىَ إفران إم إبشويس بيَن نوتي الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ ̀Ⲩⲓⲱ ⲕⲉ ̀Ⲁⲅⲓⲱ ̀Ⲡⲛⲉⲩⲙⲁⲧⲓ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المجد للآب والإبن والروح القدس هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s372-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 372,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذوكسابتري: كىَ إيُّـو: كىَ آجيو إبنفماتي: الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن وكل أوان وإلى دهر الدهور آمين هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كىَ نين كىَ آإي كىَ إيستوس: إىَ أوناس تون إى أو نون آمين: الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh1-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ̅ⲁ̅ⲗ.Ⲇⲟⲝⲁ ⲥⲓ ⲟ̀ :ⲉⲟⲥ ̀ⲏⲙⲱⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh1-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا، هلليلويا.المجد لك يا إلهنا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s373-sh1-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 373,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3444875,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: ذوكصاصي او ثيَؤس إيمون: الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s374-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 374,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ̅ⲁ̅ⲗ.Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩ) ⲡⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s374-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 374,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا، هلليلويا. المجد لإلهنا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-alhws-alraba-342-s374-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/02 تسبحة نصف الليل.pptx",
+            "slide": 374,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: بي أو أُووفا بيَن نوتي بىَ: الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-alsadsh-10-almzmwr-alsads-walthmanwn-33",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(10) المزمور السادس والثمانون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-10-almzmwr-alsads-walthmanwn-33-s33-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 31747,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أساساته في الجبال المقدسة. يحب الرب أبواب صهيون، أفضل من جميع مساكن يعقوب. أعمال مجيدة قد قيلت عنك يا مدينة الله. أذكر رَهَبَ وبابل اللتين تعرفانني. هوذا القبائل الغريبة وصور وشعب الحبشة، هؤلاء كانوا هناك. صهيون الأم تقول إن إنسانا وإنسانا ولد فيها، وهو العلي الذي أسسها إلى الأبد. الرب يحدّث في كتب الشعوب والرؤساء، أولئك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

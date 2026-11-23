@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-mta-s-27-51-56-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى ص 27: 51 - 56"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-mta-s-27-51-56-44-s44-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 44,
+            "shapeIndex": 1,
+            "shapeId": 43011,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 739775
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و إذا حجاب الهيكل قد إنشق إلي إثنين من فوق إلي أسفل و الأرض تزلزلت ، و الصخور تشققت ، و القبور تفتحت ، و قام كثير من أجساد القديسين الراقدين ، و خرجوا من القبور بعد قيامته ، و دخلوا المدينة المقدسة و ظهروا لكثيرين ، و أما قائد المئة و الذين كان معه يحرسون يسوع . فلما رأوا الزلزلة و ما حدث خافوا جدا و قالوا : حقا هذا هو إبن الله. وكانت هناك نساء كثيرات ينظرن من بعيد .وهن اللواتي كن قد تبعن يسوع من"
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-mta-s-27-51-56-44-s44-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 43012,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر الإنجيل عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

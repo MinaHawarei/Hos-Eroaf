@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-mn-aamws-alnba-s-9-5-6-8-10-36",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من عاموس النبى ص 9 : 5 ، 6 ، 8 ، 10"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aamws-alnba-s-9-5-6-8-10-36-s36-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 36,
+            "shapeIndex": 1,
+            "shapeId": 14339,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قال الرب ضابط الكل: أنى أثبت عينيّ عليهم للشر لا للخير، وأجعل الأرض تضطرب عندما ألمسها. وينوح جميع الساكنين فيها، وتطمو آخرتها مثل نهر ، وتنضب مثل نهر مصر الذى يبنى في السماء علاليه ، ويؤسس وعده على الأرض ، الذى يدعو مياه البحر ويصبها على وجه الأرض ، الرب ضابط الكل اسمه. ها أعين الرب تتطلع على مملكة الخطاة ليمحوها من على وجه الأرض إلا أننى لا أستأصل بيت يعقوب إستئصالاً. قال الرب : هآنذا"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aamws-alnba-s-9-5-6-8-10-36-s37-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 37,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أمر وأنقي كل شعب إسرائيل كما تنقى الفضة ولا يتلف منها شىء على الأرض ويموت بالسيف كل خطاة هذا الشعب القائلين لا يقترب إلينا الشر ولا يأتي علينا."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aamws-alnba-s-9-5-6-8-10-36-s37-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 37,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 2846388
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

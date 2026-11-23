@@ -1,0 +1,395 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "السلام لك يا مريم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s248-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 248,
+            "shapeIndex": 0,
+            "shapeId": 292866,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح للسيدة العذراء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s248-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 248,
+            "shapeIndex": 2,
+            "shapeId": 292868,
+            "paragraphIndex": 0,
+            "leftEmu": 4800600,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا أمَ اللـه القدوسالسلام لكِ يا مريميا بكر بتول و عروس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s249-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 249,
+            "shapeIndex": 1,
+            "shapeId": 294915,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا تابوت عهد النعمةالسلام لكِ يا مريميا ثمرة لذيذة طعمة"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s250-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 250,
+            "shapeIndex": 1,
+            "shapeId": 296963,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا جنة وفردوسالسلام لكِ يا مريمحملت الغير محسوس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s251-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 251,
+            "shapeIndex": 1,
+            "shapeId": 299011,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا خليلة سليمانالسلام لكِ يا مريميا دواء يبرئ التعبان"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s252-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 252,
+            "shapeIndex": 1,
+            "shapeId": 301059,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا ذات البتوليةالسلام لكِ يا مريميا رجاء المسيحية"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s253-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 253,
+            "shapeIndex": 1,
+            "shapeId": 303107,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا زرع طاهر مبرورالسلام لكِ يا مريميا سالمة من الشرور"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s254-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 254,
+            "shapeIndex": 1,
+            "shapeId": 305155,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا شفيعة فى المؤمنينالسلام لكِ يا مريميا صلاحا للتائبين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s255-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 255,
+            "shapeIndex": 1,
+            "shapeId": 307203,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا ضياء فى البَرْيَّةالسلام لكِ يا مريميا طاهرة ونقية"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s256-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 256,
+            "shapeIndex": 1,
+            "shapeId": 309251,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا ظاهرة بأجلى بيانالسلام لكِ يا مريميا عروس للديان"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s257-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 257,
+            "shapeIndex": 1,
+            "shapeId": 311299,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا غالية وثمينةالسلام لكِ يا مريميا فاضلة وأمينة"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s258-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 258,
+            "shapeIndex": 1,
+            "shapeId": 313347,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا قوية فى الحروبالسلام لكِ يا مريميا كنز الله المرهوب"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s259-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 259,
+            "shapeIndex": 1,
+            "shapeId": 315395,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا لوح العهد الجديدالسلام لكِ يا مريميا معونة لمن يريد"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s260-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 260,
+            "shapeIndex": 1,
+            "shapeId": 317443,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا نسل طاهر مغبوطالسلام لكِ يا مريميا هيكل نقى مضبوط"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s261-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 261,
+            "shapeIndex": 1,
+            "shapeId": 319491,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا والدة الالهالسلام لكِ يا مريميا لائقة له فى علاه"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s262-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 262,
+            "shapeIndex": 1,
+            "shapeId": 321539,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لكِ يا مريميا ياقوت غالى الأثمانالسلام لكِ يا مريميا زهرة فى البستان"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-alslam-lk-ya-mrym-248-s263-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 263,
+            "shapeIndex": 1,
+            "shapeId": 323587,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 1103313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تفسير اسمَك فى أفواه كل المؤمنينالكلُ يقولون : يا إله العذراء مريم ، أعنا       أجمعين"
+        }
+      ]
+    }
+  ]
+}

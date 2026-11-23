@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-wayda-mn-ashayaa-alnba-s-63-1-7-34",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأيضاً من إشعياء النبى ص 63: 1-7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-wayda-mn-ashayaa-alnba-s-63-1-7-34-s34-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 34,
+            "shapeIndex": 1,
+            "shapeId": 12291,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من ذا الآتي من آدوم ، وثيابه حمر من بصرة . بهى هكذا في حلة الإعتزاز . بالقوة أنا المتكلم بالعدل وحكم الخلاص . ما بال ثيابك حمراء ، ولباسك كدائس المعصرة ؟ إني دستها وحدى ومن الشعوب لم يكن معي أحد . قد دستهم بغضبي ووطئتهم كما تطأ الأرض وأسلت دمهم على الأرض، لأن يوم النقمة قد جاء عليهم وسنة الخلاص قد أتت، فنظرت ولم يكن من ناصر وتأملت ولم يكن أحد لديهم، فسيخلصني ذراعي"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-wayda-mn-ashayaa-alnba-s-63-1-7-34-s35-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 35,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ورجزي قد أتى ، ووطئتهم بسخطي وأسلت دمهم على الأرض ، رحمة الرب ذكرتها وحسنات الرب في جميع الأشياء التي يجازينا بها."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-wayda-mn-ashayaa-alnba-s-63-1-7-34-s35-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 35,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

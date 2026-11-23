@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "يرفع الكاهن الصليب و يقول بلحن البصخة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-s136-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 141315,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1266825
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫ̀ⲛⲟⲩ) ⲛⲁⲓ ⲛⲁⲛ ;ⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ"
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-s136-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 136,
+            "shapeIndex": 2,
+            "shapeId": 141316,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك ."
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-s136-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 136,
+            "shapeIndex": 4,
+            "shapeId": 141318,
+            "paragraphIndex": 0,
+            "leftEmu": 9525,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إفنوتى ناى نان ثى شو ناى إيرون أريه أو ناى نيمان خين تيك ميت أورو"
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-s136-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 136,
+            "shapeIndex": 5,
+            "shapeId": 141319,
+            "paragraphIndex": 0,
+            "leftEmu": 2747963,
+            "topEmu": 5943600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 12 مرة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

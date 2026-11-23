@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126-s126-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 126,
+            "shapeIndex": 0,
+            "shapeId": 130050,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126-s126-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 126,
+            "shapeIndex": 1,
+            "shapeId": 130051,
+            "paragraphIndex": 0,
+            "leftEmu": 5651500,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيء كل حين نزداد في كل عمل صالح",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126-s126-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 126,
+            "shapeIndex": 3,
+            "shapeId": 130053,
+            "paragraphIndex": 0,
+            "leftEmu": 3133725,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126-s126-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 126,
+            "shapeIndex": 4,
+            "shapeId": 130054,
+            "paragraphIndex": 0,
+            "leftEmu": 990600,
+            "topEmu": 3108325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-126-s126-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 126,
+            "shapeIndex": 5,
+            "shapeId": 130055,
+            "paragraphIndex": 0,
+            "leftEmu": 5060950,
+            "topEmu": 3108325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-ywhna-4-19-24-153",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا يوحنا ( 4 : 19 ـ 24 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-ywhna-4-19-24-153-s153-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 153,
+            "shapeIndex": 1,
+            "shapeId": 156675,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-ywhna-4-19-24-153-s153-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 153,
+            "shapeIndex": 2,
+            "shapeId": 156676,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2711450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قالت له المرأةُ: \" يا سيِّدُ أرى أنَّك نبيٌّ! آباؤُنا سجدوا على هذا الجبل، وأنتُم تقولون إنَّ موضع السجود في أورشليمَ الذي ينبغي أن يُسجدَ فيهِ \". قال لها يسوعُ: \" يا امرأةُ، صدِّقيني أنَّه تأتي ساعةٌ، حتَّى أنَّه لا في هذا الجبل، ولا في أورشليم يُسجد للآب. أنتم تسجدونَ للذي لا تعرفونه. أمَّا"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-ywhna-4-19-24-153-s154-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 154,
+            "shapeIndex": 0,
+            "shapeId": 157698,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نحن فنسجُد للذي نعرفه. لأنَّ الخلاصَ هو من اليهود. ولكن ستأتي ساعةٌ، وهيَ الآن، حين السَّاجدون يقيُّونَ يَسجدون للآب بالرُّوح وِّ، لأنَّ الآب أيضاً يطلب مثل هؤلاء الذين يسجدون له. الله روحٌ هو. والذين يسجدون له يجب أن يسجدوا بالرُّوح وِّ الحق.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-ywhna-4-19-24-153-s154-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 154,
+            "shapeIndex": 1,
+            "shapeId": 157699,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عجبًا يارب ماذا قد جرى  وعلامَ كرههم فيك علاما"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s7-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 17413,
+            "paragraphIndex": 0,
+            "leftEmu": 492125,
+            "topEmu": 188913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " عجبًا يارب ماذا قد جرى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s7-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 17413,
+            "paragraphIndex": 1,
+            "leftEmu": 492125,
+            "topEmu": 188913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وعلامَ كرههم فيك علاما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s7-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 17414,
+            "paragraphIndex": 0,
+            "leftEmu": -180975,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "     عشت يا مولاي حينَا بينهم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s7-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 17414,
+            "paragraphIndex": 1,
+            "leftEmu": -180975,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "     تنزع البغضاء منهم والخصاما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 8197,
+            "paragraphIndex": 0,
+            "leftEmu": 214313,
+            "topEmu": -19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كنت يا قدوس قلبَا مشفقَا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 8197,
+            "paragraphIndex": 1,
+            "leftEmu": 214313,
+            "topEmu": -19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "               فملأت الكون حبَا وسلامَا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 0,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " كنت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 1,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " رجلا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 2,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لكسيح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 3,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ويدَا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p4",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 4,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لأشل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-agba-yarb-matha-kd-gra-walam-krhhm-fyk-a-7-s8-sh2-p5",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8198,
+            "paragraphIndex": 5,
+            "leftEmu": 506413,
+            "topEmu": 1493838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وأبًا                        بين اليتامى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

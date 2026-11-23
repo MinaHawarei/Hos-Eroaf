@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-astshhad-alkdys-brwfwryws-189",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "استشهاد القديس بروفوريوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-astshhad-alkdys-brwfwryws-189-s189-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 189,
+            "shapeIndex": 1,
+            "shapeId": 185347,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 696913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفيه أيضاً استشهد القديس بروفوريوس، وكان في أول حياته ممثلاً هزلياً وثنياً في عهد الملك الإمبراطور يوليانوس الجاحد، الذي في يوم مولده أقام حفلاً كبيراً لعظماء مملكته وأحضر رجال الملاهي لإحياء هذا الحفل وكان بينهم بروفوريوس، فأمره الملك أن يستهزئ بطقوس المسيحيين. فقام بتمثيل بعض الطقوس وعندما وصل إلى طقس المعمودية رشم علامة الصليب على الماء. فأضاء الرب بصيرته فرأى نعمة إلهية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-astshhad-alkdys-brwfwryws-189-s190-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 190,
+            "shapeIndex": 0,
+            "shapeId": 186370,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 25400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " قد حلّت على الماء ونوراً عظيماً قد غشاه. فغطس في الماء ثلاث مرات ثم صعد منه ولبس ثيابه، وأقر أنه مسيحي. فحسب الحاضرون ذلك أنه أحد أدوار التمثيلية، لكن بروفوريوس صار يصيح بشدة أنا مسيحي. فاندهش الملك وكل الحاضرين حينما رأوه جاداً في حديثه. فبدأ الملك يلاطفه واعداً إياه بعطايا جزيلة، ولما لم يفلح في إرجاعه عن الإيمان بالسيد المسيح، أمر بقطع رأسه فنال إكليل الشهادة. بركة صلواته فلتكن معنا آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

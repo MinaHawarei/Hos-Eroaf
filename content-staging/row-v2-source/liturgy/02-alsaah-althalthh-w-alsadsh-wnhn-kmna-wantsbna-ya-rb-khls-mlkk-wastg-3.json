@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-wnhn-kmna-wantsbna-ya-rb-khls-mlkk-wastg-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ونحن قمنا وانتصبنا. يا رب خلص مَلِكك واستجب لنا يوم ندعوك."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-wnhn-kmna-wantsbna-ya-rb-khls-mlkk-wastg-3-s3-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ونحن قمنا وانتصبنا. يا رب خلص مَلِكك واستجب لنا يوم ندعوك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-wnhn-kmna-wantsbna-ya-rb-khls-mlkk-wastg-3-s3-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 4100,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلوياذوكصاسي أوثيئوس إيمون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-wnhn-kmna-wantsbna-ya-rb-khls-mlkk-wastg-3-s3-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 3,
+            "shapeId": 4101,
+            "paragraphIndex": 0,
+            "leftEmu": 6096000,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلوياالمجد لك يا رب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

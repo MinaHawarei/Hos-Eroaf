@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "حكمة يا رب لا أدركها"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18-s18-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 16389,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 260350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حكمة يا رب لا أدركها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18-s18-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 16390,
+            "paragraphIndex": 0,
+            "leftEmu": -100013,
+            "topEmu": 1916113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وحنان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18-s18-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 16390,
+            "paragraphIndex": 1,
+            "leftEmu": -100013,
+            "topEmu": 1916113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  قد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18-s18-sh2-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 16390,
+            "paragraphIndex": 2,
+            "leftEmu": -100013,
+            "topEmu": 1916113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسامى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18-s18-sh2-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 16390,
+            "paragraphIndex": 3,
+            "leftEmu": -100013,
+            "topEmu": 1916113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وتناهى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

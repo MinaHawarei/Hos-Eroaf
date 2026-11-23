@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة القسمة الغيرغورى"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-s401-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 401,
+            "shapeIndex": 0,
+            "shapeId": 396290,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن مقدمة القسمة: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-s401-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 401,
+            "shapeIndex": 2,
+            "shapeId": 396292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيننيب بيسنوتير بي ماى رومي إن آغاثوس.بي ريف تانخو إنتي نين إبسيشي إفنوتي فيئيتافتيف إم مين إمموف إنسوتي خارون إثفي نيننوفي .فيئيتي إيفول هيتين إب آشاى إنتي بيف ناي أف فول أيقول إنتي ميتجاجي إنتي ني رومي بي",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-s401-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 401,
+            "shapeIndex": 3,
+            "shapeId": 396293,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا سيدنا ومخلصنا محب البشر الصالح محيي أنفسنا يا الله الذي أسلم ذاته عنا خلاصاً من أجل خطايانا الذي بكثرة رحمته حل عداوة البشر أيها الإله",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

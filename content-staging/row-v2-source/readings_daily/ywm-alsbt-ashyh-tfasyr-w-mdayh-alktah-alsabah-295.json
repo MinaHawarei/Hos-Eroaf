@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "تفاسير و مدائح القطعة السابعة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295-s295-sh1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 295,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القطعة الثامنة (اريه تين ثونتى/شُبهت بالسلم)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295-s295-sh2-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 295,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 382495,
+            "topEmu": 1527677
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبو السعد الأبوتيجي 7",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295-s295-sh3-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 295,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 4680012,
+            "topEmu": 1527677
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الرومي 7",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295-s295-sh4-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 295,
+            "shapeIndex": 4,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4680012,
+            "topEmu": 2551335
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القبطي المعقب 7",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alsabah-295-s295-sh5-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 295,
+            "shapeIndex": 5,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 382495,
+            "topEmu": 2551334
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المعلم غبريال 7",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

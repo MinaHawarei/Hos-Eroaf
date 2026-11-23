@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى ص 27: 57 - 61"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40-s40-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 35843,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692696
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و لما كان المساء جاء رجل غني من الرامة اسمه يوسف. و كان هذا أيضا ً تلميذا ً ليسوع فهذا جاء إلي بيلاطس و طلب جسد يسوع ، فأمر بيلاطس حينئذ أن يعطى الجسد. فأخذ يوسف الجسد و لفة بلفائف من الكتان النقي ، ووضعه في قبره الجديد الذي كان قد نحته في الصخر. ثم دحرج حجرا عظيما ً على باب القبر و مضى. و كانت هناك مريم  المجدلية و مريم الاخرى جالستين تجاه القبر."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40-s40-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 2,
+            "shapeId": 35844,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الثانية عشر الإنجيل عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40-s40-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 3,
+            "shapeId": 35845,
+            "paragraphIndex": 0,
+            "leftEmu": -65088,
+            "topEmu": 6119813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "تفاسير و مدائح القطعة الرابعة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198-s198-sh1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 198,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القطعة الخامسة (اريه شوبى/صرت سماء)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198-s198-sh2-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 198,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبو السعد الأبوتيجي 4",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198-s198-sh3-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 198,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 4671241,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الرومي 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198-s198-sh4-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 198,
+            "shapeIndex": 4,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4671241,
+            "topEmu": 2170056
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القبطي المعقب 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alsbt-ashyh-tfasyr-w-mdayh-alktah-alrabah-198-s198-sh5-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/الأيام/يوم السبت (عشية).pptx",
+            "slide": 198,
+            "shapeIndex": 5,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 2170056
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المعلم غبريال 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

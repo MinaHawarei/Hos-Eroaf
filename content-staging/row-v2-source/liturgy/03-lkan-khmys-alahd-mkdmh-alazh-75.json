@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-mkdmh-alazh-75",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة العظة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-mkdmh-alazh-75-s75-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 75,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 0,
+            "leftEmu": 403225,
+            "topEmu": 762000
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲕⲁⲧⲍⲝⲍϣⲓϣ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉϧ?ⲩ? ⲁⲃⲃⲁ Ϯⲉⲛⲟⲩ; ⲡⲓⲁⲣⲝⲍⲙⲁⲛⲇ̀ⲣⲓⲧⲓϣ ⲉ̀ⲣⲉ ⲡⲉϥϣ̀ⲙⲟⲩ ⲉ̀ϧⲟⲩⲁⲃ ϯⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲍⲛ ."
+        },
+        {
+          "id": "03-lkan-khmys-alahd-mkdmh-alazh-75-s75-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 75,
+            "shapeIndex": 2,
+            "shapeId": 76804,
+            "paragraphIndex": 0,
+            "leftEmu": 5651500,
+            "topEmu": 2936875
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "عظة لأبينا القديس أنبا شنودة رئيس المتوحدين بركته المقدسة تكون معنا آمين ."
+        },
+        {
+          "id": "03-lkan-khmys-alahd-mkdmh-alazh-75-s75-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 75,
+            "shapeIndex": 3,
+            "shapeId": 76805,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 2916238
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "اوكاتى شيسيس انتيه بينيوت اثؤواب أا شنوتى بى أرشى مان إذريتيس. ايرى بيف اسمو اثؤاب شوبى نيمان امين.",
+          "unresolved": {
+            "text": "ﭭـ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

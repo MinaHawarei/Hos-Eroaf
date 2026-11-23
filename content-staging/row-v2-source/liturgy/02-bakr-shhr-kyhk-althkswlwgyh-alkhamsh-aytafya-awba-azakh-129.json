@@ -1,0 +1,407 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "الذكصولوجية الخامسة (إيطافيى أوبى إزاخارياس /ولما وقعت القرعة على زكريا )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 0,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 4115733
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذكصولوجية الخامسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh0-p1",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 0,
+            "shapeId": 19,
+            "paragraphIndex": 1,
+            "leftEmu": 76200,
+            "topEmu": 4115733
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(إيطافيى أوبى إزاخارياس /ولما وقعت القرعة على زكريا )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذكصولوجية شهر كيهك الأولى (كى غار إيشان ساجى إثفيتى )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 2,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 808653
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذكصولوجية الثانية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh2-p1",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 2,
+            "shapeId": 16,
+            "paragraphIndex": 1,
+            "leftEmu": 76200,
+            "topEmu": 808653
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(إيرى ابسولسيل إنتيه بارثينوس /زينة العذراء مريم )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 3,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 1911013
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذكصولوجية الثالثة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh3-p1",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 3,
+            "shapeId": 17,
+            "paragraphIndex": 1,
+            "leftEmu": 76200,
+            "topEmu": 1911013
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(غابرييل بى أنجيلوس أفهي شينوفى/جبرائيل الملاك بشر)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 4,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 3013373
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذكصولوجية الرابعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh4-p1",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 4,
+            "shapeId": 18,
+            "paragraphIndex": 1,
+            "leftEmu": 76200,
+            "topEmu": 3013373
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(خين بى آفوت إمماه سو/ فى الشهر السادس)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 5,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 5181600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذكصولوجية السادسة (للملاك غبريال)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh5-p1",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 5,
+            "shapeId": 20,
+            "paragraphIndex": 1,
+            "leftEmu": 76200,
+            "topEmu": 5181600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(إنثوك أونيشتى أليثوس/انت عظيم حقاً )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh6-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 6,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 2514600,
+            "topEmu": 6244342
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (شوبى انثو/كونى انت)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh7-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 7,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6244342
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعظمك يا أم النور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-129-s129-sh8-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 129,
+            "shapeIndex": 8,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 6400800,
+            "topEmu": 6244342
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باقى ذكصولوجيات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

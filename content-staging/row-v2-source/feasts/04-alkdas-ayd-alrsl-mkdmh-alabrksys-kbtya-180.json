@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإبركسيس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s180-sh0-r0-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 180,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲣⲁⲝⲓⲥ ⲛ̀ⲧⲉ ⲛⲉⲛⲓⲟ) ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ̅ⲉ̅;̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ"
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s180-sh0-r1-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 180,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعمال آبائنا الرسل، بركتهم المقدسة تكون معنا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s180-sh0-r1-c1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 180,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "پراكسيس إنتيه نين يوتيإن آبوسطولوس : إيريه بو إسمو إثؤواب شوبي نيمان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s181-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 181,
+            "shapeIndex": 0,
+            "shapeId": 166914,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يقرأ إستيخون (جملة) من الإبركسيس باللغة القبطية أو هذا الاستيخون من (أع  15 :  36)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s181-sh1-r0-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 181,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲉⲛⲉⲛⲥⲁ ϩⲁⲛⲉ̀ϩⲟⲟ̀ⲩ ⲇⲉ: ⲡⲉϫⲉ Ⲡⲁⲩⲗⲟⲥ ⲙ̀Ⲃⲁⲣⲛⲁⲃⲁⲥ."
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s181-sh1-r1-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 181,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبعد أيام قال بولس لبرنابا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mkdmh-alabrksys-kbtya-180-s181-sh1-r1-c1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 181,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مينينصا هان إيهوؤو ذيه : بيه چيه باڤلوس إم برناباس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alawasha-bad-angyl-rfa-bkhwr-atshny-amkah-antyf-kanyn-nwfy-nan-ayfwl-31",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أتشني إمكاه إنتيف كانين نوفي نان إيفول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-atshny-amkah-antyf-kanyn-nwfy-nan-ayfwl-31-s31-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأواشى بعد إنجيل رفع بخور.pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": -36513,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أتشني إمكاه إنتيف كانين نوفي نان إيفول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-atshny-amkah-antyf-kanyn-nwfy-nan-ayfwl-31-s31-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأواشى بعد إنجيل رفع بخور.pptx",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يداه، ويغفر لنا خطايانا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

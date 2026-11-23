@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-armyaa-alnba-s-22-29-alkh-ws-23-1-6-54",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أرمياء النبى ص 22 : 29 إلخ وص 23: 1 ـ 6"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-armyaa-alnba-s-22-29-alkh-ws-23-1-6-54-s54-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 54,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا أرض يا أرض إسمعي كلمة الرب : أكتبوا هذا الرجل ، رجلاً مرذولاً منبوذاً لا يصير عظيماً في أيامه ولا يكبر من ذريته إنسان ، يجلس على كرسي داود رئيساً من الأن على بيت يهوذا . أيها الرعاة المفسدون والمبددون في مكان رعيتكم ، لذلك هذا يقوله الرب عن الرعاة الذين يرعون شعبي ، أنتم قد شتتم غنمي وبددتموه ولم تتعهدوها ، فهآنذا أنتقم منكم حسب أعمالكم الشريرة يقول الرب ، أجمع بقية شعبي من جميع"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-armyaa-alnba-s-22-29-alkh-ws-23-1-6-54-s55-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الأرض التي فرقتها إليها وآتى بها إلى مراتعها فتنمو وتكثر وأقيم عليها رعاة يرعونها ، فلا تخاف منذ الآن ولا ترتعد يقول الرب ، وهوذا ستأتي أيام يقول الرب وأقيم الكلمة الصالحة التي قررتها على إسرائيل وبيت يهوذا . وفى تلك الأيام أشرق نور البر لداود فيملك ملك بار فيهم ، ويُجرى الحكم والعدل على الأرض وفى أيامه يخلص يهوذا ويسكن إسرائيل آمناً مطمئناً. "
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-armyaa-alnba-s-22-29-alkh-ws-23-1-6-54-s55-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 55,
+            "shapeIndex": 1,
+            "shapeId": 28675,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 5367338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

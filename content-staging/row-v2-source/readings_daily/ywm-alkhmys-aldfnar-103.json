@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alkhmys-aldfnar-103",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "الدفنار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 1,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 2667000,
+            "topEmu": 6037119
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر النسئ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh2-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 914400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh3-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 3,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 1768186
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر بابه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh4-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 4,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 2621972
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر هاتور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh5-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 5,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 3475758
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh6-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 6,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 4329544
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh7-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 7,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 4653757,
+            "topEmu": 5183330
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر أمشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh8-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 8,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 914400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر برمهات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh9-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 9,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 1768186
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر برموده",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh10-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 10,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 2621972
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر بشنس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh11-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 11,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 3475758
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر بؤونه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh12-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 12,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 4329544
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alkhmys-aldfnar-103-s103-sh13-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الخميس.pptx",
+            "slide": 103,
+            "shapeIndex": 13,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 680244,
+            "topEmu": 5183330
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهر مسرى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

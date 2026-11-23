@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-25-35",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "25"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 0,
+            "shapeId": 36866,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "7 بابه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 1,
+            "shapeId": 36867,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 36 : 15، 16، 27 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 2,
+            "shapeId": 36868,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 3,
+            "shapeId": 36869,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والربُّ يعضدُ الصِّديقينَ، يعرفُ الربُّ طريقَ الذينَ لا عيبَ فيهم، ويكون ميراثهم إلى الأبدِ، والصِّدِّيقونَ يَرِثونَ الأرضَ، ويسكنونَ فيها إلى دهرِ الدُّهورِ."
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 4,
+            "shapeId": 36870,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s35-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 35,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-25-35-s36-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 36,
+            "shapeIndex": 0,
+            "shapeId": 38914,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا مارمرقس البشير ( 13 : 33 ـ 37 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s36-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 36,
+            "shapeIndex": 1,
+            "shapeId": 38915,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s36-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 36,
+            "shapeIndex": 2,
+            "shapeId": 38916,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انظروا ! واِسهروا وصلُّوا، لأنَّكم لا تعرفون متى يكون الوقت. كأنَّما إنسانٌ سافر وترك بيته، وأعطى عبيده السُّلطان، ولكلِّ واحدٍ عملهُ، وأوصى البوَّاب أن يسهر. اِسهروا إذاً فانَّكم لا تعرفون متى يأتي ربُّ البيتِ، أمساءً، أم نصف اللَّيل، أم صياح الدِّيك، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-25-35-s37-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 37,
+            "shapeIndex": 0,
+            "shapeId": 39938,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أم صباحاً. لئلاَّ يأتي بغتةً فيجدكم نياماً! وما أقوله لكم أقوله للجميع: اسهَرُوا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s37-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 37,
+            "shapeIndex": 1,
+            "shapeId": 39939,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1439863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-25-35-s37-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 37,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

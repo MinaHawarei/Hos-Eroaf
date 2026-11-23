@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-1-238",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 1,
+            "shapeId": 225283,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 2,
+            "shapeId": 225284,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh3-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 4,
+            "shapeId": 225288,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 19 : 1 ، 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh5-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 5,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السمواتُ تذيعُ مجد الله . و الفلكُ يُخبر بعمل يديهِ . فى كل الأرضِ خرجَ مَنطقهم. و إلى أقطار المسكونهِ بلغت أقوالهمْ . "
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-1-238-s238-sh6-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 238,
+            "shapeIndex": 6,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 5420016
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إذا جاء عيد الرسل يوم أحد تقرأ قراءات الأحد الأول من شهر أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

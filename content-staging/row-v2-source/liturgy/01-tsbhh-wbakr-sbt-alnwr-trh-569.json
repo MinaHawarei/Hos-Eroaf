@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-trh-569",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طرح"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-trh-569-s569-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 569,
+            "shapeIndex": 0,
+            "shapeId": 44034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلبوا مخلصنا على خشبة الصليب وصلبوا معه لصين واحدًا عن يمينه وأخر عن يساره والمسيح في وسطهما يغفر الخطايا. وكتب بيلاطس لوحًا على الصليب فوق رأس مخلصنا وكل من عبر يقرأ المكتوب أن هذا هو يسوع ملك اليهود. واليهود المخالفون قالوا للوالي لا تكتب هكذا أنه ملك اليهود بل أكتب أنت أن هذا قال أنا يسوع ملك اليهود. فكلم بيلاطس اليهود المخالفين قائلًاما كتب قد كتب وكمل الأمر. كتب بالعبرانية وكتب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

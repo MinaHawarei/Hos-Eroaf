@@ -1,0 +1,327 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-102",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 0,
+            "shapeId": 101378,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 2,
+            "shapeId": 101380,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آف فشف أفتيف إنني إيتينيوف إن آجيوس إم ماثيتيس أووه إن آبوسطولوس إثؤواب إفجو إمموس جي تشي أؤوم إيفول إنخيتف تيروفاي غاربي باسوما ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 3,
+            "shapeId": 101381,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وقسمـه واعطاه لخواصه التلاميذالقديسين والرسلالأطهار قائلاً: خذوا كلوا منه كلكم لأن هذا هو جسدى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 4,
+            "shapeId": 101382,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": -228600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh5-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 5,
+            "shapeId": 101383,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 660400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيستيف أومين كي أومولوغومين كي ذوكساذومين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s102-sh6-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 102,
+            "shapeIndex": 6,
+            "shapeId": 101384,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 609600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نؤمن ونعترف ونُمجد ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s103-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 103,
+            "shapeIndex": 1,
+            "shapeId": 102403,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إتو نافشف إيجين ثينو نيم هان كيميش إنسي تيف إي إبكو إيفول إنتي ني نوفي فاي أريتف إيبا إير إفميفئي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s103-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 103,
+            "shapeIndex": 2,
+            "shapeId": 102404,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذي يقسم عنكم  وعن كثيرين يعطي لمغفرة الخطايا هذا  اصنعوه لذكري ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s103-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 103,
+            "shapeIndex": 3,
+            "shapeId": 102405,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s103-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 103,
+            "shapeIndex": 4,
+            "shapeId": 102406,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فـــاي بي خين أو ميثمي آميــــن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-102-s103-sh5-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 103,
+            "shapeIndex": 5,
+            "shapeId": 102407,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 4292600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذا هو بالحقيقةِ آميـــــــــــــن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

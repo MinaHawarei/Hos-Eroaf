@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 89 : 19 ، 20"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31-s31-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 148,
+            "paragraphIndex": 0,
+            "leftEmu": -2133720,
+            "topEmu": 72720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "11 مسرى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31-s31-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 150,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 380880
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31-s31-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 31,
+            "shapeIndex": 3,
+            "shapeId": 151,
+            "paragraphIndex": 0,
+            "leftEmu": 239760,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رفعت مختاراً من شعبي، وجدت داود عبدي، مسحته بدهن مقدس، لأن يدي تعضده."
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31-s31-sh4-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 31,
+            "shapeIndex": 4,
+            "shapeId": 152,
+            "paragraphIndex": 0,
+            "leftEmu": 11160,
+            "topEmu": 4264200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-89-19-20-31-s31-sh6-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 31,
+            "shapeIndex": 6,
+            "shapeId": 155,
+            "paragraphIndex": 0,
+            "leftEmu": 4419720,
+            "topEmu": 6095880
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى حضور الأسقف (فليرفعوه)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

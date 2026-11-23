@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن يؤانس يقال فى توزيع برمون الغطاس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s9-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁ,ⲁⲣⲓⲁⲥ: ⲁⲩⲥⲁϫⲓ ⲉ;ⲃⲏⲧϥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ⲛ̀ϫⲉ ⲛⲓⲙⲁ;ⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲡ̀(ⲟⲓⲥ: ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ;ⲟⲩⲁⲃ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s9-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا إبن زكريا، تكلموا عنك قائلين، تلاميذ الرب، في الإنجيل المقدس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s9-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يؤانس إبشيرى إن زاخارياس: أف صاجى إثفيتف إفجو إمموس: إنجيه نى ماثيتيس إنتيه إبتشويس: خين بى إف أنجيليون إثؤواب.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s9-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s9-sh3-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 9,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s10-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ⲙ̀ⲡⲉⲟⲩⲟⲛ ⲧⲱⲛϥ ϧⲉⲛ ⲛⲓϫⲓⲛⲙⲓⲥⲓ: ⲛ̀ⲧⲉ ⲛⲓϩⲓⲟⲙⲓ ⲧⲏⲣⲟⲩ: ⲉ̀ϩⲟⲧⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ: ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁ,ⲁⲣⲓⲁⲥ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s10-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\"أنه لم يقم، بين كل مواليد النساء، أعظم من يوحنا المعمدان، إبن زكريا.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s10-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جيه إم بيه أوأون طونف خين نى جين ميسى: إنتبه نى هيومى تيرو: إيه هوتيه يؤانس بى ريفتى أومس: إبشيرى إن زخارياس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s10-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s10-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s11-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: Ⲏ̀ⲥⲁⲏ̀ⲁⲥ ⲥⲁϫⲓ ⲉ;ⲃⲏⲧϥ: ϫⲉ ⲧ̀ⲥ̀ⲙⲏ ⲙ̀ⲡⲉⲧⲱϣ ⲉ̀ⲃⲟⲗ ϩⲓⲡ̀ϣⲁϥⲉ: ϫⲉ ⲥⲉⲃⲧⲉⲙ ⲫ̀ⲙⲱⲓⲧ Ⲡ̀(ⲟⲓⲥ Ⲫ̀ⲛⲟⲩ)."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s11-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا السابق، أشعياء تكلم عنه، \"ها صوت صارخ في البرية، أعدوا طريق الرب الله.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s11-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يؤانس بى إبروذروموس: إيصائياس صاجى إثفيتف: جيه إت إسمى إم بيه طوش إيفول هى إبشافيه: جيه سيف تيم إف مويت إبتشويس إفنوتى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s11-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s11-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s12-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲃⲁⲡⲧⲓⲥⲧⲏⲥ: ⲡⲉⲣⲟⲩⲟⲧ ⲛ̀ⲧⲉ ⲛⲓϣⲁϥⲉⲩ: ⲟⲩⲟϩ ⲫ̀ⲣⲁϣⲓ ⲛ̀ⲧⲉ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ: ⲡⲓⲕⲩⲣⲓⲝ ⲛ̀ⲧⲉ )ⲙⲉⲧⲉⲩⲥⲉⲃⲏⲥ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s12-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا المعمدان، سرور البراري، وفرح الأردن، المنادي بالخشوع.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s12-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوأنس بى فابتيستيس: بيه رؤوت إنتيه نى شافيف: أووه إفراشى إنتيه بى يورذانيس: بى كيريكس إنتيه تى ميت إفسيه فيش.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s12-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s12-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲟⲩⲏⲃ ⲛ̀ⲧⲉ Ⲫ̀ⲛⲟⲩ): ⲡ̀ⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀ⲧⲉ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ: ⲟⲩⲟϩ ⲡ̀ϣⲏⲣⲓ ⲙ̀ⲡⲓⲟⲩⲏⲃ: ⲡ̀ϣⲏⲣⲓ ⲛ̀)ⲁ(ⲣⲏⲛ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا كاهن الله، نسيب المسيح، وإبن الكاهن، إبن العاقر.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوأنس بى أوويب إنتيه إفنوتى: إب سينجيه نيس إنتيه بى خرستوس: أووه إبشيرى إم بى أوويب: إبشيرى إنتيه أتشرين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s13-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s13-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s14-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ: ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲫⲏⲉⲧ(ⲟⲥⲓ: ⲫⲁ ⲡⲓⲣⲁⲛ ⲉⲧⲧⲁⲓⲏ̀ⲟⲩⲧ: ⲉ̀ϩⲟⲧⲉ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲧⲏⲣⲟⲩ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s14-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا المعمدان، نبي العليْ، ذو الإسم المكرم، أكثر من الأنبياء كلهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s14-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوأنس بى ريفتى أومس: بى بروفيتيس إنتيه فى إتتشوسى: فابيران إت طايوت: إيه هوتيه إيه نى بروفيتيس تيرو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s14-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s14-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s15-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϧⲉⲛ ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ 'ⲓ) (̅;): ⲛ̀ⲧⲉ ⲡⲓⲉ̀ϫⲱⲣϩ: ⲁϥⲓ̀ ⲛ̀ϫⲉ Ⲡⲉⲛⲥⲱⲧⲏⲣ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ: ϣⲁ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s15-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في وقت الساعة التاسعة، ليلاً أتى، مخلصنا يسوع المسيح، إلى يوحنا السابق.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s15-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خين إفناف إن أجب إبسيبتى: إنتيه بى إيه جوره: أرى إنجيه بين سوتير ايسوس بخرستوس: شا يوأنس بى إبروذروموس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s15-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s15-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s16-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -31750,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁϥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϧⲉⲛ ⲟⲩⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ: ⲛ̀ϫⲉ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ ϫⲉ ⲧⲱⲛⲕ ⲛⲉⲙⲏⲓ ⲱ̀ Ⲓⲱⲁⲛⲛⲏⲥ: ϣⲁ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s16-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -31750,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تكلم المسيح معه، قائلاً بوداعة، \"قُم معي يا يوحنا، إلى مياه الأردن.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s16-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -31750,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفصاجى نيه ماف إفجو إمموس: خين أو ميت ريم رافش: إنجيه بخرستوس جيه طونك نيه مى أو يوأنس: شانى مؤو إنتيه بى يورذانيس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s16-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s16-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s17-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -15875,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲛⲟⲕ ⲡⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩ): ⲛ̀;ⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁ,ⲁⲣⲓⲁⲥ: ⲁ̀ⲛⲟⲕ ⲡⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡ̀ϣⲏⲣⲓ ⲛ̀)ⲡⲁⲣ;ⲉⲛⲟⲥ: ⲛ̀;ⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲉ̀ⲗⲓⲥⲁⲃⲉⲧ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s17-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -15875,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا يسوع إبن الله، أنت يوحنا إبن زكريا، أنا يسوع إبن العذراء، أنت يوحنا إبن أليصابات.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s17-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -15875,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنوك بيه ايسوس إبشيرى إنثوك بيه ايسوس: إبشير إن زاخارياس: أنوك بيه ايسوس إبشيرى إنتيه بارثينوس: إنثوك بيه يوأنس إبشيرى إن إيه ليصابيت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s17-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s17-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s18-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲉϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ ϫⲉ Ⲡ̀(ⲟⲓⲥ ⲁ̀ⲛⲟⲕ: ⲉⲧⲙ̀ⲡ̀ϣⲁ ⲁⲛ ⲉ̀)ⲱⲙⲥ ⲙ̀ⲙⲟⲕ: ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϩⲱ) ⲛ̀ⲧⲉⲛϫⲱⲕ: ⲙ̀ⲙⲉ;ⲙⲏⲓ ⲛⲓⲃⲉⲛ ⲥⲱⲧⲉⲛ ⲛ̀ⲥⲱⲓ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s18-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول يوحنا \"يا رب أنا، لست مستحقاً أن أعمَّدك، قال له \"ينبغي أن نُكمل، كل بر أطعني.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s18-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيه جيه يوأنس جيه إبتشويس أنوك: إت إم إبشا أن ايه تى أومس إمموك: بيه جاف ناف جيه هوتى إن تين جوك: إم ميثمى نيفين سوتيم إن صوى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s18-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s18-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s19-sh0-r0-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ ⲙ̀ⲃⲁⲡⲧⲓⲥⲧⲏⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ: ⲛ̀ⲧⲉϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s19-sh0-r1-c0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إشفع فينا أمام الرب، أيها السابق الصابغ، يوحنا المعمدان، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s19-sh0-r1-c1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري إبريسڤيڤين إى إهري إيجون : أوبي برودرموس إمڤابتيس تيس : يوأنس بي ريفتي أومس : إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s19-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-brmwn-alghtas-lhn-ywans-ykal-fa-twzya-brmwn-alghtas-9-s19-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/04 توزيع برمون الغطاس.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

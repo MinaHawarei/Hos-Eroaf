@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-9-almzmwr-althany-ashr-32",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "(9) المزمور الثاني عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-9-almzmwr-althany-ashr-32-s32-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إلى متى يا رب تنساني؟ إلى الانقضاء؟ حتى متى تصرف وجهك عني؟ إلى متى أردد هذه المشورات في نفسي، وهذه الأوجاع في قلبي النهار كله؟ إلى متى يرتفع عدوى علي؟ انظر واستجب لي يا ربي وإلهي. أنر عيني لئلا أنام نوم الموت، لئلا يقول عدوي: إني قد قويت عليه. الذين يحزنونني يتهللون إن أنا زللت. أما أنا فعلى رحمتك توكلت.  يبتهج قلبي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-2-almzmwr-almayh-walashrwn-94",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(2) المزمور المائة والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-2-almzmwr-almayh-walashrwn-94-s94-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 94,
+            "shapeIndex": 1,
+            "shapeId": 90115,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رفعت عيني إلى الجبال، من حيث يأتي عوني. معونتي من عند الرب الذي صنع السماء والأرض. لا يسلم رجلك للزلل، فما ينعس حافظك. هوذا لا ينعس ولا ينام حارس إسرائيل. الرب يحفظك. الرب يظلل على يدك اليمنى، فلا تحرقك الشمس بالنهار ولا القمر بالليل. الرب يحفظك من كل سوء. الرب يحفظ نفسك. الرب يحفظ دخولك وخروجك، من الآن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-21-87",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "21"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 0,
+            "shapeId": 90114,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "10 أمشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 1,
+            "shapeId": 90115,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 3,
+            "shapeId": 90119,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1444625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور   ( 67 : 13 ، 33 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 4,
+            "shapeId": 90120,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الربُّ يُعطي كلمةً للمُبشرين، بقوةٍ عظيمةٍ. عجيبٌ هو اللـهُ في قديسيه. إله إسرائيل هو يُعطي قوةً وعِزّاً لشعبهِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s87-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 87,
+            "shapeIndex": 5,
+            "shapeId": 90121,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-21-87-s88-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 92162,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا مار مرقس البشير ( 3 : 7 ـ 21 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s88-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 88,
+            "shapeIndex": 1,
+            "shapeId": 92163,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s88-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 88,
+            "shapeIndex": 2,
+            "shapeId": 92164,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فانطلقَ يسوعُ مع تلاميذهِ إلى عبر البحر، وتبعهُ جمعٌ كثيرٌ من الجليلِ ومن اليهوديَّةِ. ومن أورشليمَ ومن أدوميَّة ومن عبر الأردُنِّ. وجمعٌ كثيرٌ من صور وصيدا، وسمعوا بما صنع فأتوا إليه. فقال لتلاميذهِ أنْ تُلازمهُ سفينةٌ لسببِ الجمع، كي لا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-21-87-s89-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 89,
+            "shapeIndex": 0,
+            "shapeId": 93186,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يَزحموهُ، لأنَّهُ كان أبرأ كثيرينَ، حتَّى وقع عليه ليلمسهُ كلُّ مَن فيه داءٌ. والأرواحُ النَّجِسةُ حينما نظرتهُ خَرَّت قدَّامه وصرخت قائلةً: \" إنَّكَ أنتَ هو ابن اللـهِ! \". ونهاهُمْ كثيراً كي لا يُظهِروه. ثُمَّ صَعِدَ إلى الجبل ودَعـا الذينَ أرادهم فذهـبوا إليه. فانتخب اثنـي عشـر وسماهم رُسلاً ليمكثوا معه، وليرسلهُمْ ليكرزوا، ولكي يكون لهم سلطانٌ على شفاء الأمراض وإخراج الشَّياطين. وجعل لسمعان اسم بطرس. ويعقوب بن زبدي ويوحنَّا أخا يعقوب، وسمَّاهُما بوانرجس الذي تفسيره ابني الرَّعد. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-21-87-s90-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 90,
+            "shapeIndex": 0,
+            "shapeId": 94210,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأندراوس، وفيلُبُّس، وبرثولماوس، ومتَّى، وتوما، ويعقوب بن حلفى، وتدَّاوس، وسمعان القانويَّ، ويهوذا الإسخريوطيَّ الذي أسلَمَهُ. ثمَّ دخلوا في بيتٍ. فاجتمع أيضاً جمعٌ حتَّى لم يقدروا ولا على أكل خبزٍ. ولمَّا سمع أقرباؤه خرجوا ليمسكوه، لأنَّهم كانوا يقولون: \" إنَّه مُختَلٌّ \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s90-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 90,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-21-87-s90-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 90,
+            "shapeIndex": 2,
+            "shapeId": 94214,
+            "paragraphIndex": 0,
+            "leftEmu": 61913,
+            "topEmu": 4154488
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

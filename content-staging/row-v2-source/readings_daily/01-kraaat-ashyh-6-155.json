@@ -1,0 +1,458 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-6-155",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "6"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 0,
+            "shapeId": 159746,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "6 نسى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 1,
+            "shapeId": 159747,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور 119 : 95 - 96",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 2,
+            "shapeId": 159748,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 3,
+            "shapeId": 159749,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إياي انتظر الأشرار ليهلكوني . بشهاداتك أفطن "
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh3-p1",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 3,
+            "shapeId": 159749,
+            "paragraphIndex": 1,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لكل كمال رأيت حدا ، أما وصيتك فواسعة جدا "
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 4,
+            "shapeId": 159750,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s155-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 155,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-6-155-s156-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 156,
+            "shapeIndex": 0,
+            "shapeId": 161794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا لوقا البشير (13 : 10 - 17 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s156-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 156,
+            "shapeIndex": 1,
+            "shapeId": 161795,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s156-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 156,
+            "shapeIndex": 2,
+            "shapeId": 161796,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكان يعلم في أحد المجامع في السبت وإذا امرأة كان بها روح ضعف ثماني عشرة سنة ، وكانت منحنية ولم تقدر أن تنتصب البتة فلما رآها يسوع دعاها وقال لها : يا امرأة ، إنك محلولة من ضعفك ووضع عليها يديه ، ففي الحال استقامت ومجدت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-6-155-s157-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 157,
+            "shapeIndex": 0,
+            "shapeId": 162818,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الله فأجاب رئيس المجمع ، وهو مغتاظ لأن يسوع أبرأ في السبت ، وقال للجمع : هي ستة أيام ينبغي فيها العمل ، ففي هذه ائتوا واستشفوا ، وليس في يوم السبت فأجابه الرب وقال : يا مرائي ألا يحل كل واحد منكم في السبت ثوره أو حماره من المذود ويمضي به ويسقيه وهذه ، وهي ابنة إبراهيم ، قد ربطها الشيطان ثماني عشرة سنة ، أما كان ينبغي أن تحل من هذا الرباط في يوم السبت وإذ قال هذا أخجل جميع الذين كانوا يعاندونه ، وفرح كل الجمع بجميع الأعمال المجيدة الكائنة منه ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s157-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 157,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-6-155-s159-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 159,
+            "shapeIndex": 0,
+            "shapeId": 163842,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s159-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 159,
+            "shapeIndex": 1,
+            "shapeId": 163843,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s159-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 159,
+            "shapeIndex": 2,
+            "shapeId": 163844,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s159-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 159,
+            "shapeIndex": 3,
+            "shapeId": 163845,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-6-155-s159-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/01 قراءات عشية.pptx",
+            "slide": 159,
+            "shapeIndex": 4,
+            "shapeId": 163846,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

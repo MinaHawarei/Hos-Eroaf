@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-128-447",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "128"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-128-447-s447-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 447,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال 128",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-128-447-s447-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 447,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ترنيمَةُ المَصاعِدِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-128-447-s447-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 447,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1طوبَى لكُلِّ مَنْ يتَّقي الرَّبَّ، ويَسلُكُ في طُرُقِهِ. 2لأنَّكَ تأكُلُ تعَبَ يَدَيكَ، طوباكَ وخَيرٌ لكَ. 3امرأتُكَ مِثلُ كرمَةٍ مُثمِرَةٍ في جَوانِبِ بَيتِكَ. بَنوكَ مِثلُ أغراسِ الزَّيتونِ حَوْلَ مائدَتِكَ. 4هكذا يُبارَكُ الرَّجُلُ المُتَّقي الرَّبَّ. 5يُبارِكُكَ الرَّبُّ مِنْ صِهيَوْنَ، وتُبصِرُ خَيرَ أورُشَليمَ كُلَّ أيّامِ حَياتِكَ، 6وتَرَى بَني بَنيكَ. سلامٌ علَى إسرائيلَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

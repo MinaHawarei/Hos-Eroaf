@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-1-221",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-1-221-s221-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 221,
+            "shapeIndex": 1,
+            "shapeId": 227331,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "06-slah-alsgdh-1-221-s221-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 221,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-1-221-s221-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 221,
+            "shapeIndex": 3,
+            "shapeId": 227335,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 115 : 12 – 13 ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-1-221-s221-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 221,
+            "shapeIndex": 4,
+            "shapeId": 227336,
+            "paragraphIndex": 0,
+            "leftEmu": 369888,
+            "topEmu": 2136775
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الرب ذكرنا وباركنا. بارك بيت إسرائيل. بارك بيت هارون. بارك بيت الذين يخافون الرب. الصغار مع الكبار. "
+        },
+        {
+          "id": "06-slah-alsgdh-1-221-s221-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 221,
+            "shapeIndex": 5,
+            "shapeId": 227337,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4111625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

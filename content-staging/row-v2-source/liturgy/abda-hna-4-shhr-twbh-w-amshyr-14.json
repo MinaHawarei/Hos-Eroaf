@@ -1,0 +1,410 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-4-shhr-twbh-w-amshyr-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "4- شهر طوبه و أمشير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 101795,
+            "topEmu": 813830
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد الغطاس و ثانى يومه ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 14342,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 2185988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "13 طوبه عيد عرس قانا الجليل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 2258641
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 4,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 2258641
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh5-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 5,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 2258641
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh7-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 7,
+            "shapeId": 14353,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 3698875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "8 أمشير عيد دخول المسيح الهيكل",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 8,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 3698801
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh9-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 9,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 3698801
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh10-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 10,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 3698801
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh13-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 13,
+            "shapeId": 14365,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 5165725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "14 طوبه إلى أحد رفاع الصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh14-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 14,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 5183435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh15-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 15,
+            "shapeId": 27,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 5183435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh16-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 16,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 5183435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-4-shhr-twbh-w-amshyr-14-s14-sh17-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 14,
+            "shapeIndex": 17,
+            "shapeId": 14375,
+            "paragraphIndex": 0,
+            "leftEmu": 6572250,
+            "topEmu": 1111250
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "12،11 طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

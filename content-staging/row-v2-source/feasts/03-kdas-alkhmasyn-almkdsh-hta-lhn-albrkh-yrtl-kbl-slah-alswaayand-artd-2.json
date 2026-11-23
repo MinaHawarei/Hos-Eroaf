@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن البركة يُرتَل قبل صلاة السواعي\u000bعند ارتداء الكهنة و الشمامسة لتونهم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-s2-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن البركة يُرتَل قبل صلاة السواعيعند ارتداء الكهنة و الشمامسة لتونهم",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-s2-sh1-r0-c0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -30163,
+            "topEmu": 1447800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲟⲩⲱϣⲧ ̀ⲙⲪ̀ⲓⲱⲧ ̀ⲛⲧⲉ ⲡⲓⲟ̀ⲩⲱⲓⲛⲓ : ⲛⲉⲙ Ⲡⲉϥϣⲏⲣⲓ ̀ⲙⲙⲟⲛⲟⲅⲉⲛⲏⲥ : ⲛⲉⲙ Ⲡⲓⲡⲛⲉⲩⲙⲁ ̀ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : )ⲧⲣⲓⲁⲥ ̀ⲛⲟⲙⲟⲟⲩⲥⲓⲟⲥ."
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-s2-sh1-r1-c0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -30163,
+            "topEmu": 1447800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسجد لآب النور، وإبنه الوحيد، والروح المعزي، الثالوث المساوي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-s2-sh1-r1-c1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -30163,
+            "topEmu": 1447800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين أوأوشت إم إفيوت: إنتيه بي أوأويني: نيم بيف شيري إممونوجينيس: نيم بي بنيڤما إمباراكليطون: تي إترياس إن أوموسيوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

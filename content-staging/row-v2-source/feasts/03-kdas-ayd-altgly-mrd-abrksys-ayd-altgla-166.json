@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إبركسيس عيد التجلى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166-s166-sh0-r0-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲏⲗⲓⲁⲥ ⲛⲉⲙ Ⲙⲱⲩ̀ⲥⲏⲥ ⲡⲉⲧϫⲱⲣ: ⲁⲩⲛⲁⲩ ⲉ̀ⲛⲉϥϩ̀ⲃⲱⲥ ϩⲓ :ⲁⲃⲱⲣ: ⲛⲓⲙⲁ;ⲏⲧⲏⲥ ⲉⲩⲉⲣϫⲓⲛⲓⲟⲣ: ⲛ̀)(ⲏⲡⲓ ⲉⲥⲉⲣⲟⲩⲱⲓⲛⲓ"
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166-s166-sh0-r1-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نظر إيليا وموسى القوي، ثيابه فوق تابور، وعبر التلاميذ، سحابة نيرة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166-s166-sh0-r1-c1-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيلياس نيم مويسيس بيت جور : أڤناڤ إينيف إهڤوس هي طابور : ني ماثيتيس إڤ إيرچينيور : إن تي تشيبي إسئير اواويني.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166-s166-sh1-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 166,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6139497
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "توتيه آليثوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166-s166-sh3-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 166,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 91858,
+            "topEmu": 6139497
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مرد الإبركسيس للبطريرك (شيرى بى نشتى)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

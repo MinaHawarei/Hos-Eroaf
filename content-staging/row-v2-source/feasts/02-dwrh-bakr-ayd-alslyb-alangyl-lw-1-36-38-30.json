@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-36-38-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل لو 1: 36 – 38"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-36-38-30-s30-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فصلً من بشارةِ معلمنا لوقا البشير التلميذ الطاهر بركاته على جميعنا."
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-36-38-30-s30-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 140292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفي الشهر السادس أرسل جبرائيل الملاك من عند الله إلى مدينة من الجليل اسمها ناصرة إلى عذراء مخطوبة لرجل من بيت داود أسمه يوسف واسم العذراء مريم فدخل إليها الملاك وقال لها سلام لك يا ممتلئة نعمة. الرب معك مباركة أنت في النساء فلما رأته اضطربت من كلامه وفكرت ما عسى أن تكون هذه التحية. فقال لها الملاك لا تخافى يا مريم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-36-38-30-s31-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لأنك قد وجدت نعمة عند الله: وها أنت ستحبلين وتلدين أبناً وتسمينه يسوع هذا يكون عظيماً وابن العلى يدعى. ويعطيه الرب الإله كرسى داود أبيه. ويملك على بيت يعقوب إلى الأبد ولا يكون لملكه نهاية. فقالت مريم للملاك كيف يكون لي هذا وأن لست أعرف رجلا. فأجاب الملاك وقال لها الروح القدس يحل عليك وقوة العلى تظللك. فلذلك أيضاً القدوس المولود منك يدعى ابن الله. وهوذا اليصابات نسيبتك هي أيضاً حبلى بابن في شيخوختها. وهذا هو الشهر السادس لتلك المدعوة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alansrh-1-120",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alansrh-1-120-s120-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 120,
+            "shapeIndex": 1,
+            "shapeId": 125955,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 50 : 12 ، 14 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-1-120-s120-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 120,
+            "shapeIndex": 2,
+            "shapeId": 125956,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-1-120-s120-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 120,
+            "shapeIndex": 3,
+            "shapeId": 125957,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "امنحني بهجةَ خلاصِكَ، وبِرُوح رئاسي أعْضُدْنِي. نَجِّنِي مِنَ الدِّماءِ يا اللَّه إلهَ خَلاصِي، يَبتَهِجَ لِسَانِي بِعدلِكَ."
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-1-120-s120-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 120,
+            "shapeIndex": 4,
+            "shapeId": 125958,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-1-120-s120-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 120,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

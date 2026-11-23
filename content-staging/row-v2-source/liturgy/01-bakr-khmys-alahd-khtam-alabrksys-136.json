@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-khtam-alabrksys-136",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ختام الإبركسيس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-khtam-alabrksys-136-s136-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4763,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓⲥⲁϫⲓ ⲇⲉ ̀ⲛⲧⲉ Ⲡ̀̅ⲟ̅ⲥ ⲉϥⲉ̀ⲁⲓⲁⲓ ⲟⲩⲟϩ ⲉϥⲉ̀ⲁ̀ϣⲁⲓ ⲉϥⲁ̀ⲁ̀ⲙⲁϩⲓ ⲟⲩⲟϩ ⲉϥⲉ̀ⲧⲁϫⲣⲟ ϧⲉⲛ )̀ⲁⲅⲓⲁ ̀ⲛⲉⲕⲕ̀ⲗⲏⲥⲓⲁ ̀ⲛⲧⲉ Ⲫ).̀ⲁⲙϩⲛ"
+        },
+        {
+          "id": "01-bakr-khmys-alahd-khtam-alabrksys-136-s136-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4763,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لم تزل كلمة الرب تنمو و تزداد و تعتز و تثبت فى كنيسة اللـه المقدسة آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-khtam-alabrksys-136-s136-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4763,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بى ساچى ذى انتيه ابتشويس أف أيه اى أى اووه أف أيه أشاى إف أى آماهي أووه أيف أيه تاجرو خين تى أجيا أن إككليسيا أنتيه افنوتي امين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-230",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-230-s230-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 230,
+            "shapeIndex": 0,
+            "shapeId": 224258,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-230-s230-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 230,
+            "shapeIndex": 1,
+            "shapeId": 224259,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إريبو إزمو إثؤواب شوبي نيمان آمين ذوكساسي كيريي كيريي إليسون كيريي إليسون كيريـــــــــــــــي إفلــــــــوجيسون كيريي آنابافصون آميــــــــــــــــن. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-230-s230-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 230,
+            "shapeIndex": 2,
+            "shapeId": 224260,
+            "paragraphIndex": 0,
+            "leftEmu": 4953000,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بـركتهم المقدســـة فـلتكن معــــــــناآميــــــن المجد لك يــا رب. يا رب لك المجد. يا ربُّ ارحَمْ   يا ربُّ ارحَمْ  يا رب باركنا يارب نيحهم آميـــــــــن ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

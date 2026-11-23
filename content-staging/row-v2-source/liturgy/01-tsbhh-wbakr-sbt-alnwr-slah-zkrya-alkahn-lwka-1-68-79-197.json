@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-slah-zkrya-alkahn-lwka-1-68-79-197",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة زكريا الكاهن ( لوقا 1 : 68 – 79)"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-zkrya-alkahn-lwka-1-68-79-197-s197-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 197,
+            "shapeIndex": 1,
+            "shapeId": 207875,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مبارك الرب إله إسرائيل لأنه افتقد وصنع فداء لشعبه وأقام لنا خلاصًا في بيت داود كما تكلم بفم أنبياءه القديسين الذين هم منذ الدهر. خلاص من أعدائنا ومن أيدي جميع مبغضينا. ليصنع رحمة مع آباءنا ويذكر عهده المقدس. القسم الذي حلف لإبراهيم أبينا. أن يعطينا أننا بلا خوف منقذين من أيدي أعدائنا. نعبده بقداسة وبر قدامه جميع أيام حياتنا. وأنت أيها الصبي نبي العلي تدعي لأنك تتقدم أمام وجه الرب لتعد طرقه. لتعطي شعبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-zkrya-alkahn-lwka-1-68-79-197-s198-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 198,
+            "shapeIndex": 0,
+            "shapeId": 208898,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "معرفة الخلاص بمغفرة خطاياهم. بأحشاء رحمة إلهنا التي بها افتقدنا. المشرق من العلاء ليضيء على الجالسين في الظلمة وظلال الموت لكي يهدي أقدامنا في طريق السلام.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-zkrya-alkahn-lwka-1-68-79-197-s198-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 198,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -57150,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

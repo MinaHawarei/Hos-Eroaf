@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-ballhn-alhzayn-556",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 87: 3 ومز 43: 19 ، 22 \u000bباللحن الحزايني"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-ballhn-alhzayn-556-s556-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 556,
+            "shapeIndex": 0,
+            "shapeId": 570370,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 87: 3 ومز 43: 19 ، 22 باللحن الحزايني",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-ballhn-alhzayn-556-s556-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 556,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 3219450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صرت مثل إنسان ليس له معين. صرت حراً بين الأموات استيقظ يا رب لماذا تنام",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-ballhn-alhzayn-556-s556-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 556,
+            "shapeIndex": 2,
+            "shapeId": 477187,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3219450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آى إير إم إفريتى إن أو رومى إن أت إرﭬويثين إيروف: إى أوى إن ريمهى خين نى ريف موؤت:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-ballhn-alhzayn-556-s556-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 556,
+            "shapeIndex": 5,
+            "shapeId": 570375,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲓⲉⲣⲙ̀ⲫ̀ⲣⲏ) ⲛ̀ⲟⲩⲣⲱⲙⲓ ⲛ̀ⲁⲧⲉⲣⲃⲟⲏ;ⲓⲛ ⲉ̀ⲣⲟϥ: ⲉⲓⲟⲓ ⲛ̀ⲣⲉⲙϩⲉ ϧⲉⲛ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ. Ⲧⲱⲛⲕ Ⲡ̅ⲟ̅ⲥ ⲉ;ⲃⲉⲟⲩ ⲕ̀ⲉⲛⲕⲟⲧ:"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-ywhna-alawl-174",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الكاثوليكون من رسالة مُعلمنا يوحنا الأولى \u000bص 2: 12 – 17"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-ywhna-alawl-174-s174-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 174,
+            "shapeIndex": 0,
+            "shapeId": 168962,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الكاثوليكون من رسالة مُعلمنا يوحنا الأولى ص 2: 12 – 17",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-ywhna-alawl-174-s174-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 174,
+            "shapeIndex": 1,
+            "shapeId": 168963,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1358900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكتب إليكم أيها الأبناء لأن خطاياكم قد غُفرت لكم لأجل اسمه. أكتب إليكم أيها الآباء لأنكم قد عرفتم الكائن منذ البدء. أكتب إليكم أيها الفتيان لأنكم قد غلبتم الشرير. كتبت إليكم أيها الأولاد لأنكم قد عرفتم الآب. قد كتبت إليكم أيها الآباء لأنكم قد عرفتم الذي هو من البدء. قد كتبت إليكم أيها الفتيان لأنكم أقوياء وكلمة الله كائنة فيكم وقد غلبتم الشرير. لا تحبوا العالم ولا الأشياء التي في العالم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-ywhna-alawl-174-s175-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 175,
+            "shapeIndex": 0,
+            "shapeId": 169986,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إن كان أحد يحب العالم فليس فيه محبة الآب. لأن كل ما في العالم هو شهوة الجسد وشهوة العيون وتعظم المعيشة وليس ذلك من الآب بل من العالم. والعالم يمضي وشهوته وأما الذي يصنع مشيئة الله فإنه يبقى إلى الأبد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-ywhna-alawl-174-s175-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 175,
+            "shapeIndex": 1,
+            "shapeId": 169987,
+            "paragraphIndex": 0,
+            "leftEmu": 952500,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لا تحبوا العالم ، ولا الأشياء التى في العالم ، لأن العالم يزول وشهوته معه ، وأما من يعمل بمشيئة الله فإنه يبقى إلى الأبد ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

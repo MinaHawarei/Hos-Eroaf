@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-slah-shkr-bad-allkanykwl-alkahn-slah-als-238",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة شكر بعد اللقان\u000bيقول الكاهن صلاة الشكر عربى"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-slah-shkr-bad-allkanykwl-alkahn-slah-als-238-s238-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 238,
+            "shapeIndex": 0,
+            "shapeId": 121858,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1374775
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نشكرك ايها الرب الاله معطى جميع الخيرات وكإحسان، الذى جعلنا أيضاً الآن مستحقين من جهة هذه الخدمة المقدسة التى لك أن نكون شركاء لمحبة إبنك الوحيد ربنا والهنا ومخلصنا يسوع المسيح كوصاياه المقدسة. إحفظنا كلنا بقوة روحك القدوس. وأنعم لنا كل حين أن نشكرك. بالنعمة واومحبة البشر اللواتى لآبنك الوحيد ربنا والهنا ومخلصنا يسوع المسيح. هذا الذى من قبله ...الخ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-slah-shkr-bad-allkanykwl-alkahn-slah-als-238-s238-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 238,
+            "shapeIndex": 1,
+            "shapeId": 250883,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة شكر بعد اللقانيقول الكاهن صلاة الشكر عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

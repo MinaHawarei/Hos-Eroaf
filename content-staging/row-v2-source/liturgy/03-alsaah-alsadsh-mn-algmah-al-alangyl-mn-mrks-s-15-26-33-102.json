@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alangyl-mn-mrks-s-15-26-33-102",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مرقس ص 15 : 26 - 33"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alangyl-mn-mrks-s-15-26-33-102-s102-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 102,
+            "shapeIndex": 1,
+            "shapeId": 93187,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و كان عنوان علته مكتوباً : ملك اليهود. و صلبوا معه لصين واحداً عن يمينه و الآخر عن يساره.  فتم الكتاب القائل : و أحصى مع الأثمة و كان المجتازون به يجدفون عليه و يحركون رؤوسهم قائلين: يا ناقض الهيكل و بانيه في ثلاثة أيام. خلص نفسك و إنزل عن الصليب. و كذلك رؤساء الكهنة كانوا يستهزئون فيما بينهم مع الكتبة قائلين: خلص آخرين و أما نفسه فلم يقدر أن يخلصها، إن كان هو المسيح ملك اسرائيل فلينزل"
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alangyl-mn-mrks-s-15-26-33-102-s102-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 102,
+            "shapeIndex": 2,
+            "shapeId": 93188,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة السادسة الإنجيل عربى 2",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

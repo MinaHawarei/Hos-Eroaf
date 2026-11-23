@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و أيضاً من إشعياء النبي ص 1 : 2 ـ 9"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49-s49-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 49,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " إسمعى أيتها السموات وإصغى أيتها الأرض فإن الرب قد تكلم : ربيت بنين ونشأتهم أما هم فعصونى. الثور يعرف قانيه ، والحمار معلف صاحبه، أما إسرائيل فلم يعرفنى وشعبي لم يفهمني. ويلّ للأمة الخاطئة ، الشعب الممتلئ إثماً، النسل المخالف. تركتم الرب عنكم وأغضبتم قدوس إسرائيل ورجعتم إلى الخلف. ستحل بكم ضربات لأنكم إزددتم إثماً. كل رأس للوجع وكل قلب للحزن، من القدم إلى الرأس ليس فيه صحة جراح وكلوم"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49-s50-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " وقرحة ملتهبة ، وما من مرهم يوضع عليها ولا دهن ولا عصائب ، أرضكم تخرب ومدنكم تحرق بالنار وكوركم تؤكل قدامكم ، وقد خربت وإنهدمت من الشعوب الغرباء وتبقى إبنة صهيون كمظلة فى كرم ، وكمثل المحرس المتقطع فى المقشأة وكالمدن المنهوبة ، ولولا أن رب الجنود أبقى لنا بقية لصرنا مثل سدوم وشابهنا عمورة."
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49-s50-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 50,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 4791075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

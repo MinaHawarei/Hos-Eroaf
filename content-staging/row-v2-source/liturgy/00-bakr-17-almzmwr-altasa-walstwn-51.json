@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-17-almzmwr-altasa-walstwn-51",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "(17) المزمور التاسع والستون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-17-almzmwr-altasa-walstwn-51-s51-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 50179,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 819150
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللهم التفت إلى معونتي، يا رب أسرع وأعنى. ليَخزَ ويخجل طالبو نفسي، وليرتد إلى خلف ويخجل الذين يبتغون لي الشر. وليرجع بالخزي سريعا القائلون لي: نِعِمَّا نِعِمَّا. وليبتهج ويفرح بك جميع الذين يلتمسونك، وليقل في كل حين محبو خلاصك: فليتعظم الرب. وأما أنا فمسكين وفقير، اللهم أعنى. أنت معيني ومخلصي يا رب فلا تبطئ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-17-almzmwr-altasa-walstwn-51-s51-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 2,
+            "shapeId": 50180,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 5847924
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-17-almzmwr-altasa-walstwn-51-s51-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-17-almzmwr-altasa-walstwn-51-s51-sh4-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 2438400,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

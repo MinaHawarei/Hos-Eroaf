@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عظة لأبينا القديس أنبا يوحنا فم الذهب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-s30-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذا هو يوم التقدم الى المائدة الرهيبة، فلنتقدم كلنا اليها بطهارة ولا يكن أحدنا شريراً مثل يهوذا، لأنه مكتوب لما تناول الخبز دخله الشيطان فسلّم رب المجد، وليفحص كل واحد، منا ذاته قبل أن يتقدم إلى جسد ودم المسيح لكى لا يكن لـه دينونة، لأنه ليس إنسان الذى يناول الخبز والدم  ولكن هو المسيح الذى صلب عنا، وهو القائم على هذة المائدة بسر. هذا الذى لـه القوة  والنعمة يقول :  هذا هو جسدى. وكما أن الكلمة التى نطق بها مرة"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-s31-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": 44450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " واحدة منذ البدء قائلاً: أكثروا وأنموا وإملأوا الأرض هى دائمة فى كل حين تفعل فى طبيعتنازيادة التناسل ، كذلك الكلمة التى قالها المسيح على تلك المائدة الباقية فى الكنائس إلى هذا اليوم وإلى مجيئه مكلمة كل عمل الذبيحة."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-s31-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3789363
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنختم عظة أبينا القديس الأنبا يوحنا فم الذهب الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

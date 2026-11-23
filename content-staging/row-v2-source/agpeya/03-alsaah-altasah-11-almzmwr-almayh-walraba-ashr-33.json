@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(11) المزمور المائة والرابع عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33-s33-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 31747,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحببتُ أن يسمع الرب صوت تضرعي. لأنه أمال أذنه إليّ فأدعوه كل أيامي. لأن أوجاع الموت اكتنفتني وشدائد الجحيم أصابتني. ضيقا وحزنا وجدت، وباسم الرب دعوت: يا رب نج نفسي. الرب رحيم وصدّيق وإلهنا يرحم. الذي يحفظ الأطفالَ هو الرب. اتضعتُ فخلصني. ارجعي يا نفسي إلى موضع راحتكِ، لأن الرب قد أحسن إلى، وأنقذ نفسي من الموت وعيني",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33-s34-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 34,
+            "shapeIndex": 0,
+            "shapeId": 32770,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " من الدموع ورجلي من الزلل، أرضي الربَّ أمامه في كورة الأحياء.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33-s34-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 34,
+            "shapeIndex": 1,
+            "shapeId": 32771,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33-s34-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 34,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-11-almzmwr-almayh-walraba-ashr-33-s34-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 34,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

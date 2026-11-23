@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-mzmwr-1102-2-84",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور (1:102 ـ 2)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-mzmwr-1102-2-84-s84-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 84,
+            "shapeIndex": 1,
+            "shapeId": 43011,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "slah-tbryk-almnazl-mzmwr-1102-2-84-s84-sh2-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 84,
+            "shapeIndex": 2,
+            "shapeId": 43012,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا رب، استمع صلاتي، وليصعد أمامك صراخي. وفي اليوم الذي أدعوك فيه استجب لي سريعا. "
+        },
+        {
+          "id": "slah-tbryk-almnazl-mzmwr-1102-2-84-s84-sh3-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 84,
+            "shapeIndex": 3,
+            "shapeId": 43013,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

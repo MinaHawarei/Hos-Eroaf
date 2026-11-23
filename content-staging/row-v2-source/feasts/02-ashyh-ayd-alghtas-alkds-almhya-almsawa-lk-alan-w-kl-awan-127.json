@@ -1,0 +1,415 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 0,
+            "shapeId": 132098,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 1,
+            "shapeId": 132099,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh1-p1",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 1,
+            "shapeId": 132099,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 3,
+            "shapeId": 132101,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh4-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4411629
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s127-sh5-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 127,
+            "shapeIndex": 5,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3657600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية (بي إثمي إف ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s129-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 129,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالبخور بعد طرح المزمور فى عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s129-sh1-r0-c0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡ ⲓ ̀ϧⲙⲍⲓ ⲉϥⲉ̀ⲫⲓⲣⲓ ̀ⲙⲫ̀ⲣⲍ; ̀ⲙⲡⲓⲃⲉⲡⲓ : ⲟⲩⲟϧ ⲉϥⲉ̀ ⲁ̀ϯⲁⲓ ̀ⲙⲫ̀ⲣⲍ; ̀ⲙⲡⲓϯⲉⲛϣⲓϥⲓ ̀ⲛⲧⲉ ⲡⲓⲖⲓⲃⲁⲛⲟϣ"
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s129-sh1-r1-c0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصديق كالنخلة يزهو كالارز في لبنان ينمو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s129-sh1-r1-c1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 129,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي إثمي إف إيفيري إم إفريتي إمبي ڤيبي: أووه إف إى آشاى إم إفريتي إمبي شين سيفي إنتى ني ليبانوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s130-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 130,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 6162675
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s130-sh1-r0-c0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 130,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 747713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ϣⲟⲡ ⲛⲉⲙⲁⲕ ⲛ̀ϫⲉ )ⲁⲣ,ⲏ ϧⲉⲛ ⲡ̀ⲉ̀ϩⲟⲟⲩ ⲛ̀ⲧⲉ ⲧⲉⲕϫⲟⲙ: ϧⲉⲛ ⲫ̀ⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ;̀ⲛⲉϫⲓ: ϧⲁϫⲱϥ ⲙ̀ⲡⲓⲥⲓⲟⲩ ⲛ̀ⲧⲉ ϩⲁⲛⲁ̀ⲧⲟⲟⲩⲓ̀ ⲁ̀ⲛⲟⲕ ⲁⲓϫⲫⲟⲕ."
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s130-sh1-r1-c0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 130,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 747713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مغروسين في بيت الرب في ديار الهنا يزهرون. هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alkds-almhya-almsawa-lk-alan-w-kl-awan-127-s130-sh1-r1-c1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 130,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 747713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إتريت خين إبئي إم إبتشويس: أووه إڤ فوري إيڤول خين بي أڤليـّو إنتى إبئي إم بيننوتي. الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

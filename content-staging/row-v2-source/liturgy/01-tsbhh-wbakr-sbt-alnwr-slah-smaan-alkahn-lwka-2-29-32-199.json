@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-slah-smaan-alkahn-lwka-2-29-32-199",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة سمعان الكاهن (لوقا 2 : 29-32)"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-smaan-alkahn-lwka-2-29-32-199-s199-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 199,
+            "shapeIndex": 1,
+            "shapeId": 209923,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن تطلق عبدك يا سيد حسب قولك بسلام. لأن عيني قد أبصرتا خلاصك الذي أعددته قدام وجه جميع الشعوب نورًا إعلان للأمم ومجدًا لشعبك إسرائيل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-smaan-alkahn-lwka-2-29-32-199-s199-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": -57150,
+            "topEmu": 3276600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

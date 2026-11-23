@@ -1,0 +1,643 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alasbsms-aladam-asbsms-adam-alsnwa-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أسبسمس آدام السنوى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s2-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1192213,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲛⲟϥ ̀ⲙⲙⲟ Ⲙⲁⲣⲓⲁ: )ⲃⲱⲕⲓ ⲟⲩⲟϩ )ⲙⲁⲩ: ϫⲉ ⲫⲏⲉ̀ⲧϧⲉⲛ ⲡⲉⲁ̀ⲙⲏⲣ: ⲛⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲥⲉϩⲱⲥ ̀ⲉⲣⲟϥ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s2-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1192213,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفرحي يا مريـمُ، العبدة والأمُ، لأنَّ الذي في حجركِ، الملائكة ُ تسبحَهُ.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s2-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1192213,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوونوف إممو ماريا: تي ڤو كي أووه تي ماڤ: چيه في إت خين بيه آمير: ني أنجيلوس سيهوس إيروف.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s3-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 969963,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϩ ⲛⲓⲬⲉⲣⲟⲃⲓⲙ ⲥⲉⲟ̀ⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲁⲝⲓⲱⲥ: ⲛⲉⲙ ⲛⲓⲤⲉⲣⲁⲫⲓⲙ ϧⲉⲛ ⲟⲩⲙⲉⲧⲁ̀;ⲙⲟⲩⲛⲕ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s3-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 969963,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والشيروبيم، يسجدونَ لهُ باستحقاقٍ، و السيرافم بِغـَـير فــُــتور."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s3-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 969963,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أووه ني شيروبيم: سيه أوأوشت إمموف أكسيوس: نيم ني سيرافيم خين أوميت آثمونك."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s4-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 612775,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙ̀ⲙⲟⲛ ⲛ̀ⲧⲁⲛ ⲛ̀ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ: ϧⲁⲧⲉⲛ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ: ,ⲱⲣⲓⲥ ⲛⲉⲧⲱⲃϩ ⲛⲉⲙ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲱ̀ ⲧⲉⲛ̅ⲟ̅ⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ );ⲉⲟ̀ⲧⲟⲕⲟⲥ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s4-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 612775,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ليس لنا دالة ،عندَ ربَنا يسوعَ المسيح، سوى طلباتُكِ وشفاعتُكِ، يا سيدتَنا كُلـُنا السيدةَ والدةُ الإله."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s4-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 612775,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "إممون إنطان إنؤو باريسيَّا: خاتين بين تشويس إيسوس بي إخرستوس: خوريس نيه طوبه نيم نيه إبريسيا: أوتين تشويس إن نيب تيرين تي ثيئوطوكوس.",
+          "unresolved": {
+            "text": "ڤ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s5-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1069975,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ ⲛⲓⲬⲉⲣⲟⲩⲃⲓⲙ ⲛⲉⲙ ⲛⲓⲤⲉⲣⲁⲫⲓⲙ: ⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ. "
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s5-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1069975,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لكى نسبحُــكَ، معَ الشـيروبيم و السيرافـــيم، صارخينَ قائلين:"
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s5-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1069975,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "هينا إنتين هوس إيروك: نيم ني شيروبيم نيم ني سيرافيم: إنؤوش إيول إنجو إمموس.",
+          "unresolved": {
+            "text": "ڤ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s6-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ,̀ⲟⲩⲁⲃ ,̀ⲟⲩⲁⲃ ,̀ⲟⲩⲁⲃ:"
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s6-sh0-r0-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡ̅ⲟ̅ⲥ ⲡⲓⲠⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲧ̀ⲫⲉ ⲛⲉⲙ ⲡ̀ⲕⲁϩⲓ ⲙⲉϩ ⲉ̀ⲃⲟⲗ: ϧⲉⲛ ⲡⲉⲕⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲉⲕⲧⲁⲓⲟⲩ. "
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s6-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قدوس قدوس قدوس، أيها الربُ ضابط َ الكل، السماء والأرضُ مملوءتان من مجدِكَ وكرامتِكَ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s6-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "چيه إكؤواب إكؤواب إكؤواب:إبتشويس بي باندوكراطور: إتفيه نيم إبكاهي ميه إيول خين بيك أو أو نيم بيك طايو.",
+          "unresolved": {
+            "text": " ڤ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s7-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -1588,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲉ)ϩⲟ ⲉ̀ⲣⲟⲕ ⲱ̀ Ⲩⲓⲟⲥ :ⲉⲟⲥ: ⲉ;ⲣⲉⲕ ⲁ̀ⲣⲉϩ ⲉ̀ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲉⲛⲡⲁⲧⲣⲓⲁⲣ,ⲏⲥ: ⲡⲁⲡⲁ ⲁⲃⲃⲁ (....) ⲡⲓⲁ̀ⲣ,ⲏⲉ̀ⲣⲉⲩⲥ: ⲙⲁⲧⲁϫⲣⲟϥ ϩⲓϫⲉⲛ ⲡⲉϥ;̀ⲣⲟⲛⲟⲥ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s7-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -1588,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نسألكَ يا ابن الله، أن تحفظ حياة بطريَركنا، الباباأنبا (...) رئيسُ الكهنة، ثبتهُ على كرسيه."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s7-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -1588,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "تين تيهو إيروك أو إيّوس ثيئوس: إثريك آريه إبؤنخ إمبين باطريارشيس: آا (...) بى أرشي إيريس: ماطاجروف هيجين بيف إثرونوس.",
+          "unresolved": {
+            "text": "ڤڤ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s7-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و فى حالة حضور أسقف يقال:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s8-sh1-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 563563,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲉⲙ ⲡⲉϥⲕⲉϣ̀ⲫⲏⲣ ⲛ̀ⲗⲓⲧⲟⲩⲣⲅⲟⲥ: ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅;̅ⲩ ⲛ̀ⲇⲓⲕⲉⲟⲥ: ⲁⲃⲃⲁ (...) ⲡⲓⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ (ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ): ⲙⲁⲧⲁϫⲣⲟϥ ϩⲓϫⲉⲛ ⲡⲉϥ;̀ⲣⲟⲛⲟⲥ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s8-sh1-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 563563,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وشريكه في الخدمة، أبانا القديس البار، أنبا (...) الأسقف، ثبته علي كرسيه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s8-sh1-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 563563,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " نيم بيف كيه إشفيرإن ليتورغوس: بين يوت إثوؤاب إن ذيكئوس: افا (..) بي ابيسكوبوس: بي منريت انتى بخريستوس .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-alsnwa-2-s8-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

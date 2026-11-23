@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-mshwrty-thksasy-fylan-athrwby-almgd-lk-y-40",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "مشورتي. (ذكصاسي فيلان إثروبي.. المجد لك يا محب البشر)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-mshwrty-thksasy-fylan-athrwby-almgd-lk-y-40-s40-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 39938,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مشورتي. (ذكصاسي فيلان إثروبي.. المجد لك يا محب البشر)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-mshwrty-thksasy-fylan-athrwby-almgd-lk-y-40-s40-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل الخدمة الأولى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-mshwrty-thksasy-fylan-athrwby-almgd-lk-y-40-s40-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 40,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ال118",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-mshwrty-thksasy-fylan-athrwby-almgd-lk-y-40-s41-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 41,
+            "shapeIndex": 0,
+            "shapeId": 40962,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "(4) ",
+          "unresolved": {
+            "text": "لصقت بالتراب نفسي فأحيني ككلمتك. أخبرت بطرقك فاستجب لي. علمني حقوقك، وطريق عدلك فهمني، فألهج في عجائبك. ذبلت نفسي من الحزن، فثبتني في أقوالك. طريق الظلم أبعد عنى وبناموسك ارحمني. إني اخترت طريق الحق وأحكامك لم أنس. لصقتُ بشهاداتك يا رب فلا تخزني. في طريق وصاياك سعيتُ عندما وسعتَ قلبي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

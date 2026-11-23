@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح عيد النيروز"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-s16-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/04- توزيع النيروز.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1- المجد لله في علاه (يا رب ارفع غضبك عنا)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-s16-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/04- توزيع النيروز.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "2- المجد للمحسن لعبيده ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-s16-sh3-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/04- توزيع النيروز.pptx",
+            "slide": 16,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3200400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "3-المجد للآب آب الرحمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-s16-sh4-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/04- توزيع النيروز.pptx",
+            "slide": 16,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5172365
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-s16-sh5-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/04- توزيع النيروز.pptx",
+            "slide": 16,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

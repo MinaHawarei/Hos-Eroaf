@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-ykwl-alshab-46",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-ykwl-alshab-46-s46-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/01 رفع بخور باكر أيام الصوم الكبير.pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 51202,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-ykwl-alshab-46-s46-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/01 رفع بخور باكر أيام الصوم الكبير.pptx",
+            "slide": 46,
+            "shapeIndex": 1,
+            "shapeId": 51203,
+            "paragraphIndex": 0,
+            "leftEmu": 1695450,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-ykwl-alshab-46-s46-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/01 رفع بخور باكر أيام الصوم الكبير.pptx",
+            "slide": 46,
+            "shapeIndex": 2,
+            "shapeId": 51204,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

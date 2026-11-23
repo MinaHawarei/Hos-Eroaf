@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-thm-ykwl-alshab-hthh-altsbhh-84",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم يقول الشعب هذه التسبحة  $"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-thm-ykwl-alshab-hthh-altsbhh-84-s84-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 84,
+            "shapeIndex": 1,
+            "shapeId": 87043,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  فلنسبح مع الملائكة قائلين: المجد لله في الأعالي وعلى الأرض السلام وفى الناس المسرة. نسبحك. نباركك. نخدمك. نسجد لك. نعترف لك. ننطق بمجدك. نشكرك من أجل عظم مجدك، أيها الرب المالك على السموات، الله الآب ضابط الكل، والرب الابن الواحد الوحيد يسوع المسيح، والروح القدس. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-thm-ykwl-alshab-hthh-altsbhh-84-s84-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 84,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5638800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": " ✝",
+          "unresolved": {
+            "text": " و من المعروف أن هذه التسبحة من وضع البابا أثناسيوس الرسولي",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-thm-ykwl-alshab-hthh-altsbhh-84-s85-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 85,
+            "shapeIndex": 0,
+            "shapeId": 88066,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أيها الرب الإله، حمل الله، ابن الآب، رافع خطية العالم، ارحمنا. يا حامل خطية العالم، اقبل طلباتنا إليك. أيها الجالس عن يمين أبيه، ارحمنا. أنت وحدك القدوس. أنت وحدك العالي يا ربى يسوع المسيح والروح القدس. مجدا لله الآب أمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-thm-ykwl-alshab-hthh-altsbhh-84-s85-sh0-p1",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 85,
+            "shapeIndex": 0,
+            "shapeId": 88066,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  أباركك كل يوم، وأسبح اسمك القدُّوس إلى الأبد. وإلى أبد الأبد. أمين. منذ الليل روحي تبكر إليك يا إلهي، لأن أوامرك هي نور على الأرض. كنت أتلو في طرقك، لأنك صرت لي معينا. باكرا يا رب تسمع صوتي، بالغداة أقف أمامك وتراني. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

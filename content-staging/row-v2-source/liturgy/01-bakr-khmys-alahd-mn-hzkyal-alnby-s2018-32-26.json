@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-mn-hzkyal-alnby-s2018-32-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من حزقيال النبي ص20:18-32"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-hzkyal-alnby-s2018-32-26-s26-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 26,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذا ما يقوله الرب النفس التى تخطئ هى التى تموت. الابن لا يحمل ظلم أبيه و لا الأب ظلم ابنه. بر البار عليه يعود ونفاق المنافق عليه يعود والمنافق إذا تاب عن جميع خطاياه وحفظ وصاياى كلها وأجرى العدل والرحمة فانه يحيا حياة ولا يموت وكل خطاياه لا تذكر وببره الذى صنعه يحيا لاننى لا أريد موت الخاطئ يقول الرب. مثل ما يرجع عن طريقه الردية ويحيا. و إذا أرتد البار عن بره وصنع كل الأثام التى يصنعها المنافق فكل بره"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-hzkyal-alnby-s2018-32-26-s27-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 33338
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " الذى صنعه فى زلاته التى صنعها لا يذكر له و لكنه يموت بالخطية التى خطأ بها. فاسمعوا الأن يا بيت اسرائيل لانكم تقولون أن طريقى غير مستقيم و طرقنا مستقيمة فطرقكم غير مستقيمة. عندما يرتد البار عن بره و يفعل الاثم فأنه باثمه الذى صنعه يموت. وعندما يرجع المنافق من طريق نفاقه الذى صنعه وأجرى حكما وعدلا فانه يحفظ نفسه و يرجع عن كل نفاقه الذى صنعه يحيا حياة ولايموت لان بيت اسرائيل يقول أن طريقى ليست مستقيمة. أليست طرقكم هى الغير مستقيمة لهذا"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-hzkyal-alnby-s2018-32-26-s28-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 28,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 44450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " أدينكم كل واحد عن طرقه يا بيت اسرائيل يقول الرب والأن ارجعوا و ابتعدوا عن معاصيكم فلا تكون لكم عذاب ظلم و انبذوا عنكم جميع معاصيكم التى صنعتموها ضدى. واقتنوا لكم قلبا جديدا. فلماذا تموتون يا بيت اسرائيل إننى لا أريد موت من يموت يقول الرب الضابط الكل."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mn-hzkyal-alnby-s2018-32-26-s28-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 28,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 4149725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

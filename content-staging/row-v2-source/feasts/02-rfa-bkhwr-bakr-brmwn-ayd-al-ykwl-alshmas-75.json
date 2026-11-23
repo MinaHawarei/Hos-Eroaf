@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alshmas-75",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alshmas-75-s75-sh0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 75,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alshmas-75-s75-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 75,
+            "shapeIndex": 1,
+            "shapeId": 78851,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 654050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوبه إيچين ني إتفيه إم إفرؤوش: إن ني ثيسيَّا ني إبروسفورا: ني آبارشي ني نيه ني إسطوىْ نوفي: ني إسكيبازما نيجوم إنؤش: ني كيميلليون إنتيه بي ما إنئير شؤوشي: هينا إنتيه بي خرستوس بيننوتي: تي شيڤيّو نوؤو: خين يروساليم: إنتيه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alshmas-75-s75-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 75,
+            "shapeIndex": 2,
+            "shapeId": 78852,
+            "paragraphIndex": 0,
+            "leftEmu": 5638800,
+            "topEmu": 654050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اطلبوا عن المهتمين بالصعائد والقرابين والبكور والزيت والبخور و الستور وكتب القراءة وأوانيالمذبح لكي المسيح إلهنا يكافئهم في",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

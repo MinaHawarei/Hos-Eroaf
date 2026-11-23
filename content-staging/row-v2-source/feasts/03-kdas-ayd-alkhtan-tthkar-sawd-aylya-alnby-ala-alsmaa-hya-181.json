@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-tthkar-sawd-aylya-alnby-ala-alsmaa-hya-181",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تذكار صعود إيليا النبي إلى السماء حياً."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-tthkar-sawd-aylya-alnby-ala-alsmaa-hya-181-s181-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 181,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وقد رتَّبت الكنيسة أن يكون هذا اليوم تذكاراً لصعود إيليا النبي إلى السماء حياً، وذلك أنه لما علم إيليا بأمر صعوده ذهب مع تلميذه أليشع من الجلجال إلى بيت إيل حيث أعلم تلميذه أليشع بالأمر. ثم ذهبا سوياً إلى نهر الأردن وضرب إيليا مياه النهر بردائه فانشقت المياه إلى نصفين فعبر كلاهما على اليابسة. وبينما هما يسيران ويتكلمان إذا مركبة من نار وخيل من نار ففصلت بينهما فصعد إيليا في العاصفة إلى السماء، وكان أليشع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-tthkar-sawd-aylya-alnby-ala-alsmaa-hya-181-s182-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 182,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " تلميذه يرى وهو يصرخ يا أبى يا أبى، يا مركبة إسرائيل وفرسانها، ولم يره بعد. ورفع أليشع النبي رداء إيليا الذي سقط عنه ووقف على شاطىء نهر الأردن وضرب به الماء فانفلق إلى نصفين ومشى على اليابسة راجعاً إلى حيث كان ( 2ملوك 2: 1 – 15). بركة إيليا النبي وتلميذه اليشع فلتكن معنا. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

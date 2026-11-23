@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-17-10",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "17"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "19 بشنس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 3,
+            "shapeId": 11271,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 32 : 1 ، 12 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh4-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 4,
+            "shapeId": 11272,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ابْتَهِجُوا أيُّها الصِّدِّيقونَ بالربِّ. للمُستَقِيمِينَ يَنبغي التَّسبِيحُ. طُوبَى للأُمَّةِ التى الربُّ إلهُهَا. والشَّعبِ الَّذي اختارَهُ مِيراثاً لهُ."
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s10-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 5,
+            "shapeId": 11273,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-17-10-s11-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا البشير( 19 : 11 ـ 19 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s11-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 3075,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وإذ كانوا يَسمَعونَ هذا عادَ فقالَ مَثَلاً، لأنَّهُ كانَ قريباً مِن أُورُشَليمَ، وكانوا يَظُنُّونَ أنَّ ملكوتَ اللهِ عتيدٌ أنْ يَظهَرَ في الحالِ. فقالَ: \" كان إنسانٌ شريفُ الجنسِ ذهبَ إلى كورةٍ بعيدةٍ ليأخُذَ مُلكاً لنفسهِ ويَرجعَ. فدَعا عشرةَ عبيدٍ لهُ وأعطاهُمْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s11-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 13316,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-17-10-s12-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " عشرةَ أَمْنَاءٍ، قائلاً لهُم : تاجِروا في هذه حتَّى آتِيَ. وأمَّا أهلُ مدينتهِ فكانوا يُبغِضونَهُ، فأرسَلُوا وراءَهُ سَفارَةً قائلينَ: لا نُريدُ أنَّ هذا يَملِكُ علينا. ولمَّا رجعَ بعدَمَا أَخَذَ المُلْكَ، قالَ أنْ يُـدعَـى إليهِ العبـيـدُ الَّذيـنَ أعـطـاهُمُ الفضَّـةَ، لِيعلَمَ بِمَا تَاجَرَ كُلُّ واحدٍ. فجاءَ الأوَّلُ قائلاً: يا سيِّدي، مَنَاكَ رَبِحَ عشرةَ أَمْنَاءٍ. فقال لهُ: نِعِمَّاً أيُّها العبدُ الصَّالحُ، لأنكَ كُنتَ أميناً فى القليلِ، فليكُنْ لكَ سُلطانٌ على عشرِ مُدنٍ. ثُمَّ جاءَ الثاني قائلاً: يا سيِّدي، إنَّ مَنَاكَ قد رَبِحَ خمسةَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-17-10-s13-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أَمْنَاءٍ. فقالَ لهذا أيضاً: وكُنْ أنتَ على خمسِ مُدنٍ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s13-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-17-10-s13-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

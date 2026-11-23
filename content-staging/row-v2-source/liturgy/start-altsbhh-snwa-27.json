@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-altsbhh-snwa-27",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "التسبحة (سنوى)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-altsbhh-snwa-27-s27-sh1-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 107503,
+            "topEmu": 836712
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-altsbhh-snwa-27-s27-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 107503,
+            "topEmu": 2177331
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة نصف الليل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-altsbhh-snwa-27-s27-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 27,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 3501008
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

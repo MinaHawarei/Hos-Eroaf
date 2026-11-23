@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد العنصرة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-s89-sh0-r0-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 89,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ. Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ )ⲙⲉ;ⲙⲏⲓ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-s89-sh0-r1-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 89,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هلليلويا، المسيح قام ثم صعد، وأرسل لنا البارقليط، روح الحق، هلليلويا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-s89-sh0-r1-c1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 89,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: بى اخرستوس أفطونف أووه أفشيناف: أف أوأورب نان إمبى باراكليتون: بي إبنفما إنتى تي ميثمي. الليلويا الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-1-94",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-1-94-s94-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 94,
+            "shapeIndex": 1,
+            "shapeId": 97283,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "06-slah-alsgdh-1-94-s94-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 94,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-1-94-s94-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 94,
+            "shapeIndex": 3,
+            "shapeId": 97287,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 97 : 10,8,7",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-1-94-s94-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 94,
+            "shapeIndex": 4,
+            "shapeId": 97288,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " اسجدوا له يا جميع ملائكته  سَمعت صهيون ففرحت الرب قد ملك . فلتتهلل الأرض و لتفرح الجزائر الكثيرة . "
+        },
+        {
+          "id": "06-slah-alsgdh-1-94-s94-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 94,
+            "shapeIndex": 5,
+            "shapeId": 97289,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4035425
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

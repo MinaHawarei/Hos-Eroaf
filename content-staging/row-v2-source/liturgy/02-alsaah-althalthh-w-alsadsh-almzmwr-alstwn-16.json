@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-alstwn-16",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الستون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-alstwn-16-s16-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 741363
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أسْتَمِعْ يا الله طلبتي، وأصغِ إلى صلاتي. من أقاصي الأرض صرخت إليك، عندما ضجر قلبي. على الصخرة رَفَعْتني وأَرْشَدْتني. صرتَ رجائي، وبُرْجًا حصينًا في وجه العدو. فأسكنُ  في مسكنك إلى الدهر، وأسْتَظِلُّ بِسِتْر جَناحيْك. لأنك أنت يا الله استمعت صَلواتي، أعطيتَ ميراثًا لخائفي اسمك. تزيد الملكَ أيامًا على أيامِه، وسنينَ على سنيه. إلى جيل فجيل، ويدوم إلى الأبد قدام الله. رحمته وحقه من يبتغيهما. هكذا أرتل لاسمك إلى دهر الدهور،",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

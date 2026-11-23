@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-msaa-ayd-alkyamh-mrd-mzmwr-ayd-alkyamh-142",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد القيامة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-mrd-mzmwr-ayd-alkyamh-142-s142-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 142,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ⲡⲟⲩⲣⲟ ̀ⲛⲧⲉ ⲡⲱⲟⲩ ⲁϥⲧⲱⲛϥ ⲉⲃⲟⲗϧⲉⲛ ⲛⲏⲉ;ⲙⲱⲟⲩⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ̀ⲙⲙⲁϩϣⲟⲙⲧ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-mrd-mzmwr-ayd-alkyamh-142-s142-sh0-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 142,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هلليلويا، يسوع المسيح ملك المجد، قام من الأموات في اليوم الثالث. هلليلويا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-mrd-mzmwr-ayd-alkyamh-142-s142-sh0-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 142,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا. الليلويا إيسوس بخرستوس  إبؤرو انتى اب او اوو: أفطونف إيفول خين نى إثموؤت: خين بى إيهو أوو إمماه شومت الليلويا. الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

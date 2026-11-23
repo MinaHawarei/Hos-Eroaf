@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-arbaa-alnakws-56",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ارباع الناقوس"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-arbaa-alnakws-56-s56-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 56323,
+            "paragraphIndex": 0,
+            "leftEmu": 269875,
+            "topEmu": 3332163
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲍ̀ϣⲟⲛ"
+        },
+        {
+          "id": "01-bakr-khmys-alahd-arbaa-alnakws-56-s56-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 56324,
+            "paragraphIndex": 0,
+            "leftEmu": 412750,
+            "topEmu": 4411663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-arbaa-alnakws-56-s56-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 56,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 4878388,
+            "topEmu": 4411663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياربُ إرحَم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-arbaa-alnakws-56-s56-sh6-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 56,
+            "shapeIndex": 6,
+            "shapeId": 56328,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 5311775
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و أثناء أرباع الناقوس يدور الكاهن بالبخور بدون تقبيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-arbaa-alnakws-56-s56-sh6-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 56,
+            "shapeIndex": 6,
+            "shapeId": 56328,
+            "paragraphIndex": 1,
+            "leftEmu": 468313,
+            "topEmu": 5311775
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و ذلك استنكاراً لقبلة يهوذا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

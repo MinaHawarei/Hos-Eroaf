@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-ashyh-shhr-kyhk-agalna-msthkyn-an-nkwl-lk-bshkr-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اجعلنا مستحقين أن نقول لك بشكر:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-agalna-msthkyn-an-nkwl-lk-bshkr-40-s40-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲱ;ⲓⲥ ̀ⲁⲙⲏⲛ"
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-agalna-msthkyn-an-nkwl-lk-bshkr-40-s40-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خلصت حقا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-agalna-msthkyn-an-nkwl-lk-bshkr-40-s40-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سوتيس أمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-agalna-msthkyn-an-nkwl-lk-bshkr-40-s40-sh1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 2708275
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أبانا الذى فى السموات، ليتقدس أسمك، ليأت ملكوتك، لتكن مشيئتك، كما فى السماء كذلك على الأرض، خبزنا كفافنا اعطنا اليوم، وأغفر لنا ذنوبنا كما نغفر نحن أيضاً للمذنبين إلينا ولا تدخلنا فى تجربة لكن نجنا من الشرير بالمسيح يسوع ربنا، لأن لك الملك والقوة والمجد إلى الأبد أمين."
+        }
+      ]
+    }
+  ]
+}

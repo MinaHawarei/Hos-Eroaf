@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-liturgical-unit-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": 1588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "✝ يُفتح باب الهيكل و يكسى بكسوة (ستر الهيكل) تُلائم سبت الفرح و كذلك المنجليتان و توقد شموع الهيكل و تضاء القناديل ."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 1,
+            "leftEmu": 26988,
+            "topEmu": 1588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "  ✝ يتم إنزال أيقونة الصلبوت من مكانها المرتفع و تدخل الى الهيكل ، مثالا ً لإنزال ربنا من على الصليب، و تزين أيقونة الصلبوت بالشموع و تجهز الصلبان . و يرتدى الكهنه الصدرة السنوي و الشمامسة يقلبون البطراشيل على الجهة الحمراء ، للإشارة إلى فرح الكنيسة بالخلاص الذي أتمه رب المجد بموته على الصليب"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 0,
+            "leftEmu": 196850,
+            "topEmu": 1093788
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رَفَضُوني أَنَا الْحبيبَ ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 1,
+            "leftEmu": 196850,
+            "topEmu": 1093788
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " مثلَ ميْتٍ مرذولٍ ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh1-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 2,
+            "leftEmu": 196850,
+            "topEmu": 1093788
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " و جعلوا مساميرًا فى جسدي ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh1-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 3,
+            "leftEmu": 196850,
+            "topEmu": 1093788
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " فلا تُهمِلنى  يا ربِّى  وإلهى."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 2,
+            "shapeId": 76804,
+            "paragraphIndex": 0,
+            "leftEmu": 1547813,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 37 : 21 , 22 ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-86-s86-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 86,
+            "shapeIndex": 3,
+            "shapeId": 76805,
+            "paragraphIndex": 0,
+            "leftEmu": -180975,
+            "topEmu": 4300538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

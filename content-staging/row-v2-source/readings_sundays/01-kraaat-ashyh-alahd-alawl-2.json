@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alahd-alawl-2",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 3074,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد الأول من شهر طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3075,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور (مز 47 : 1 ، 2)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3076,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 3,
+            "shapeId": 3077,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا جميع الأمم صفقوا بأيديكم، هللوا لله بصوت الابتهاج، لأن الرب علىٌ ومرهوب، ملك عظيم على كافة الأرض."
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 4,
+            "shapeId": 3078,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s2-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 2,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s3-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا (4 : 40 – 44)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s3-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 4099,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2730500
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وَعِنْدَ غُرُوبِ الشَّمْسِ جَمِيعُ الَّذِينَ كَانَ عِنْدَهُمْ سُقَمَاءُ بِأَمْرَاضٍ مُخْتَلِفَةٍ قَدَّمُوهُمْ إِلَيْهِ فَوَضَعَ يَدَيْهِ عَلَى كُلِّ وَاحِدٍ مِنْهُمْ وَشَفَاهُمْ. وَكَانَتْ شَيَاطِينُ أَيْضاًتَخْرُجُ مِنْ كَثِيرِينَ وَهِيَ تَصْرُخُ وَتَقُولُ: «أَنْتَ الْمَسِيحُ ابْنُ اللهِ!» فَانْتَهَرَهُمْ وَلَمْ يَدَعْهُمْ يَتَكَلَّمُونَ لأَنَّهُمْ عَرَفُوهُ أَنَّهُ الْمَسِيحُ. وَلَمَّا صَارَ النَّهَارُ خَرَجَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s3-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 4100,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s4-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وَذَهَبَ إِلَى مَوْضِعٍ خَلاَءٍ وَكَانَ الْجُمُوعُ يُفَتِّشُونَ عَلَيْهِ. فَجَاءُوا إِلَيْهِ وَأَمْسَكُوهُ لِئَلاَّ يَذْهَبَ عَنْهُمْ. فَقَالَ لَهُمْ: «إِنَّهُ يَنْبَغِي لِي أَنْ أُبَشِّرَ الْمُدُنَ الأُخَرَ أَيْضاًبِمَلَكُوتِ اللهِ لأَنِّي لِهَذَا قَدْ أُرْسِلْتُ». فَكَانَ يَكْرِزُ فِي مَجَامِعِ الْجَلِيلِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s4-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alawl-2-s4-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 4,
+            "shapeIndex": 2,
+            "shapeId": 5126,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3505200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

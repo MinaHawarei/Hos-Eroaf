@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-1-almzmwr-almayh-waltasa-ashr-92",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(1) المزمور المائة والتاسع عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-1-almzmwr-almayh-waltasa-ashr-92-s92-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 92,
+            "shapeIndex": 1,
+            "shapeId": 88067,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إليك يا رب صرخت في حزني فاستجبت لي. يا رب نج نفسي من الشفاه الظالمة ومن اللسان الغاش. ماذا تعطى وماذا تزاد من اللسان الغاش. سهام الأقوياء مرهفة مع جمر البرية. ويل لي فإن غربتي قد طالت عليّ، وسكنت في مساكن قيدار. طويلا سكنتْ نفسي في الغربة، ومع مبغضي السلام كنت صاحب سلام، وحين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

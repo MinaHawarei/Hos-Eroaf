@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tlbh-alsbah-afnwta-naa-nan-15",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إفنوتى ناى نان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-alsbah-afnwta-naa-nan-15-s15-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 54,
+            "paragraphIndex": 0,
+            "leftEmu": 468360,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتى ناى نان ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-alsbah-afnwta-naa-nan-15-s15-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 55,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1266840
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫ̀ⲛⲟⲩ) ⲛⲁⲓ ⲛⲁⲛ ;ⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ"
+        },
+        {
+          "id": "tlbh-alsbah-afnwta-naa-nan-15-s15-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 56,
+            "paragraphIndex": 0,
+            "leftEmu": 5105520,
+            "topEmu": 2666880
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك ."
+        },
+        {
+          "id": "tlbh-alsbah-afnwta-naa-nan-15-s15-sh4-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 15,
+            "shapeIndex": 4,
+            "shapeId": 58,
+            "paragraphIndex": 0,
+            "leftEmu": 9360,
+            "topEmu": 2666880
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إفنوتى ناى نان ثى شو ناى إيرون أري أو ناى نيمان خين تيك ميت أورو"
+        },
+        {
+          "id": "tlbh-alsbah-afnwta-naa-nan-15-s15-sh5-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 15,
+            "shapeIndex": 5,
+            "shapeId": 59,
+            "paragraphIndex": 0,
+            "leftEmu": 2599200,
+            "topEmu": 5946480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 12 مرة",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

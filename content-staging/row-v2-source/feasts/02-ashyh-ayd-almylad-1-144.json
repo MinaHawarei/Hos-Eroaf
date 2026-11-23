@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-almylad-1-144",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-almylad-1-144-s144-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 144,
+            "shapeIndex": 1,
+            "shapeId": 149507,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور 71 : 8",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-1-144-s144-sh2-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 144,
+            "shapeIndex": 2,
+            "shapeId": 149508,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-1-144-s144-sh3-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 144,
+            "shapeIndex": 3,
+            "shapeId": 149509,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ملوكُ ترسوسَ والجزائر يُقدِّمونَ لهُ هدايا، ملوكُ العرب وسبا يُقَرِّبونَ لهُ العطايا."
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-1-144-s144-sh4-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 144,
+            "shapeIndex": 4,
+            "shapeId": 149510,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 3603625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-1-144-s144-sh5-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 144,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

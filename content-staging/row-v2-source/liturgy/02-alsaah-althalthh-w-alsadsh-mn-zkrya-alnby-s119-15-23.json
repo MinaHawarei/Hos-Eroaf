@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-mn-zkrya-alnby-s119-15-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من زكريا النبي ص11:9-15"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-zkrya-alnby-s119-15-23-s23-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وبدم عهدك أنت أيضا أطلق أسراك من الجب الذي ليس فيه ماء. ارجعوا إلي الحصن يـا أسري الرجـاء وبـدل يـوم واحد من سبيك سأرد عليك ضعفين. لأني أوترت يهوذا لنفسي مثـل قـوس ملأت أفـرايم وأقـيم اولادك يا صهيون عـلي بني يـاوان وأقـويك كسيف محـارب والـرب يكون عليهم وقـوسه يخـرج مـثل البرق والرب الضابط الكل يبوق في بوق عظيم."
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-zkrya-alnby-s119-15-23-s23-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 9220,
+            "paragraphIndex": 0,
+            "leftEmu": -280988,
+            "topEmu": 6237288
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

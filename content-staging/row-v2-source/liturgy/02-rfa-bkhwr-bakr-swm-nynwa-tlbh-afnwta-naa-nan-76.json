@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طلبة افنوتى ناى نان"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76-s76-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1600200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ϥ) ⲛⲁⲓ ⲛⲁⲛ ;ⲉϣ ⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ."
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76-s76-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1600200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللهم ارحمنا، قرر لنا رحمة، ترأف علينا،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76-s76-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1600200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتى ناى نان: ثيه شو ناى إيرون: شينهيت خارون: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76-s76-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 76,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 3200400,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-tlbh-afnwta-naa-nan-76-s76-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 76,
+            "shapeIndex": 3,
+            "shapeId": 81929,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب: أمين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

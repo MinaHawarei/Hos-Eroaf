@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثانية عشر-الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-s31-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 5580063,
+            "topEmu": 2060575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولما كان المساء  اتي رجل غني من الرامة أسمه يوسف و كان هذا أيضا ً تلميذاً ليسوع فهذا جاء الي بيلاطس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-s31-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2060575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إت آروهي ذي شوبي آف إي إنجي أو رومي إنراماؤ إيفول خين آري ماثياس: إي بيف ران بي يوسيف: فاي هوف ني آف إيرماثيتيس إن إيسوس. فاي آفئي ها بيلاتوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-s31-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 4,
+            "shapeId": 26630,
+            "paragraphIndex": 0,
+            "leftEmu": 517525,
+            "topEmu": -100013
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الانجيل من متى ص 27 :57 – 61",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-s31-sh5-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 5,
+            "shapeId": 26631,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 549275
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲧⲁ̀ⲣⲟⲩϧⲓ ⲇⲉ ϯⲱⲡⲓ ⲁϥⲓ̀ ⲛ̀ϫⲉ ⲟⲩⲣⲱⲙⲓ ⲛ̀ⲣⲁⲙⲁⲟ ⲉⲃⲟⲗ'ⲉⲛ Ⲁⲣⲓⲙⲁϧⲉⲁϣ : ⲉⲡⲉϥⲣⲁⲛ ⲡⲉ Ⲓⲱϣⲍⲫ :ⲫⲁⲓ ϧⲱϥ ⲛⲉ ⲁϥⲉⲣⲙⲁϧⲍⲧⲍϣ ⲛ̀Ⲓⲍϣ? Ⲫⲁⲓ ⲁϥⲓ ϧⲁⲠⲓⲗⲁⲧⲟϣ"
+        }
+      ]
+    }
+  ]
+}

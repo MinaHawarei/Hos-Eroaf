@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-alangyl-mn-bsharh-malmna-ywhna-3-22-29-139",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا يوحنا ( 3 : 22 ـ 29 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-alangyl-mn-bsharh-malmna-ywhna-3-22-29-139-s139-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 139,
+            "shapeIndex": 1,
+            "shapeId": 143363,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبعد هذا جاء يسوع وتلاميذه الى ارض اليهودية ومكث معهم هناك وكان يعمد. وكان يوحنا ايضا يعمد في عين نون بقرب ساليم لانه كان هناك مياه كثيرة وكانوا ياتون ويعتمدون. لانه لم يكن يوحنا قد القي بعد في السجن. وحدثت مباحثة من تلاميذ يوحنا مع يهود من جهة التطهير. فجاءوا الى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-alangyl-mn-bsharh-malmna-ywhna-3-22-29-139-s139-sh2-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 139,
+            "shapeIndex": 2,
+            "shapeId": 143364,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-alangyl-mn-bsharh-malmna-ywhna-3-22-29-139-s140-sh0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 144386,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يوحنا وقالوا له يا معلم هوذا الذي كان معك في عبر الاردن الذي انت قد شهدت له هو يعمد والجميع ياتون اليه. اجاب يوحنا وقال لا يقدر انسان ان ياخذ شيئا ان لم يكن قد اعطي من السماء. انتم انفسكم تشهدون لي اني قلت لست انا المسيح بل اني مرسل امامه. من له العروس فهو العريس واما صديق العريس الذي يقف ويسمعه فيفرح فرحا من اجل العريس اذا فرحي هذا قد كمل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-alangyl-mn-bsharh-malmna-ywhna-3-22-29-139-s140-sh1-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/02 رفع بخور باكر برمون عيد الغطاس.pptx",
+            "slide": 140,
+            "shapeIndex": 1,
+            "shapeId": 144387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5538788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

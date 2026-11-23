@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 125: 3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-s559-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 559,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 2514600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكثر الرب الصنيع معنا فصرنا فرحين: الليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-s559-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 559,
+            "shapeIndex": 2,
+            "shapeId": 477187,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2524125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " آ إبشويس تاشى إيرى نيمان آن شوبى إن أونوف إممون: الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-s559-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 559,
+            "shapeIndex": 5,
+            "shapeId": 573447,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀̀ⲁⲠ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲁⲛ ⲁⲛϣⲱⲡⲓ ⲉⲛⲟⲩⲛⲟϥⲙ̀ⲙⲟⲛ: ̅ⲁ̅ⲗ."
+        }
+      ]
+    }
+  ]
+}

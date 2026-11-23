@@ -1,0 +1,360 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-alraba-16",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4 طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 79 : 7 ، 16 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 16388,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 3,
+            "shapeId": 16389,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يارَّبُّ إلهَ القواتِ أَرْجِعْنَا وليُنِرْ وجْهُكَ عَلينا فَنَخلُصَ. فَلاَ نَرْتَدَّ عَنْكَ، أَحْيِنَا فَنَدْعُوَ بِاسْمِكَ."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 4,
+            "shapeId": 16390,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3657600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s16-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 16,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s17-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا يوحنا ( 6 : 47 ـ 58 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s17-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s17-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 18436,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أقولُ لكُم: أنَّ مَنْ يُؤمِنُ بي فلَهُ حياةٌ أبديَّةٌ. أنا هو خُبزُ الحياةِ. آبَاؤُكُم أكَلُوا المَنَّ في البرِّيَّةِ ومَاتُوا. هذا هو الخُبْزُ النَّازِلُ مِنَ السَّماءِ، لِكَيْ يَأكُلَ مِنهُ الإنسانُ ولا يَمُوتَ. أنا هو الخُبْزُ الحَيُّ الذي نَزَلَ مِنَ السَّماءِ. إنْ أَكَلَ أحَدٌ مِنْ هذا الخُبْزِ يَحْيَا إلى الأبَدِ. والخُبزُ الذي أنا أُعطِيه هو جَسَدِي الذي أبْذِلُهُ مِنْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s18-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أجلِ حَياةِ العَالمِ. فخاصَمَ اليَهُودُ بَعضهُم بَعضاً قائلينَ: \" كَيفَ يَقدِرُ هذا أنْ يُعطِينا جَسَدهُ لِنَأكُلَهُ؟\". فقالَ لهُم يَسُوعُ: \" الحَقَّ الحَقَّ أقُولُ لَكُم: إنْ لَمْ تَأكُلُوا جَسَدَ ابنِ الإنسانِ وتَشرَبوا دَمَهُ فليسَ لكُم حياةٌ فيكُم. مَن يأكُلُ جَسدِي ويشرَبُ دَمي فلهُ حياةٌ أبَديَّةٌ، وأنا أُقيمُهُ في اليوم الأخيرِ، لأنَّ جسَدي مأكلٌ حقيقيٌّ ودَمِي مَشربٌ حقيقيٌّ. مَن يَأكُلْ جسدي ويشربْ دَمي يَثبُتْ فيَّ وأنا فيهِ. كما أرسَلَني الآبُ الحيُّ، وأنا أيضاً حيٌّ بالآبِ، فَمَنْ يَأكُلني فهو يَحيا بي. هذا هو الخبزُ الذي نَزَلَ مِنَ السَّماءِ. ليسَ كمَا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s19-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكلَ آباؤُكُمُ المَنَّ في البرِّيةِ وماتوا. مَنْ يَأكُلْ هذا الخُبزَ فإنَّهُ يَحيا إلى الأبدِ \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s19-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alraba-16-s19-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 20486,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

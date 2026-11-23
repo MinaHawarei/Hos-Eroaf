@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "liturgy-01-tsbhh-ashyh-tsbhh-alashyh-2",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "تسبحة العشية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "liturgy-01-tsbhh-ashyh-tsbhh-alashyh-2-b1-ar-1",
+          "ar": "تصلى تسبحة العشية مساء السبوت (تسبحة عشية الأحد) ومساء الآحاد (صلاة مساء الأحد) تصلى مزامير التاسعة والغروب والنوم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "pptx-source-provenance-missing"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تصلى تسبحة العشية",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مساء السبوت (تسبحة عشية الأحد)",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ومساء الآحاد (صلاة مساء الأحد)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "تصلى مزامير التاسعة والغروب والنوم",
+      "speaker": null
+    }
+  ]
+}

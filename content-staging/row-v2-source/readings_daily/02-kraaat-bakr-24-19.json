@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-24-19",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "24"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "21 بشنس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 3,
+            "shapeId": 20487,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور  ( 88 : 16 ، 13 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh4-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 4,
+            "shapeId": 20488,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "حقِّي ورحمتي معهُ، وبِاسمي يرتفع قرنهُ، حينئذٍ بالوحي تكلَّمتُ مع بنيِكَ، وقلت إنِّي وضعتُ عوناً على القويِّ. "
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s19-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 19,
+            "shapeIndex": 5,
+            "shapeId": 20489,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4410075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-24-19-s20-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا لوقا  ( 13 : 23 ـ 30 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s20-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s20-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 22532,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2709863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقال له واحدُ: \" يا سـيِّد، أقليلٌ هم الذين يخلُصون؟ \" فقال لهم: اجتهدوا أن تدخلوا من الباب الضَّيِّق، فإنِّي أقول لكم: إنَّ كثيرين سيطلبون أن يدخلوا ولا يقدرون وإذا بلغ أن يقوم ربُّ البيت ويُغلِق الباب، فتبتدئون بالوقوف خارجاً وتقرعون الباب قائلين: يا ربُّ يا ربُّ، افتح لنا، فيجيب ويقول لكم: لا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-24-19-s21-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعرفكم من أين أنتُم! حينئذٍ تبتدئون تقولون: أكلنا قُدَّامك وشربنا، وعلَّمت في شوارعنا. فيقول لكم: إني لا أعرفكم من أين أنتم! اذهبوا عنِّي يا جميع فاعلي الظُّلم. هناك يكون البُكاء وصرير الأسنان، مَتَى رأيتم إبراهيم وإسحق ويعقوب وجميع الأنبياء في ملكوت الله، وأنتم مطرحون خارجاً. ويأتون من المشارق والمغارب ومن الشمال والجنوب، ويَتَّكِئُونَ في ملكوت اللهِ. هوذا آخِرُونَ يكونون أوَّلين. وأوَّلون يكونون آخِرِينَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s21-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-24-19-s21-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 23558,
+            "paragraphIndex": 0,
+            "leftEmu": -52388,
+            "topEmu": 5408613
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

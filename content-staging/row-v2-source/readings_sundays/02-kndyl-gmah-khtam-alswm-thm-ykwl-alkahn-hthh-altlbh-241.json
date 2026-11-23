@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-241",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الكاهن هذه الطلبة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-241-s241-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 241,
+            "shapeIndex": 0,
+            "shapeId": 245762,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نشكرك أيها الرب إله القوات على كل ما صنعت، لأنك برحمتك دبرت حياتنا، أنت هو المؤدب. أنت هو المشفي. أشف يارب عبيدك من أمراضهم، وأنقذهم من كل شر. أقمهم أصحاء ليعترفون برحمتك، ويمجدونك في كنيستك جميع أيام حياتهم بالنعمة والرأفة ومحبة البشر اللواتي لأبنك الوحيد يسوع المسيح ربنا هذا الذي ... ألخ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة التاسعة-الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-s21-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 757238
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϧ ⲉⲧⲁϥⲓ̀ ⲉ̀ⲟⲩⲛ ⲉ̀Ⲓⲗⲍ?ⲙ? ⲁϣⲙⲟⲛⲙⲉⲛ ⲛ̀ϫⲉ ;ⲁⲃⲕⲓ ⲧⲍⲣϣ ⲉⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ. Ⲛⲓⲙⲍϯ ⲇⲉ ⲛⲁⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲓⲡ̀ⲣⲟⲫⲍⲧⲍϣ Ⲓⲍϣ? "
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-s21-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 13316,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 2781300
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولما دخل أورشليم أرتجت المدينة كلها قائلة من هذا . فقالت الجموع هذا هو يسوع النبي الذى من ناصرة"
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-s21-sh3-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 21,
+            "shapeIndex": 3,
+            "shapeId": 13317,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2781300
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أووه ايتاف إى إيه اوون إيروساليم أسمون مين إنجيه تى أفكى تيرس إفجو إمموس جى نيم بى فاى. نى ميش ذى نافجو إمموس جى فاى بيه بى إبروفيتيس ايسوس"
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-s21-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 21,
+            "shapeIndex": 5,
+            "shapeId": 13319,
+            "paragraphIndex": 0,
+            "leftEmu": 517525,
+            "topEmu": 17463
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من متى  ص 21 : 10 – 17 ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

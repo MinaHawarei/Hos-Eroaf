@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 0,
+            "shapeId": 109570,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 1,
+            "shapeId": 109571,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh1-p1",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 1,
+            "shapeId": 109571,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh3-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 3,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 3402013
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 4,
+            "shapeId": 109576,
+            "paragraphIndex": 0,
+            "leftEmu": 60325,
+            "topEmu": 2514600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللغة القبطية و بعدها: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh5-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 5,
+            "shapeId": 109577,
+            "paragraphIndex": 0,
+            "leftEmu": 1828800,
+            "topEmu": 5029200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب مرد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh6-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 6,
+            "shapeId": 109578,
+            "paragraphIndex": 0,
+            "leftEmu": 798513,
+            "topEmu": 5775325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-99-s99-sh7-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 99,
+            "shapeIndex": 7,
+            "shapeId": 109579,
+            "paragraphIndex": 0,
+            "leftEmu": 5767388,
+            "topEmu": 5775325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

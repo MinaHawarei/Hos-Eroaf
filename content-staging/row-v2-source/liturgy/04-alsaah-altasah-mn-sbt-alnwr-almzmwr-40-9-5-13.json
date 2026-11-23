@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-13",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور (40: 9، 5)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-13-s13-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 31746,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و أنت يا رب إرحمني و أقمني فأجازيهم. إن أعدائي تقاولوا على شرًا، أن متى يموت و يبيد إسمه ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-13-s13-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 31748,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3505200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

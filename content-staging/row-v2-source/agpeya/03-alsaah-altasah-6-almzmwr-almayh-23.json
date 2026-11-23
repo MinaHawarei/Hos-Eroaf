@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-altasah-6-almzmwr-almayh-23",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(6) المزمور المائة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-6-almzmwr-almayh-23-s23-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رحمة وحكما أسبحك يا رب. أترنم لك. وأتفهم في طريق بلا عيب. متى تأتى إليّ؟ لقد كنت أسلك بدعة قلبي في وسط بيتي. لم أضع أمام عيني أمرا يخالف الناموسَ. صانعي المعصية أبغضتُ. لم يلصق بي قلب معوج، وعند ميلان الشرير عنى لم أكن أعلم، والذي يغتاب قريبه سرا كنت أطارده، المستكبر بعينيه والمنتفخ القلب لم أوآكله. عيناي على جميع أمناء",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-6-almzmwr-almayh-23-s24-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الأرض لكي أجلسهم معي. السالك في الطريق بلا عيب هذا كان يخدمني. المتكبر لم يسكن في وسط بيتي. المتكلم بالظلم لم يستقِم أمام عيني. في أوقات الغدوات كنت أقتل جميع خطاة الأرض، لأبيد من مدينة الرب جميع صانعي الإثم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-6-almzmwr-almayh-23-s24-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4191000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-6-almzmwr-almayh-23-s24-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-altasah-6-almzmwr-almayh-23-s24-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 24,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

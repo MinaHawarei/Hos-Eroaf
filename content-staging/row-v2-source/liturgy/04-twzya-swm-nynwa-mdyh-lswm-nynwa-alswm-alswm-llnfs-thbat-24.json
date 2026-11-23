@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مديح لصوم نينوى (الصوم الصوم للنفس ثبات)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-s24-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/04 توزيع صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2514600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قطعة بى ماى رومى ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-s24-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/04 توزيع صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن يونا بى ابروفيتيس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-s24-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/04 توزيع صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 228600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح لصوم نينوى (الصوم الصوم للنفس ثبات)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-s24-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/04 توزيع صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (صوماتوس)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-s24-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/04 توزيع صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3657600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

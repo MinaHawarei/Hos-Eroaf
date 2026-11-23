@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-182",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فى حالة سفر الآب البطريرك يُكمل الكاهن قائلاً"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-182-s182-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 182,
+            "shapeIndex": 1,
+            "shapeId": 188419,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 696913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هينا إنتيه بخرستوس بيننوتي طاكتو إيروف إم إب أنجيلوس إنتيه تي هيريني أووه إنتيف إير إهموت نان إمبيف چينئي خين أونوف نيڤين نيم نيف إسنيو إم إبنيڤماتيكون بي باطريارشيس إن أت أنطيوكيا مارإغناطيوس (..) نيم بي باطر يارشيس إن إيريتريا آبونا (..)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-182-s182-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 182,
+            "shapeIndex": 2,
+            "shapeId": 188420,
+            "paragraphIndex": 0,
+            "leftEmu": 5638800,
+            "topEmu": 712788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لكى يحيطه المسيح إلهنا بملاك السلامة وتنعم لنا بقدومه بكل فرح أخويه الروحيين مارإغناطيوس (..) بطريرك أنطاكيه، وأبونا (..) بطريرك إريتريا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

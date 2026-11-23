@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأرثوذكسيين الذين في المسكونة كلها من مشارقَ الشمس إلى مغاربها ومن الشمال إلى الجنوب كلُّ واحدٍ باسمه وكلُّ واحدة باسمها ياربُّ نيحهم و اغفر لهم. فإنه ليس أحد طاهرًا من"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61-s61-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 61,
+            "shapeIndex": 0,
+            "shapeId": 64514,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أخرستيانوس إن أورثوذكسوس إتخين تى إيكومينى  تيرس يسجين نى ما إتشاى إنتيه إفرى شانيف ما إنهوتب نيم يسجين بيمهيت  شا إفريس بى أواى بى أواى كاطا بيف ران نيم تى أوى تى أوى كاطابيسران كيريى ما إمطون نوؤو كونوؤو ايڤول جى إممون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61-s61-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 61,
+            "shapeIndex": 1,
+            "shapeId": 64515,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأرثوذكسيين الذين في المسكونة كلها من مشارقَ الشمس إلى مغاربها ومن الشمال إلى الجنوب كلُّ واحدٍ باسمه وكلُّ واحدة باسمها ياربُّ نيحهم و اغفر لهم. فإنه ليس أحد طاهرًا من",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

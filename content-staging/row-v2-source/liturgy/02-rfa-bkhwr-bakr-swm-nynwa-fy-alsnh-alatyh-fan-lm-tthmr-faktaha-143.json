@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-swm-nynwa-fy-alsnh-alatyh-fan-lm-tthmr-faktaha-143",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "في السنة الآتية، فإن لم تثمر فاقطعها."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-fy-alsnh-alatyh-fan-lm-tthmr-faktaha-143-s143-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 143,
+            "shapeIndex": 0,
+            "shapeId": 147458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في السنة الآتية، فإن لم تثمر فاقطعها. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-fy-alsnh-alatyh-fan-lm-tthmr-faktaha-143-s143-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 143,
+            "shapeIndex": 1,
+            "shapeId": 147459,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 769938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

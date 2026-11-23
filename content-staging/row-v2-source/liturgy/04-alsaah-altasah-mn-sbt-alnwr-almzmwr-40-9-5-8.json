@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور (40: 9، 5)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-s8-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 2093913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و أنت يا رب إرحمني و أقمني فأجازيهم. إن أعدائي تقاولوا على شرًا، أن متى يموت ويبيد إسمه ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-s8-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 8,
+            "shapeIndex": 3,
+            "shapeId": 26629,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2093913
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إنثوك ذى ابشويس ناى نى أووه ماتونوست. أووه اى ايتى نوؤو انتو شيفيو... ناجاجى آفجو ان هان بيتوؤو نى جى آف نامو ان اثناف انتيف تاكو إنجى بيفران "
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-s8-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 8,
+            "shapeIndex": 5,
+            "shapeId": 26631,
+            "paragraphIndex": 0,
+            "leftEmu": 327025,
+            "topEmu": 42863
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ"
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-s8-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 8,
+            "shapeIndex": 6,
+            "shapeId": 26632,
+            "paragraphIndex": 0,
+            "leftEmu": 174625,
+            "topEmu": 579438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ابصالموس تو دافيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-s8-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 8,
+            "shapeIndex": 7,
+            "shapeId": 26633,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 549275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور لداوود",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل يوم الأربعاء من صوم نينوى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s227-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 227,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓϣⲁϣϥ (̅ⲍ) ⲛ̀ⲱⲓⲕ ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲱⲟⲩ:"
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s227-sh0-r0-c0-p1",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 227,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ϥ̀ⲧⲟⲟⲩ ⲛ̀ϣⲟ ⲛ̀ⲣⲱⲙⲓ ⲁϥⲧ̀ⲥⲓⲱⲟⲩ: ϣⲁϣϥ ⲙ̀ⲃⲓⲣ ⲁⲩⲙⲟϩ ⲙ̀ⲙⲱⲟⲩ: ϧⲉⲛ ⲛⲓⲗⲁⲕϩ ⲉ̀ⲧⲁⲩⲉⲣϩⲟⲩⲱ"
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s227-sh0-r0-c0-p2",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 227,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲉ̀ⲣⲱⲟⲩ."
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s227-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 227,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السبع خبزات باركها، وأشبع أربعة ألاف رجل، وسبع قُفف ملأها، مما فضل عنهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s227-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 227,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي شاشف إن أويْك أف إسمو إيه رؤو: إفطو إنشو إنرومى أف إت سيؤو: شاشف أڤمو إم مؤو: خين ني لاكه إيه طاف إيرهؤو إيه رؤو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s228-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 228,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀̅ⲟ̅ⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲣⲉϥϩⲓⲱⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉⲙⲚⲓⲛⲉⲩⲏ̀: Ⲓⲱⲛⲁ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲛ̀ⲧⲉϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s228-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 228,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أطلب من الرب عنا، أيها الكاروز لأهل نينوي، يونان النبي، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s228-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 228,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوبه إم إبتشويس إيه إهري إيجون: أوبي ريفهي أويش إنتيه ني ريم ني نيڤي: يونا بي إبروفيتيس: إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s229-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 229,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ;ⲟⲩⲁⲃ )ⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛ)ⲱⲟ̀ⲩ ⲛⲁⲥ."
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s229-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 229,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنه مبارك الآب والإبن، والروح القدس، الثالوث الكامل، نسجد له ونمجده. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s229-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 229,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "چيه إف إسماروؤت إنچيه إفيوت نيم إبشيري: نيم بي إبنيڤما إثؤواب: تي إترياس إتچيك إيڤول: تين أوأوشت إمموس تين تي أوأوناس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s230-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 230,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 1007532
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس المؤمنين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s230-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 230,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 3657600,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عند دخول الأب الأسقف البيعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s230-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 230,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 1875366,
+            "topEmu": 3852333
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "توزيع صوم نينوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-mrd-angyl-ywm-alarbaaa-mn-swm-nynwa-227-s230-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 230,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 1122680,
+            "topEmu": 6170579
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للصلاة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

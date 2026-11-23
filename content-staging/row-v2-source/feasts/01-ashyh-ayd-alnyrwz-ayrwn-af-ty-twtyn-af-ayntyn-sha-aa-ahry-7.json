@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إيرون آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7-s7-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيرون آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7-s7-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 5857875,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إلى هذه الساعة. هو أيضاً فلنسأله أن يحفظنا في هذا اليــــــوم المقدس وكل أيام حياتنا بكل ســــــــــــلام ضابط الكل الـــــــــرب إلهنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

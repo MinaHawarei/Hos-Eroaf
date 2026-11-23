@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alkbyrh-awshyh-alabaa-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الأباء:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alabaa-alkbyrh-awshyh-alabaa-1-s1-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 6465600,
+            "topEmu": -76320
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اوشيه الأباء:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alkbyrh-awshyh-alabaa-1-s1-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين أون مارين تيهو إي إفنوتي بي بانطوكراطور إفيوت إم بين شويس أووه بننوتي أووه بينسوتير إيسوس بي إخرستوس تين هو أووه تين طفه إنتيك ميت آغاثوس بي ماي رومي آري إفميفئي إبشويس إمبين بطريارشيس إنيوت إتطايوت إن آرشي إرفس بابا آفا (..). ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alkbyrh-awshyh-alabaa-1-s1-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5470560,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب بطريركنا الأب المكرم رئيس الكهنة البابا (..)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alkbyrh-awshyh-alabaa-1-s1-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 609480,
+            "topEmu": -76320
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

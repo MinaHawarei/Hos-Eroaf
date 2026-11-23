@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح صوم الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34-s34-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 34,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 914399
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الفاعل الأمين لا يخزى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34-s34-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 34,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 1858139
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ابدى باسم إله قدير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34-s34-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 34,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 2819400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المجد يليق لله القدير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34-s34-sh4-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 34,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-swm-alrsl-mdayh-swm-alrsl-34-s34-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 34,
+            "shapeIndex": 5,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 5131564
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

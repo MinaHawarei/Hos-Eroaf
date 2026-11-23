@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-almylad-bn-kynan-bn-anwsh-bn-shyth-bn-adm-abn-al-148",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "بن قينان، بن أنوشَ بن شيث بن آدم، ابن اللهِ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-almylad-bn-kynan-bn-anwsh-bn-shyth-bn-adm-abn-al-148-s148-sh0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 148,
+            "shapeIndex": 0,
+            "shapeId": 153602,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " بن قينان، بن أنوشَ بن شيث بن آدم، ابن اللهِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-bn-kynan-bn-anwsh-bn-shyth-bn-adm-abn-al-148-s148-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 148,
+            "shapeIndex": 1,
+            "shapeId": 153603,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 746125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

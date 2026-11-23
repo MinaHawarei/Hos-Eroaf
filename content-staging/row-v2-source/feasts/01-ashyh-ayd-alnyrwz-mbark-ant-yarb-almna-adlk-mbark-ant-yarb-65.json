@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-mbark-ant-yarb-almna-adlk-mbark-ant-yarb-65",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مبارك أنت يارب علمنى عدلك، مبارك أنت يارب فهمنى حقوقك، مبارك أنت يارب أنر لى برك، يارب رحمتك دائمة إلى الأبد. أعمال يديك يارب لا ترفضها، لأنك صرت لى ملجأ من جيل وإلى جيل.    أنا طلبت إلى الرب وقلت ارحمنى وخلص نفسى، فإنى أخطأت إليك. يارب التجأت إليك فخلصنى وعلمنى أن أصنع مشيئتك. لأنك أنت هو إلهى وعندك ينبوع الحياة، وبنورك يارب نعاين النور. فلتأتِ رحمتك للذين يعرفونك وبرك للمستقيمى القلوب. لك تجب البركة لك يحق التسبيح. لك ينبغى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mbark-ant-yarb-almna-adlk-mbark-ant-yarb-65-s65-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 65,
+            "shapeIndex": 0,
+            "shapeId": 68610,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  مبارك أنت يارب علمنى عدلك، مبارك أنت يارب فهمنى حقوقك، مبارك أنت يارب أنر لى برك، يارب رحمتك دائمة إلى الأبد. أعمال يديك يارب لا ترفضها، لأنك صرت لى ملجأ من جيل وإلى جيل. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mbark-ant-yarb-almna-adlk-mbark-ant-yarb-65-s65-sh0-p1",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 65,
+            "shapeIndex": 0,
+            "shapeId": 68610,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  أنا طلبت إلى الرب وقلت ارحمنى وخلص نفسى، فإنى أخطأت إليك. يارب التجأت إليك فخلصنى وعلمنى أن أصنع مشيئتك. لأنك أنت هو إلهى وعندك ينبوع الحياة، وبنورك يارب نعاين النور. فلتأتِ رحمتك للذين يعرفونك وبرك للمستقيمى القلوب. لك تجب البركة لك يحق التسبيح. لك ينبغى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

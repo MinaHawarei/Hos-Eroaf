@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 1,
+            "shapeId": 89091,
+            "paragraphIndex": 0,
+            "leftEmu": 250825,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رَفَضُوني أَنَا الْحبيبَ . مثلَ ميْتٍ مرذولٍ . و جعلوا مساميرًا فى جسدي . فلا تُهمِلنى  يا ربِّى  وإلهى."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 2,
+            "shapeId": 89092,
+            "paragraphIndex": 0,
+            "leftEmu": 1547813,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 37 : 21 , 22 ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 3,
+            "shapeId": 89093,
+            "paragraphIndex": 0,
+            "leftEmu": -180975,
+            "topEmu": 2087563
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 4,
+            "shapeId": 89094,
+            "paragraphIndex": 0,
+            "leftEmu": 215900,
+            "topEmu": 3357563
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثقبوا يدىَّ ورجلىَّ وأحصوا عظامى. إقتسموا ثيابى بينهم وعلى لباسى إقترعوا. تكلموا بشفاههم وحركوا رؤوسهم وقالوا إن كان آمن وإتكل على الرب فليخلصه ولينجيه إن كان أراده "
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh5-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 5,
+            "shapeId": 89095,
+            "paragraphIndex": 0,
+            "leftEmu": 1412875,
+            "topEmu": 2611438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 21 : 16 , 17 , 8 , 9",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-arba-98-s98-sh6-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 98,
+            "shapeIndex": 6,
+            "shapeId": 89096,
+            "paragraphIndex": 0,
+            "leftEmu": -252413,
+            "topEmu": 6092825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

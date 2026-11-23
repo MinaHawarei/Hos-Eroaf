@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-althalth-walashryn-2",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الثالث والعشرين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-althalth-walashryn-2-s2-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعترف لك يا رب من كل قلبي. في مجلس المستقيمين وفي مجمعهم. عظيمة هي أعمال الرب، ومشيئاته كلها مفحوصة، جلال وبهاء عمله، وعدله دائم إلى أبد الأبد. صنع ذكرا لجميع عجائبه. رحيم هو الرب ورؤوف، أعطى طعامه لأتقيائه، يذكر إلى الدهر ميثاقه. خبَّر شعبَه بقوة أعماله، ليعطيهم ميراث الأمم. أعمال يديه حق وعدل. كل وصاياه صادقة، ثابتة إلى دهر الدهور، مصنوعة بالحق والاستقامة. أرسل خلاصا لشعبه،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-althalth-walashryn-2-s3-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أمر بعهده إلى الأبد. اسمه قدوس ومرهوب رأس الحكمة مخافة الرب، والفهم صالح لكل من يعمل به، وتسبحته دائمة إلى الأبد هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-althalth-walashryn-2-s3-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 21508,
+            "paragraphIndex": 0,
+            "leftEmu": 500063,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلوياذوكصاسي أوثيئوس إيمون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-althalth-walashryn-2-s3-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 3,
+            "shapeIndex": 3,
+            "shapeId": 21509,
+            "paragraphIndex": 0,
+            "leftEmu": 6122988,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلوياالمجد لك يا رب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

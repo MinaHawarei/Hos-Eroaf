@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "المجمع (القداس الغريغورى)"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224-s224-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 224,
+            "shapeIndex": 0,
+            "shapeId": 218114,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 757238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفضل يا رب أن تذكر جميع القديسين الذين أرضوك منذ البدء آباءنا القديسين رؤساء الآباء والأنبياء والرسل والمبشرين والإنجيليين والشهداء والمعترفين وكل أرواح الصديقين الذين كملوا في الإيمان وبالأكثر القديسة المملوءة مجداً العذراء كل حين والدة الإله القديسة الطاهرة مريم والقديس يوحنا السابق المعمدان والشهيد والقديس إستيفانوس رئيس الشمامسة واول الشهداء والقديس مرقس الرسول الطاهر الإنجيلي والشهيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224-s225-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 225,
+            "shapeIndex": 0,
+            "shapeId": 219138,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والبطريرك القديس ساويرس والقديس كيرلس والقديس باسيليوس والقديس إغريغوريوس وأبانا الصديق العظيم أنبا أنطونيوس والبار انبا بولا والثلاثة أنبا مقارات القديسين وأبانا أنبا يحنس و أبانا أنبا بيشوي وأبوانا القديسان الروميان مكسيموس ودماديوس والتسعة والأربعون شهيداً والقوي القديس أنبا موسي والقديس إيسيذوروس وأبانا أنبا باخوم أب الشركة وأبانا انبا شنودة رئيس المتوحدين وأبانا انبا نفر السائح وأبانا أنبا صموئيل المعترف وكل مصاف قديسيك هؤلاء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224-s226-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 226,
+            "shapeIndex": 0,
+            "shapeId": 220162,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذين بسؤالاتهم وطلباتهم إرحمنا كلنا معاً وانقذنا من أجل إسمك القدوس الذي دعي علينا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224-s226-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 226,
+            "shapeIndex": 1,
+            "shapeId": 220163,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1446213
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: القارئون فليقولوا أسماء آبائنا البطاركة القديسين الذين رقدوا  الرب ينح نفوسهم أجمعين ويغفر لنا خطايانا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-almgma-alkdas-alghryghwra-224-s226-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 226,
+            "shapeIndex": 2,
+            "shapeId": 220164,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3563938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن: اذكر يا رب آبائنا وإخوتنا الذين سبق رقادهم فى الإيمان الأرثوذكسى نحهم جمعهم مع قديسيك مع هؤلاء الذين نذكر أسماءهم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

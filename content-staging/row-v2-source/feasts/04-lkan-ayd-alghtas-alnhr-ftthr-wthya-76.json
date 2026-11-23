@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "النهر فتطهر وتحيا."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76-s76-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 81922,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "النهر فتطهر وتحيا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76-s76-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 76,
+            "shapeIndex": 1,
+            "shapeId": 81923,
+            "paragraphIndex": 0,
+            "leftEmu": 990600,
+            "topEmu": 769938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجدًا للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76-s76-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 76,
+            "shapeIndex": 2,
+            "shapeId": 81924,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب لحن طاى شوري",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76-s76-sh2-p1",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 76,
+            "shapeIndex": 2,
+            "shapeId": 81924,
+            "paragraphIndex": 1,
+            "leftEmu": 914400,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سر بخور البولس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-alnhr-ftthr-wthya-76-s76-sh2-p2",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 76,
+            "shapeIndex": 2,
+            "shapeId": 81924,
+            "paragraphIndex": 2,
+            "leftEmu": 914400,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يعطي الكاهن البخور للإنجيل و أجساد القديسين و لكبير الكهنة ثم لإخوته الكهنة و يطوف البِيعَة بالبخور كما في دورة بخور البولس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-lhn-ta-shwra-alhzayny-25",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن تى شورى الحزايني"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-lhn-ta-shwra-alhzayny-25-s25-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 806450,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ϣⲟⲩⲣⲏ ̀ⲛⲛⲟⲩⲃ ⲧⲉ )Ⲡⲁⲣ;ⲉⲛⲟⲥ: ⲡⲉⲥⲁ̀ⲣⲱⲙⲁⲧⲁ ⲡⲉ ⲡⲉⲛ̅ⲥ̅ⲱ̅ⲣ: ⲁⲥⲙⲓⲥⲓ ̀ⲙⲙⲟϥ ⲁϥⲥⲱ) ̀ⲙⲙⲟⲛ: ⲟⲩⲟϩ ⲁϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ⲉⲃⲟⲗ."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-lhn-ta-shwra-alhzayny-25-s25-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 806450,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "المجد لإلهنا. ",
+          "unresolved": {
+            "text": "المجمرة الذهب هي العذراء، وعنبرها هو مخلصنا، ولدته وخلصنا، وغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-lhn-ta-shwra-alhzayny-25-s25-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 806450,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ذوكصاسي أوثيئوس إيمون. ",
+          "unresolved": {
+            "text": "تي شوري إن نوب تيه تي بارثينوس: بيس آروماطا بيه بينسوتير: أسميسي إمموف أفصوتي إممون: أووه أف كانين نوڤي نان إيڤول. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

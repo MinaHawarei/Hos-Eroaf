@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mrks-s1214-16-72",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من مرقس ص12:14-16"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mrks-s1214-16-72-s72-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 72,
+            "shapeIndex": 1,
+            "shapeId": 50179,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 698500
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وفى اليوم الاول من الفطير ﺇذ كانوا يذبحون الفصح. قال له تلاميذه. أين تريد أن نمضى و نعد لتأكل الفصح. فأرسل اثنين من تلاميذه و قال لهما. اذهبا الى المدينة فسيلقاكما رجل حامل جرة ماء فاتبعاه. و حيثما يدخل فقولا لرب البيت ان المعلم يقول اين موضع الراحة الذى آكل فيه الفصح مع تلاميذى. فهو يريكما علية كبيرة مفروشة معدة. فهناك أعد لنا. فخرج التلميذان و أتيا إلى المدينة فوجدا كما قال لهم . و أعدا الفصح."
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mrks-s1214-16-72-s72-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 72,
+            "shapeIndex": 2,
+            "shapeId": 50180,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة السادسة الإنجيل عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mrks-s1214-16-72-s72-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 72,
+            "shapeIndex": 3,
+            "shapeId": 50181,
+            "paragraphIndex": 0,
+            "leftEmu": -282575,
+            "topEmu": 6119813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

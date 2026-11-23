@@ -1,0 +1,652 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أبادير وايريني أخته"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s184-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 184,
+            "shapeIndex": 2,
+            "shapeId": 65545,
+            "paragraphIndex": 0,
+            "leftEmu": 98426,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "✝ ",
+          "unresolved": {
+            "text": "ذكصولوجية الشهيد أبادير وأخته الشهيدة إيريني",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s184-sh3-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 184,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲁⲗⲱⲥ ⲁⲕϥⲁⲓ ϧⲁ ⲡⲉⲕⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲁⲕⲙⲟϣⲓ ̀ⲛⲥⲁ ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲱ̀ ⲡⲓϫⲱⲣⲓ ̀ⲛⲅⲉⲛⲛⲉⲟⲥ: ⲡⲓⲁ̀ⲅⲓⲟⲥ ⲕⲩⲣⲓ Ⲁⲡⲁⲧⲏⲣ."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s184-sh3-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 184,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حسنا حملت صليبك، واتبعت مخلصنا، ايها القوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s184-sh3-r1-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 184,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الشجاع، القديس السيد ابادير.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s184-sh3-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 184,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كالوس أكفاي خا بيك إسطاڤروس: أكموشي إنصا بين سوتير: أو بي جوري إنجينيئوس: بي أجيوس كيري أباتير.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s185-sh2-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 185,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲓ̀ ϣⲁ ),ⲱⲣⲁ ⲛ̀,ⲏⲙⲓ: ϧⲉⲛⲧ̀ϫⲟⲙ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ: ⲛ̀;ⲟⲕ ⲛⲉⲙ Ⲓⲣⲏⲛⲏ ⲧⲉⲕⲥⲱⲛⲓ: ⲉ;ⲃⲉ ⲧⲉⲧⲉⲛⲙⲁⲣⲧⲩⲣⲓⲁ̀."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s185-sh2-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 185,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اتيت إلى ارض مصر، بقوة يسوع المسيح، انت وايريني أختك، من اجل شهادتكما.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s185-sh2-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 185,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكئي شا تي خورا إن كيمي: خين إتجوم إنتيه إيسوس بي إخريستوس: إنثوك نيم إيريني تيك سوني: إثڤيه تيه تين مارتيريا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s186-sh2-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 186,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲓ̀ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲉⲛⲧⲟⲩ,ⲓⲁ̀: ϧⲉⲛ ⲡⲁⲓϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲁⲕⲓ̀ ϣⲁ )ⲁⲗⲉⲝⲁⲛⲇⲣⲓⲁ̀: ⲉ̀ⲧⲉ"
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s186-sh2-r0-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 186,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲡⲟⲗⲓⲥ ⲙ̀ⲙⲁⲓⲛⲟⲩ)."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s186-sh2-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 186,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خرجت من أنطاكية، في هذه الايام الثمانية، وأتيت الى الإسكندرية، المدينة المحبة للمسيح.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s186-sh2-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 186,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكئي إيڤول خين إن توكيا: خين باي إشمين إن إيه هوؤ: أكئي شا تي آليكساندريا: إيتيه بوليس إم ماي نوتي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s187-sh2-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 187,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥϫⲱⲕ ⲉⲃⲟⲗ ⲛ̀ⲧⲉϥⲙⲁⲣⲧⲩⲣⲓⲁ: ⲙⲉⲛⲉⲛⲥⲁ Ⲓⲣⲏⲛⲏ ⲧⲉϥⲥⲱⲛⲓ: ⲁⲩϣⲁϣⲛⲓ ⲉ̀ⲡ̀ⲁⲅⲅⲉⲗⲓⲁ̀: ϧⲉⲛ ;̀ⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲛⲓⲫⲏⲟⲩⲓ̀."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s187-sh2-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 187,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكمل شهادته، بعد اخته إيريني، وفازا بالموعد، في ملكوت السموات.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s187-sh2-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 187,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفجوك إيڤول إن تيف مارتيريا: مينينصا إيريني تيف سوني: آڤ شاشني إيه إب آنجيليا: خين إثميت أورو إن نيفيؤوي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s188-sh2-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 188,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲧⲁⲓⲟ̀ ⲙ̀ⲙⲱⲧⲉⲛ ϧⲉⲛ ⲟⲩϣ̀ⲣⲱⲓⲥ: ⲛⲉⲙ ⲇⲁⲩⲓⲇ ⲡⲓϩⲩⲙⲛⲟⲇⲟⲥ: ϫⲉ ⲁⲕϩⲱⲙⲓ ⲉ̀ϫⲉⲛ ⲟⲩϩⲟϥ: ⲛⲉⲙ ⲟⲩⲃⲁⲥⲓⲗⲓⲥⲕⲟⲥ."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s188-sh2-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 188,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نكرمكما في سهر، مع داود المرتل، لأنكما قد دستا على الحية، وعلى ملك الافعى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s188-sh2-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 188,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين طايو إم موتين خين أوو إشرويس: نيم داڤيد بي هيمنوذوس: چيه أكهومي إيچين أووهوف: نيم أو ڤاسيليسكوس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s189-sh2-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀̅ⲟ̅ⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ: ⲕⲩⲣⲓ ⲁⲡⲁⲧⲏⲣ ⲛⲉⲙ ⲓⲣⲏⲛⲏ ⲧⲉϥⲥⲱⲛⲓ: ⲛ̀ⲧⲉϥ ,ⲁ ⲛⲉⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s189-sh2-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أطلبا من الرب عنا، أيها القديسان الشهيدان، سيدي أبادير وإيريني أخته، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s189-sh2-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 189,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوبه إم إبتشويس إيه إهري إيجون: ني أثلوفوروس إم مارتيروس: كيري أباتير نيم إيرينى تيف سوني: إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s189-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 189,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "althwkswlwgyat-master-abadyr-wayryny-akhth-184-s189-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الذوكصولوجيات master.pptx",
+            "slide": 189,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (شوبى إنثو/كونى انت)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

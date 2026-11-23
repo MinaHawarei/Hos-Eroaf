@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنتيه إتفيه إنتيف كانين نوڤي نان ايڤول."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164-s164-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 164,
+            "shapeIndex": 1,
+            "shapeId": 171011,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": 2590800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب (باللحن الكبير)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164-s164-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 164,
+            "shapeIndex": 2,
+            "shapeId": 171012,
+            "paragraphIndex": 0,
+            "leftEmu": 1543050,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164-s164-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 164,
+            "shapeIndex": 3,
+            "shapeId": 171013,
+            "paragraphIndex": 0,
+            "leftEmu": 6224588,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164-s164-sh5-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 164,
+            "shapeIndex": 5,
+            "shapeId": 171015,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيه إتفيه إنتيف كانين نوڤي نان ايڤول. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164-s164-sh6-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 164,
+            "shapeIndex": 6,
+            "shapeId": 171016,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أورشليم السمائية ويغفر لنا خطايانا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

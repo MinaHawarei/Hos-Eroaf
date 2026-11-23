@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-29-mn-kl-shhr-kbty-ykwl-alshab-74",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-ykwl-alshab-74-s74-sh0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 78850,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-ykwl-alshab-74-s74-sh1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 74,
+            "shapeIndex": 1,
+            "shapeId": 78851,
+            "paragraphIndex": 0,
+            "leftEmu": 1695450,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-ykwl-alshab-74-s74-sh2-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 74,
+            "shapeIndex": 2,
+            "shapeId": 78852,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

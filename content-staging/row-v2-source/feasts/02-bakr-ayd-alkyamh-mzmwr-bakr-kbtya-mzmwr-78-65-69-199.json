@@ -1,0 +1,496 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور باكر قبطياً: مزمور (78 : 65 ، 69)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲟ Ⲇⲁⲩⲓⲇ"
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r0-c0-p1",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁⲗⲗⲍⲗⲟⲩⲓ̀ⲁ  (ⲅ/)"
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمــور لداود",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r1-c0-p1",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا (3)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبصالموس تو داڤيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh0-r1-c1-p1",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": -9525,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا (3)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh2-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3886200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲧⲱⲛϥ ⲛ̀ϫⲉ Ⲫ̀ⲛⲟⲩ) ⲙ̀ⲫ̀ⲣⲏ) ⲙ̀ⲫⲏ ⲉ̀ⲧⲉⲛⲕⲟⲧ:"
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh2-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3886200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "استيقظ اللَّـه كالنائم، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s199-sh2-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3886200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفطونف إنچى إفنوتي إم إفريتي إمفي إيتين كوت:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s200-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲙ̀ⲫ̀ⲣⲏ) ⲛ̀ⲟⲩⲁⲓ ⲉϥ;̀ϧⲁⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲡ̀ⲏⲣⲡ ⲉ̀ⲟⲩⲟⲛ"
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s200-sh0-r0-c0-p1",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ϣ̀ϫⲟⲙ ⲙ̀ⲙⲟϥ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s200-sh0-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مِثلَ الجبَّارِ المُفيق مِنَ الخمرِ. (هلليلويا)3",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s200-sh0-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إم إفريتي إن أواى إف ثاخي إيڤول خين إبئيرب إيوؤون إشجوم إمموف. (الليلويا)3",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s201-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϩ ⲁϥⲕⲱⲧ ⲙ̀ⲡⲉϥⲙⲁ ⲉ;ⲟⲩⲁⲃ ⲙ̀ⲫ̀ⲣⲏ) ⲙ̀ⲫⲁ ⲡⲓⲧⲁⲡ ⲛ̀ⲟⲩⲱⲧ: ⲟⲩⲟϩ ⲁϥϩⲓⲥⲉⲛ) ⲙ̀ⲙⲟϥ ϩⲓϫⲉⲛ ⲡ̀ⲕⲁϩⲓ ϣⲁ ⲉ̀ⲛⲉϩ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ "
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s201-sh0-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وَبَنَى مِثْلَ مُرْتَفَعَاتٍ مَقْدِسَهُ كَالأَرْضِ الَّتِي أَسَّسَهَا إِلَى الأَبَدِ. هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s201-sh0-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه أفكوت إمبيف ما إثؤواب إم إفريتي إم فابيتاب إن أوؤوت: أووه أفهي سينتي إمموف هيچين إبكاهي شا إينيه: الليـلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s201-sh1-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 201,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 100212,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-mzmwr-bakr-kbtya-mzmwr-78-65-69-199-s201-sh2-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 201,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 4876798,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف باكر (ماريف طونف ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

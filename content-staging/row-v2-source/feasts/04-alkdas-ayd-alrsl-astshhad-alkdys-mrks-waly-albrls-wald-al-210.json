@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-astshhad-alkdys-mrks-waly-albrls-wald-al-210",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "استشهاد القديس مرقس والي البرلس، والد القديسة دميانة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-astshhad-alkdys-mrks-waly-albrls-wald-al-210-s210-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 210,
+            "shapeIndex": 1,
+            "shapeId": 197635,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وفيه أيضاً تُعيِّد الكنيسة باستشهاد القديس مرقس والي البرلس، والد القديسة دميانة، إذ أنه بعدما ضعف وأنكر الإيمان بالمسيح خائفاً على منصبه الأرضي، أرسلت له ابنته القديسة دميانة رسالة تبكته فيها على إنكاره، وقالت له: \" ليتني سمعت أنك انتقلت من العالم، ولم أسمع أنك أنكرت المسيح \" فتأثر وتاب وذهب إلى الولاة معترفاً بالسيد المسيح، فلاطفوه كثيراً ولكنه أصر على إيمانه،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-astshhad-alkdys-mrks-waly-albrls-wald-al-210-s211-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 211,
+            "shapeIndex": 0,
+            "shapeId": 198658,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وبعد أن عذبوه، قطعوا رأسه فنال إكليل الشهادة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-astshhad-alkdys-mrks-waly-albrls-wald-al-210-s211-sh0-p1",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 211,
+            "shapeIndex": 0,
+            "shapeId": 198658,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة صلواته فلتكن معنا، ولربنا المجد دائماً أبدياً آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-astshhad-alkdys-mrks-waly-albrls-wald-al-210-s211-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 211,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

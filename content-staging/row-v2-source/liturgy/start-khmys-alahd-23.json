@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-khmys-alahd-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "خميس العهد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-khmys-alahd-23-s23-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر خميس العهد ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-khmys-alahd-23-s23-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 23,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 1826822
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الثالثة و السادسة و التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-khmys-alahd-23-s23-sh4-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 23,
+            "shapeIndex": 4,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 2888940
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لقان خميس العهد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-khmys-alahd-23-s23-sh5-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 23,
+            "shapeIndex": 5,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 3951058
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس خميس العهد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-khmys-alahd-23-s23-sh6-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 23,
+            "shapeIndex": 6,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 5013176
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر من يوم خميس العهد ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

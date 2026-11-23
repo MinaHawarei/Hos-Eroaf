@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ترتيب خدمة رفع بَخُور باكر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/02 رفع بخور باكر عيد التجلى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ يصلي الشعب صلاة باكر (من الأجبية)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p1",
+          "source": {
+            "file": "22 عيد التجلى/02 رفع بخور باكر عيد التجلى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": " ، و ما يلائم من الذكصولوجيات الآدام الخاصة بالملائكة و القديسين، و مديح باكر آدام، ثم يصلون ختام الثيؤتوكيات الآدام (مراحمك يا إلهي)",
+          "unresolved": {
+            "text": "+ ثم يصلّون ذكصولوجية باكر آدام",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p2",
+          "source": {
+            "file": "22 عيد التجلى/02 رفع بخور باكر عيد التجلى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يفتح الكاهن سِتر الهيكل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p3",
+          "source": {
+            "file": "22 عيد التجلى/02 رفع بخور باكر عيد التجلى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 3,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يكشف رأسه و يسجد أمام باب الهيكل المقدس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p4",
+          "source": {
+            "file": "22 عيد التجلى/02 رفع بخور باكر عيد التجلى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 4,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يضرب ميطانية نحو الكهنة الشركاء و الشمامسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

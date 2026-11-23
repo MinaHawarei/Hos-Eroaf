@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-mn-hzkyal-alnba-36-24-29-73",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "من حزقيال النبى 36 : 24 29"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-mn-hzkyal-alnba-36-24-29-73-s73-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 73,
+            "shapeIndex": 1,
+            "shapeId": 76803,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذا ما يقوله الرب الاله إنى سأنضح عليكم ماءاً مختاراً فتطهروا من جميع خطاياكم ومن جميع آثامكم،وأنقيكم وأعطيكم قلباً جديدا،وأصيره داخلكم. وأنزع القلب الحجرى من أجسادكم،وروحى أجعله فيكم وأصنع بكم كما يصنع بالأبناء الأحباء.لأنكم تسيرون فى برى،وتحفظون أحكامى وتصنعونها لتسكنوا على الأرض التى أعطيت لآباءكم وتكونوا لى شعباً. وأنا أيضاً أكون لكم إلهاً. واطهركم من جميع آثامكم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-mn-hzkyal-alnba-36-24-29-73-s73-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 73,
+            "shapeIndex": 2,
+            "shapeId": 76804,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6096000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

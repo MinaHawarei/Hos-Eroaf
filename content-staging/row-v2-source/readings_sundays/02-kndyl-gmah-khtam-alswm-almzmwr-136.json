@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-almzmwr-136",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-136-s136-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 138243,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 102 : 2،1 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-136-s136-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 136,
+            "shapeIndex": 2,
+            "shapeId": 138244,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-136-s136-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 136,
+            "shapeIndex": 3,
+            "shapeId": 138245,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يَا رَبُّ اسْتَمِعْ صَلاَتِي وَلَيصعدْ أمامك صُرَاخِي. فِي اليَوْمِ الذي أَدْعُوكَ فيه. اسْتَجِبْ لِي سَرِيعاً. "
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-136-s136-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 136,
+            "shapeIndex": 4,
+            "shapeId": 138246,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4470400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-mn-yshwa-bn-syrakh-s124-15-21",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من يشوع بن سيراخ ص1:24-15"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-yshwa-bn-syrakh-s124-15-21-s21-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 7171,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الحكمة تمـدح نفسها. وتقبـل طالبيها. وتفتخـر وسط الجماعات وتفتح فـاهـا فـي جماعـة العـلي. وتفتخـر أمام قوته قائلة أني خرجت من فم العلي. وغشيت الارض كلها مثـل الضباب وسكنت في الاعالي وعرشي في عامود سحاب وطفت حول السمـاء وحدى وسـلكت فـي عمق الغمر. وفي أمـواج البحر. والارض بأسـرها وهبط في كـل الشعـوب وكـل الامم في هـذه كلها التمست مسكنا فبـأي ميـراث أحـل حينئـذ أوصـاني خالق الجميع"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-yshwa-bn-syrakh-s124-15-21-s22-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والـذي خلقني عيـن مسكني وقـال اسكني في يعـقوب. ورثي في اسرائيـل. قبـل الدهور و من البدء خلقني و إلى الابد لا أزول وقـد خـدمـت أمامه فـي الخيمة المقـدسة وهكـذا في صهيـون ثبتني لاسكن في مدينته المحبوبة وسلطاني في أورشليم."
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-yshwa-bn-syrakh-s124-15-21-s22-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 3567113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

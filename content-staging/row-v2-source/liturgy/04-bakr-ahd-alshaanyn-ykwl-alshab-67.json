@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-bakr-ahd-alshaanyn-ykwl-alshab-67",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-bakr-ahd-alshaanyn-ykwl-alshab-67-s67-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/04 باكر احد الشعانين.pptx",
+            "slide": 67,
+            "shapeIndex": 0,
+            "shapeId": 71682,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-ykwl-alshab-67-s67-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/04 باكر احد الشعانين.pptx",
+            "slide": 67,
+            "shapeIndex": 1,
+            "shapeId": 71683,
+            "paragraphIndex": 0,
+            "leftEmu": 1695450,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-ykwl-alshab-67-s67-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/04 باكر احد الشعانين.pptx",
+            "slide": 67,
+            "shapeIndex": 2,
+            "shapeId": 71684,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

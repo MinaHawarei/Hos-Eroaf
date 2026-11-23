@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-fhrs-7",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فهرس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-fhrs-7-s7-sh1-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 171149,
+            "topEmu": 5042240
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلوات الأجبية منفصلة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-fhrs-7-s7-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 4662006,
+            "topEmu": 5042241
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الكتاب المقدس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-fhrs-7-s7-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 4662006,
+            "topEmu": 3207172
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التسبحة (سنوي)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-fhrs-7-s7-sh4-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 174792,
+            "topEmu": 908720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصلوات الليتورجية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-fhrs-7-s7-sh4-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 1,
+            "leftEmu": 174792,
+            "topEmu": 908720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " (عشية – باكر – قداس على حسب طقس السنة القبطية)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-fhrs-7-s7-sh5-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 7,
+            "shapeIndex": 5,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 171149,
+            "topEmu": 3207172
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلوات الخدمات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

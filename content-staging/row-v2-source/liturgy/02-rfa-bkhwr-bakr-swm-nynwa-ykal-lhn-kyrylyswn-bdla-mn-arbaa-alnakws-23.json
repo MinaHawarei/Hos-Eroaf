@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "يقال لحن كيريليسون بدلاً من أرباع الناقوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s23-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 2514600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲩⲣⲓⲉ̀ ̀ⲉⲗⲉⲍ̀ϣⲟⲛ"
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s23-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 2514600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياربُ إرحَم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s23-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 2514600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s24-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 561975,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉ;ⲣⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁ;ⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅;̅ⲩ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱ) ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s24-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 561975,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لكى نسبحك، مع أبيك الصالح، والروح القدس، لأنك أتيت وخلصتنا أرحمنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-s24-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/02 رفع بخور باكر صوم نينوى.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 561975,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إثرين هوس إيروك: نيم بيك يوت إن أغاثوس: نيم بي إبنڤيما إثؤواب: چى أك إي أكسوتي إممون ناى نان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

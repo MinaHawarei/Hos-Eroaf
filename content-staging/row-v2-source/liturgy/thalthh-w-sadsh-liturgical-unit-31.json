@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "thalthh-w-sadsh-liturgical-unit-31",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s31-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 208,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 11160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(1) المزمور الثالث والخمسون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s31-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 209,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللهم باسمك خلصني، وبقوتك احكم لي. استمع يا الله صلاتي، وأنصت إلى كلام فمي. فإن الغرباء قد قاموا علي، والأقوياء طلبوا نفسي. لم يجعلوا الله أمامهم. هوذا الله عوني، والرب ناصر نفسي، يرد الشرور على أعدائي، بحقك استأصلهم. فأذبح لك طائعا، وأعترف لاسمك يا رب فإنه صالح. لأنك من جميع الشدائد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s32-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 210,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نجيتني، وبأعدائي نظرت عيناي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s32-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 211,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 830160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s32-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 32,
+            "shapeIndex": 3,
+            "shapeId": 214,
+            "paragraphIndex": 0,
+            "leftEmu": 76320,
+            "topEmu": 6094440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "thalthh-w-sadsh-liturgical-unit-31-s32-sh5-p0",
+          "source": {
+            "file": "صلوات متكررة/صلوات الأجبية للقداس/ثالثة و سادسة.ppt",
+            "slide": 32,
+            "shapeIndex": 5,
+            "shapeId": 217,
+            "paragraphIndex": 0,
+            "leftEmu": 7315200,
+            "topEmu": 6094440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزامير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

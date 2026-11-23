@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-ahwyh-alsmaa-awshyh-ahwyh-alsmaa-w-thmrat-alard-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه أهوية السماء و ثمرات الأرض:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "awshyh-ahwyh-alsmaa-awshyh-ahwyh-alsmaa-w-thmrat-alard-1-s1-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 1476000,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اوشيه أهوية السماء و ثمرات الأرض:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-awshyh-ahwyh-alsmaa-w-thmrat-alard-1-s1-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 34920,
+            "topEmu": 1936800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري كاطاسكين إبشويس ني آإيرإنتي إتفي نيم ني كاربوس إنتي إبكاهي خين تاي رومبي ثاي إزمو إيروؤو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-awshyh-ahwyh-alsmaa-w-thmrat-alard-1-s1-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5651640,
+            "topEmu": 1927080
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفضل يا رب أهوية السماء وثمرات الأرض في هذه السنة باركها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-awshyh-ahwyh-alsmaa-w-thmrat-alard-1-s1-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 3276720,
+            "topEmu": 1197000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

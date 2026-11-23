@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 130: 1 ومزمور 142 : 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-s21-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": 5638800,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من الاعماق صرخت اليك يا رب. يا رب استمع صوتي...أخرج من الحبس نفسى، لكى أشكر اسمك يا رب. هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-s21-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 23556,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إيـﭭول خين نى إتشيك آى أوش أوﭬيك إبشويس إبشويس  سوتيم إيطا إسمى....آنى أوى إنطا إبسيشى إيـﭭول خين أو إشتيكو: إى إيـﭼـين أو أونه إيـﭭول إمبيك ران إبشويس: الليلويا "
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-s21-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 21,
+            "shapeIndex": 4,
+            "shapeId": 23558,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 42863
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ"
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-s21-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 21,
+            "shapeIndex": 5,
+            "shapeId": 23559,
+            "paragraphIndex": 0,
+            "leftEmu": 433388,
+            "topEmu": 604838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ابصالموس تو دافيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-s21-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 21,
+            "shapeIndex": 6,
+            "shapeId": 23560,
+            "paragraphIndex": 0,
+            "leftEmu": 4343400,
+            "topEmu": 658813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور لداوود",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

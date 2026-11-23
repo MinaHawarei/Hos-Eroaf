@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد\u000bالـ3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد 3",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 113 : 17 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 2,
+            "shapeId": 25604,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 3,
+            "shapeId": 25605,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الرب ذكرنا وباركنا. بارك بيت أسرائيل. بارك بيت هارون. بارك الذين يخافون الرب. الصغار مع الكبار."
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 4,
+            "shapeId": 25606,
+            "paragraphIndex": 0,
+            "leftEmu": 1143000,
+            "topEmu": 5095875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s87-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 87,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s88-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من يوحنا ( 4 : 1 ـ 42 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s88-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 88,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s88-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 88,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلما علم يسوع أن الفريسيين قد سمعوا أن يسوع قد كوّن له تلاميذ كثيرين وأنه يعمل اكثر من يوحنا. مع أن يسوع نفسه لم يكن يعمد بل تلاميذه. ترك اليهودية ومضى أيضًا إلى الجليل. وكان لابد له أن يجتاز بالسامرة. فأتى إلى مدينة من السامرة تدعى سوخار قريبة من الضيعة التي أعطاها يعقوب"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s89-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 89,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ليوسف ابنه. وكانت هناك عين ماء ليعقوب. فلما تعب يسوع من مشى الطريق جلس كذلك على العين. وكان وقت الساعة السادسة. فجاءت إمرأة من السامرة لتملأ ماء. فقال لها يسوع أعطيني لأشرب. أما تلاميذه فكانوا قد مضوا إلى المدينة ليبتاعوا لهم طعامًا فقالت له المرأة السامرية كيف وأنت يهودي تطلب منى لتشرب وأنا امرأة سامرية لان اليهود لا يخالطون السامريين. أجاب يسوع وقال لها لو كنت تعرفين عطية الله ومن هو الذى يقول لك أعطني لأشرب. لكنت أنت تسألينه فيعطيك"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s90-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 90,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ماءًا حيًا قالت له المرأة يا سيد لا دلو لك والبئر عميقة. فمن أين لك الماء الحي. ألعلك أنت أعظم من ابينا يعقوب الذى أعطانا هذه البئر ومنها شرب هو ايضًا وبنوه وماشيته. أجاب يسوع وقال لها كل من يشرب من هذا الماء يعطش ايضًا. وأما من يشرب من الماء الذى أعطيه أنا له. فلن يعطش إلى الابد بل الماء الذى أعطيه له يكون فيه ينبوع ماء يفيض حياة أبدية. قالت له المرأة يا سيد اعطني هذا الماء لكيلا أعطش ولا أجئ إلى هنا لاملأ ماء. فقال لها يسوع اذهبي وأدعى زوجك"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s91-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 91,
+            "shapeIndex": 0,
+            "shapeId": 29698,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وتعالى إلى هنا. أجابت المرأة وقالت ليس لي زوج. قال لها يسوع حسنًا قلت أن ليس لي زوج. لأنك تزوجت خمسة أزواج والذى معك الآن ليس هو زوجك. فهذا الذى قلتيه حق. قالت له المرأة يا سيد أرى أنك نبي. أباؤنا سجدوا على هذا الجبل وأنتم تقولون إن مكان السجود في أورشليم حيث يحل السجود. قال لها يسوع صدقيني يا إمرأة تأتي ساعة فيها يسجدون للآب لا على هذا الجبل ولا في أورشليم. أنتم تسجدون لمن لا تعلمون. أما نحن فنسجد لمن نعلم. لان الخلاص من اليهود. لكن تأتي"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s92-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 92,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ساعة وهي الآن حين الساجدون الحقيقيون يسجدون للآب بالروح والحق لان الآب أنما يطلب مثل هؤلاء الساجدين له. الله روح والذين يسجدون له فبالروح والحق ينبغي أن يسجدوا قالت. له المرأة نحن نعلم أن مسيا الذى يدعى المسيح يأتي ومتى جاء فهو يخبرنا بكل شيء. قال لها يسوع أنا هو الذي أكلمك. وعند ذلك جاء تلاميذه وكانوا يتعجبون انه يتكلم مع إمرأة ومع ذلك لم يقل له احد ماذا تطلب أو لماذا تكلمها. فتركت المرأة جرتها ومضت إلى المدينة وقالت للناس. تعالوا أنظروا"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s93-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 93,
+            "shapeIndex": 0,
+            "shapeId": 31746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذا الانسان الذى قال كل ما فعلت فلعل هذا هو المسيح. فخرجوا من المدينة وأقبلوا إليه. وسأله تلاميذه فيما بينهم قائلين يا معلم قم فكل. فقال لهم أن لي طعامًا آكله لستم تعرفونه انتم. فقال تلاميذه بعضهم لبعض العل أحدًا أحضر له ليأكل. قال لهم يسوع طعامي أنا أن أعمل مشيئة الذى أرسلني وأتم عمله. ألستم تقولون انه بعد أربعة اشهر يأتي الحصاد ها أنا أقول لكم ارفعوا أعينكم وانظروا إلي الكور إنها قد ابيضت للحصاد. الذى يحصد يأخذ أجرته ويجمع ثمرًا للحياة الابدية لكي يفرح الزارع"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s94-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 94,
+            "shapeIndex": 0,
+            "shapeId": 32770,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والحاصد معًا. فان في هذا يحق القول إن واحدًا يزرع وآخر يحصد. انى أرسلتكم لتحصدوا ما لم تتعبوا فيه آخرون تعبوا وانتم دخلتم على تعبهم. فأمن به من تلك المدينة كثيرون من السامريين بسبب كلام المرأة الشاهدة له أنه قال لي كل ما فعلت. ولما اتى إليه السامريون طلبوا إليه ان يقيم عندهم. فأقام هناك يومين فآمن به جموع كثيرة أيضًا من أجل كلامه. وكانوا يقولون للمرأة لسنا من أجل كلامك نؤمن فإننا نحن ايضًا قد سمعنا ونعلم حقًا ان هو مخلص العالم."
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alahdal3-87-s94-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 94,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

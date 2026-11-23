@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-lhn-taa-shwra-alhzayna-31",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن طاى شورى الحزاينى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-lhn-taa-shwra-alhzayna-31-s31-sh2-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲁⲓϣⲟⲩⲣⲏ ̀ⲛⲛⲟⲩⲃ ̀ⲛⲕⲁ;ⲁⲣⲟⲥ ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓⲁ̀ⲣⲱⲙⲁⲧⲁ: ⲉⲧϧⲉⲛ ⲛⲉⲛϫⲓϫ ̀ⲛⲀ̀ⲁⲣⲱⲛ ⲡⲓⲟ̀ⲩⲏⲃ ⲉϥⲧⲁⲗⲉ ⲟⲩⲥ̀;ⲟⲓⲛⲟⲩϥⲓ ̀ⲉⲡ̀ϣⲱⲓ ̀ⲉϫⲉⲛ ⲡⲓⲙⲁ ̀ⲛⲉ̀ⲣϣⲱⲟ̀ⲩϣⲓ. "
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-lhn-taa-shwra-alhzayna-31-s31-sh2-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هذه المجمرة الذهب النقي الحاملة العنبر التي في يدي هرون  الكاهن يرفع بخور على المذبح.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-lhn-taa-shwra-alhzayna-31-s31-sh2-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " طاى شوري إن نوب إن كاثاروس إيت فاى خابي آروماطا: إتخين نين چيج إن آآرون بي أوويب إفطاليه أو إسطوى نوڤي إيه إبشوى  إيچين بيما إن إير شؤوشي. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

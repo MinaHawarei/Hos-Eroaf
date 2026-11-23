@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mkdmh-alnbwat-kbtya-8",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة النبوات قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alnbwat-kbtya-8-s8-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620688,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲉⲙ ̀Ⲉⲃⲟⲗ ϧⲉⲛ Ⲏⲥⲁⲏ̀ⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ̀ⲉⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅;̅ⲩ: ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ̀ⲁⲙⲏⲛ ⲉϥϫⲱ ̀ⲙⲙⲟⲥ."
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alnbwat-kbtya-8-s8-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620688,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً من إشعياء النبي، بركته المقدسة تكون معنا آمين، صارخاً قائلاً:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alnbwat-kbtya-8-s8-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620688,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيم إيڤول خين إيسائياس بي إبروفيتيس: إيريه بيف إسمو إثؤواب: شوبي نيمان آمين إفجو إمموس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إتفيه إنتيف كانين نوڤي نان ايڤول."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75-s75-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 75,
+            "shapeIndex": 1,
+            "shapeId": 78851,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": 2590800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب (باللحن الكبير)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75-s75-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 75,
+            "shapeIndex": 2,
+            "shapeId": 78852,
+            "paragraphIndex": 0,
+            "leftEmu": 1314450,
+            "topEmu": 3581400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75-s75-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 75,
+            "shapeIndex": 3,
+            "shapeId": 78853,
+            "paragraphIndex": 0,
+            "leftEmu": 5995988,
+            "topEmu": 3581400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75-s75-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 75,
+            "shapeIndex": 5,
+            "shapeId": 78855,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إتفيه إنتيف كانين نوڤي نان ايڤول. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-atfyh-antyf-kanyn-nwy-nan-aywl-75-s75-sh6-p0",
+          "source": {
+            "file": "03  شهر كيهك/02 باكر شهر كيهك.pptx",
+            "slide": 75,
+            "shapeIndex": 6,
+            "shapeId": 78856,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أورشليم السمائية ويغفر لنا خطايانا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

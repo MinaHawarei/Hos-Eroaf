@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-awshyh-almrda-52",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه المرضى:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almrda-52-s52-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 52,
+            "shapeIndex": 1,
+            "shapeId": 55299,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 747713
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين اون مارين تيهو إى إفنوتى بى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى أووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى آرى إفميفئى إبشويس إن نيئتشونى إنتيه بيك لاؤس. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almrda-52-s52-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 52,
+            "shapeIndex": 2,
+            "shapeId": 55300,
+            "paragraphIndex": 0,
+            "leftEmu": 5749925,
+            "topEmu": 736600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا وإلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر اُذكر يا رب مرضي شعبك. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almrda-52-s52-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 52,
+            "shapeIndex": 4,
+            "shapeId": 55302,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almrda-52-s52-sh5-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 52,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 35496,
+            "topEmu": 44624
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوشية الراقدين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

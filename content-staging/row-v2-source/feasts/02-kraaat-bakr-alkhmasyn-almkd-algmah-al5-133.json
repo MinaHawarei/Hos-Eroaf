@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الجمعة الـ5"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الجمعة 5",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 1,
+            "shapeId": 14339,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " مزمور ( 117 : 27 ، 28 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 2,
+            "shapeId": 14340,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 152400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 3,
+            "shapeId": 14341,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أنتَ هو إلهي فأشكُرُكَ، إلهي أنتَ فأرفَعُكَ. أعتَرِفُ لكَ ياربُّ، لأنَّكَ استَجَبتَ لي، وصِرتَ لي مُخَلِّصًا."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 4,
+            "shapeId": 14342,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4645025
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s133-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 133,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s134-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 134,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2054225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا ( 14 : 12 ـ 15 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s134-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 134,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s134-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 134,
+            "shapeIndex": 2,
+            "shapeId": 15364,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وكان يقول للذي دعاهُ: \" إذا صنعتَ غذاءً أو عشاءً فلا تدعُ أصحابك ولا إخوتكَ ولا أقرباؤك ولا جيرانك الأغنياء، لِئَلاَّ يدعُونكَ أنتَ أيضًا فتكُون لك مُكافأةٌ. لكن إذا صنعت وليمة فادعُ: المساكين، والضُعفاء، والعُرج، والعُميان، فتصير مغبوطًا إذ ليس لهُم ما يُكافئونك بهِ، لأنَّكَ ستُعطَى المكافأة"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s135-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 135,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "عنهُم في قيامةِ الأبرار \". فلمَّا سمع هذا أحد المُتكئين قال: \" طوبى لِمَنْ يأكُلُ خُبزًا في ملكوت اللَّه \"."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s135-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 135,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-algmah-al5-133-s135-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 135,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

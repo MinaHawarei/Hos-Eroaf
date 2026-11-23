@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnba-s11-11-14-63",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من زكريا النبى ص11: 11-14"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnba-s11-11-14-63-s63-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 63,
+            "shapeIndex": 1,
+            "shapeId": 45059,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وعلم الكنعانيون الأغنام التى يحرسونها، إنها كلمة الرب أقولها لهم: إن حسن لديكم فأعطونى أجرتى التى فرزتموها وإلا فإمتنعوا، فقرروا أجرتى ثلاثين من الفضة. وقال لى الرب؟ إلقها فى الخزانة وإفحص هل هى مختاره مثل ما جربونى بها؟ فأخذت الثلاثين من الفضة وطرحتها داخل بيت الرب فى الخزانة، وطرحت العصاة الثانية التى هى حبل القياس لأبعد العز من بين يهوذا وإسرائيل."
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnba-s11-11-14-63-s63-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 63,
+            "shapeIndex": 2,
+            "shapeId": 45060,
+            "paragraphIndex": 0,
+            "leftEmu": -298450,
+            "topEmu": 6092825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-wayda-mn-armya-alnba-56",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأيضاً من أرميا النبى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-armya-alnba-56-s56-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثم قال إرمياء لفشحور: إنكم كنتم زماناً مع آبائكم مقاومين للحق وأولادكم الذين يأتون بعدكم، هؤلاء الذين يصنعون خطية أشر منكم، لأنهم يتمنون الذى ليس لهم، ويؤلمون الذي يشفي الأمراض ويغفر الذنوب، ويأخذون الثلاثين من الفضة، الثمن الذي شارط عليه بنى إسرائيل، ويدفعونها في حقل الفاخوري، كما أمرني الرب وهكذا أقول، ستأتي عليهم دينونة الهلاك إلى الأبد وعلى أولادهم لأنهم ألقوا دماً ذكياً في الحكم . "
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-armya-alnba-56-s56-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 30724,
+            "paragraphIndex": 0,
+            "leftEmu": -1260475,
+            "topEmu": 6105525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا..",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

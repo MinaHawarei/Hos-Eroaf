@@ -1,0 +1,887 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "آطاى بارثينوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s194-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 194,
+            "shapeIndex": 0,
+            "shapeId": 241666,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن آطاى بارثينوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s194-sh1-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 194,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 22225,
+            "topEmu": 715963,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ⲁⲧⲁⲓ ⲡⲁⲣ;ⲉⲛⲟⲥ (ⲓ ⲛ̀ⲟⲩⲧⲁⲓⲟ̀ ⲙ̀ⲫⲟⲟⲩ ⲁ̀ⲧⲁⲓ ϣⲉⲗⲉⲧ (ⲓ ⲛ̀ⲟⲩⲱ̀ⲟⲩ ⲙ̀ⲫⲟⲟⲩ: ;ⲁⲓ ⲉⲧϫⲟⲗϩ ϧⲉⲛ ϩⲁⲛ ϣ̀ⲧⲁ) ⲛ̀ⲓⲉⲃ ⲛ̀ⲛⲟⲩⲃ ⲉⲥⲥⲉⲗⲥⲱⲗ ϧⲉⲛ ⲟⲩ;ⲟ ⲛ̀ⲣⲏ)."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s194-sh1-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 194,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 22225,
+            "topEmu": 715963,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذه العذراء نالت اليوم كرامة هذه العروس نالت اليوم مجد، هذه الملتحفة بأطراف موشاة بالذهب مزينة بأنواع كثيرة."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s194-sh1-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 194,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 22225,
+            "topEmu": 715963,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آ طاى بارثينوس تشي إن أوطايو إمفوؤ: آطاى شيليت تشى إن أوؤو إمفوؤ: ثاى إتجوله خين هان إشتاتي إنيب إنـّوب: إس سيل صول خين أوثو إنريتي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s195-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 195,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ ⲀⲆⲁⲩⲓⲇ ⲕⲓⲙ ⲙ̀ⲡⲓϣⲟⲣⲡ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ⲥⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲥ ⲛ̀ϫⲉ )ⲟⲩⲣⲱ ⲥⲁⲟⲩⲓ̀ⲛⲁⲙ ⲙ̀ⲙⲟⲕ ⲡ̀ⲟⲩⲣⲟ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s195-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 195,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "داود حرك الوتر الأول من قيثارته صارخا قائلا: قامت الملكة عن يمينك أيها الملك.(مز ٤٥:٩)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s195-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 195,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آ داڤيد كيم إمبي شورب إنكاب إنتى تيف كيثارا: إفؤش إيڤول إفجو إمموس: چى أسؤهي إيراتس إنچى تي: أورو صا أووى نام إمموك إبؤرو.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s196-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 196,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 427038,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ⲥ̀ⲛⲁⲩ (̅ⲃ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲥⲱⲧⲉⲙ ⲧⲁϣⲉⲣⲓ ⲁ̀ⲛⲁⲩ ⲣⲉⲕ ⲡⲉⲙⲁϣϫ ⲁ̀ⲣⲓ ⲡ̀ⲱⲃϣ ⲙ̀ⲡⲉⲗⲁⲟⲥ ⲛⲉⲙ ⲡ̀ⲏⲓ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲡⲉⲓⲱⲧ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s196-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 196,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 427038,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر الثاني من قيثارته صارخا قائلا: اسمعي يا ابنتي وأنظري وأميلي أذنك وانسي شعبك وبيت أبيك. (مز ٤٥: ١٠)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s196-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 196,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 427038,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه إسناڤ إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى صوتيم طا شيريه آناڤ ريك بى ماشج آري إبؤبش إمبي لاؤس نيم إبئي تيرف إنتى بيوت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s197-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 197,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ϣⲟⲙⲧ (̅ⲅ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡ̀ⲱⲟⲩ ⲧⲏⲣϥ ⲛ̀ⲧ̀ϣⲉⲣⲓ ⲙ̀ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲥⲉⲃⲱⲛ ⲉⲥϫⲟⲗϩ ϧⲉⲛ ϩⲁⲛ ϣ̀ⲧⲁ) ⲛ̀ⲓⲉⲃ ⲛ̀ⲛⲟⲩⲃ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s197-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 197,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر الثالث من قيثارته صارخا قائلا: كل مجد ابنة الملك من الداخل مشتملة بأطراف موشاة بالذهب. (مز ٤٥: ١٣)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s197-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 197,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه شومت إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى إبؤو تيرف إن إتشيري إم إبؤرو إن إى سيڤون إسجوله  خين هان إشتاتي إنيب إنـّوب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s198-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 198,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ϥ̀ⲧⲟⲟⲩ (̅ⲇ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲉⲩⲉ̀ ⲓ̀ⲛⲓ ⲉ̀ϧⲟⲩⲛ ⲙ̀ⲡⲓⲟⲩⲣⲟ ⲛ̀ϩⲁⲛ ⲡⲁⲣ;ⲉⲛⲟⲥ ϩⲓⲫⲁϩⲟⲩ ⲙ̀ⲙⲟⲥ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s198-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 198,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر الرابع من قيثارته صارخا قائلا: يدخلن إلي الملك عذاري خلفها. (مز ٤٥: ١٤)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s198-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 198,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه إفتو إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى إڤ إى إيني إيخون إمبي أورو إنهان بارثينوس هى فاهو إمموس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s199-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ⲉ̀ⲧⲓⲟⲟⲩ (̅ⲉ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲟⲩⲛⲓϣ) ⲡⲉ Ⲡ̅ⲟ̅ⲥ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲉ̀ⲙⲁϣⲱ ϧⲉⲛ ;̀ⲃⲁⲕⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩ) ϩⲓϫⲉⲛ ⲡⲉϥⲧⲱⲟⲩ ⲉ;ⲟⲩⲁⲃ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s199-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر الخامس من قيثارته صارخا قائلا: عظيم هو الرب ومسبح جدا في مدينة إلهنا علي جبله المقدس.(مز ٤٨: ١)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s199-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 199,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه إتيو إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى أونيشتي بى إبتشويس إف إسماروؤت إيماشو خين إثڤاكي إمبينـّوتي هيچين بيفطوؤ إثؤواب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s200-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ⲥⲟⲟⲩ (^) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ϩⲁⲛⲧⲉⲛϩ ⲛ̀(̀ⲣⲟⲙⲡⲓ ⲉⲩⲟϣϫ ⲛ̀ⲓⲉⲃ ⲛ̀ϩⲁⲧ ⲟⲩⲟϩ ⲛⲉⲥⲕⲉⲙⲟ) ϧⲉⲛ ⲟⲩⲟⲧⲟⲩⲉⲧ ⲛ̀ⲧⲉ ⲟⲩⲛⲟⲩⲃ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s200-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر السادس من قيثارته صارخا قائلا: أجنحة حمامة موشاة بفضة ومنكباها بصفرة الذهب.(مز ٦٨: ١٣)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s200-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه سو إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى هان تينه إن إتشرومبى إڤؤشج إنيب إنهات أووه نيسكيموتي خين أوؤوت إو إيت إنتى أونوب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s201-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ϣⲁϣϥ (̅ⲍ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡⲓⲧⲱⲟⲩ ⲛ̀ⲧⲉ Ⲫ) ⲡⲓⲧⲱⲟⲩ ⲉⲧⲕⲉⲛⲓⲱ̀ⲟⲩⲧ ⲡⲓⲧⲱⲟⲩ ⲉⲧ(ⲏⲥ ⲡⲓⲧⲱⲟⲩ ⲉⲧⲕⲉⲛⲓⲱ̀ⲟⲩⲧ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s201-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر السابع من قيثارته صارخا قائلا: جبل الله الجبل الدسم الجبل المجبن الجبل الدسم.(مز ٦٨: ١٥)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s201-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه شاشف إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى بيطؤو إنتى إفنوتي بيطؤو إتكى ني أؤوت بيطؤو إتشيس بيطؤو  إتكى ني أؤوت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s202-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 202,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ (̅ⲏ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲛⲉϥⲥⲉⲛ) ϧⲉⲛ ⲛⲓⲧⲱⲟⲩ ⲉ;ⲟⲩⲁⲃ ⲁ̀Ⲡ̅ⲟ̅ⲥ ⲙⲉⲓ ⲛ̀ⲛⲓⲡⲩⲗⲏ ⲛ̀ⲧⲉ Ⲥⲓⲱⲛ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s202-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 202,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر الثامن من قيثارته صارخا قائلا: أساساته في الجبال المقدسة، أحب الرب أبواب صهيون. (مز ٨٧: ١و٢)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s202-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 202,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه إشمين إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى نيف سينتي خين ني طؤوإثؤواب آ إبتشويس مى إنـّي بيلي إنتى سيـــّــون.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s203-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 203,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ 'ⲓⲧ (̅;) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁⲩⲥⲁϫⲓ ⲉ;ⲃⲏ) ⲛ̀ϩⲁⲛ ϩ̀ⲃⲏⲟⲩⲓ̀ ⲉⲩⲧⲁⲓⲏⲟⲩⲧ )ⲃⲁⲕⲓ ⲛ̀ⲧⲉ Ⲫ)."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s203-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 203,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر التاسع من قيثارته صارخا قائلا: تكلموا من أجلك بأعمال كريمة يا مدينة الله. (مز ٨٧: ٣)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s203-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 203,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه إبسيت إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى أڤصاچي إثڤيتي إنهان إهڤيؤوي إڤطايوت تيڤاكي إنتى إفنوتي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s204-sh0-r0-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲕⲓⲙ ⲉ̀ ⲡⲓⲙⲁϩ ⲙⲏⲧ (̅ ⲓ ) ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩ;ⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀Ⲡ̅ⲟ̅ⲥ ⲥⲱⲧⲡ ⲛ̀Ⲥⲓⲱⲛ ⲁϥⲥⲱⲧⲡ ⲙ̀ⲙⲟⲥ ⲉ̀ⲟⲩⲙⲁ ⲛ̀ϣⲱⲡⲓ ⲛⲁϥ."
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s204-sh0-r1-c0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وحرك الوتر العاشر من قيثارته صارخا قائلا: الرب اختار صهيون ورضيها مسكنا له.(مز ١٢٢: ١٣)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s204-sh0-r1-c1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفكيم إيبي ماه ميت إنكاب إنتى تيف كيثارا إفؤش إيڤول إفجو إمموس: چى آ إبتشويس صوتب إن سيــّــون أفصوتب إمموس إى أوما إن شوبي ناف",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s204-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 204,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبؤرو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-ataa-barthynws-194-s204-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 204,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 7772400,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

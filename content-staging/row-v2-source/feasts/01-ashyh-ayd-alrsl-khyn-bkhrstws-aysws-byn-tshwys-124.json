@@ -1,0 +1,376 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "خين بخرستوس إيسوس بين تشويس"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1143000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 1,
+            "shapeId": 125955,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طاس كيه فالاس إيمون طوكيريو اكلى ناتيه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 2,
+            "shapeId": 125956,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "احنوا رؤوسكم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh2-p1",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 2,
+            "shapeId": 125956,
+            "paragraphIndex": 1,
+            "leftEmu": 5562600,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " للرب",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 4,
+            "shapeId": 125958,
+            "paragraphIndex": 0,
+            "leftEmu": 2819400,
+            "topEmu": 3328988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh5-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 5,
+            "shapeId": 125959,
+            "paragraphIndex": 0,
+            "leftEmu": 647700,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ايه نوبيون سو كيريه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh6-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 6,
+            "shapeId": 125960,
+            "paragraphIndex": 0,
+            "leftEmu": 5894388,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أمامك يا رب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh8-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 8,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4773613
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh9-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 9,
+            "shapeId": 125963,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5486400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبروس خومين ثيه أو ميطا فوڤو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh10-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 10,
+            "shapeId": 125964,
+            "paragraphIndex": 0,
+            "leftEmu": 5295900,
+            "topEmu": 5638800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انصتوا بخوف الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh12-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 12,
+            "shapeId": 125966,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خين بخرستوس إيسوس بين تشويس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh13-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 13,
+            "shapeId": 125967,
+            "paragraphIndex": 0,
+            "leftEmu": 5334000,
+            "topEmu": -15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالمسيح يسوع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-khyn-bkhrstws-aysws-byn-tshwys-124-s124-sh13-p1",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 124,
+            "shapeIndex": 13,
+            "shapeId": 125967,
+            "paragraphIndex": 1,
+            "leftEmu": 5334000,
+            "topEmu": -15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ربنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

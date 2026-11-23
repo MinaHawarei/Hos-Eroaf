@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-alkathwlykwn-mn-rsalh-malmna-btrs-alrswl-167",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الكاثوليكون من رسالة معلمنا بطرس الرسول الأولى ( 3: 15-4 : 6)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alkathwlykwn-mn-rsalh-malmna-btrs-alrswl-167-s167-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 167,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀Ⲉⲣⲉⲧⲉⲛⲥⲟⲃ) ⲙ̀ⲙⲱⲧⲉⲛ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ ⲉⲩⲁ̀ⲡⲟⲗⲟⲅⲓⲁ"
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alkathwlykwn-mn-rsalh-malmna-btrs-alrswl-167-s167-sh0-r0-c0-p1",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 167,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲛ̀ⲟ̀ⲩⲟ̀ⲛ ⲛⲓⲃⲉⲛ ⲉ;ⲛⲁⲉ̀ⲣⲉⲧⲓⲛ ⲙ̀ⲙⲱⲧⲉⲛ ⲛ̀ⲟ̀ⲩⲥⲁϫⲓ ⲉ;ⲃⲉ )ϩⲉⲗⲡⲓⲥ ⲉⲧϧⲉⲛ ;ⲏⲛⲟⲩ"
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alkathwlykwn-mn-rsalh-malmna-btrs-alrswl-167-s167-sh0-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 167,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كونوا مُسْتَعِدِّينَ دَائِماً لِمُجَاوَبَةِ كُلِّ مَنْ يَسْأَلُكُمْ عَنْ سَبَبِ الرَّجَاءِ الَّذِي فِيكُمْ ولكن بِوَدَاعَةٍ وَمهابةٍ. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alkathwlykwn-mn-rsalh-malmna-btrs-alrswl-167-s167-sh0-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 167,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيت إيرى تين سوب تي إمموتين إن سيوو نيفين إف آبولوجيــا إن أوو أون نيفيـن إثنا إير إيتيــن إمموتيـن إن أوو صاجي إثفيه تي هيلبيس إتخيـن ثينوو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

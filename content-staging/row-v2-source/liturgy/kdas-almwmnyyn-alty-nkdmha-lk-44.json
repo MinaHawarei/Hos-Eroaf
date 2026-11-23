@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-alty-nkdmha-lk-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "التي نقدمها لكَ."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alty-nkdmha-lk-44-s44-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 46082,
+            "paragraphIndex": 0,
+            "leftEmu": 71438,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التي نقدمها لكَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-alty-nkdmha-lk-44-s44-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 44,
+            "shapeIndex": 1,
+            "shapeId": 46083,
+            "paragraphIndex": 0,
+            "leftEmu": 71438,
+            "topEmu": 639763
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: صلوا من أجل السلام الكامل، والمحبة والقُبلة الطاهرة الرسولية. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-alty-nkdmha-lk-44-s44-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 46084,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسأل ونطلب من صلاحك يامحب البشر. طهر شفاهنا وأعتق عقولنا من كل أخلاط الهيولي وأرسل لنا نعمة روحك القدوس وإجعلنا أهلاً أن نقبل بعضنا بعضاً بقبلةٍ مقدسة، لكي ننال بغير وقوع في دينونة من موهبتك غير المائتة السمائية بالمسيح يسوع ربنا هذا الذي...",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-alty-nkdmha-lk-44-s44-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 44,
+            "shapeIndex": 3,
+            "shapeId": 46085,
+            "paragraphIndex": 0,
+            "leftEmu": 3733800,
+            "topEmu": 1973263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب: يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-alty-nkdmha-lk-44-s44-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 44,
+            "shapeIndex": 4,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 71438,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأسبسمس الأدام",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

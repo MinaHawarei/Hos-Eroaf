@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ahd-alshaanyn-1-161",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-1-161-s161-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 161,
+            "shapeIndex": 1,
+            "shapeId": 163843,
+            "paragraphIndex": 0,
+            "leftEmu": 363538,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 117 : 25 ، 26 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-1-161-s161-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 161,
+            "shapeIndex": 2,
+            "shapeId": 163844,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-1-161-s161-sh3-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 161,
+            "shapeIndex": 3,
+            "shapeId": 152581,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مُبارَكٌ الآتِي بِاسْمِ الرَّبِّ، بَارَكْناكُمْ مِنْ بَيتِ الربِّ. رتِّبوا عِيداً في الواصَلِين إلى قُرُونِ المَذبَحِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-1-161-s161-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 161,
+            "shapeIndex": 4,
+            "shapeId": 163846,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-1-161-s161-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 161,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-mn-ashayaa-alnby-s158-9-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من إشعياء النبي ص1:58-9"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-ashayaa-alnby-s158-9-23-s23-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اصرخ بقوة ولا تشفق، ارفع صوتك مثل بوق. أخبر شعبى بخطاياهم و بيت يعقوب بذنوبهم يطلبوننى يوما فيوما ويشتهون أن يعرفوا طرقى مثل شعب يصنع العدل ولم يترك حكم إلهه يسألونى الان حكما عادلا و يشتهون أن يقتربوا إلى ﷲ قائلين لماذا صمنا ولم تنظرنا واذللنا انفسنا ولم تعلم لأن فى أيام صومكم تجدون مسرتكم وتعنتون من هم تحت سلطانكم وتصومون للمنازعات والمخاصمات وتضربون الذليل لماذا تصومون لى"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-ashayaa-alnby-s158-9-23-s24-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " مثل اليوم لأسمع صوتكم بصراخ لست اختار أنا هذا الصوم ولا يوما يذل الانسان نفسه ولو أنك أحنيت عنقك مثل الطوق وتفرش مسحا ورمادا تحتك فليس هكذا تدعون صوما مقبولا ليس هذا الصوم انا اخترته قال الرب لكن حل كلرباط الظلم. فك كل عقد المعاملات الاقتسارية. ارسل للمنكسرين بالتخلية. وخزق كل مكتوب ظالم. اكسر خبزك للجائع. ادخل المساكين الذين لا مأوى لهم إلى بيتك. إن رأيت عريانا اكسوه . وخواص زرعك لا تتغافل عنه. حينئذ ينفجر نورك مثل"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mn-ashayaa-alnby-s158-9-23-s25-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " الصبح. واشفيتك تشرق سريعا. ويتقدم عدلك قدامك . ومجد ﷲ يجللك  حينئذ تصرخ واﷲ يسمعك. واذ تتكلم يقول هانذا وأن نزعت عنك الرباط والمشورة الردية وكلمة التمرد. وتعطى للجائع خبزك من كل قلبك وتشبع النفسالذليلة حينئذ يشرق نورك فى الظلمة وتصير ظلمتك مثل الظهيرة. ويكون الهك معك كل حين وتمتلئ كما تشتهى نفسك."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mn-ashayaa-alnby-s158-9-23-s25-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 5411788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

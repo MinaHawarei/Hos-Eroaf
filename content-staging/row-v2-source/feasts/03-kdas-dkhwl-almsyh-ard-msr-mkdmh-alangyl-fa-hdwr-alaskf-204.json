@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-mkdmh-alangyl-fa-hdwr-alaskf-204",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإنجيل فى حضور الأسقف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mkdmh-alangyl-fa-hdwr-alaskf-204-s204-sh0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 199682,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قفوا بخوف الله لنسمع من فم أبينا المُكرَّم البار ، المثلث الطوبى ، أبينا المُكرَّم الأسقف أنبا ( ... ) أسقف المدينة المحبة للمسيح ( ... ) و تخومها.إله السماء يُثبِّتهُ على كرسيه سنين عديدة و أزمنة سلامية . و يضع جميع أعداءه تحت قدميه سريعاً. و يعطيه زماناً هادئاً بهيجاً و يعطينا نعمة و رحمة بصلواته و طلباته . الإنجيل المقدس فصلٌ من بشارةِ الانجيلِ لِمُعلِّمِنا ( ... ) البشير، التلميذ الطاهر بركاته ... على جميعنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

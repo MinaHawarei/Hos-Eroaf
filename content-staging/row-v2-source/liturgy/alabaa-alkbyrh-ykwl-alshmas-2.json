@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alkbyrh-ykwl-alshmas-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "alabaa-alkbyrh-ykwl-alshmas-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 533520,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alkbyrh-ykwl-alshmas-2-s2-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 716040
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بروس إفئكساستي إيبرتو أرشي إيريئوس إيمون باب آفا (...) باباكي باطريارخوكي أرشي إبيسكوبوتيس ميغالو بوليئوس أليكسان إدرياس كي طون أورثوذكسون إيمون إبيسكوبون. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alkbyrh-ykwl-alshmas-2-s2-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الكبيرة.ppt",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 5257800,
+            "topEmu": 731880
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلوا من أجل رئيس كهنتنا البابا أنبا (...) بابا وبطريرك ورئيس أساقفة المدينة العظمي الأسكندرية وسائر أساقفتنا الأرثوذكسيين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

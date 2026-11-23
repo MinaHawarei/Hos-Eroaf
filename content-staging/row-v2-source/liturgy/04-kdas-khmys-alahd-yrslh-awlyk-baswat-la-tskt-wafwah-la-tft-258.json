@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-yrslh-awlyk-baswat-la-tskt-wafwah-la-tft-258",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرسله أولئك بأصوات لا تسكت وأفواه لا تفتر ونبارك عظمتك"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrslh-awlyk-baswat-la-tskt-wafwah-la-tft-258-s258-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 258,
+            "shapeIndex": 0,
+            "shapeId": 253954,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرسله أولئك بأصوات لا تسكت وأفواه لا تفتر ونبارك عظمتك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrslh-awlyk-baswat-la-tskt-wafwah-la-tft-258-s258-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 258,
+            "shapeIndex": 1,
+            "shapeId": 253955,
+            "paragraphIndex": 0,
+            "leftEmu": 147638,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: وإلى الشرق أنظروا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrslh-awlyk-baswat-la-tskt-wafwah-la-tft-258-s258-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 258,
+            "shapeIndex": 2,
+            "shapeId": 253956,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يكمل الكاهن: أنت هو القيام حولك الشاروبيم والسيرافيم ، ستة أجنحة للواحد، وستة أجنحة للأخر، فبجناحين يغطون وجوههم، وبإثنين يسترون أرجلهم ويطيرون بإثنين ويصرخون واحد قبالة واحد منهم ، يرسلون تسبيح الغلبة والخلاص الذي لنا بصوت ممتلئ مجداً يسبحون وينشدون ويصرخون هاتفين قائلين:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrslh-awlyk-baswat-la-tskt-wafwah-la-tft-258-s258-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 258,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأسبسمس الواطس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

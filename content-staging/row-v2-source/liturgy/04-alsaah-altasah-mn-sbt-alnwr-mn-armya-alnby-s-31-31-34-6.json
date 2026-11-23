@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-mn-armya-alnby-s-31-31-34-6",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أرميا النبي ص 31: 31 – 34"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-mn-armya-alnby-s-31-31-34-6-s6-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هوذا ستأتي أيام يقول الرب، و أقرر معًا بيت إسرائيل و بيت يهوذا عهدًا جديدًا، ليس كالعهد الذى قطعته مع أبائهم يوم أمسكت بيده و أخرجته من أرض مصر حين نقضوا عهدي فرفضتهم يقول الرب، بل هذا هو العهد الذى أقرره مع بيت إسرائيل و بعد تلك الأيام أجعل شريعتي في افكارهم وأكتبها على قلوبهم، و أكون لهم إلهًا و هم يكونون لي شعبًا و لا يعلمون بعد كل واحد أهل عشيرته، و كل واحد أخاه قائلين: إعرفوا الرب لأنه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-mn-armya-alnby-s-31-31-34-6-s7-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 38100,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كلهم سيعرفوننى من صغيرهم إلى كبيرهم يقول الرب، لأنى أصفح عن ظلمهم و لا أذكر خطيئتهم منذ الأن.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-mn-armya-alnby-s-31-31-34-6-s7-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 2124075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

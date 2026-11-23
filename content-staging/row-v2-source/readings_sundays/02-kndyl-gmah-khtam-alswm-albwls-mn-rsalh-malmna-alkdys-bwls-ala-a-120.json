@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-120",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس من رسالة مُعلمنا القديس بولس إلى أهل رومية (15: 1 – 7)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-120-s120-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 120,
+            "shapeIndex": 0,
+            "shapeId": 121858,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " فيجب علينا نحن الأقوياء أن نحتمل ضعف الضعفاء ولا نرضى أنفسنا . فليرض كل واحد منا قريبه للخير لأجل البنيان. لأن المسيح أيضا لم يرض نفسه ، بل كما هو مكتوب تعييرات معيريك وقعت عليّ . لأن كل ما سبق فكتب ؛ كتب لأجل تعليمنا ، حتى بالصبر والتعزية بما فى الكتب يكون لنا رجاء . وليعطكم اله الصبر والتعزية أن تهتموا اهتماماً واحداً فيما بينكم بحسب المسيح يسوع ، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-120-s121-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 121,
+            "shapeIndex": 0,
+            "shapeId": 122882,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لكى تمجدوا الله أبا ربنا يسوع المسيح ، بنفس واحدة وفم واحد . لذلك اقبلوا بعضكم بعضا كما أن المسيح أيضا قبلنا لمجد الله.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-120-s121-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 121,
+            "shapeIndex": 1,
+            "shapeId": 122883,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3048000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعمة الله الآب فلتحل على أرواحنا يا آبائي و أخوتي آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

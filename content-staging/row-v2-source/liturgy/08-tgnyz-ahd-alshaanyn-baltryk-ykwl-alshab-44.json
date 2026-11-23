@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-s44-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 48130,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": -76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-s44-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 44,
+            "shapeIndex": 1,
+            "shapeId": 48131,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 914400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كاطا إيهوؤو نيم كاطا إيجوره الليلوياذوكسابترى كى إيو كى آجيو إبنيفماتى. كى نين كى آإى كى إسطوس إى أوناس طون إى أونون آمين الليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-s44-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 48132,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 912813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "النهارو الليلهلليلوياالمجد للآب والإبن  والروح القدس الآن وكل أوان وإلى دهر  الدهور آمين هلليلويا ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

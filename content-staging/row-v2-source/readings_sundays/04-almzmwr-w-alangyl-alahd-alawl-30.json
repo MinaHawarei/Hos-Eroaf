@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-alawl-30",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": -1524000,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هاتور1",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1593850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 64 : 10 - 11",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 25604,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 3,
+            "shapeId": 25605,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2451100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلتُروَ أتلامها و لتكثرْ أثمارُها . و تفرحُ بقطراتِها و تنبتُ . باركْ إكليلَ السنةِ بصلاحِكَ. و بقاعُك تمتلئُ مِنَ الدسمِ . "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 4,
+            "shapeId": 25606,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s30-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 30,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s31-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا لوقا البشير (8 : 4-15)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s31-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلما اجتمعَ جمعٌ كثيرٌ أيضاً مِنَ الذينَ جاءُوا إليهِ مِنْ كلِّ مَدينةٍ قالَ بمَثلٍ : خرجَ الزارعُ ليزرعَ زرعَهُ، و فيما هو يزرعُ سقطَ بعضٌ على الطريق فانداسَ و أكلتهُ طيورُ السماءِ  ، وسقطَ آخرٌ على الصخر فلما نبتَ جفَّ لأنهُ لم تكنْ لهُ رطوبة . و سقطَ آخرٌ في وسطِ الشوكِ فنبتَ مَعهُ الشوكُ و",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s31-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s32-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " خنقهُ . و سقطَ آخرٌ على الأرضِ الجيدةِ فلما نبتَ صنعَ ثمراً مئة ضعفٍ . قالَ هذا و نادى : مَنْ لهُ أذنانِ للسمعِ فليسمعْ . فسألهُ تلاميذهُ قائلينَ : ما عسى أن يكونَ هذا المثلُ . فقالَ لهم : أما انتم فقد أعطى أن تعرفوا أسرارَ ملكوتِ اللهِ ، و أما للباقينَ فكانَ يكلمهم بأمثالٍ حتى أنهم مبصرينَ لا يبصرونَ و سامعينَ لا يسمعونَ و لا يفهمونَ . و هذا هو المثلُ : الزرعُ هو كلامُ اللهِ ، و الذينَ على الطريقِ هم الذينَ يسمعونَ ثم يأتي إبليسُ وينزعُ الكلمة من قلوبهم ، لئلا يؤمنوا فيخلصوا . و الذينَ على",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s33-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 33,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصخر هم الذين متى سمِعوا يَقبلونَ الكلمة بفرحٍ . و هؤلاءِ ليسَ لهم أصلٌ فيؤمنونَ إلى حينٍ . و في وقتِ التجربةِ يرتدونَ ، و الذى سقط بينَ الشوكِ هم الذينَ يسمعونَ فيختنقونَ مِنْ همومِ الحياةِ و غِناها ولذاتِها و لا يثمرون ثمراً . و الذي سقطَ على الأرضِ الجيدةِ هم الذينَ يسمعونَ الكلمة فيَحفظونها في قلبٍ جيدٍ صالحٍ و يُثمرونَ بالصبر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s33-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 28675,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-30-s33-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 33,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

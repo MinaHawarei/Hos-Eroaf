@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-tks-lkan-ayd-alghtas-almgyd-2",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "طقس لقان عيد الغطاس المجيد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-tks-lkan-ayd-alghtas-almgyd-2-s2-sh0-r0-c0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ بعد خدمة رفع بخور عشية ، يتم عمل تمجيد أمام أيقونة القديس يوحنا المعمدان و أثناء ذلك يُملأ اللقان (كلمة يونانية تعني حوض) بالماء العذب.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-tks-lkan-ayd-alghtas-almgyd-2-s2-sh0-r0-c0-p1",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ و يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و تصلى تسبحة نصف الليل على الماء عند موضع اللقان في الخورس الثالث (مكان صلاة البصخة) ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-tks-lkan-ayd-alghtas-almgyd-2-s2-sh0-r0-c0-p2",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ و يرتلون الألحان الآتية",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

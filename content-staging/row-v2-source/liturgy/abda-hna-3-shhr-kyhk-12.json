@@ -1,0 +1,405 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-3-shhr-kyhk-12",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "3- شهر كيهك"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 12291,
+            "paragraphIndex": 0,
+            "leftEmu": 6397625,
+            "topEmu": 549275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من 1 كيهك إلى 27 كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 692696
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 3,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 692696
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 4,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 692696
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh5-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 5,
+            "shapeId": 12301,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 1989138
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "28 كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh5-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 5,
+            "shapeId": 12301,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 1989138
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برمون الميلاد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh6-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 6,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 2132856
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh7-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 7,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 2132856
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 8,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 2132856
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh10-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 10,
+            "shapeId": 12312,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 3422650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh10-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 10,
+            "shapeId": 12312,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 3422650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد الميلاد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh11-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 11,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101796,
+            "topEmu": 3573016
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد الميلاد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh14-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 14,
+            "shapeId": 40,
+            "paragraphIndex": 0,
+            "leftEmu": 44450,
+            "topEmu": 4964113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إذا جاء عيد الميلاد أو عيد الغطاس يوم أحد يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و إذا جاء العيد يوم إثنين يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و الأحد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-3-shhr-kyhk-12-s12-sh15-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 12,
+            "shapeIndex": 15,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 5631838,
+            "topEmu": 5138533
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة نصف الليل فى شهر كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

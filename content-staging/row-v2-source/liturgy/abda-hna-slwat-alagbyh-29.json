@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-slwat-alagbyh-29",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلوات الأجبية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة الساعة التاسعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 3423000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة الساعة السادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 2093852
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة الساعة الثالثة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh5-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 5,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 2093852
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh6-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 6,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 3423000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة نوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alagbyh-29-s29-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 29,
+            "shapeIndex": 8,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 134942,
+            "topEmu": 4752147
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة نصف الليل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

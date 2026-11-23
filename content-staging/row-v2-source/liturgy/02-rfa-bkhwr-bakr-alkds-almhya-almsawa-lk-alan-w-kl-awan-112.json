@@ -1,0 +1,497 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 0,
+            "shapeId": 116738,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 1,
+            "shapeId": 116739,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh1-p1",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 1,
+            "shapeId": 116739,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 3,
+            "shapeId": 116741,
+            "paragraphIndex": 0,
+            "leftEmu": 1295400,
+            "topEmu": 5699125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh4-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 4,
+            "shapeId": 116742,
+            "paragraphIndex": 0,
+            "leftEmu": 6264275,
+            "topEmu": 5699125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh6-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 6,
+            "shapeId": 116744,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh7-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 7,
+            "shapeId": 116745,
+            "paragraphIndex": 0,
+            "leftEmu": 2057400,
+            "topEmu": 5029200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب مرد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh8-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 8,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4411629
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s112-sh9-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 112,
+            "shapeIndex": 9,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 3676583
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "إفنوتي إفئيه شينهيت)",
+          "unresolved": {
+            "text": "طواف باكر (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s114-sh0-r0-c0-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 114,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2087563,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲛⲟⲩ) ⲉϥⲉ̀ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ ⲉϥⲉ̀ⲥ̀ⲙⲟⲩ ⲉⲣⲟⲛ : ⲉϥⲉ̀ⲟⲩⲱⲛϩ ̀ⲙⲡⲉϥϩⲟ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ ⲟⲩⲟϩ ⲉϥⲉ̀ⲛⲁⲓ ⲛⲁⲛ :"
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s114-sh0-r1-c0-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 114,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2087563,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليتراءف الله علينا ويباركنا، وليظهر وجهه علينا ويرحمنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s114-sh0-r1-c1-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 114,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2087563,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "إفئيه ",
+          "unresolved": {
+            "text": "إفنوتي شينهيت هارون إفئيه إسمو إيرون: إفئيه اواونه إمبيف هو إهري إيجون اووه إفئيه ناى نان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s114-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 114,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالخور بعد طرح المزمور فى باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s114-sh1-p1",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 114,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(مز 1:66)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s115-sh0-r0-c0-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 115,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲛⲟⲩ) ⲉϥⲉ̀ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ ⲉϥⲉ̀ⲥ̀ⲙⲟⲩ ⲉⲣⲟⲛ : ⲉϥⲉ̀ⲟⲩⲱⲛϩ ⲙ̀ⲡⲉϥϩⲟ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ ⲟⲩⲟϩ ⲉϥⲉ̀ⲛⲁⲓ ⲛⲁⲛ :"
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s115-sh0-r1-c0-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 115,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعرف في الأرض طريقك، وفي جميع الأمم خلاصك .  الليلويا . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alkds-almhya-almsawa-lk-alan-w-kl-awan-112-s115-sh0-r1-c1-p0",
+          "source": {
+            "file": "20 صوم الرسل/02 رفع بخور باكر .pptx",
+            "slide": 115,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيه إبچين سوئين إمبيك مويت هيچين إبكاهي: نيم بيك اوجاى خين ني إثنوس: الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

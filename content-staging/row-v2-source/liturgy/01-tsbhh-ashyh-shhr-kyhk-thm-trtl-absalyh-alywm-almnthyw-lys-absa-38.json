@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم تُرتل إبصالية اليوم المنتهي\u000bو ليس إبصالية اليوم التالي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-s38-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ̅ⲁ̅ⲗ. Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩ) ⲡⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-s38-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا، هلليلويا. المجد لإلهنا هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-s38-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: بي أو أُووفا بيَن نوتي بىَ: الليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-s38-sh1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/01 تسبحة عشية شهر كيهك.pptx",
+            "slide": 38,
+            "shapeIndex": 1,
+            "shapeId": 41991,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 4815244
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم تُرتل إبصالية اليوم المنتهيو ليس إبصالية اليوم التالي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

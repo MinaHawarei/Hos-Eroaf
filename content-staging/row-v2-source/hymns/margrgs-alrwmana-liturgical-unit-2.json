@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "margrgs-alrwmana-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "راك دقلديانوسعلي جهك النعمةجميلًا في شخصكتضئ مثل النجمة"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقال لك يا مختارانت من أي مكانأنا لي ثلاث اعوامما رأيت مثلك انسان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فما حاجتك عنديحتي أتيت الانتعال و أخبرنيانت من أي مكان"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بحق يسوع ربكتخبرني يا إنسانعن أبيك وجدككان وزيراً أو سلطان",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فقال له جاؤرجيوسأنا ابن انسطاسيوسوانا عبد لربيإيسوس بخرستوس"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كبادوكيا بلدناو نسبنا في فلسطينو فيها مرباناو فيها مقيمين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فقال له دقلديانوستعال أعبد الأوثانوبخر يا محروسوانا أكتب لك فرمان"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقال له جيؤرجيوسانا نسل الكرامكيف تأمرني يا منجوسأن أعبد الأوثان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فأمر دقلديانوسبتعذيب القديسوالأجناد قد عروهوضربوه بالدبابيس"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبع سنوات عدةيقاسي في الأتعابواحتمل كل شدةفي محبة رب الارباب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثلاث ميتات قد ماتلأجل اسمه القدوسوحبًا في رب القواتالمحيي كل النفوس"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفي رابع موتهمضي بالتهليلوأخذ الشهادةونال سبعة اكاليل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ظفر بالنعمةمن عند الرب القدوسونال اكليل الشهادةباشويس ابؤرو جيؤرجيوس"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لك يا بطليا قائد كل الفرسانيا من اجل إسمكخُزي عُباد الاوثان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لك يا قديسيا بن انسطاسيوسيا حبراً نفيسيا عبد ايسوس بخرستوس"
+        },
+        {
+          "id": "margrgs-alrwmana-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مارجرجس الرومانى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 1,
+            "leftEmu": 4495800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير اسمك في افواهكل المؤمنينالكل يقولون يا الهمارجرجس اعنا اجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

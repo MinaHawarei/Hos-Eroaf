@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-ghrwb-wnwm-8-almzmwr-almayh-walraba-walashrwn-26",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(8) المزمور المائة والرابع والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-8-almzmwr-almayh-walraba-walashrwn-26-s26-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 26,
+            "shapeIndex": 1,
+            "shapeId": 143363,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المتوكلون على الرب مثل جبل صهيون لا يتزعزع إلى الأبد، الساكن في أورشليم. الجبال حولها، والرب حول شعبه من الآن والى الأبد. الرب لا يترك عصا الخطاة تستقر على نصيب الصديقين، لكي لا يمد الصديقون أيديهم إلى الإثم. أحسن يا رب إلى الصالحين والى المستقيمي القلوب. أما الذين يميلون إلى العثرات فينزعهم الرب مع فعلة الإثم. والسلام",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

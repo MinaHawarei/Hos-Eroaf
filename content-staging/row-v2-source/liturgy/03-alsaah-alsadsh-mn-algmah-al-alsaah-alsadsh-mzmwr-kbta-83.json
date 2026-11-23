@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة -مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-s83-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 1,
+            "shapeId": 73731,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 37 : 21 , 22",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-s83-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 2,
+            "shapeId": 73732,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 736600
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲩⲃⲉⲣⲃⲱⲣⲧ ⲉ̀ⲃⲟⲗ ⲁ̀ⲛⲟⲕ ⲡⲓⲙⲉⲛⲣⲓⲧ : ⲙ̀ⲫⲣⲍ; ⲛ̀ⲟⲩⲣⲉϥⲙⲱⲟⲩⲧ ⲉϥⲟⲣⲉⲃ : ⲟⲩⲟϧ ⲁⲩ;ⲓϥⲧ ⲉⲧⲁϣⲁⲣϭ : ⲙ̀ⲡⲉⲣⲝⲁⲧⲛ̀ϣⲱⲕ Ⲡ̀̀ ⲡⲁⲛⲟⲩ; : ⲁⲗ?"
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-s83-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 3,
+            "shapeId": 73733,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 2565400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رفضوني أنا الحبيب، مثل ميت مرذول وجعلوا مساميراً في جسدي. فلا تهملني ياربي وإلهي. هلليلويا."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-s83-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 4,
+            "shapeId": 73734,
+            "paragraphIndex": 0,
+            "leftEmu": -4763,
+            "topEmu": 2565400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "افرفورت ايفول أنوك بي منريت : امفريتي انوريف موؤوت ايفوريب : أووه أفتيفت إتاساركس : امبرخات انسوك ابشويس بانوتي : الليلويا"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-ars-kana-alglyl-ykwl-alkahn-108",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-ykwl-alkahn-108-s108-sh0-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 108,
+            "shapeIndex": 0,
+            "shapeId": 113666,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-ykwl-alkahn-108-s108-sh1-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 108,
+            "shapeIndex": 1,
+            "shapeId": 113667,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه آ أوأون إنني إستي تيريون إنتيه نين إبسيشي أووه مارين إير إب إمبشا إنشوبي او مونون إنريف صوتيم آللا إنريف إريى أون إننيك أو آه صاهني إثؤواب كاطا إبتي ماتي إمفنوتي بيك يوت إن أغاثوس فاي إيتيك إك إسمارؤوت نيماف نيم بي ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-ykwl-alkahn-108-s108-sh2-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 108,
+            "shapeIndex": 2,
+            "shapeId": 113668,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و افتح حواس نفوسنا و لنستحق أن نكون ليس فقط سامعين بل عاملين أيضاً بأوامرك المُقدَّسة كمسرة الله أبيك الصالح هذا الذي أنت مُبارك معه، مع الروح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

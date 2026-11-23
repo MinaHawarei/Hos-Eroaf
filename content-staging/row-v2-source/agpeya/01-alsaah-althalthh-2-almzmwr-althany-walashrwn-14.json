@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alsaah-althalthh-2-almzmwr-althany-walashrwn-14",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(2) المزمور الثاني والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alsaah-althalthh-2-almzmwr-althany-walashrwn-14-s14-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/01 الساعة الثالثة.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12291,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 873125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الرب يرعاني فلا يعوزني شئ. في مراع خضر يسكنني، إلى ماء الراحة يوردني. يرد نفسي. يهدني إلى سبل البر من أجل اسمه. إن سلكت في وسط ظلال الموت فلا أخاف شرا، لأنك أنت معي. عصاك وعكازك هما يعزيانني. هيأت قدامى مائدة تجاه مضايقي. مسحت بالزيت رأسي، وكأسك روتني بقوة. ورحمتك تدركني جميع أيام حياتي، ومسكني في بيت الرب إلى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

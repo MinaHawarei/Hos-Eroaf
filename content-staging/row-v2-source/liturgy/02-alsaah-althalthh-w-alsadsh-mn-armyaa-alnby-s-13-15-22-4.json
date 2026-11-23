@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-mn-armyaa-alnby-s-13-15-22-4",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أرمياء النبي ص 13: 15 – 22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-armyaa-alnby-s-13-15-22-4-s4-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 741363
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمعوا وتأملوا ولا تترفعوا لأن الرب قد تكلم، مجدوا الرب إلهكم قبل أن يصير ظلاما وقبل أن تعثر أرجلكم على الجبال العتمة، فترقبون النور ويكون هناك ظل الموت، وتترك ظلامًا دامسًا فإن لم تسمعوا ذلك فستبكي نفوسكم في الخفاء من جهة خزيكم وتذرف أعينكم دموعا، لأنه قد سحق قطيع الرب. قل للملك والأعزاء تواضعوا واجلسوا لأنه قد نزع تاج مجدكم عن رؤوسكم. قد أغلقت مدن التيمن وليس من فاتح لها. سبيت يهوذا ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-armyaa-alnby-s-13-15-22-4-s5-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بأكملها سبيًا عظيمًا عن أخرها بالتمام. ارفعي عينيك يا أورشليم وانظري إلى المقبلين إليك من الشمال، أين القطيع الذي أعطى لك؟ أين غنم مجدك؟ ماذا تقولين عندما يفتقدك؟ لأنك أنت قد علمتيهم تعليمًا بأن يقوموا عليك منذ البدء. أفلا تأخذك الأوجاع كالمرأة التي تلد وإن قلت في قلبك: كيف أصابني هذا؟ فهو من أجل كثرة ظلمك. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-mn-armyaa-alnby-s-13-15-22-4-s5-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 5,
+            "shapeIndex": 1,
+            "shapeId": 6147,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 4878387
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجدًا للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

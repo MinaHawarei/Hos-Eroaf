@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-ykwl-alshmas-37",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-ykwl-alshmas-37-s37-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 37,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ykwl-alshmas-37-s37-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 37,
+            "shapeIndex": 1,
+            "shapeId": 36867,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 788988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بروس إڤكصاستيه إيبيرتون آجيون تيميون ذورون طوطون كيه ثي سيئون إيمون كيه بروس فيه روندون (كيريه ليسون)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ykwl-alshmas-37-s37-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 37,
+            "shapeIndex": 2,
+            "shapeId": 36868,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 792163
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلوا من أجل هذه القرابين المُقَدَّسة الكريمة وتقدماتنا والذين قدموها(يا رب ارحَمْ)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

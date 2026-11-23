@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alansrh-alangyl-mn-bsharh-malmna-ywhna-7-37-44-122",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا يوحنا ( 7 : 37 ـ 44 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alansrh-alangyl-mn-bsharh-malmna-ywhna-7-37-44-122-s122-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 122,
+            "shapeIndex": 1,
+            "shapeId": 128003,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفي اليوم الأخير مِنَ العيد الكبير وقف يسوع وصاح قائلاً: \" مَنْ يعطش فليُقبِل إليَّ ليشرب. مَنْ يؤمن بي، كما قال الكتابُ تَجري مِنْ بَطنهِ أنهارُ ماء الحياة \". قال هذا عن الرُّوح الذي كان المُؤمِنُون بهِ مُزمِعينَ أنْ يَقبلُوهُ، لأنَّ الرُّوح القدس لم يكُن قد حلّ بعدُ، لأنَّ يسوع لمْ يكُن قد تمجَّد بعدُ. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-alangyl-mn-bsharh-malmna-ywhna-7-37-44-122-s122-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 122,
+            "shapeIndex": 2,
+            "shapeId": 128004,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alansrh-alangyl-mn-bsharh-malmna-ywhna-7-37-44-122-s123-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 123,
+            "shapeIndex": 0,
+            "shapeId": 129026,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وقوم مِنَ الجمع لمَّا سَمِعُوا هذا الكلام كانوا يقولون: \" هذا هو النَّبيُّ حقاً \". وآخرُون قالوا: \" هذا هو المسيح! \". وآخرُون قالوا: \" هل يأتي المسيح مِنَ الجليل؟ ألم يقُل الكتابُ إنَّهُ مِنْ نَسل داود يأتي المسيح، مِنْ بيت لحم، القرية التي كان داود فيها؟ \" فحدث انشقاقٌ في الجمع مِنْ أجله. وكان قومٌ مِنهُم يُريدون أنْ يُمسِكُوهُ، ولكن لمْ يقدر أحدٌ أنْ يُلقي عليهِ يديهِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alansrh-alangyl-mn-bsharh-malmna-ywhna-7-37-44-122-s123-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/01 عشية عيد العنصرة.pptx",
+            "slide": 123,
+            "shapeIndex": 1,
+            "shapeId": 129027,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5124450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

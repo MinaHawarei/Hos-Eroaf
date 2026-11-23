@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alsghyrh-ykwl-alshab-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 63360,
+            "topEmu": 2712960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خين أو آريه إيروف نان إن هان ميش إنرومبى نيم هانسيو إنهرينى كون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 5181480,
+            "topEmu": 2712960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حفظاً إحفظه لنا سنين كثيرة وأزمنة سالمة ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 3,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1905120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 4,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": -76320
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh5-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 5,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 1619280,
+            "topEmu": 665280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى إليسون ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-s3-sh6-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 6,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 6300720,
+            "topEmu": 593640
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا رب إرحم ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

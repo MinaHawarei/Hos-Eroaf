@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "استشهاد الأربعة أراخنة بإسنا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-s183-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 183,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفيه أيضاً من سنة 19 للشهداء ( 303م )، استشهد الأربعة أراخنة بإسنا، ففي عودة الوالي إريانوس إلى إسنا للمرة الثانية، قابله الأربعة أراخنة أوسافيوس وسامان وهرواج وباخوش، وقد كانوا من رؤساء إسنا وكتّابها والمشرفين على أمورها، وكانوا يعطون الفقراء والمساكين ويعولون الأرامل والأيتام، فوقفوا أمام الوالي معترفين بإيمانهم بالسيد المسيح غير مبالين بالتهديد والتعذيب، فأمر الوالي بتعذيبهم عذاباً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-s184-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 184,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وحشياً فلم يتزعزعوا عن إيمانهم. أخيراً أمر الوالي بقطع رؤوسهم فنالوا أكاليل الشهادة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-s184-sh0-p1",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 184,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة صلواتهم فلتكن معنا آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

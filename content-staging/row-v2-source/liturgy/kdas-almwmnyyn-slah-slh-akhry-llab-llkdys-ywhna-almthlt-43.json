@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-slah-slh-akhry-llab-llkdys-ywhna-almthlt-43",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة صلح أخري للآب للقديس يوحنا المثلث الطوبي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-slah-slh-akhry-llab-llkdys-ywhna-almthlt-43-s43-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 43,
+            "shapeIndex": 1,
+            "shapeId": 45059,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عالٍ فوق كلِّ قوة النطق وكل فكر العقل غني مواهبك يا سيدنا. لأنَّ ما أخفيته عن الحكماءِ والفهماء هذا أعلنته لنا نحن الأطفال الصغار، وما اشتهي الأنبياء والملوك ان يروا و لم يروا، هذا أنعمت به علينا نحن الخطاة. لكي نخدمه ونتطهر بواسطته عندما أقمت لنا تدبير إبنك الوحيد الجنس والسر الخفي الذي لهذه الذبيحة. هذه التي ليس دمُ الناموس حولها ولا برُّ الجسد. أما الخروف فروحي و أما السكين فعقلية وغير جسمية هذه الذبيحة",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

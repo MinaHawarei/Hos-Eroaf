@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-alawl-26",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1 أمشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور (5:96،3)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 3,
+            "shapeId": 26629,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الاعترافُ و البهاءُ قدَّامَهُ . الطهرُ و الجلالُ العظيمُ في قـُدسِهِ . لأنَّ الربَّ عَظيمٌ و مُسبَّحٌ جداً . و مَهوبٌ على كلِّ الآلهةِ . "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 4,
+            "shapeId": 26630,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s26-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 26,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s27-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا البشير ( 22:6ـ27)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s27-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 28675,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s27-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 28676,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و في الغدِ لما رَأى الجمعُ الواقفُ عِندَ عبرِ البحرِ، أنهُ لم تكنْ هناكَ سفينة ٌ أخرى سِوى واحدةً . و أنَّ يسوعَ لم ينزلْ في السفينةِ معَ تلاميذِهِ ، بل مَضى تلاميذهُ وَحدهم . غيرَ أنهُ جاءَت سفنٌ أخرى مِنْ طبرية ، إلى قـُربِ الموضعِ الذي أكلوا فيهِ الخبزَ إذ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s28-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 28,
+            "shapeIndex": 0,
+            "shapeId": 29698,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " شكرَ الرَّبُ . فلما رَأى الجمعُ أنَّ : يسوعَ ليسَ موجودٌ هناكَ و لا أيضاً تلاميذه نزلوا هم أيضاً في السفنِ ، و جاءَوا إلى كفرِ ناحومَ يَبحثونَ عَن يسوع . و لما وَجدوه في عبرِ البحرِ، قالوا لهُ : يا مُعلم متى أتيتَ إلى هُنا . أجابهم يسوع و قالَ لهم: الحقَّ الحقَّ أقولُ لكم : تطلبونني ليسَ لأنكم رأيتم آياتٍ ، بل لأنكمْ أكلتمْ مِنَ الخبزِ فشبعتُم . اعملوا لا للطعامِ البائدِ بل للطعامِ الباقي للحياةِ الأبديةِ ، الذي يُعطيهِ لكمْ ابنُ البشرِ. لأنَّ هذا قد ختَمَه اللهُ الآبُ . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s28-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 28,
+            "shapeIndex": 1,
+            "shapeId": 29699,
+            "paragraphIndex": 0,
+            "leftEmu": 3048000,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alawl-26-s28-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 28,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-angyl-lwka-2-29-32-158",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(إنجيل لوقا 2: 29-32)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-angyl-lwka-2-29-32-158-s158-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 158,
+            "shapeIndex": 1,
+            "shapeId": 153603,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن يا سيدي، تطلق عبدك بسلام حسب قولك، لأن عيني قد أبصرتا خلاصك الذي أعددته قدام جميع الشعوب. نورًا تجلى للأمم، ومجدا لشعبك إسرائيل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "07-nsf-allyl-angyl-lwka-2-29-32-158-s158-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/07 نصف الليل.pptx",
+            "slide": 158,
+            "shapeIndex": 2,
+            "shapeId": 153604,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3894138
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

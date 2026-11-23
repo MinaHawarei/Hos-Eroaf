@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-azh-labyna-alkdys-alanba-athnasyws-alrsw-42",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عظة لأبينا القديس الأنبا أثناسيوس الرسولى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-azh-labyna-alkdys-alanba-athnasyws-alrsw-42-s42-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 42,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 771525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لأن المسيح جاء بذاته ولمحبته مات عنا لأنه لم يخلقنا نحن الخطاة مثل آدم ويصيرنا بشراً فقط بل لما أهلكنا أنفسنا بالخطية جاء وتألم عنا وأحيانا بمحبته لأنه قد جاء إلينا كطبيب معلناً لنا ذاته لأنه لم يأتي لنا كمرضى بل كموتى بهذا لم يشفنا نحن المرضى بل أقامنا نحن الأموات الذين ابتلعنا الموت ففكنا من رباطاته. . لهذا مات المسيح الرب عنا لكى نحيا معه إلى الأبد لأنه إن لم يكن الرب قد شارك البشرية فى آلامها فكيف يخلص الإنسان لأن"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-azh-labyna-alkdys-alanba-athnasyws-alrsw-42-s43-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 43,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الموت سقط تحت أقدام المسيح وانهزم وهو مسبى مضطرب والجحيم مع قوته رجع إلى خلف لما سمع صوت الرب ينادى الأنفس قائلاً: أخرجوا من وثاقكم أيها الجالسون فى الظلمة و ظلال الموت أخرجوا من وثاقكم أنا أبشركم بالحياة لأنى أنا هو المسيح إبن الله الأبدي. "
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-azh-labyna-alkdys-alanba-athnasyws-alrsw-42-s43-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 43,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4154488
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنختم عظة أبينا القديس الأنبا أثناسيوس الرسولى الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

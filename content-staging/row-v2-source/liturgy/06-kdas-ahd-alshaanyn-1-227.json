@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-1-227",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-1-227-s227-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 227,
+            "shapeIndex": 1,
+            "shapeId": 217091,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-1-227-s227-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 227,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-1-227-s227-sh3-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 227,
+            "shapeIndex": 3,
+            "shapeId": 217095,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(المزمور 81: 1 ـ 3 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-1-227-s227-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 227,
+            "shapeIndex": 4,
+            "shapeId": 217096,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بوّقوا في رأس الشهر بالبوق . في يوم عيدكم المشهور . ابتهجوا بالله معيننا . هللوا لإله يعقوب . خذوا مزماراً و اضربوا دفاً . مزماراً مُطرباً مع قيثار . "
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-1-227-s227-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 227,
+            "shapeIndex": 5,
+            "shapeId": 217097,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 4492625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

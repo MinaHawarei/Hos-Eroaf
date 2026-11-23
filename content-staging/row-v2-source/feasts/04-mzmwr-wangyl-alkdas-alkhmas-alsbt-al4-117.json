@@ -1,0 +1,330 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السبت الـ4"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السبت 4",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 14 : 5 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 2,
+            "shapeId": 30724,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 152400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 3,
+            "shapeId": 30725,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " فاعل الشر مرذول أمامه. ويمجد الذينيتقون الرب."
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 4,
+            "shapeId": 30726,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4189750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s117-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 117,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s118-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 118,
+            "shapeIndex": 0,
+            "shapeId": 31746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من يوحنا ( 7 : 14 ـ 24 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s118-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 118,
+            "shapeIndex": 1,
+            "shapeId": 31747,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s118-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 118,
+            "shapeIndex": 2,
+            "shapeId": 31748,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وعند إنتصاف العيد صعد يسوع إلى الهيكل وكان يعلم وكان اليهود يتعجبون قائلين كيف هذا يعرف الكتاب ولم يتعلم. أجابهم يسوع وقال تعليمي انا ليس هو لي بل للذي أرسلني. فمن يصنع إرادة الذى أرسلني يعرف تعليمي هل هو من الله أم انا اتكلم من نفسي. من يتكلم من نفسه يطلب مجد"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s119-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 119,
+            "shapeIndex": 0,
+            "shapeId": 33794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نفسه. أما من يطلب مجد الذى أرسله فهو صادق وليس فيه ظلم. أليس موسى أعطاكم الناموس وليس أحد منكم يعمل بالناموس لماذا تطلبون أن تقتلوني. أجاب الجمع وقالوا بك شيطان. من يطلب ان يقتلك. اجاب يسوع و قال لهم عملًا واحدًا عملت فتتعجبون جميعًا. من أجل هذا اعطاكم موسى الختان وليس الختان من موسى بل من الآباء لتختنون الانسان في السبت. فإن كان الانسان يقبل الختان فى السبت لئلا ينقض ناموس موسى فلما تسخطون عليّ. لأني ابرأت إنسانًا كله فى السبت."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s120-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 120,
+            "shapeIndex": 0,
+            "shapeId": 33794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لا تحكموا بحسب الوجوه بل احكموا حكمًا عادلًا."
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s120-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 120,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 769441
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alsbt-al4-117-s120-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/04 مزمور وانجيل القداس الخماسين المقدسة.pptx",
+            "slide": 120,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

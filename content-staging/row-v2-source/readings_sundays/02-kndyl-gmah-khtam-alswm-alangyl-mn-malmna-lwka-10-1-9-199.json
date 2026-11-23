@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-lwka-10-1-9-199",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مُعلمنا لوقا ( 10 : 1 – 9 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-lwka-10-1-9-199-s199-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 199,
+            "shapeIndex": 1,
+            "shapeId": 202755,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-lwka-10-1-9-199-s199-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 202756,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " وبعد ذلك عين الرب سبعين آخرين أيضاً. و أرسلهم إثنين إثنين أمام وجهه إلى كل مدينة وموضع حيث كان مزمعاً أن يأتى . فقال لهم : إن الحصاد كثير ، ولكن الفعلة قليلون . فاطلبوا من رب الحصاد أن يرسل فعلة إلى حصاده . اذهبوا ؛ ها أنا أرسلكم مثل حملان بين ذئاب . لا تحملوا"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-lwka-10-1-9-199-s200-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 200,
+            "shapeIndex": 0,
+            "shapeId": 203778,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " كيسا ولا مزودا ولا أحذية، ولا تسلموا على أحد فى الطريق . وأى بيت دخلتموه فقولوا أولاً سلام لهذا البيت. فإن كان هناك ابن سلام ليحل سلامكم عليه و إلا فيرجع إليكم . وأقيموا فى هذا البيت آكلين وشاربين مما عندهم ، لان الفاعل مستحق أجرته . لا تنتقلوا من بيت إلى بيت. وأي مدينة دخلتموها وقبلوكم . فكلوا مما يقدم لكم . واشفوا المرضى الذين فيها ، وقولوا لهم قد اقترب منكم ملكوت الله\". "
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-lwka-10-1-9-199-s200-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 200,
+            "shapeIndex": 1,
+            "shapeId": 203779,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

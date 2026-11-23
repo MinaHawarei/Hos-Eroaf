@@ -1,0 +1,384 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 0,
+            "shapeId": 142338,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 1,
+            "shapeId": 142339,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh1-p1",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 1,
+            "shapeId": 142339,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 3,
+            "shapeId": 142341,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 4,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 3878229
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s137-sh5-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 137,
+            "shapeIndex": 5,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3124200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية و باكر (إنثوك بيه ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s139-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 139,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2163763,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛ;ⲟⲕ ⲡⲉ ⲫ) ̀ϥⲉⲣϣⲁⲩ ⲛⲁⲕ ̀ⲛϫⲉ ⲡⲓϫⲱ ϧⲉⲛ Ⲥⲓⲱⲛ: ⲉⲩⲉ̀) ⲛⲁⲕ ̀ⲛϩⲁⲛⲉⲩ,ⲏ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ:"
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s139-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 139,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2163763,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لك ينبغي التسبيح يا الله في صهيون. و لم توفي النذور في أورشليم،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s139-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 139,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2163763,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوك بيه إفنوتى إف أرشاف ناك إنجيه بى جو خين سيون: إف ايه تى ناك إن هان إفشى خين يروساليم:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s139-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 139,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالخور بعد طرح المزمور فى عشية و باكر عيد الصليب (مز 2-1: 65)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s140-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲥⲱⲧⲉⲙ ⲫ) ⲉⲧⲁⲡ̀ⲣⲟⲥⲉⲩ,ⲏ: ϫⲉ ⲥⲉⲛⲏⲟⲩ ϩⲁⲣⲟⲕ ⲛ̀ϫⲉ ⲥⲁⲣⲝ ⲛⲓⲃⲉⲛ. ̅Ⲁ̅Ⲗ"
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s140-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "استمع يا الله صلواتي، لأنه إليك يأتي بشرٍ. هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alkds-almhya-almsawa-lk-alan-w-kl-awan-137-s140-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سوتيم إفنوتى ايه طا ابروس افشى: جيه سيه نيو هاروك انجيه ساركس نيفين: الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

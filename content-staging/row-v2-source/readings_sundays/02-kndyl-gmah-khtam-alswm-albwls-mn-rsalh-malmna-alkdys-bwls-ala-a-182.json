@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-182",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس من رسالة مُعلمنا القديس بولس إلى أهل رومية (8: 14 – 21)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-182-s182-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 182,
+            "shapeIndex": 0,
+            "shapeId": 185346,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لأن كل الذين ينقادون بروح الله فأولئك هم أبناء الله. إذ لم تأخذوا روح العبودية أيضاً للخوف ، بل أخذتم روح التبني الذى به نصرخ يا أبانا الآب . والروح نفسه أيضاً يشهد لأروحنا أننا أولاد الله . فإن كنا أولاداً ؛ فإننا ورثة أيضاً . ورثة الله، ووارثون مع المسيح. إن كنا نتألم معه لكى نتمجد أيضا معه ، فإني أحسب أن آلام الزمان الحاضر ، لا تقاس بالمجد العتيد أن يستعلن فينا . لأن إنتظار",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-182-s183-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 183,
+            "shapeIndex": 0,
+            "shapeId": 186370,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الخليقة يتوقع استعلان أبناء الله ، إذ أخضعت الخليقة للباطل , ليس طوعا من أجل الذى أخضعها على الرجاء لأن الخليقة نفسها أيضا ستعتق من عبودية الفساد إلى حرية مجد أولاد الله .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-albwls-mn-rsalh-malmna-alkdys-bwls-ala-a-182-s183-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 183,
+            "shapeIndex": 1,
+            "shapeId": 186371,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2778125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعمة الله الآب فلتحل على أرواحنا يا آبائي و أخوتي آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

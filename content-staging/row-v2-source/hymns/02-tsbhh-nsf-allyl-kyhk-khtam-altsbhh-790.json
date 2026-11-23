@@ -1,0 +1,1297 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790",
+  "family": "hymns",
+  "type": "hymn",
+  "titles": {
+    "ar": "ختام التسبحة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2286000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫ̀ⲛⲟⲩ) ⲛⲁⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2286000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياالله ارحمنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2286000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتى ناى نان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh2-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁ̀ⲙⲏⲛ Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ (̅ⲅ)"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh2-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أمين يارب إرحم (3)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh2-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أمين كيريى ليسون (3)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh3-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3733800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲫ̀ⲛⲟⲩ) ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh3-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3733800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياالله اسمعنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh3-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3733800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتى سوتيم ايرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh4-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5287963,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫ̀ⲛⲟⲩ) ⲥⲟⲙⲥ ⲉ̀ⲣⲟⲛ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh4-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5287963,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا الله أُنظر إلينا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s790-sh4-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 790,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5287963,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتي سومس إيرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫ̀ⲛⲟⲩ) ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲩⲛ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا الله تراءف علينا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتي شيَنهيت خارون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh1-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲛⲟⲛ ϧⲁ ⲡⲉⲕⲗⲁⲟⲥ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh1-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " نحن شعبك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh1-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آنون خابيك لاؤس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh2-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲫ̀ⲛⲟⲩ) ϫⲟⲩϣⲧ ⲉ̀ⲣⲟⲛ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh2-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يا الله إطَّلع علينا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh2-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفنوتي جوشت إيرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh3-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲛⲟⲛ ϧⲁ ⲡⲉⲕⲡ̀ⲗⲁⲥⲙⲁ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh3-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نحن جبلتك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s791-sh3-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 791,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آنون خابيك إبلازما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲁϩⲙⲉⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ⲟⲩϩ̀ⲃⲱⲛ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نجنا من الغلاء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ناهمين ايڤول ها أُو إهفون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh1-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁ̀ⲛⲟⲛ ϧⲁ ⲛⲉⲕⲉ̀ⲃⲓⲁⲓⲕ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh1-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نحن عبيدك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh1-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آنون خا نيك إفي آيك ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh2-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲩ̀ⲓⲟⲥ :ⲉⲟⲥ ⲛ̀;ⲟⲕ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh2-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت إبن الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh2-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيّوس ثي اوس إنثوك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh3-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲁϩⲙⲉⲛ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲉⲛϫⲁϫⲓ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh3-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نجنا من أعدائنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s792-sh3-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 792,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ناهمين ايڤول خين نين جاجي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 33338,
+            "topEmu": 3556000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉⲙⲡⲉⲛϣⲓⲛⲓ ϧⲉⲛ ⲡⲉⲕⲟⲩϫⲁⲓ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 33338,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعهدنا بخلاصك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 33338,
+            "topEmu": 3556000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جيم بين شينى خين بيك أوجاى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh1-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 1,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϩ ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh1-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 1,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وإغفر لنا خطايانا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh1-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 1,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه كانين نوفي نان ايڤول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh2-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲛⲛⲁϩ) ⲉ̀ⲣⲟⲕ"
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh2-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمنا بك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh2-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنّاهتي إيروك ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh3-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ (ⲁⲕⲓ̀) ⲁⲕⲥⲱ) ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh3-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنك (أتيت) وخلصتنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s793-sh3-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 793,
+            "shapeIndex": 3,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1778000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جيه )أكى( أك سوتي إمّون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-khtam-altsbhh-790-s794-sh0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 794,
+            "shapeIndex": 0,
+            "shapeId": 429058,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قدوس قدوس قدوس رب الصباؤوت السماء والأرض مملوءتان من مجدك وكرامتك إرحمنا يا الله الآب ضابط الكل أيها الثالوث القدوس إرحمنا أيها الرب إله القوات كن معنا لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك. حل وأغفر وإصفح لنا يا الله عن سيئاتنا التي صنعناها بإرادتنا والتي صنعناها بغير إرادتنا التي فعلناها بمعرفة والتى فعلناها بغير معرفة الخفية والظاهرة يا رب إغفرها لنا من أجل إسمك القدوس الذى دعي علينا كرحمتك يارب وليس كخطايانا.وإجعلنا مستحقين أن نقول بشكر: أبانا الذى في السموات...إلخ. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

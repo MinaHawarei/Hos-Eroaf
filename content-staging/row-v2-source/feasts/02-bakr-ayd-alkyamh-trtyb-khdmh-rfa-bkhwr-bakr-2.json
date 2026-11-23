@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alkyamh-trtyb-khdmh-rfa-bkhwr-bakr-2",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ترتيب خدمة رفع بَخُور باكر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alkyamh-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ لا تصلى تسبحة باكر، لا مزامير ولا ذكصولوجية باكر (لأنها تقال \"السبع طرائق\" في رفع البخور)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p2",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يفتح الكاهن سِتر الهيكل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p3",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 3,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يكشف رأسه و يسجد أمام باب الهيكل المقدس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkyamh-trtyb-khdmh-rfa-bkhwr-bakr-2-s2-sh0-r0-c0-p4",
+          "source": {
+            "file": "15 عيد القيامة/02 باكر عيد القيامة.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 4,
+            "leftEmu": 0,
+            "topEmu": 822325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يضرب ميطانية نحو الكهنة الشركاء و الشمامسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

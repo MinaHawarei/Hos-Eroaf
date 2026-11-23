@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 0,
+            "shapeId": 113666,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 1,
+            "shapeId": 113667,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh1-p1",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 1,
+            "shapeId": 113667,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh3-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 3,
+            "shapeId": 113669,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh4-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 4,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 120267,
+            "topEmu": 4564029
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s108-sh5-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 108,
+            "shapeIndex": 5,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 120265,
+            "topEmu": 3810000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية و باكر (إنثوك بيه إفنوتى ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s110-sh0-r0-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 110,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲛ;ⲟⲕ Ⲫ) ̀ϥⲉ̀ⲣϣⲁⲩ ⲛⲁⲕ: ̀ⲛϫⲉ ⲡⲓϫⲱ ϧⲉⲛ Ⲥⲓⲱⲛ: ⲉⲩⲉ̀) ⲛⲁⲕ ̀ⲛϩⲁⲛⲉ̀ⲩ,ⲏ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ:"
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s110-sh0-r1-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 110,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لك ينبغى التسبيح يا اللـه في صهيون ولك توفى النـذور في أورشليم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s110-sh0-r1-c1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 110,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوك بيه إفنوتى إف أرشاف ناك إنجيه بى جو خين سيون: إف ايه تى ناك إن هان إفشى خين يه روساليم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s110-sh1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 110,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالبخور بعد طرح المزمور فى عشية أو باكر ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s111-sh0-r0-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 111,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1046163,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲥⲱⲧⲉⲙ Ⲫ) ⲉ̀ⲧⲁⲡ̀ⲣⲟⲥⲉ̀ⲩ,ⲏ: ϫⲉ ⲥⲉⲛⲏⲟⲩ ϩⲁⲣⲟⲕ ⲛ̀ϫⲉ ⲥⲁⲣⲝ ⲛⲓⲃⲉⲛ."
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s111-sh0-r1-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 111,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1046163,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إستمع يا اللـه صلواتى، لأنه إليك يأتى كل بشر.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s111-sh0-r1-c1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 111,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1046163,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سوتيم إفنوتى إيه طا بروس إفشى: جيه سيه نيو هاروك إنجيه صاركس نيفين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alkds-almhya-almsawa-lk-alan-w-kl-awan-108-s111-sh1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 111,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

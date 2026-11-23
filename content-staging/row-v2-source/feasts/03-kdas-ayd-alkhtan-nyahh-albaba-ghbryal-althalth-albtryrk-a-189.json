@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-nyahh-albaba-ghbryal-althalth-albtryrk-a-189",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نياحة البابا غبريال الثالث البطريرك السابع والسبعين من بطاركة الكرازة المرقسية."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-ghbryal-althalth-albtryrk-a-189-s189-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 189,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفيه أيضاً من سنة 987 للشهداء ( 1271م ) تنيَّح البابا غبريال الثالث البطريرك السابع والسبعون من بطاركة الكرازة المرقسية، وقد قام بعمل الميرون المقدس في كنيسة العذراء – المعلقة – بمصر القديمة، واشترك معه الأساقفة، وذلك خلال فترة حبريته التي لم تتجاوز السنتين، ثم تنيَّح بسلام ودُفن بكنيسة الشهيد مرقوريوس أبى سيفين بمصر القديمة. بركة صلواته فلتكن معنا. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

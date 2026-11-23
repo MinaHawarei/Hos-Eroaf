@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-aylya-alnby-1-ml-18-36-39-91",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "تسبحة إيليا النبي (1 مل 18 : 36 – 39)"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-aylya-alnby-1-ml-18-36-39-91-s91-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 91,
+            "shapeIndex": 1,
+            "shapeId": 98307,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكان عند اصعاد التقدمة أن إيليا النبي تقدم وقال: أيها الرب إله إبراهيم واسحق وإسرائيل ليعلم اليوم أنك أنت الله في إسرائيل. وأني أنا عبدك وبأمرك قد فعلت كل هذه الأمور. استجب لي يا رب. استجب لي ليعلم هذا الشعب أنك أنت الرب الإله وأنك انت حولت قلوبهم ورجعوا فسقطت نار الرب وأكلت المحرقة والحطب والحجارة والتراب ولحست المياه التي في القناة. فلما رأي جميع الشعب ذلك سقطوا على وجوههم وقالوا الرب هو الله .",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-aylya-alnby-1-ml-18-36-39-91-s91-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 91,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6211888
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

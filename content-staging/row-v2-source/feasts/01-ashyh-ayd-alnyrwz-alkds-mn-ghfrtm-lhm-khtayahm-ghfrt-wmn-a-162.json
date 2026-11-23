@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-alkds-mn-ghfrtm-lhm-khtayahm-ghfrt-wmn-a-162",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس من غفرتم لهم خطاياهم غفرت ومن أمسكتموها عليهم أمسكت انت الآن أيضاً يا سيدنا من قبل رسلك الأطهار أنعمت على الذين يعملون في الكهنوت كل زمان في كنيستك المقدسة أن يغفروا الخطايا على الأرض ويربطوا ويحلوا كل رباطات الظلم الآن أيضاً نسأل ونطلب من صلاحك يا محب البشر عن عبيدك أبائي وأخوتي وضعفي هؤلاء المنحنين برؤوسهم أمام مجدك المقدس إرزقنا رحمتك وأقطع كل رباطات خطايانا وإن كنا أخطأنا إليك في شيء بعلم أو بغير علم بجزع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alkds-mn-ghfrtm-lhm-khtayahm-ghfrt-wmn-a-162-s162-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 162,
+            "shapeIndex": 0,
+            "shapeId": 165890,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس من غفرتم لهم خطاياهم غفرت ومن أمسكتموها عليهم أمسكت انت الآن أيضاً يا سيدنا من قبل رسلك الأطهار أنعمت على الذين يعملون في الكهنوت كل زمان في كنيستك المقدسة أن يغفروا الخطايا على الأرض ويربطوا ويحلوا كل رباطات الظلم الآن أيضاً نسأل ونطلب من صلاحك يا محب البشر عن عبيدك أبائي وأخوتي وضعفي هؤلاء المنحنين برؤوسهم أمام مجدك المقدس إرزقنا رحمتك وأقطع كل رباطات خطايانا وإن كنا أخطأنا إليك في شيء بعلم أو بغير علم بجزع",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

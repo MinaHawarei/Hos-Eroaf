@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم تقال نهاية قانون الإيمان باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-s121-sh0-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 121,
+            "shapeIndex": 0,
+            "shapeId": 50178,
+            "paragraphIndex": 0,
+            "leftEmu": 365125,
+            "topEmu": 1100138
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ''ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ' ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ."
+        },
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-s121-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 121,
+            "shapeIndex": 1,
+            "shapeId": 50179,
+            "paragraphIndex": 0,
+            "leftEmu": 6248400,
+            "topEmu": 3149600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و ننتظرُ قيامة الأموات، وحياة الدهر الآتى. آمين"
+        },
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-s121-sh2-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 121,
+            "shapeIndex": 2,
+            "shapeId": 50180,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 3149600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين جوشت إيڤول خا إت هينتي آناسطاسيس إنتيه نى ريفموؤوت : نيم بي أونخ إنتيه بى إيه أون إثنيو آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

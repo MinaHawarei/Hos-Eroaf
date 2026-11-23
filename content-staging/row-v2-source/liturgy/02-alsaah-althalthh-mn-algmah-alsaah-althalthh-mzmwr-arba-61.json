@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثالثة-مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61-s61-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 61,
+            "shapeIndex": 1,
+            "shapeId": 43011,
+            "paragraphIndex": 0,
+            "leftEmu": 250825,
+            "topEmu": 1673225
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أما أنا فمستعد للسياط، ووجعى مقابلى فى كل حين قد أحاطت بي كلاب كثيرة، و زمرة من الأشرار أحدقت بى "
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61-s61-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 61,
+            "shapeIndex": 2,
+            "shapeId": 43012,
+            "paragraphIndex": 0,
+            "leftEmu": 1547813,
+            "topEmu": 836613
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 17:37 ، 15:21 ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61-s61-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 61,
+            "shapeIndex": 3,
+            "shapeId": 43013,
+            "paragraphIndex": 0,
+            "leftEmu": 107950,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61-s61-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 61,
+            "shapeIndex": 4,
+            "shapeId": 43014,
+            "paragraphIndex": 0,
+            "leftEmu": 538163,
+            "topEmu": 4581525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (متى) البشير بركته علينا آمين."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alsaah-althalthh-mzmwr-arba-61-s61-sh5-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 61,
+            "shapeIndex": 5,
+            "shapeId": 43015,
+            "paragraphIndex": 0,
+            "leftEmu": 285750,
+            "topEmu": 115888
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزامير أبينا داود النبى، بركته على جميعنا"
+        }
+      ]
+    }
+  ]
+}

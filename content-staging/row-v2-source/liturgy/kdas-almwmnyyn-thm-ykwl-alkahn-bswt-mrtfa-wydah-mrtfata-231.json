@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الكاهن بصوت مرتفع ويداه مرتفعتان إلى فوق"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s231-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 231,
+            "shapeIndex": 0,
+            "shapeId": 225282,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يقول الكاهن بصوت مرتفع ويداه مرتفعتان إلى فوق ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s231-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 231,
+            "shapeIndex": 2,
+            "shapeId": 225284,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ري إفميفئي إبشويس إن ني كيكوؤوني إيتان إيربوميفئي إم بيستوس نيم نيئون إيتي إمبين إيربو ميفئي إن اورثوذكسوس ناي إيتي آنون نيموؤو هوس آغاثوس أووه إم ماى رومي إفنوتي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s231-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 231,
+            "shapeIndex": 3,
+            "shapeId": 225285,
+            "paragraphIndex": 0,
+            "leftEmu": 5257800,
+            "topEmu": 1317625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أذكر يا رب المؤمنين الآخرين الذين ذكرناهم وأيضاً الأرثوذكسين الذين لم نذكرهم اذكرنا نحن وهم يا الله كصالح ومحب البشر ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s232-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 232,
+            "shapeIndex": 0,
+            "shapeId": 226306,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 12700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ڤول إيڤول كو إيڤول أريسين خورين نان إفنوتي إن نين بارابطوما: ني إيتان آيتو خين بين أووأوش نيم ني إيتان آيتو خين بين أووأوش أن: ني إيتان آيتو خين أو إيمي نيم ني إيتان آيتو خين أو ميت آتئيمي ني إتهيب نيم ني إثؤ أونه إيڤول إبتشويس إك إيكاڤ نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s232-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 232,
+            "shapeIndex": 1,
+            "shapeId": 226307,
+            "paragraphIndex": 0,
+            "leftEmu": 5257800,
+            "topEmu": 12700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حل وأغفر وإصفح لنا يا الله عن زلاتنا، التي صنعناها بإرادتنا والتي صنعناها بغير إرادتنا، التي فعلناها بمعرفة والتي فعلناها بغير معرفة، الخفية والظاهرة، يا رب إغفرها لنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s233-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 233,
+            "shapeIndex": 0,
+            "shapeId": 227330,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 82550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوك غاربي إفنوتي بي نائيت في إثؤو أوشي إم إفمو آن إم بي ريفئير نوفي إم إفريتي إنتيف كوتف أووه إنتيف اونخ ماطاستون إفنوتي إيخون إيبك أوجاي. آري اوى نيمان كاطاتيك ميت آغاثوس فيئيت إيري إم بي هوؤو إي نيئيتين إريتين إم موؤويى نيئيتين كاتي إيروؤو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-thm-ykwl-alkahn-bswt-mrtfa-wydah-mrtfata-231-s233-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 233,
+            "shapeIndex": 1,
+            "shapeId": 227331,
+            "paragraphIndex": 0,
+            "leftEmu": 5651500,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنك أنت هو الله الرحوم الذي لا يشاء موت  الخاطئ مثل ما يرجع ويحيا ردنا يا الله إلى خلاصك واصنع معنا كصلاحك يا من يصنع أكثر مما نسأل أو نفهم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

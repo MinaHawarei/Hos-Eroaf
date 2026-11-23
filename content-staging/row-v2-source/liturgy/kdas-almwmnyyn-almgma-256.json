@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-almgma-256",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "المجمع:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-almgma-256-s256-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 256,
+            "shapeIndex": 1,
+            "shapeId": 249859,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 693738
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أباؤنا وأخوتنا الذين رقدوا إذ قبضت نفوسهم نيحهم ذاكراً أيضاً جميع القديسين الذين أرضوك منذ البدء أباءنا الأطهار رؤساء الآباء والأنبياء والرسل والمبشرين والإنجيليين والشهداء والمعترفين وكل أرواح الصديقين الذين كملوا في الإيمانت وبالأكثر القديسة المملوءة مجداً العذراء كل حين والدة الإله الطاهرة القديسة مريم والقديس يوحنا السابق المعمدان والشهيد والقديس إستيفانوس أول الشمامسة واول الشهداء والقديس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-almgma-256-s257-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 257,
+            "shapeIndex": 0,
+            "shapeId": 250882,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مرقس الرسول الطاهر الإنجيلي والشهيد والبطريرك القديس ساويرس والقديس كيرلس والقديس باسيليوس والقديس إغريغوريوس وأبونا الصديق العظيم أنبا أنطونيوس والبار انبا بولا والثلاثة أنبا مقارات القديسين وأبانا أنبا يحنس و أبونا أنبا بيشوي وأبوانا القديسان الروميان مكسيموس ودماديوس والتسعة والأربعون شهيداً والقوي أنبا موسي والقديس إيسيذوروس وأبونا أنبا باخوم أبو الشركة وأبونا انبا شنودة رئيس المتوحدين وأبانا انبا نوفر السائح وأبونا أنبا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

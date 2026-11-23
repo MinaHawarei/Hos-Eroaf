@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-20",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-20-s20-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 95,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -76320
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يمكن ان يباع هذا باكثر من ثلاث مئة دينار و و تعطى المساكين و كانوا يؤنبونها. اما يسوع فقال لهم اتركوها لماذا تزعجونها قد عملت بي عملا حسنا. لان الفقراء معكم في كل حين و اذا اردتم تقدرون ان تصنعوا معهم خيرا كل حين و اما انا فلست معكم في كل حين.فما كان لها قد فعلته لانها سبقت فدهنت بالطيب جسدي للكفنى.الحق اقول لكم انه حيثما يبشر بهذا الانجيل في كل العالم يخبر ايضا بما يصنعه هذه تذكارا لها"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-20-s20-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 20,
+            "shapeIndex": 3,
+            "shapeId": 99,
+            "paragraphIndex": 0,
+            "leftEmu": 272880,
+            "topEmu": 6126120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

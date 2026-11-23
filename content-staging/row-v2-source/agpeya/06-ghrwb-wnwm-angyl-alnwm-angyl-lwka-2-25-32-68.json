@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-ghrwb-wnwm-angyl-alnwm-angyl-lwka-2-25-32-68",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "إنجيل النوم (إنجيل لوقا 2: 25-32)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-angyl-alnwm-angyl-lwka-2-25-32-68-s68-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 68,
+            "shapeIndex": 1,
+            "shapeId": 32771,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3108747
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وإذا إنسان كان بأورشليم اسمه سمعان، وهذا الإنسان كان بارا تقيا متوقعا تعزية إسرائيل، والروح القدس كان عليه. وكان قد أعلم بوحي من الروح القدس أنه لا يرى الموت قبل أن يعاين المسيح الرب. فأقبل بالروح إلى الهيكل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-angyl-alnwm-angyl-lwka-2-25-32-68-s68-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 68,
+            "shapeIndex": 2,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذوكصاصي أو ثيئوس إيمون، قدوس قدوس قدوس، فصل من بشارة الإنجيل لمعلمنامار (لوقا) بركاته علينا آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-angyl-alnwm-angyl-lwka-2-25-32-68-s69-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 33794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ولما دخل بالطفل يسوع أبواه ليصنعا عنه كما يجب في الناموس، حمله سمعان على ذراعيه وبارك الله قائلا: الآن يا سيدي تطلق عبدك بسلام حسب قولك، لأن عيني قد أبصرتا خلاصك الذي أعددته قدام جميع الشعوب. نورا تجلى للأمم، ومجدا لشعبك إسرائيل.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-angyl-alnwm-angyl-lwka-2-25-32-68-s69-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 69,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4521651
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-341",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وبعد ذلك يقول الكاهن:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-341-s341-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 341,
+            "shapeIndex": 1,
+            "shapeId": 336899,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 733425
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري إهموت إمبيك لاؤس إنتي ميتهيت إن أوأوت موى إن أوسيمني إمبي كوزموس أوثوت إينانيف إمبي آإير.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-341-s341-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 341,
+            "shapeIndex": 2,
+            "shapeId": 336900,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 733425
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انعم على شعبك بوحدانية القلب أعط طمأنينة للعالم وإعتدالاً حسناً للهواء ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-341-s341-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 341,
+            "shapeIndex": 3,
+            "shapeId": 336901,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبعد ذلك يقول الكاهن: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

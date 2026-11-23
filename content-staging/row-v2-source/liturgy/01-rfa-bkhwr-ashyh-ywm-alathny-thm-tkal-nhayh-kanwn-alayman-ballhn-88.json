@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-ywm-alathny-thm-tkal-nhayh-kanwn-alayman-ballhn-88",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم تقال نهاية قانون الإيمان باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-thm-tkal-nhayh-kanwn-alayman-ballhn-88-s88-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 831850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛϫⲟⲩϣⲧ ⲉ̀ⲃⲟⲗ ϧⲁ ⲧ̀ϩⲏ ⲛ̀)ⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛϧ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉ;ⲛⲏⲟⲩ: ⲁ̀ⲙⲏⲛ"
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-thm-tkal-nhayh-kanwn-alayman-ballhn-88-s88-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 831850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و ننتظرُ قيامة الأموات، وحياة الدهر الآتى. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-thm-tkal-nhayh-kanwn-alayman-ballhn-88-s88-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 831850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين جوشت إيڤول خا إت هينتي آناسطاسيس إنتيه نى ريفموؤوت: نيم بي أونخ إنتيه بى إيه أون إثنيو. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

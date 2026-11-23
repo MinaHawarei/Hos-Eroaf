@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-1-216",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 1,
+            "shapeId": 202755,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 2 : 7 - 8 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh2-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 2,
+            "shapeId": 202756,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير معلمنا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh3-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 3,
+            "shapeId": 202757,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الربُ قال لي أنتَ إبني. و أنا اليوم ولدتُكَ."
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh3-p1",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 3,
+            "shapeId": 202757,
+            "paragraphIndex": 1,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " سَلِني فأعْطيكَ الأمَمَ ميراثكَ. و سلطانك إلى أقطار الأرضِ. "
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh4-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 4,
+            "shapeId": 202758,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-1-216-s216-sh5-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 216,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد عرس قانا الجليل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-s30-sh0-r0-c0-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲟⲟⲩ (^) ⲛ̀ϩⲩⲇⲣⲓⲁ̀ ⲙ̀ⲙⲱⲟⲩ: ⲁϥⲁⲓⲧⲟⲩ ̀ⲛⲟⲩⲏⲣⲡ ⲉϥⲥⲱⲧⲡ: ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲉϥⲛⲓϣ) ⲛ̀ⲱ̀ⲟⲩ: ϧⲉⲛ ⲡ̀ϩⲟⲡ ⲛ̀ⲧ̀Ⲕⲁⲛⲁ ⲛ̀ⲧⲉ )Ⲅⲁⲗⲓⲗⲉⲁ̀."
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-s30-sh0-r1-c0-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سته أجران ماء، حولها الى خمر مختار، بمجده العظيم، فى عرس قانا الجليل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-s30-sh0-r1-c1-p0",
+          "source": {
+            "file": "10 عيد عرس قانا الجليل 13 طوبه/02 باكر عيد عرس قانا الجليل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سواو إن هيذريا إمواوو أف ايتو: إن أوو إيرب إفسوتب:إيڤول هيتين بيف نيشتي إن اواوو: خين إبهوب إن إت كانا إنتيه تي جاليليئا . ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

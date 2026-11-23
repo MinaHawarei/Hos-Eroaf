@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-255",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ههنا يحول وجهه للغرب و يبخر للشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-255-s255-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 255,
+            "shapeIndex": 0,
+            "shapeId": 248834,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحطهم يا رب بقوة ملائكتك و رؤساء ملائكتك الأطهار و كما ذكروا إسمك القدوس على الأرض أذكرهم هم أيضاً يا رب في ملكوتك وفي هذا الدهر لا تتركهم عنك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-255-s255-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 255,
+            "shapeIndex": 1,
+            "shapeId": 248835,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ههنا يحول وجهه للغرب و يبخر للشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-255-s255-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 255,
+            "shapeIndex": 2,
+            "shapeId": 248836,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3368675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب: يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

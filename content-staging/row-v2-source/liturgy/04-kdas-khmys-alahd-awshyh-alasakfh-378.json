@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-awshyh-alasakfh-378",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الأساقفة:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alasakfh-378-s378-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 378,
+            "shapeIndex": 0,
+            "shapeId": 372738,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عليها من قبلك كإراداتك المقدسة الطوباوية.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alasakfh-378-s378-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 378,
+            "shapeIndex": 1,
+            "shapeId": 372739,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 2705100
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: أطلبوا عن آبائنا الأساقفة الأرثوذكسيين الذين في كل مواضع المسكونة كلها القمامصة والقسوس والشمامسة وكل طغمات الكنيسة لكي يحفظهم المسيح إلهنا من كل شر ويغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alasakfh-378-s378-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 378,
+            "shapeIndex": 2,
+            "shapeId": 372740,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 1352550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن: أذكر يا رب الأساقفة الأرثوذكسيين الذي في كل موضع.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alasakfh-378-s378-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 378,
+            "shapeIndex": 3,
+            "shapeId": 372741,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب: يا رب أرحــم",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

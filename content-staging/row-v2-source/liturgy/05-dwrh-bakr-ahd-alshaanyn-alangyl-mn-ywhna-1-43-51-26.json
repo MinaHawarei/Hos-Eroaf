@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من يوحنا 1: 43 – 51"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26-s26-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 26,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فصلً من بشارةِ معلمنا يوحنا البشير التلميذ الطاهر بركاته على جميعنا."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26-s26-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 26,
+            "shapeIndex": 2,
+            "shapeId": 140292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وللغد أراد أن يخرج إلى الجليل فوجد فيلبس وقال له يسوع اتبعني. وفيلبس كان من بيت صيدا من مدينة اندراوس وبطرس. وفيلبس وجد نثنائيل وقال له: الذي كتب موسى من أجله في الناموس والأنبياء وجدناه وهو يسوع ابن يوسف الذي من الناصرة. فقال له نثنائيل هل يمكن أن يخرج من  الناصرة شيء صلاح فقال له فيلبس تعال وانظر.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أنت لم تنصت إلى الحيّةِ                         بل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3077,
+            "paragraphIndex": 0,
+            "leftEmu": 539750,
+            "topEmu": 188913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت لم تنصت إلى الحيّةِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3077,
+            "paragraphIndex": 1,
+            "leftEmu": 539750,
+            "topEmu": 188913
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                        بل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3080,
+            "paragraphIndex": 0,
+            "leftEmu": 107950,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أخطأت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3080,
+            "paragraphIndex": 1,
+            "leftEmu": 107950,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أمي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh2-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3080,
+            "paragraphIndex": 2,
+            "leftEmu": 107950,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأصغت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-s2-sh2-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3080,
+            "paragraphIndex": 3,
+            "leftEmu": 107950,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لنداها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

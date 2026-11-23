@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alagtmaaat-alkbyrh-awshyh-alagtmaaat-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الاجتماعات:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-awshyh-alagtmaaat-1-s1-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الاجتماعات الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 5334120,
+            "topEmu": -76320
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اوشيه الاجتماعات:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alagtmaaat-alkbyrh-awshyh-alagtmaaat-1-s1-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الاجتماعات الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 34920,
+            "topEmu": 655560
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين أون مارين تيهو إى إفنوتي بي بانطوكراطور إفيوت إمبين  شويس أووه بيننوتي أووه بينسوتير إيسوس بي إخرستوس تين تيهو أووه  تين طفه إنتيك ميت آغاثوس بي ماي رومي آري إفميفئي إبشويس إننين  جين ثوؤوتي. إزمو إيروؤو ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alagtmaaat-alkbyrh-awshyh-alagtmaaat-1-s1-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الاجتماعات الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5638680,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيــــــضاً فلنسأل الله  ضابط الكل أبا ربنا  وإلهنا ومخلصنا  يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب اجتماعاتنا باركها",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alagtmaaat-alkbyrh-awshyh-alagtmaaat-1-s1-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الاجتماعات الكبيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 304920,
+            "topEmu": -76320
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يسجد الشعب ويقول"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 0,
+            "shapeId": 297986,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويكمل الكاهن ويقول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 2,
+            "shapeId": 297988,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2309813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوو باي أفوت ذي أون أنئسنوف إتتايوت إنتي تى ذياثيكي إميفري إيتاف",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 3,
+            "shapeId": 297989,
+            "paragraphIndex": 0,
+            "leftEmu": 5241925,
+            "topEmu": 2309813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وهذه الكأس ايضا دما كريما للعهد الجديد الذى له ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 4,
+            "shapeId": 297990,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يسجد الشعب ويقول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 5,
+            "shapeId": 297991,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تي ناهتي آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh6-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 6,
+            "shapeId": 297992,
+            "paragraphIndex": 0,
+            "leftEmu": 5486400,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نؤمن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh8-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 8,
+            "shapeId": 297994,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4475163
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يسجد الشعب ويقول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh9-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 9,
+            "shapeId": 297995,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5389563
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كي بالين تي ناهتي آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302-s302-sh10-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 302,
+            "shapeIndex": 10,
+            "shapeId": 297996,
+            "paragraphIndex": 0,
+            "leftEmu": 5486400,
+            "topEmu": 5389563
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً نؤمن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-w-almgd-llh-dayma-201",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-w-almgd-llh-dayma-201-s201-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 201,
+            "shapeIndex": 0,
+            "shapeId": 196610,
+            "paragraphIndex": 0,
+            "leftEmu": 109538,
+            "topEmu": 38100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فى ملكوت أبى ."
+        }
+      ]
+    }
+  ]
+}

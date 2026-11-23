@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر اللاويين لموسى النبى ص 23 : 5 - 15"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14-s14-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فى الشهر الأول فى الرابع عشر من وقت المساء  فصح للرب ، و فى الخامس عشر من الشهر عينه   عيد الفطير للرب ، سبعة أيام تأكلون فطيراً و اليوم الأول يدعى لكم مقدساً . عملاً ما من الشغل لا تعلموا ، سبعة أيام تقربون محرقاتكم لترفع للرب و اليوم السابع يدعى لكم مقدساً . عملاً من الشغل لا تعملوا لأنه مقدس للرب و مكرم ، و كلم الرب موسى قائلاً له : كلِّم بنى إسرائيل و قل لهم إذا ما دخلتم الأرض التى أعطيكم إياها تحصدون حصديها"
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14-s15-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و تأتون من باكورة حصيدهم للكاهن و يرفع الكاهن الحزمة أمام الرب لتقبل منكم و تحضرونها للكاهن فى غد اليوم الأول فيعرفها الكاهن و تقدمون فى اليوم الذى تحضرون فيه الحزمة خروفاً لا عيب فيه حولياً محرقة للرب."
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14-s15-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 3495675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

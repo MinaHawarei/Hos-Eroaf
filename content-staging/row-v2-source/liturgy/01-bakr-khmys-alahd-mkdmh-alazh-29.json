@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-mkdmh-alazh-29",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة العظة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alazh-29-s29-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲕⲁⲧⲏ,ⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉ̅;̅ⲩ Ⲁⲃⲃⲁ Ⲓ̅ⲱ̅ⲁ ⲡⲓ,ⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ: ⲉ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ⲉ̅;̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alazh-29-s29-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "عظة لأبينا القديس أنبا يوحنا فم الذهب، بركته المقدسة تكون معنا آمين ."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-mkdmh-alazh-29-s29-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "اوكاتى شيسيس انتيه بينيوت اثؤواب أا يؤانس بيخريسوستوموس: ايرى بيف اسمو اثؤاب شوبى نيمان امين.",
+          "unresolved": {
+            "text": "ﭭـ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

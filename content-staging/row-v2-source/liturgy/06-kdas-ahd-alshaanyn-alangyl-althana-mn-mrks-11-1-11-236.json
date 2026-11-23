@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-alangyl-althana-mn-mrks-11-1-11-236",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل الثانى من مرقس (11: 1 ـ 11)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-alangyl-althana-mn-mrks-11-1-11-236-s236-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 236,
+            "shapeIndex": 0,
+            "shapeId": 226306,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2706688
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و لما قربوا من أورشليم و أتى إلى بيت فاجي و بيت عنيا عند جبل الزيتون ، أرسل اثنين من تلاميذه و قال لهما : اذهبا إلى القرية التي أمامكما، فللوقت و أنتما داخلان إليها تجدان جحشاً مربوطاً و هذا لم يركبه أحد من الناس ، فحلاه و إتيا به ، و إن قال لكما أحد لماذا تفعلان هذا فقولا"
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alangyl-althana-mn-mrks-11-1-11-236-s236-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 236,
+            "shapeIndex": 1,
+            "shapeId": 226307,
+            "paragraphIndex": 0,
+            "leftEmu": 179388,
+            "topEmu": 152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الانجيل المقدس فصل من بشارة الانجيل لمعلمنا مار( مرقس ) الانجيلى البشير التلميذ الطاهر بركاته على جميعنا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-alangyl-althana-mn-mrks-11-1-11-236-s237-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 237,
+            "shapeIndex": 0,
+            "shapeId": 227330,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " أن الرب مُحتاج إليه و للوقت يُرسله إلى هنا . فمضيا و وجدا الجحش مربوطاً عند الباب خارجاً على الطريق فحلاه ، فقال لهما قوم من القيام هناك: ماذا تفعلان ، أتحلان الجحش ؟ أما هما فقالا لهما كما قال يسوع فتركوهما ، فأتيا بالجحش إلى يسوع و ألقيا عليه ثيابهما ، فركب عليه و كثيرون فرشوا ثيابهم في الطريق و آخرون قطعوا أغصاناً من الشجر من الحقل و فرشوها في الطريق ، و الذين تقدموا و الذين تبعوا كانوا يصرخون قائلين : أوصنا مبارك الآتي باسم الرب . مباركة مملكة أبينا"
+        }
+      ]
+    }
+  ]
+}

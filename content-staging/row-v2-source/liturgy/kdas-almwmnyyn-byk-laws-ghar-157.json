@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-byk-laws-ghar-157",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بيك لاؤس غار"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-byk-laws-ghar-157-s157-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 157,
+            "shapeIndex": 2,
+            "shapeId": 156676,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 1052513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيـك لاؤس غار نيم تيك إككليسيا سي تيهو إيروك أووه إيڤول هيتوتك إى إفيوت نيماك إڤجو إمموس :",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-byk-laws-ghar-157-s157-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 157,
+            "shapeIndex": 3,
+            "shapeId": 156677,
+            "paragraphIndex": 0,
+            "leftEmu": 5943600,
+            "topEmu": 1052513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " شعبُكَ وكنيستكَ يطلبونَ إليكَ وبكَ إلى الآب معكَ قائلين :",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-byk-laws-ghar-157-s157-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 157,
+            "shapeIndex": 4,
+            "shapeId": 156678,
+            "paragraphIndex": 0,
+            "leftEmu": 36513,
+            "topEmu": 190500
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن الطلبة القطعة الآتية باللحن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

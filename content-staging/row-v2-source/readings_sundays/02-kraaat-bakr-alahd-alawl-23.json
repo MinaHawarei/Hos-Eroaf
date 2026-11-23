@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-alawl-23",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1 مسرى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 24579,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 32 : 17 ـ 18 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 24580,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 3,
+            "shapeId": 24581,
+            "paragraphIndex": 0,
+            "leftEmu": 609600,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نفسُنا تنتظرُ الربَّ في كلِّ حينٍ، لأنَّهُ هو مُعيِنُنا وناصرُنا. وبهِ يفرحُ قلبُنا لأنَّنا على اسمهِ القدُّوسِ اتَّكَلنا."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 4,
+            "shapeId": 24582,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4387850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s23-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s24-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا متى ( 28 : 1 ـ 20 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s24-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s24-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبعدَ السبتِ، عندَ فجر أول الأُسبوع، جاءت مريمُ المجدليَّة ومريمُ الأُخرى لتنظُرا القبرَ. وإذا زلزلةٌ عظيمةٌ قد حدثت، لأنَّ ملاك الربِّ نزل من السَّماء ودحرج الحجر عن باب القبر، وجلس عليه. وكان منظرهُ كالبرق، ولباسهُ أبيض كالثَّلج. ومِن خوفِهِ اضطرب َّاس وصاروا كأمواتٍ. فأجاب الملاك وقال",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s25-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " للمرأتين: \" لا تخافا أنتُما، فإنِّي أعلم أنَّكُما تطلُبان يسـوع الذي صُلِبَ. ليـس هو ههُـنا، بل قـام كمـا قـال. هلُمَّـا انظُـرا الموضِع الذي كان موضوعاً فيه. واذهبا سريعاً قولا لتلاميذه: إنه قد قام من بين الأموات. وها هو يسبقكُم إلى الجليل. هُناك ترونه. ها أنا قد قُلتُ لكُما \". فخرجتا سريعاً من القبر بخوفٍ وفرحٍ عظيمٍ، مُسرعتين لتُخبِرا تلاميذه. وإذا يسوع استقبلهما قائلاً: \" سلامٌ لكما \". فأمَّا هُما فأمسكتا بقدميه وسجدتا له. حينئذٍ قال لهما يسوع: \" لا تخافا. اذهبا اعلما إخوتي أن يذهبوا إلى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s26-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 26,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الجليل، وهناك يرونني \". وفيما هما ذاهبتان إذا قومٌ من الحُرَّاس جاءوا إلى المدينة وأخبروا رؤساء الكهنة بكل ما كان. فاجتمعوا مع الشُّيوخ، وتشاوروا، وأعطوا العسكر فضَّةً كثيرةً قائلين: \" قولوا‎ إنَّ تلاميذه أتوا ليلاً وسرقوه ونحنُ نيامٌ. وإذا سمع الوالي هذا القول نُقنعه نحنُ، ونجعلكم مُطمئنِّين \". أمَّا هُم فأخذوا الفضَّة‎ وفعلوا كما علَّموهم، فشاع هذا القول عند اليهود إلى هذا اليوم. وأمَّا الأحد عشر تلميذاً فمضوا إلى الجليل إلى الجبل، حيث وعدهم يسوع باللقاء. ولمَّا رأوه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s27-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 29698,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " سجدوا له، ولكنَّ بعضهم شَكّ فتقدَّم يسوع وخاطبهم قائلاً: \" دُفعَ إليَّ كل سُلطانٍ في السَّماء وعلى الأرض، فامضوا الآن وتلمذوا جميع الأُمَم‎ وعمِّدوهم بِاسم الآب والابن والروح القدس. وعلِّموهم أن يحفظوا جميع الأُمور التي أوصيتكم بها. وها أنا معكُم كلَّ الأيَّام إلى انقضاء الدَّهر \". آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s27-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alawl-23-s27-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 29702,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 4792663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

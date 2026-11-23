@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-almzmwr-w-alangyl-23-105",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "23"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 108546,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "23 كيهك",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 1,
+            "shapeId": 108547,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 77 : 61 - 63",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 2,
+            "shapeId": 108548,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 3,
+            "shapeId": 108549,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وَاخْتَارَ دَاوُدَ عَبْدَهُ، وَأَخَذَهُ مِنْ قَطِيعِ الْغَنَمِ. وَمِنْ خَلْفِ الْمُرْضِعَاتِ أَخَذَهُ، لِيَرْعَى يَعْقُوبَ عَبْدَهُ، وَإِسْرَائِيلَ مِيرَاثَهُ. فَرَعَاهُمْ بِدِعَةِ قَلْبِهِ، وَبِفَهْمِ يَدَيْهِ أَهْدَاهُمْ. "
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 4,
+            "shapeId": 108550,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s105-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 105,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s106-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 106,
+            "shapeIndex": 0,
+            "shapeId": 110594,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا متى  ص22 : 35 – 46",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s106-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 106,
+            "shapeIndex": 1,
+            "shapeId": 110595,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s106-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 106,
+            "shapeIndex": 2,
+            "shapeId": 110596,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وَسَأَلَهُ وَاحِدٌ مِنْهُمْ، وَهُوَ نَامُوسِيٌّ، مُجَرِّبًا إِيَّاهُ وَقَالَ: \"يَا مُعَلِّمُ، أَيَّةُ وَصِيَّةٍ هِيَ الْعُظْمَى فِي النَّامُوسِ؟\". أَمَّا هُوَ فَقَالَ لَهُ: \"تُحِبُّ الرَّبَّ إِلَهَكَ مِنْ كُلِّ قَلْبِكَ، وَمِنْ كُلِّ نَفْسِكَ، وَمِنْ كُلِّ أَفْكَارِكَ. هَذِهِ هِيَ الْوَصِيَّةُ الْعُظْمَى والأُولَى. وَالثَّانِيَةُ الَّتِي تُشْبِهُهَا: تُحِبُّ قَرِيبَكَ كَنَفْسِكَ. بِهَاتَيْنِ الْوَصِيَّتَيْنِ يَتَعَلَّقُ النَّامُوسُ كُلُّهُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s107-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 107,
+            "shapeIndex": 0,
+            "shapeId": 111618,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وَالأَنْبِيَاءُ\". وَفِيمَا كَانَ الْفَرِّيسِيُّونَ مُجْتَمِعِينَ مَعًا سَأَلَهُمْ يَسُوعُ قَائِلاً: \"مَاذَا تَظُنُّونَ فِي الْمَسِيحِ؟ ابْنُ مَنْ هُوَ؟\". قَالُوا لَهُ: \"ابْنُ دَاوُدَ\". قَالَ لَهُمْ يَسُوعُ: \"فَكَيْفَ يَدْعُوهُ دَاوُدُ بِالرُّوحِ رَبِّي قَائِلاً: قَالَ الرَّبُّ لِرَبِّي: اجْلِسْ عَنْ يَمِينِي حَتَّى أَضَعَ أَعْدَاءَكَ تَحْتَ قَدَمَيْكَ؟ فَإِنْ كَانَ دَاوُدُ بِالرُّوحِ يَدْعُوهُ رَبِّي، فَكَيْفَ يَكُونُ ابْنَهُ؟\". فَلَمْ يَسْتَطِعْ أَحَدٌ أَنْ يُجِيبَهُ بِكَلِمَةٍ. وَلَمْ يَجْسُرْ أَحَدٌ مِنْ ذَلِكَ الْيَوْمِ أَنْ يَسْأَلَهُ الْبَتَّةَ. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s107-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 107,
+            "shapeIndex": 1,
+            "shapeId": 111619,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5334000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-23-105-s107-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 107,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-3-s3-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 109440,
+            "topEmu": 38160
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بِكَثِيرٍ وَيُعْطَى لِلْفُقَرَاءِ». فَعَلِمَ يَسُوعُ وَقَالَ لَهُمْ: «لِمَاذَا تتعبون الْمَرْأَةَ؟ فَإِنَّهَا قَدْ عَمِلَتْ بِي عَمَلاً حَسَناً!. لأَنَّ الْفُقَرَاءَ مَعَكُمْ فِي كُلِّ حِينٍ وَأَمَّا أَنَا فَلَسْتُ مَعَكُمْ فِي كُلِّ حِينٍ. لأن هذه قد سَكَبَتْ هَذَا الطِّيبَ عَلَى جَسَدِي لتَكْفِينِي. اَلْحَقَّ أَقُولُ لَكُمْ: حَيْثُمَا يُكْرَزْ بِهَذَا الإِنْجِيلِ فِي كُلِّ الْعَالَمِ يُخْبَرْ أَيْضاً بِمَا فَعَلَتْهُ هَذِهِ المرأة تَذْكَاراً لَهَا»."
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-3-s3-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 3,
+            "shapeIndex": 3,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 272880,
+            "topEmu": 6126120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

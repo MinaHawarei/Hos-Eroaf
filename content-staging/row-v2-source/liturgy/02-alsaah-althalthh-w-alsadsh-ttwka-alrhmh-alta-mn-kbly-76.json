@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-ttwka-alrhmh-alta-mn-kbly-76",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "تتوقع الرحمة التى من قبلي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-ttwka-alrhmh-alta-mn-kbly-76-s76-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 54274,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تتوقع الرحمة التى من قبلي"
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-ttwka-alrhmh-alta-mn-kbly-76-s76-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 76,
+            "shapeIndex": 1,
+            "shapeId": 54275,
+            "paragraphIndex": 0,
+            "leftEmu": 19050,
+            "topEmu": 3179763
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا"
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-ttwka-alrhmh-alta-mn-kbly-76-s76-sh1-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 76,
+            "shapeIndex": 1,
+            "shapeId": 54275,
+            "paragraphIndex": 1,
+            "leftEmu": 19050,
+            "topEmu": 3179763
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته"
+        }
+      ]
+    }
+  ]
+}

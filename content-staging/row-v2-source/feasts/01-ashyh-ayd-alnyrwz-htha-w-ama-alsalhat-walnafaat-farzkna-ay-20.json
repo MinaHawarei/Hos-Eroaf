@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-htha-w-ama-alsalhat-walnafaat-farzkna-ay-20",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا. و أما الصالحات والنافعات فإرزقنا إياها لأنك أنت الذي أعطيتنا السلطان أن ندوس على الحيات والعقارب و كل  قوة العدو. ولا تدخلنا في تجربة..."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-htha-w-ama-alsalhat-walnafaat-farzkna-ay-20-s20-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذا. و أما الصالحات والنافعات فإرزقنا إياها لأنك أنت الذي أعطيتنا السلطان أن ندوس على الحيات والعقارب و كل  قوة العدو. ولا تدخلنا في تجربة...",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-htha-w-ama-alsalhat-walnafaat-farzkna-ay-20-s20-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 22532,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ها باى ما إثؤواب إنتاك فاى ني ذى إثنانيڤ نيم نى إتئر نوفرى ساهنى إموؤو نان چيه إثنوك بى إيطاكتي إم بي إير شيشي نان إيهومى إيچين نى هوف نيم نى إتشيلى نيم إيچين تي جوم تيرس إنتيه بي جاچي . اووه إمبير إنتين...",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

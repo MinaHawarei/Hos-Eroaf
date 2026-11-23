@@ -1,0 +1,564 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-bakr-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "باكر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-bakr-14-s14-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 160,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 5109639
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "18 السموات تحدث بمجد الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 149,
+            "paragraphIndex": 0,
+            "leftEmu": 6172199,
+            "topEmu": 676808
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1 طوبى للرجل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 150,
+            "paragraphIndex": 0,
+            "leftEmu": 6172193,
+            "topEmu": 1563374
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "2 لماذا ارتجت الامم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 151,
+            "paragraphIndex": 0,
+            "leftEmu": 6172197,
+            "topEmu": 2449940
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "3 يارب لماذا كثر الذين يحزنونني",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh4-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 4,
+            "shapeId": 152,
+            "paragraphIndex": 0,
+            "leftEmu": 6172196,
+            "topEmu": 3336506
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4 إذ دعوت استجبت لي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh5-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 5,
+            "shapeId": 153,
+            "paragraphIndex": 0,
+            "leftEmu": 6172195,
+            "topEmu": 4223072
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "5 إنصت يارب لكلماتي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh6-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 6,
+            "shapeId": 155,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 676805
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "8 أيها الرب ربنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh7-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 7,
+            "shapeId": 156,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 1568981
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "11 خلصني يارب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh8-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 8,
+            "shapeId": 157,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 2454807
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "12 إلى متى يارب تنساني؟",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh9-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 9,
+            "shapeId": 158,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 3343807
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "14 يارب من يسكن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh10-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 10,
+            "shapeId": 159,
+            "paragraphIndex": 0,
+            "leftEmu": 3214401,
+            "topEmu": 4232807
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "15 احفظني يارب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh11-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 11,
+            "shapeId": 161,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 5996204
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الانجيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh13-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 13,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 6172194,
+            "topEmu": 5109639
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "6 يا رب لا تبكتني بغضبك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh14-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 14,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 4800600,
+            "topEmu": 5996204
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "142 يا رب اسمع صلاتي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh15-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 15,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 5109639
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "112 سبحوا الرب أيها الفتيان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh16-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 16,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 4223073
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "69 اللهم التفت إلى معونتي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh17-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 17,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 3336506
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "66 ليتراءف الله علينا ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh18-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 18,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 2449939
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "62 يا الله إلهي إليك أبكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh19-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 19,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 1563372
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "26 الرب نوري وخلاصي ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "00-bakr-bakr-14-s14-sh20-p0",
+          "source": {
+            "file": "صلوات الأجبية/00 باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 20,
+            "shapeId": 24,
+            "paragraphIndex": 0,
+            "leftEmu": 76205,
+            "topEmu": 676805
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "24 إليك يا رب رفعت نفسي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

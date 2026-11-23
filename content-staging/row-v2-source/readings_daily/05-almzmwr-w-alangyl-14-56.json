@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-almzmwr-w-alangyl-14-56",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "14"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 56322,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "14 بابه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 56323,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور (1:31-2)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 56324,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 3,
+            "shapeId": 56325,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوباهم الذين تُرِكَتْ لهم آثامُهُمْ، والذين سُتِرَتْ خطاياهم . طُوبَى للرَجُلِ الذي لم يَحسبْ لهُ الربُّ"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh3-p1",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 3,
+            "shapeId": 56325,
+            "paragraphIndex": 1,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "خَطِيَّةً، ولا في فمه غِشٌّ."
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 4,
+            "shapeId": 56326,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s56-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 56,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s57-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 57346,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا بوحنا البشير (1:3-21)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s57-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 57,
+            "shapeIndex": 1,
+            "shapeId": 57347,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s57-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 57,
+            "shapeIndex": 2,
+            "shapeId": 57348,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وآانَ إنسانٌ مِنَ الفَرِّيسيِّينَ اسمُهُ نِيقُوديمُوسُ، رئيسٌ لليهودِ. هذا أتى إلى يسوعَ ليلاً و قالَ لهُ: يا مُعلِّمُ، نَعْلَمُ أنَّكَ قد أتيتَ مِنَ الله مُعَلِّماً، لأنَّ ليسَ أحدٌ يقدرُ أن يَعمَلَ هذه الآياتِ التي أنتَ تعملها إنْ لم يَكُنِ اللهُ معهُ. أجابَ يسوع وقال لهُ: الحقَّ الحقَّ أقولُ لكَ: إنْ كانَ أحدٌ لا يُولدُ ثانيةً مِن فوقُ لا يقدرُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s58-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 58,
+            "shapeIndex": 0,
+            "shapeId": 58370,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أنْ يرى مَلكوتَ اللهِ. قال لهُ نِيقودِيموسُ : كيف يُمكِنُ الإنسانُ أنْ يُولدَ ثانيةً بعد أن صارَ شيخاً ؟ ألعلهُ يَقدِرُ أنْ يَدخُلَ بَطنَ أُمِّهِ ثانيةً ويُولَدَ؟ أجابَ يسوعُ وقال لهُ: الحقَّ الحقَّ أقولُ لكَ إنْ كانَ أحَدٌ لا يُولَدُ مِنَ الماءِ والرُّوحِ لا يَقدِرُ أن يَدخُلَ مَلكوتَ اللهِ. المولودُ مِنَ الجسدِ جَسدٌ هو، والمولودُ مِنَ الرُّوحِ هو رُوحٌ. لا تَتعَجَّبْ أنِّي قُلتُ لكَ: ينبغي أنْ تُولَدوا مرةً ثانيةً. الرِّيحُ تَهُبُّ حَيثُ تَشاءُ، وتَسمعُ صوتَها، ولكِنَّكَ لا تَعلَمُ مِن أين تأتي ولا إلى أين تذهبُ. هكذا كُلُّ مولودٍ من الرُّوحِ. أجابَ نِيقودِيموسُ وقال لهُ:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s59-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 59,
+            "shapeIndex": 0,
+            "shapeId": 59394,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيفَ يُمكِنُ أنْ يكونَ هذا ؟ أجابَ يسوعُ وقالَ لهُ: أنتَ مُعَلِّمُ إسرائيلَ ولستَ تَعلَمُ هذا ! الحقَّ الحقَّ أقولُ لكَ: إنَّنا إنَّما نَتكَلَّمُ بما نَعْلَمُ ونَشهَدُ بما رأينا، ولستُم تَقبَلونَ شَهَادَتَنَا. إنْ كُنتُ قُلتُ لَكُمُ الأرضِيَّاتِ ولستم تؤمنونَ، فكيف تؤمِنونَ إنْ قُلتُ لكُمُ السَّماويَّاتِ؟ وليسَ أحدٌ صَعِدَ إلى السَّماءِ إلاَّ الذي نَزَلَ مِنَ السَّمَاءِ، ابنُ الإنسانِ الذي هو في السَّماءِ. وكما رَفعَ موسى الحيَّةَ في البَرِّيَّةِ هكذا يَنبغي أن يُرفَعَ ابنُ الإنسانِ، لكي ينال كُلُّ مَن يؤمنُ بهِ الحياة الأبديِّة. لأنَّهُ هكذا أحبَّ اللهُ العالمَ حتَّى بذلَ ابنهُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s60-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 60,
+            "shapeIndex": 0,
+            "shapeId": 60418,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الوحيدَ، لكي لا يَهلِكَ كُلُّ مَن يؤمنُ بهِ، بلْ ينال الحياةُ الأبديِّةُ. لأنَّهُ لم يُرسِل اللهُ ابنهُ إلى العالم ليَدينَ العالمَ، بلْ لِيَخلُصَ بهِ العَالمُ. مَن يؤمنُ بهِ لا يُدانُ، ومن لا يُؤمنُ بهِ قد دِينَ، لأنَّهُ لم يؤمنْ بِاسم ابنِ اللهِ الوحيدِ الجنس. وهذه هيَ الدِّ ينونةُ: إنَّ النُّورَ قد جاءَ إلى العالمِ ، وأحبَّ النَّاسُ الظُّلمةَ أكثرَ من النُّورِ،لأنَّ أعمالهُم كانت شرِّيرةً. لأنَّ كُلَّ مَن يعملُ الشرَّ يُبغِضُ النُّورَ، ولايأتي إلى النُّورِ، لئلاَّ توبَّخَ أعمالُهُ. لأنَّها شريرةٌ. وأمَّا مَن يعملُ الحقَّ فيُقبِلُ إلى النُّورِ، لكي تظهرَ أعمالُهُ أنَّها باللهِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s61-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 61,
+            "shapeIndex": 0,
+            "shapeId": 61442,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "معمولةٌ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s61-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 61,
+            "shapeIndex": 1,
+            "shapeId": 61443,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-14-56-s61-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/05 المزمور و الإنجيل.pptx",
+            "slide": 61,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

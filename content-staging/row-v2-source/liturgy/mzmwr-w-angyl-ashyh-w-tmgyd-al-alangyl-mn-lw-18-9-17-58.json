@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-alangyl-mn-lw-18-9-17-58",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من (لو 18 : 9 - 17)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-alangyl-mn-lw-18-9-17-58-s58-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 58,
+            "shapeIndex": 1,
+            "shapeId": 273,
+            "paragraphIndex": 0,
+            "leftEmu": 152280,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-alangyl-mn-lw-18-9-17-58-s58-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 58,
+            "shapeIndex": 2,
+            "shapeId": 274,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2722680
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " و قال لقوم واثقين بانفسهم انهم ابرار و يحتقرون الاخرين هذا المثل قائلاً: رجلان صعدا الى الهيكل ليصليا واحد كان فريسي و الاخر عشار. اما الفريسي فوقف يصلي في نفسه بهذا قائلا: اللهم انا اشكرك اني لست مثل باقي الناس الخاطفين الظالمين و الزناة و لا مثل هذا العشار. اصوم"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-alangyl-mn-lw-18-9-17-58-s59-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 59,
+            "shapeIndex": 0,
+            "shapeId": 275,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38160
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مرتين في الاسبوع وأعطى عشر كل ما اقتنيه. و اما العشار فوقف من بعيد لا يشاء ان يرفع عينيه نحو السماء بل قرع على صدره قائلا اللهم ارحمني انا الخاطئ. اقول لكم ان هذا نزل الى بيته مبررا دون ذاك. لان كل من يرفع نفسه يتضع و من يضع نفسه يرتفع. و كانوا قدموا له أولاد ليلمسهم. فلما راهم التلاميذ انتهروهم. اما يسوع فدعاهم قائلا: دعوا الاولاد ياتون الي و لا تمنعوهم لان لمثل هؤلاء ملكوت الله. الحق اقول لكم من لا يقبل ملكوت الله مثل ولد فلن يدخله"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-alangyl-mn-lw-18-9-17-58-s59-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 59,
+            "shapeIndex": 2,
+            "shapeId": 278,
+            "paragraphIndex": 0,
+            "leftEmu": 272880,
+            "topEmu": 6126120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

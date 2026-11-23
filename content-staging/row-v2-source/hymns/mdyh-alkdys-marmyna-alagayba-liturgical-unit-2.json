@@ -1,0 +1,459 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اصله من بيت امراءهذا الحبر النفيسامه تدعى اوفوميةو ابيه اودكسيس"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "امه اوفوميةكانت امراة عاقرطلبت من النقيةالعذراء ام القادر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فاجابت لها طلبهاوقالت لها امينفرزقت بولدهو مارمينا الامين "
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كبر هذا الطاهروتقدم فى الجنديةوكان عالم ماهرفى العلوم المسيحية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "كان محبا للالهموصوف بالشجاعةمداوم الصوم والصلاةملتحفا بالوداعة "
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "دعى هذا المختارلعبادة الاوثانفاعترف باجهارانا عبد الديان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تركت الارضياتوكل ما فيهاوطلبت السمائياتمحبة فى باريها"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوباك يا مختاريا ابن اودكسيسيا من قهرت الاشراراولاد اللعين ابليس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لك يا بطليا رئيس كل الشجعانالسلام لك يا بطليا مزيل كل الاحزان "
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لك ليل ونهارأيها البطل الشجاعذكرك ملا الاقطاروالبلاد و كل البقاع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لمارمينا صانع كل عجائبالسلام لمارمينا مانع كل المصائب"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مشهور بالعجائبيدون سائر الشجعاناسالك تشفع لىيوم نصب الميزان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "صنعت عجائب عظاممع كل من قصدكوايضا راعى الاغناماعترف بعجائبك"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام للعجائبىمارمينا الامينالسلام للبطل القوىالشفيع فى المؤمنين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نلت ثلاثة اكاليلمن الرب القدوسبفرح و تهليل ايها البطل المحروس"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 1,
+            "leftEmu": 5181600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "واحد للشهادةوواحد للبتوليةاما الثالث لاجل انفرادك فى البرية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوباك ثم طوباكايها الحبر المأنوسالملائكة ترتل لكاكسيوس اكسيوس اكسيوس"
+        },
+        {
+          "id": "mdyh-alkdys-marmyna-alagayba-liturgical-unit-2-s10-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح القديس مارمينا العجائبى.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير اسمك فى افواة كل المؤمنينالكل يقولون يا اله مارمينا اعنا اجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

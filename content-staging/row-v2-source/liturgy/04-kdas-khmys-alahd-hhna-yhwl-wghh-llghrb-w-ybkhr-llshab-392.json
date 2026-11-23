@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-392",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ههنا يحول وجهه للغرب و يبخر للشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-392-s392-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 392,
+            "shapeIndex": 0,
+            "shapeId": 387074,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحطهم يا رب بقوة ملائكتك و رؤساء ملائكتك الأطهار و كما ذكروا إسمك القدوس على الأرض أذكرهم هم أيضاً يا رب في ملكوتك وفي هذا الدهر لا تتركهم عنك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-392-s392-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 392,
+            "shapeIndex": 1,
+            "shapeId": 387075,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ههنا يحول وجهه للغرب و يبخر للشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-hhna-yhwl-wghh-llghrb-w-ybkhr-llshab-392-s392-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 392,
+            "shapeIndex": 2,
+            "shapeId": 387076,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3368675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب: يا رب أرحــم",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

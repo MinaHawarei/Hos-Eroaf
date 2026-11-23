@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-alhm-fy-mwda-khdrh-ala-maa-alrahh-fy-frd-58",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "عُلهُم في موضع خُضرة على ماء الراحةِ في فردوس النعيم. الموضع الذي هرب منه الحزن والكآبة والتنهُّد في نور قديسيك. أقمْ أجسادهم في اليوم الذي رسمته."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alhm-fy-mwda-khdrh-ala-maa-alrahh-fy-frd-58-s58-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 58,
+            "shapeIndex": 0,
+            "shapeId": 61442,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إي هيجين إفموؤو إنتيه إب إمطون خين بى باراذيسوس إنتيه إبؤونوف بى ما إتاف فوت ايڤول إنخيتف إنجى بى إمكاه إنهيت نيم تى ليبى نيم بى فياهوم خين إفئو أوينى إنتيه نبى إثؤواب إنتاك. إكئيطونوس إنتو كيساركس خين بى إيهوؤو إيتاك شاشف كاطا نيك إب إنجيليا إممى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alhm-fy-mwda-khdrh-ala-maa-alrahh-fy-frd-58-s58-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 58,
+            "shapeIndex": 1,
+            "shapeId": 61443,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عُلهُم في موضع خُضرة على ماء الراحةِ في فردوس النعيم. الموضع الذي هرب منه الحزن والكآبة والتنهُّد في نور قديسيك. أقمْ أجسادهم في اليوم الذي رسمته.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

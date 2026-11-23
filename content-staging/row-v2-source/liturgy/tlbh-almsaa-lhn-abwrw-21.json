@@ -1,0 +1,576 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tlbh-almsaa-lhn-abwrw-21",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن إبؤرو"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s21-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 44,
+            "paragraphIndex": 0,
+            "leftEmu": 468360,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن إبؤرو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s21-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 45,
+            "paragraphIndex": 0,
+            "leftEmu": 2553120,
+            "topEmu": 5946480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 6 مرات",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s21-sh2-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 46,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡ̀Ⲟⲩⲣⲟ ⲛ̀ⲧⲉ )ϩⲓⲣⲏⲛⲏ: ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲥⲉⲙⲛⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s21-sh2-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 46,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إب أورو إنتى تي هيريني: موى نان إنتيك هيريني: سيمني نان إنتيك هيريني: كانين نوڤى نان إيڤول. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s21-sh2-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 46,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ملك السلام، أعطنا سلامك، قرر لنا سلامك، و اغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s22-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 47,
+            "paragraphIndex": 0,
+            "leftEmu": 2553120,
+            "topEmu": 5946480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 6 مرات",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s22-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 48,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲱⲣ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓϫⲁϫⲓ: ⲛ̀ⲧⲉ )ⲉⲕⲕⲗⲏⲥⲓⲁ: ⲁ̀ⲣⲓⲥⲟⲃⲧ ⲉ̀ⲣⲟⲥ: ⲛ̀ⲛⲉⲥⲕⲓⲙ ϣⲁ ⲉ̀ⲛⲉϩ."
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s22-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 48,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جور إيڤول إنني جاچي: إنتى تي إككليسيا: آرى سوبت إيروس: إننيسكيم شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s22-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 48,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فرق أعداء الكنيسة، و حصنها، فلا تتزعزع، إلى الأبد. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s23-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 49,
+            "paragraphIndex": 0,
+            "leftEmu": 2553120,
+            "topEmu": 5946480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 6 مرات",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s23-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 50,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 905040,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ ⲡⲉⲛⲚⲟⲩ): ϧⲉⲛ ⲧⲉⲛⲙⲏ) )ⲛⲟⲩ: ϧⲉⲛ ⲡ̀ⲱ̀ⲟ̀ⲩ ⲛ̀ⲧⲉ Ⲡⲉϥⲓⲱⲧ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅;̅ⲩ."
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s23-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 50,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 905040,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إممانوئيل بين نوتي : خين تين مي تي تي نو: خين إب أوؤو إنتى بيف يوت: نيم بي إبنڤما إثؤواب . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s23-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 50,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 905040,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عمانوئيل إلهنا، فى وسطنا الآن، بمجد ابيه، و الروح القدس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s24-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 51,
+            "paragraphIndex": 0,
+            "leftEmu": 2553120,
+            "topEmu": 5946480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريليسون 6 مرات",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s24-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 52,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛ̀ⲧⲉϥⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲧⲏⲣⲉⲛ: ⲛ̀ⲧⲉϥⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛϩⲏⲧ: ⲛ̀ⲧⲉϥⲧⲁⲗ(ⲟ ⲛ̀ⲛⲓϣⲱⲛⲓ: ⲛ̀ⲧⲉ ⲛⲉⲛ'̀ⲩ,ⲏ ⲛⲉⲙ ⲛⲉⲛⲥⲱⲙⲁ."
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s24-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 52,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيف إسمو إيرون تيرين: إنتيف توڤو إنينهيت:إنتيف طالتشو إني شوني:إنتى نين إبسيشي نيم نين سوما.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s24-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 52,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليباركنا كلنا، و يطهر قلوبنا، و يشفى امراض، نفوسنا و اجسادنا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s25-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 53,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲟ̀ⲩⲱ̀ϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅,̅ⲥ ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁ;ⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅;̅ⲩ: ϫⲉ ⲁⲩⲁϣⲕ ⲁⲕⲥⲱ) ⲙ̀ⲙⲟⲛ. "
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s25-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 53,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "چى",
+          "unresolved": {
+            "text": "تين أوأوشت إمموك أو بخرستوس: نيم بيك يوت إن آغاثوس: نيم بي إبنيڤما إثؤواب:  اف اشك أكسوتى إممون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-almsaa-lhn-abwrw-21-s25-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة المساء.ppt",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 53,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 469800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": " ",
+          "unresolved": {
+            "text": "نسجد لك أيها المسيح، مع أبيك الصالح، و الروح القدس، لأنك صلبتو خلصتنا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

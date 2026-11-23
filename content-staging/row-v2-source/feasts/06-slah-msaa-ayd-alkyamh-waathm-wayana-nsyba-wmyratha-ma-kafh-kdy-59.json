@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59-s59-sh0-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 59,
+            "shapeIndex": 0,
+            "shapeId": 63490,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "موى نؤو نيمان إن أو ميروس نيم أو إكليروس نيم نى إثؤواب تيرو إنتاك. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59-s59-sh1-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 59,
+            "shapeIndex": 1,
+            "shapeId": 63491,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59-s59-sh3-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 59,
+            "shapeIndex": 3,
+            "shapeId": 63493,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59-s59-sh4-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 59,
+            "shapeIndex": 4,
+            "shapeId": 63494,
+            "paragraphIndex": 0,
+            "leftEmu": 1314450,
+            "topEmu": 2955925
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-msaa-ayd-alkyamh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-59-s59-sh5-p0",
+          "source": {
+            "file": "15 عيد القيامة/06 صلاة مساء عيد القيامة.pptx",
+            "slide": 59,
+            "shapeIndex": 5,
+            "shapeId": 63495,
+            "paragraphIndex": 0,
+            "leftEmu": 5995988,
+            "topEmu": 2955925
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

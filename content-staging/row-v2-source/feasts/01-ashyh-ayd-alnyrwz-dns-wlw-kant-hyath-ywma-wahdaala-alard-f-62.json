@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-dns-wlw-kant-hyath-ywma-wahdaala-alard-f-62",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "دنس ولو كانت حياته يوماً واحداً\u000bعلى الأرض. فأمَّا هُم يا رب الذين أخذت نفوسهم فنيحهم وليستحقوا ملكوت السماوات. وأمَّا نحن كُلنا فهَبْ لنا كمالنا المسيحي يرضيك أمامك"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-dns-wlw-kant-hyath-ywma-wahdaala-alard-f-62-s62-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 62,
+            "shapeIndex": 0,
+            "shapeId": 65538,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إهلى إفؤوآب إيثوليب أوؤى كان او إيهوؤو إنئو أوت بى بى أونخ هيجين بى كاهى تشى إن نو إبسيشى ما إمطون نؤو أووه مارو إر إبئميبشا إنتيه ميتئورو إنتيه نيفيؤوى. آنون ذى تيرينآرى خاريزستى نانإمبين جوك إن إخرستيانوس إفراناك إم بيك إمثوأووه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-dns-wlw-kant-hyath-ywma-wahdaala-alard-f-62-s62-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 62,
+            "shapeIndex": 1,
+            "shapeId": 65539,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "دنس ولو كانت حياته يوماً واحداًعلى الأرض. فأمَّا هُم يا رب الذين أخذت نفوسهم فنيحهم وليستحقوا ملكوت السماوات. وأمَّا نحن كُلنا فهَبْ لنا كمالنا المسيحي يرضيك أمامك",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

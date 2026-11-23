@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alhadyh-ashr-mzmwr-kbta-30",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alhadyh-ashr-mzmwr-kbta-30-s30-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 0,
+            "leftEmu": 4640263,
+            "topEmu": 23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طاى شوري إننوب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alhadyh-ashr-mzmwr-kbta-30-s30-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 17412,
+            "paragraphIndex": 0,
+            "leftEmu": -657225,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذه المجمرة الذهب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alhadyh-ashr-mzmwr-kbta-30-s30-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 30,
+            "shapeIndex": 4,
+            "shapeId": 17414,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1268413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ لحن ( طاى شوري الحزايني )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alhadyh-ashr-mzmwr-kbta-30-s30-sh4-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 30,
+            "shapeIndex": 4,
+            "shapeId": 17414,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1268413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ يرتل هذا اللحن تقديراً للسيدة العذراء التى كانت واقفة تحت الصليب ، ترفع أعينها لتبصر ابنها  و ربها معلقاً على الصليب ، حيث تألمت العذراء لأجل هذا المنظر و بنعمة الروح القدس استطاع آباء الكنيسة تجسيد هذه المشاعر ليس بكلمات أو قراءات ، إنما بمجموعة هزات موسيقية فى هذا اللحن البديع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

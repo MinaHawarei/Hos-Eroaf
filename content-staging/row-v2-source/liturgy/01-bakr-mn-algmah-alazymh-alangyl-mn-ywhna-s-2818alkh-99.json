@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-ywhna-s-2818alkh-99",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من يوحنا ص 28:18إلخ"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-ywhna-s-2818alkh-99-s99-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 99,
+            "shapeIndex": 1,
+            "shapeId": 97283,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 688975
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و جاءوا بيسوع من عند قيافا إلى دار الولاية. و كان صبح فلم يدخلوا إلى دار الولاية لئلا يتنجسوا حتى يأكلوا الفصح ، فخرج بيلاطس إليهم و قال لهم . أية شكاية تقدمونها على هذا الرجل؟! أجابوا وقالوا له : لو لم يكن هذا شريراً لما كنا نسلمه إليك . فقال لهم بيلاطس خذوه أنتم وأحكموا عليه بحسب ناموسكم . فقال له اليهود : نحن لا يجوز لنا أن نقتل أحداً. ليتم قول يسوع الذى قاله. مُشيراً الى أية ميتة يموت . ثم دخل بيلاطس أيضاً الى دار"
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-ywhna-s-2818alkh-99-s99-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 99,
+            "shapeIndex": 2,
+            "shapeId": 97284,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الأولى الإنجيل عربى 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-ywhna-s-2818alkh-99-s100-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 100,
+            "shapeIndex": 0,
+            "shapeId": 98306,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " الولاية و دعا يسوع و قال له : أأنت ملك اليهود ؟! أجاب يسوع وقال أمن ذاتك تقول هذا ، أم آخرون قالوا لك عنى ؟! فأجاب بيلاطس قائلاً. ألعلي أنا أيضاً يهوديا ؟! إن أمتك ورؤساء الكهنة هم الذين أسلموك إليّ. فماذا فعلت؟! أجاب يسوع : وقال إن مملكتى ليست من هذا العالم . لو كانت مملكتي من هذا العالم لكان خدامى يحاربون عني لكي لا أسلّم إلي اليهود . والآن  مملكتى ليست من هذا العالم . فقال له بيلاطس أملك إذاً أنت ؟! أجاب يسوع : أنت الذي تقول أنى ملك . وأني لهذا العمل"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-233",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد دخول المسيح أرض مصر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-233-s233-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 233,
+            "shapeIndex": 0,
+            "shapeId": 767,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ : Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ) ⲁϥⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭⲏⲙⲓ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-233-s233-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 233,
+            "shapeIndex": 0,
+            "shapeId": 767,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا: إيسوس بخرستوس  إبشيري إم إفنوتي: أفئي إيخون إى إبكاهي إن كيمي: الليلويا الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-233-s233-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 233,
+            "shapeIndex": 0,
+            "shapeId": 767,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066680,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا، يسوع المسيح ابن الله، دخل إلي أرض مصر، الليلويا الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-233-s233-sh1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 233,
+            "shapeIndex": 1,
+            "shapeId": 768,
+            "paragraphIndex": 0,
+            "leftEmu": 468360,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مرد مزمور عيد دخول المسيح أرض مصر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

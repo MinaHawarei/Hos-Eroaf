@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-22-20",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "11 أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 3,
+            "shapeId": 21511,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 5 : 12 ، 13 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 4,
+            "shapeId": 21512,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ويفتخر بِكَ كلّ الذينَ يُحبُّونَ اسمكَ. لأنكَ أنتَ ياربُّ باركتَ الصِّدِّيقَ. مِثل سلاح المسرَّة كللَّتنا."
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s20-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 20,
+            "shapeIndex": 5,
+            "shapeId": 21513,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 3608388
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-20-s21-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا متى البشير ( 10 : 34 ـ 42 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s21-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3389313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\" لا تظنُّوا إني جئتُ لأُلقي سلاماً على الأرض. ما جئت لأُلقي سلاماً بل سيفاً. فإني أتيت لأفرِّق الإنسان ضدَّ أبيه، والابنة ضدَّ أُمِّها، والعروس ضدَّ حماتها. وأعداء الإنسان أهل بيته. ومن أحبَّ أباً أو أمّاً أكثر منِّي فلا يستحقُّني، ومَن أحبَّ ابنه أو ابنته",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s21-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 23556,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-20-s22-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكثر منِّي فلا يستحقُّني، ومَن لا يحمل صليبه ويتبعني فلا يستحقُّني. مَن وجدَ نفسه يُضِيعُهَا، ومن أضاع نفسه من أجلي يجدها. مَن يقبلكم فقد قبلني، ومن يقبلني فقد قَبِلَ الذي أرسلني. ومَن يقبل نبيّاً بِاسم نبيٍّ فأجر نبيٍّ يأخذ، ومَن يقبل بارّاً بِاسم بارٍّ فأجر بارٍّ يأخُذ. ومَن يسقي أحد هؤلاء الصِّغار كأس ماءٍ باردٍ فقط بِاسم تلميذٍ، فَّ أقولُ لكم أنه لا يُضِيعُ أجرَهُ \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s22-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-20-s22-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 22,
+            "shapeIndex": 2,
+            "shapeId": 24582,
+            "paragraphIndex": 0,
+            "leftEmu": -52388,
+            "topEmu": 5357813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

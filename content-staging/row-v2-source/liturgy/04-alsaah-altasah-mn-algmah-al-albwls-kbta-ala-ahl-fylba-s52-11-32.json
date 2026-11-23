@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-albwls-kbta-ala-ahl-fylba-s52-11-32",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس قبطى إلى أهل فيلبى ص5:2-11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-albwls-kbta-ala-ahl-fylba-s52-11-32-s32-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 11113,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉϥⲙⲉⲩⲓ̀ ⲉ̀ϥⲁⲓ 'ⲛ''''''ⲣⲍⲓ 'ⲉⲛ ϧⲍⲛⲟⲩ : ⲉ̀ⲧⲉ ϥⲁⲓ ⲡⲉ ⲉⲧ'ⲉⲛ Ⲡⲝϣ? Ⲓⲍϣ?"
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-albwls-kbta-ala-ahl-fylba-s52-11-32-s32-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 2455863
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فليكن فيكم هذا الفكر الذي في المسيح يسوع أيضاً"
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-albwls-kbta-ala-ahl-fylba-s52-11-32-s32-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 2,
+            "shapeId": 23556,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2438400
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماريف ميئي إيفاي إن إخري خين ثينو: إيتيه فاى بي إتخين بخرستوس إيسوس",
+          "unresolved": {
+            "text": "ڤ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

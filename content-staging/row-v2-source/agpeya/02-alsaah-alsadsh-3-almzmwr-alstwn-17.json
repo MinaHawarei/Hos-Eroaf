@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(3) المزمور الستون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17-s17-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "استمع يا الله طلبتي، وأصغ إلى صلاتي. من أقاصي الأرض صرخت إليك، عندما ضجر قلبي. على الصخرة رفعتني وأرشدتني. صرتَ رجائي، وبرجا حصينا في وجه العدو. فأسكن في مسكنك إلى الدهر، وأستظل بستر جناحيك. لأنك أنت يا الله استمعت صلواتي، أعطيت ميراثا لخائفي اسمك. تزيد الملك أياما على أيامه، وسنينَ على سنيّه. إلى جيل فجيل، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17-s18-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويدوم إلى الأبد قدام الله. رحمتك وحقك يحفظانه. هكذا أرتل لاسمك إلى دهر الدهور، لأفي نذوري يوما فيوما.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17-s18-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17-s18-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل السادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-alsadsh-3-almzmwr-alstwn-17-s18-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 6019800,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير السادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

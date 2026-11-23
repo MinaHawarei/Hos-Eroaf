@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-sfr-alrwya-alashah-alkhams-ashr-139",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الإصحاح الخامس عشر:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-alashah-alkhams-ashr-139-s139-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 139,
+            "shapeIndex": 0,
+            "shapeId": 141314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم رأيت آيةً أخرى فـي السمـاء عظيمـةً وعجيبـةً: سبعـة ملائكـةٍ معهـم السبــع الضربـات الأخيـرة، لأن بهـا أكمـل غضب الله. ورأيت كبحرٍ من زجاجٍ مختلـطٍ بنـارٍ، والغالبـين على الوحش وصورته وعلى سمته وعدد اسمه واقفين على البحر الزجاجي، معهم قيثارات الله، وهم يرتلـون ترنيمـة موسى عبد الله وترنيمة الخروف قائلين: «عظيمـة وعجيـبة هي أعمالك أيها الرب الإله القادر علـى كـل شـيءٍ. عادلـة وحق هي طرقـك يـا ملك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-alashah-alkhams-ashr-139-s140-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 142338,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القديسين. من لا يخافك يا رب ويمجد اسمك، لأنك وحدك قدوس، لأن جميع الأمم سيأتون ويسجـدون أمامك، لأن أحكامك قد أظهرت». ثم بعد هذا نظرت وإذا قد انفتح هيكل خيمة الشهادة في السماء، وخرجت السبعة الملائكة ومعهم السبع الضربات من الهيكل، وهم متسربلون بكتانٍ نقـي وبهي، ومتمنطقون عند صدورهم بمناطـق مـن ذهـبٍ. وواحـد من الأربعة الحيوانات أعطـى السبعة الملائكة سبعة جاماتٍ من ذهـبٍ، مملوةٍ من غضب الله الحي إلى أبد الآبدين. وامتلأ الهيـكل دخـانًا مـن",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-alashah-alkhams-ashr-139-s141-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 141,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجـد الله ومن قدرته، ولـم يكـن أحــد يقــدر أن يدخــل الهيكــل حـتى كملـت سبـع ضربـات السبعـة الملائكـة.  ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

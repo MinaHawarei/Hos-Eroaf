@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة النبوات قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1-s1-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/النبوات قبطياً.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1173240,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ⲉⲃⲟⲗ ϧⲉⲛ ( ... ) ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ⲉ̀ⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅;̅ⲩ : ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ."
+        },
+        {
+          "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1-s1-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/النبوات قبطياً.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1173240,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيڤول خين ( ... ) بي إبروفيتيس : إيري بيف إسمو إثؤواب : شوبي نيمان آمين إفجو إمموس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1-s1-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/النبوات قبطياً.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1173240,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من ( ... ) النبي ، بركته المقدسة تكون معنا آمين ، صارخاً قائلاً :",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1-s1-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/النبوات قبطياً.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 468360,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مقدمة النبوات قبطياً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alnbwat-kbtya-mkdmh-alnbwat-kbtya-1-s1-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/النبوات قبطياً.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 173160,
+            "topEmu": 5380200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم تُقرأ بعض إستيخونات من النبوة باللغة القبطية ، ثم الختام : ( أوؤو إن تى إترياس ... )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

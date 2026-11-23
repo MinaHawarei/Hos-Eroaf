@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -228600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 652463
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بين تشويس أووه بيننوتي أووه بين سوتير أووه بين أورو تيرين إيسوس بخرستوس إبشيري إم إفنوتي إتؤنخ بي اوؤوناف شا إينيه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5580063,
+            "topEmu": 622300
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ربنا و إلهنا و مخلصنا و ملكنا كلنا يسوع المسيح ابن اللـه الحى له المجد إلى الأبد ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 4,
+            "shapeId": 263174,
+            "paragraphIndex": 0,
+            "leftEmu": 446088,
+            "topEmu": 4876800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh5-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 5,
+            "shapeId": 263175,
+            "paragraphIndex": 0,
+            "leftEmu": 755650,
+            "topEmu": 5811838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذوكصاسي كيريى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh6-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 6,
+            "shapeId": 263176,
+            "paragraphIndex": 0,
+            "leftEmu": 5715000,
+            "topEmu": 5811838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المجد لك يا رب ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-ykwl-alkahn-273-s273-sh8-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 273,
+            "shapeIndex": 8,
+            "shapeId": 263178,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُقرأ الإنجيل باللغة القبطية و بعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

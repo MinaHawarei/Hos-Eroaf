@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن طون ثينا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165-s165-sh1-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 165,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 777875,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲟⲛ ⲥⲩⲛⲁⲛⲁⲣ,ⲟⲛ Ⲗⲟⲅⲟⲛ Ⲡⲁⲧⲣⲓ ⲕⲉ ̀Ⲡⲛⲉⲩⲙⲁⲧⲓ: ⲧⲟⲛ ⲉⲕ ⲡⲁⲣ;ⲉⲛⲟⲩ ⲧⲉ,;ⲉⲛⲧⲁ ⲓⲥ ⲥⲱⲧⲏⲣⲓⲁⲛ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165-s165-sh1-r0-c0-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 165,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 777875,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲏⲙⲟⲛ: ̀ⲁⲛⲩⲙⲛⲏⲥⲱⲙⲉⲛ ⲡⲓⲥⲧⲓ ⲕⲉ ̀ⲡⲣⲟⲥⲕⲩⲛⲏⲥⲱⲙⲉⲛ:"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165-s165-sh1-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 165,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 777875,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسبح نحن المؤمنين ونمجد الكلمة المساوي للآب والروح: في الأزلية وعدم الإبتداء المولود من العذراء لأجل خلاصنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165-s165-sh1-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 165,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 777875,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طون سينا نارخون لوغون باترى كى ابنفماتى: طون اكبارثينو تيك ثيندا إيس سوتيريان ايمون: آنيم نى سومين بيستى كى ابروس كى نى سومين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-twn-thyna-165-s165-sh2-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 165,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أجيوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-altasah-10-almzmwr-almayh-walthany-ashr-31",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(10) المزمور المائة والثاني عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-10-almzmwr-almayh-walthany-ashr-31-s31-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/03 الساعة التاسعة.pptx",
+            "slide": 31,
+            "shapeIndex": 1,
+            "shapeId": 29699,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوا الرب أيها الفتيان، سبحوا اسم الرب. ليكن اسم الرب مباركا من الآن والى الأبد. من مشارق الشمس إلى مغاربها باركوا اسم الرب. الرب عال على كل الأمم وفوق السموات مجده. من مثل الرب إلهنا ؟! الساكن في الأعالي الناظر إلى المتواضعين في السماء وعلى الأرض، المقيم المسكين من التراب، الرافع البائس من المزبلة، لكي يُجلسه مع رؤساء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-mn-ashayaa-alnba-s-35-1-2-69",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أشعياء النبى ص 35 : 1 – 2"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-mn-ashayaa-alnba-s-35-1-2-69-s69-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 69,
+            "shapeIndex": 1,
+            "shapeId": 72707,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلتفرح برارى الأُرْدُنّ لأنه اعطى مجد لبنان وكرامة الكرمل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-mn-ashayaa-alnba-s-35-1-2-69-s69-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 69,
+            "shapeIndex": 2,
+            "shapeId": 72708,
+            "paragraphIndex": 0,
+            "leftEmu": 952500,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

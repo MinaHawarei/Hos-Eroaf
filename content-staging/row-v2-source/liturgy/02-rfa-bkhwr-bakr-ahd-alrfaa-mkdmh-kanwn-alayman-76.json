@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-mkdmh-kanwn-alayman-76",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة قانون الايمان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-mkdmh-kanwn-alayman-76-s76-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/02 رفع بخور باكر احد الرفاع.pptx",
+            "slide": 76,
+            "shapeIndex": 1,
+            "shapeId": 80899,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعظمك يا أم النور الحقيقى. و نمجدك أيتها العذراء القديسة والدة الاله. لأنك ولدت لنا مخلص العالم. أتى و خلص نفوسنا. المجد لك يا سيدنا و ملكنا المسيح: فخر الرسل، اكليل الشهداء، تهليل الصديقين، ثبات الكنائس، غفران الخطايا. نبشر بالثالوث القدوس: لاهوت واحد. نسجد له ونمجده. يارب ارحم. يارب ارحم. يارب بارك. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

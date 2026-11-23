@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الثالث"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87-s87-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 87,
+            "shapeIndex": 0,
+            "shapeId": 45058,
+            "paragraphIndex": 0,
+            "leftEmu": 974,
+            "topEmu": 692696
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يارب لماذا كثر الذين يحزنونني، كثيرون قاموا علي ، كثيرون يقولون لنفسي: ليس له خلاص بإلهه، فأنت يارب أنت هو ناصري، مجدي ورافع رأسي، بصوتي إلي الرب صرخت، فأستجاب لي من جبل قدسه. أنا اضطجعت ونمت..."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87-s87-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 87,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 4725144
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثم توزع باقى الـ150 مزموراً على الشمامسة و الشعب جميعاً. و يُرتل المزمور رقم 151 فى بداية ليلة أبو غلمسيس"
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87-s87-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 87,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 570,
+            "topEmu": 3933056
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

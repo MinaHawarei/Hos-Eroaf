@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-11-23",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "26 توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 24579,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 101 : 16 ، 17 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 24580,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 3,
+            "shapeId": 24581,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الربُّ نظرَ مِن السماءِ على الأرضِ، ليسَمعَ تَنهُدَ المغلولين. ليُخبِروا في صهيونَ بِاسم الربِّ، وتسبحتهِ في أورشليم."
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 4,
+            "shapeId": 24582,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s23-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 23,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-11-23-s24-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا رقس البشير ( 12 : 41 ـ 44 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s24-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s24-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3352800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم جلسَ يسوعُ قدَّام خزانةِ الهيكل وكان ينظر كيف يُلقي الجميعُ نُحاساً في الخزانةِ وكان أغنياءُ كثيرونَ يُلقونَ كثيراً. فجاءت أرملةٌ مسكينة فألقت فلسينِ، قيمتُهُما رُبعٌ. فدَعا تلاميذهُ وقال لهُم: \" َّ أقولُ لكُم: إنَّ هذه الأرملةَ الفقيرةَ قد ألقت أكثر من",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-11-23-s25-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جميع الذينَ ألقوا في الخزانةِ، لأنَّ الجميعَ من فضلتُهُم ألقوا. وأمَّا هذه فمن إعوازها ألقت كلَّ ما عِندها، وكل معيشتها \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s25-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2124075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-11-23-s25-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأيام/02 قراءات باكر.pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الليلويا فاى بى بى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s38-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 37890,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب أيام الصوم المقدس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s38-sh2-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 38,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ. Ⲉⲓⲉ̀ⲓ̀ ̀ⲉϧⲟⲩⲛ ϣⲁ ⲡⲓⲙⲁⲉ̀ⲛⲉ̀ⲣϣⲱⲟ̀ⲩϣⲓ ̀ⲛⲧⲉ Ⲫ̀): ⲛⲁϩⲣⲉⲛ ̀ⲡϩⲟ ⲙ̀Ⲫ̀) ⲫⲏⲉ̀ⲧⲁϥ) ⲙ̀̀ⲡⲟ̀ⲩⲛⲟϥ ̀ⲛⲧⲉ ⲧⲁⲙⲉⲧⲁ̀ⲗⲟⲩ."
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s38-sh2-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 38,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا. ادخل إلي مذبح الله أمام الله، الذي يبتهج بشبابي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s38-sh2-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 38,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا: إي إيه إى إيخون شا بى ما إن إرشوؤوشى إنتيه إفنوتى: ناهرين إبهو إم إفنوتى فى إيطاف تي إم إبؤنوف إنتيه طاميت آلو: ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s39-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " )ⲛⲁⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲕ ̀ⲉⲃⲟⲗ Ⲫ̀) ⲡⲁⲚⲟⲩ) ϧⲉⲛ ̀ⲟⲩⲕⲩ;ⲁⲣⲁ. ̀Ⲁⲣⲓⲫ̀ⲙⲉⲩⲓ̀ Ⲡ̀̅ⲟ̅ⲥ ̀ⲛⲆⲁⲩⲓⲇ: ⲛⲉⲙ ⲧⲉϥⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ ⲧⲏⲣⲥ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s39-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعترف لك يا الله إلهي بالقيثارة. أذكر يا رب داود و كل دعته. هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-s39-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تى نا أو أونه ناك إيڤول إفنوتي بانوتي خين أو كيثارا : آرى إفميڤى إبتشويس إن داڤيد : نيم تيف ميت ريم راڤش تيرس. الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

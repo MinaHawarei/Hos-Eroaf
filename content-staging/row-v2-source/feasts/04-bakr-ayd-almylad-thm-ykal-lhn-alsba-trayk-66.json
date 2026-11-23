@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم يقال لحن السبع طرائق"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s66-sh0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 66,
+            "shapeIndex": 0,
+            "shapeId": 69634,
+            "paragraphIndex": 0,
+            "leftEmu": 287338,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲍ̀ϣⲟⲛ"
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s66-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 66,
+            "shapeIndex": 1,
+            "shapeId": 69635,
+            "paragraphIndex": 0,
+            "leftEmu": 179388,
+            "topEmu": 3043238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s66-sh2-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 66,
+            "shapeIndex": 2,
+            "shapeId": 69636,
+            "paragraphIndex": 0,
+            "leftEmu": 4716463,
+            "topEmu": 3043238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياربُ إرحَم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s67-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 67,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 317500,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲠⲓⲞ̀ⲩⲱ̀ⲓⲛⲓ ̀ⲛⲧⲁⲫ̀ⲙⲏⲓ: ⲫⲏⲉ̀ⲧⲉ̀ⲣⲟ̀ⲩⲱ̀ⲓⲛⲓ: ̀ⲉⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ: ⲉ;ⲛⲏⲟⲩ ̀ⲉⲡⲓⲕⲟⲥⲙⲟⲥ."
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s67-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 67,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 317500,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها النور الحقيقي، الذي يضئ، لكل إنسان، آت إلى العالم. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s67-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 67,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 317500,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بى أوؤيني إنطا إفمى: في إتئير أو أوينى: إيرومى نيڤين إثنيو إى بي كوزموس. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s67-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 67,
+            "shapeIndex": 1,
+            "shapeId": 70663,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4643438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن السبع طرايق هو ذكصولوجية باكر آدام ، و لكن بسبعة ألحان مختلفة و يعتقد أن هذه القطع تم تأليفها في الصحراء الشرقية بجوار دير القديس أنطونيوس و هي تسبيح للسيد المسيح له المجد النور الحقيقي مع تمجيد لوالدة الإله و القديسين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s68-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 68,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1073150,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲓ̀ ̀ⲉⲡⲓⲕⲟⲥⲙⲟⲥ: ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲙⲁⲓⲣⲱⲙⲓ: ⲁ)̀ⲕⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ: ;ⲉⲗⲏⲗ ϧⲁ ⲡⲉⲕϫⲓⲛⲓ̀."
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s68-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 68,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1073150,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أتيت إلى العالم، بمحبتك للبشر، وكل الخليقة، تهللت بمجيئك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s68-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 68,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1073150,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكئى إى بى كوزموس: هيتين تيك ميت ماى رومى: أتى إكتيسيس تيرس: ثيليل خابيك جينئى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s69-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 977900,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲥⲱ) ̀ⲛⲀⲇⲁⲙ: ̀ⲉⲃⲟⲗ ϧⲉⲛ )̀ⲁⲡⲁⲧⲏ: ⲁⲕⲉ̀ⲣ Ⲉⲩⲁ ̀ⲛⲣⲉⲙϩⲉ: ϧⲉⲛ ⲛⲓⲛⲁⲕϩⲓ ̀ⲛⲧⲉ ̀ⲫⲙⲟⲩ."
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s69-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 977900,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خلصت آدم، من الغواية، وعتقت حواء، من طلقات الموت. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s69-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 977900,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكسوتى إن آدام: إيڤول خين تى آباتى: اك إر إيفا إنريمهى: خين ني ناكهى إنتى إفمو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s70-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1017588,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕ) ⲛⲁⲛ ⲙ̀ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ )ⲙⲉⲧϣⲏⲣⲓ: ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ ⲛⲉⲕⲁ̀ⲅⲅⲉⲗⲟⲥ."
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s70-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1017588,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعطيتنا، روح البنوة، نسبحك ونباركك، مع ملائكتك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-ykal-lhn-alsba-trayk-66-s70-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/04 باكر عيد الميلاد.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1017588,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكتى نان إمبى إبنيڤما: إنتى ميت شيرى: إنهوس إن إزمو إيروك:  نيم نيك آنجيلوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

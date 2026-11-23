@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alahad-w-gma-ykwl-alshab-72",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-ykwl-alshab-72-s72-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 رفع بخور باكر الاحاد و جمعة ختام الصوم.pptx",
+            "slide": 72,
+            "shapeIndex": 0,
+            "shapeId": 75778,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-ykwl-alshab-72-s72-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 رفع بخور باكر الاحاد و جمعة ختام الصوم.pptx",
+            "slide": 72,
+            "shapeIndex": 1,
+            "shapeId": 75779,
+            "paragraphIndex": 0,
+            "leftEmu": 1695450,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-ykwl-alshab-72-s72-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 رفع بخور باكر الاحاد و جمعة ختام الصوم.pptx",
+            "slide": 72,
+            "shapeIndex": 2,
+            "shapeId": 75780,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن حلول الروح القدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-s205-sh0-r0-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 205,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ̀ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ̀ⲉϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ϧⲉⲛ ̀ⲡϣⲁⲓ ⲛ̀)ⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ: ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ̀ⲛⲗⲁⲥ."
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-s205-sh0-r1-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 205,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الروح المعزي، حلَّ على الرسل في عيد البنطيقسطي، فتكلَّموا بألسنة كثيرة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-s205-sh0-r1-c1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 205,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي إبنيـﭭما إمباراكليتون : في إيطاف إي إيـﭽين ني آبوسطولوس: خين إبشاي إنتي بينديكوستي: آﭭصاﭼـي خين هان ميش إنلاس. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

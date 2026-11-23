@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-awshyh-alslam-207",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه السلام:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-207-s207-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 207,
+            "shapeIndex": 1,
+            "shapeId": 202755,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 731838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين اون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إم بين تشويس اووه بننوتي اووه بينسوتير إيسوس بي إخرستوس تين تي هو اووه تين طوبه إنتيك ميت آغاثوس بي ماى رومي.آري إفميڤئي إبتشويس إنتي هيريني إنتيه تيك أوى إمماڤاتس ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-207-s207-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 207,
+            "shapeIndex": 2,
+            "shapeId": 202756,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 731838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً فلنسأل الله ضابط  الكل أبا ربنا وإلهنا  ومخلصنا يسوع المسيح  نسأل ونطلب من صلاحك  يا محب البشر أذكر يا رب سلام كنيستك الواحدة",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-207-s207-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 207,
+            "shapeIndex": 4,
+            "shapeId": 202758,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

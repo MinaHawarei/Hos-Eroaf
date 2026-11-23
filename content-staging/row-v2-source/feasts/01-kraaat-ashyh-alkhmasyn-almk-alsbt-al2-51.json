@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السبت الـ2"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السبت 2",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 41 : 8 ، 9 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 2,
+            "shapeId": 22532,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 76200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 3,
+            "shapeId": 22533,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بالنهار يأمر الرب برحمته وبالليل يظهرها. توكلي على الله فاني أعترف له. خلاص وجهي هو إلهي."
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 4,
+            "shapeId": 22534,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s51-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 51,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s52-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من لوقا ( 18 : 35 ـ 43 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s52-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 52,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s52-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 52,
+            "shapeIndex": 2,
+            "shapeId": 23556,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولما قرب من أريحا كان أعمى جالسًا عند الطريق يستعطى. فلما سمع بجمع مجتاز سأل ما هذا. فأخبروه يسوع الناصري عابرًا. فصاح قائلًا يا يسوع أبن داود ارحمني. فنتهره المتقدمون ليسكت. اما هو فكان يزداد صياحًا يا ابن داود ارحمني. فوقف يسوع وامر أن يقدم اليه. فلما قرب منه"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s53-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "سأله. ماذا تريد أن اصنع بك فقال له يارب أن ابصر. فقال له يسوع ابصر أيمانك قد خلصك. فلوقته أبصر وتبعه وهو يمجد الله. والشعب جميعه لما رأوا سبحوا الله."
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s53-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 53,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alsbt-al2-51-s53-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 53,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

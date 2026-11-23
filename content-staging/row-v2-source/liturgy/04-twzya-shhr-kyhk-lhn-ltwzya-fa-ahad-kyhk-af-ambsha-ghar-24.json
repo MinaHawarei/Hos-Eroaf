@@ -1,0 +1,243 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن لتوزيع فى أحاد كيهك (إف إمبشا غار)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 6019800,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن لتوزيع فى أحاد كيهك (إف إمبشا غار)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح الأحد الثانى (أبدي باسم الله القدوس)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 3505200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح الأحد الثالث (خطرت حمامة في بيت زكريا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 5791200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح الأحد الرابع (أنا افتح فاي بالتسبيح)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 4648200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح ثان للأحد الثالث (أبدي باسم الله القدوس)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 5,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مديح الأحد الاول (أمدح فيك يا بكر بتول)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh6-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 6,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 2895600,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن لتوزيع فى أيام كيهك (تى بارثينوس)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-ltwzya-fa-ahad-kyhk-af-ambsha-ghar-24-s24-sh7-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 24,
+            "shapeIndex": 7,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 136688,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن فى توزيع الأحد الأول و الثالث (أوران إنشوشو)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

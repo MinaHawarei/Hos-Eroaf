@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-slah-ashyh-w-msaa-ahad-alsw-w-almgd-llh-dayma-226",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-w-almgd-llh-dayma-226-s226-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 226,
+            "shapeIndex": 0,
+            "shapeId": 156674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " مُنذُ الآن حتَّى تقُولُوا: مُباركٌ الآتي بِاسم الربِّ! \"."
+        }
+      ]
+    }
+  ]
+}

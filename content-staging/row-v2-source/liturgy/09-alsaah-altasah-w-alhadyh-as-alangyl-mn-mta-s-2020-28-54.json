@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-2020-28-54",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من متى ص 20:20-28"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-2020-28-54-s54-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 54,
+            "shapeIndex": 1,
+            "shapeId": 38915,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 741363
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "حينئذ جائت اليه أم ابنى زبدي مع ابنيها وسجدت له وسألته شيئاً. أما هو فقال لها ماذا تريدين. قالت له أن تقول قولا أن يجلسا ابناى الاثنان واحد عن يمينك والآخر عن يسارك فى ملكوتك. فأجاب يسوع أنكما لستما تعلمان ما تطلبان. أتقدران أن تشربا الكأس التى أنا مزمع أن أشربها والصبغة التى اصطبغها تصطبغانها. فقالا له إنا لقادران. فقال لهما يسوع أما الكأس فتشربانها وبالصبغة التى أصطبغ بها أنا تصطبغان وأما جلوسكما عن"
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-2020-28-54-s54-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 54,
+            "shapeIndex": 2,
+            "shapeId": 38916,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة التاسعة - الإنجيل عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

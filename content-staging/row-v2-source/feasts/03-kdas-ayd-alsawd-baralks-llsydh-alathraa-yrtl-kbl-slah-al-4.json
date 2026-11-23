@@ -1,0 +1,872 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s4-sh0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s4-sh1-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762120,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲭⲉⲣⲉ Ⲙⲁⲣⲓⲁ )ⲟⲩⲣⲱ )ⲃⲱ: ⲛ̀ⲁ̀ⲗⲟⲗⲓ ⲛ̀ⲁ̀ⲧⲉ̀ⲣϧⲉⲗⲗⲱ : ;ⲏⲉ̀ⲧⲉ ⲙ̀ⲡⲉⲟ̀ⲩⲱⲓ ⲉⲣⲟ̀ⲩⲱⲓ ⲉ̀ⲣⲟⲥ: ⲁⲩϫⲉⲙ ⲡⲓⲥ̀ⲙⲁϩ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ ⲛ̀ϧⲏⲧⲥ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s4-sh1-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762120,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيريه ماريا تي أورو تي ڤو: إن آلولي إن أتئير خيللو : ثي إيتيه إمبيه أوأو إيرؤو إيروس : أڤچيم بي إسماه إنتيه إبؤنخ إنخيتس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s4-sh1-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762120,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لمريم الملكة الكرمة غير الشامخة التي لم يفلحها فلاح، ووجد فيها عنقود الحياة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s5-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 485640,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫ) ϧⲉⲛ ⲟⲩⲙⲉ;ⲙⲏⲓ: ⲁϥ(ⲓⲥⲁⲣⲝ ϧⲉⲛ )ⲡⲁⲣ;ⲉⲛⲟⲥ: ⲁⲥⲙⲓⲥⲓ ⲙ̀ⲙⲟϥ ⲁϥⲥⲱ) ⲙ̀ⲙⲟⲛ: ⲁϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ. "
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s5-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 485640,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبشيري إم إفنوتي خين أوميثمي: أفتشي صاركس خين تي بارثينوس: أسميسي إمموف: أڤصوتي إممون أڤكانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s5-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 19,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 485640,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبن الله بالحقيقة تجسد من العذراء، ولدته وخلصنا وغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s6-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ⲁⲣⲉϫⲉⲙ ⲟⲩϩ̀ⲙⲟⲧ ⲱ̀ⲧⲁⲓϣⲉⲗⲉⲧ: ϩⲁⲛⲙⲏϣ ⲁⲩⲥⲁϫⲓ ⲉ̀ⲡⲉⲧⲁⲓⲟ: ϫⲉ ⲁⲡⲓⲗⲟⲅⲟⲥ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s6-sh0-r0-c0-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 20,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲛ̀ⲧⲉ Ⲫ̀ⲓⲱⲧ: ⲓ̀ⲁϥ(ⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏ)"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s6-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آريچيم أو إهموت أوطاى شيليت : هان ميش أڤصاچي إيه بيطايو : چيه آبيلوغوس إنتيه إفيوت : إي أفتشي صاركس إيڤول إنخيتي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s6-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وجدتِ نعمة يا هذه العروس، كثيرون نطقوا بكرامتك لأن كلمة الآب أتي وتجسد منكِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s7-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲙ ⲛ̀ⲥ̀ϩⲓⲙⲓ ⲉⲧ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲁⲥⲉⲣⲙⲁⲩ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s7-sh0-r0-c0-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 21,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲙ̀Ⲫ) ⲉⲃⲏⲗ ⲉ̀ⲣⲟ: ϫⲉ ⲛ̀;ⲟ ⲟⲩⲥ̀ϩⲓⲙⲓ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s7-sh0-r0-c0-p2",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 21,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲛ̀ⲣⲉⲙ ⲛ̀ⲕⲁϩⲓ: ⲁ̀ⲣⲉⲉ̀ⲣ ⲙⲁⲩ ⲙ̀ⲡⲓⲣⲉϥⲥⲱⲛⲧ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s7-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إن إسهيمي إت هيچين بي كاهي : أسئير ماڤ إم إفنوتي إيڤيل إيرو :چيه إنثو أو إسهيمي إنريم إنكاهي : آريه إيرماڤ إمبي ريف صونت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s7-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أية امرأة علي الارض صارت أماً لله سواكِ، لأنك امرأة أرضية صرتِ أماَ للباري.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s8-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲟⲩⲙⲏϣ ⲛ̀ⲥ̀ϩⲓⲙⲓ (ⲓⲧⲁⲓⲟ: ⲁⲩϣⲁϣⲛⲓ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s8-sh0-r0-c0-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 22,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲉ̀)ⲙⲉⲧⲟ̀ⲩⲣⲟ: ⲁⲗⲗⲁ ⲙ̀ⲡⲟⲩϣ̀ⲫⲟϩ ⲉ̀ⲡⲉⲧⲁⲓⲟ ;ⲏⲉ̀;ⲛⲉⲥⲱⲥ ϧⲉⲛ ⲛⲓϩⲓⲟ̀ⲙⲓ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s8-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آ أوميش إن إسهيمي : إتشي طايو : أڤ شاشني إيتي ميت أورو : آلا إمبو إشفوه : إيه بي طايو : ثي إثنيصوس خين ني هيومي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s8-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نساء كثيرات نلن كرامات وفُزن بالملكوت لكن لم يبلغن كرامتك أيتها الحسنة في النساء.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s9-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀ Ⲛ;ⲟ ⲅⲁⲣ ⲡⲉ ⲡⲓⲡⲩⲣⲅⲟⲥ ⲉⲧ(ⲟⲥⲓ: ⲉ̀ⲧⲁⲩϫⲉⲙ ⲡⲓⲁ̀ⲛⲁⲙⲏⲓ ⲛ̀ϧⲏⲧϥ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲉ̀ⲧⲁϥⲓ̀ ⲁϥϣⲱⲡⲓ ϧⲉⲛ ⲧⲉⲛⲉϫⲓ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s9-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثو غار بيه بي : بيرغوس إت تشوسي : إيطاڤ چيم بي آنامي إنخيتف : إيتيه فاى بيه إممانوئيل : إيطاف إي أفشوبي خين تيه نيچي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s9-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت هي البرج العالي الذي وجدوا فيه الجوهر أي عمانوئيل الذي أتي وحل في بطنك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s10-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 24,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 906480,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉⲛⲧⲁⲓⲟ ⲛ̀ⲧ̀ⲡⲁⲣ;ⲉⲛⲓⲁ̀: ⲛ̀)ϣⲉⲗⲉⲧ ⲛ̀ⲁ̀ⲧⲕⲁⲕⲓⲁ̀: )ⲕⲁ;ⲁⲣⲟⲥ ⲙ̀ⲡⲁⲛⲁ̀ⲅⲓⲁ̀: );ⲉⲟⲧⲟⲕⲟⲥ Ⲙⲁⲣⲓⲁ̀."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s10-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 24,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 906480,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارين طايو إن إتبارثينيّا : إنتي شيليت إن أت كاكيّا : تي كاثاروس إمبان آجيّا: تي ثيؤطوكس ماريّا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s10-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 24,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 906480,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنكرم بتولية العروس التي بغير شر النقية الكلية القدس والدة الإله مريم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s11-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 25,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 457200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲣⲉ(ⲓⲥⲓ ⲉ̀ϩⲟⲧⲉ ⲧ̀ⲫⲉ: ⲧⲉⲧⲁⲓⲏⲟⲩⲧ ⲉ̀ϩⲟⲧⲉ"
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s11-sh0-r0-c0-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 25,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 457200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲡ̀ⲕⲁϩⲓ: ⲛⲉⲙ ⲥⲱⲛⲧ ⲛⲓⲃⲉⲛ ⲉ̀ⲧⲉ ⲛ̀ϧⲏⲧϥ: ϫⲉ ⲁⲣⲉⲉ̀ⲣⲙⲁⲩ ⲙ̀ⲡⲓⲣⲉϥⲥⲱⲛⲧ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s11-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 25,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 457200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري تشيسي : إيهوتيه إتفيه : تي طايوت إيهوتيه إبكاهي : نيم صونت نيڤين إيتيه إنخيتف : چيه آري إيرماڤ إمبي ريف صونت.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s11-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 25,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 457200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إرتفعتِ أكثر من السماء وأنت اكرم من الارض وكل المخلوقات التي فيها لأنك صرت أماً للخالق.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s12-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛ;ⲟ ⲅⲁⲣ ⲁ̀ⲗⲏ;ⲟⲥ: ⲡⲓⲙⲁ ⲛ̀ϣⲉⲗⲉⲧ ⲛ̀ⲕⲁ;ⲁⲣⲟⲥ: ⲛ̀ⲧⲉ Ⲡ̅,̅ⲥ ⲡⲓⲛⲩⲙⲫⲓⲟⲥ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s12-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثو غار آليثوس : بي ماه إن شيليت إن كاثاروس : إنتيه بخرستوس : بي نيم فيّوس : كاطاني إسمي إمبروفيتيكون.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4-s12-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 380880,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت بالحقيقة الخدر النقي الذي للمسيح الختن كالأصوات النبوية.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

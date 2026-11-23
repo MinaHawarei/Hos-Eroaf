@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-slah-slh-llabn-llbtryrk-sawyrs-51",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة صلح للابن للبطريرك ساويرس"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-slah-slh-llabn-llbtryrk-sawyrs-51-s51-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 730250
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها المسيح إلهنا القوة المخوفة غير المفهومة التي لله الآب الجالس فوق  العرش الملتهب الشاوربيمي والمخدوم من القوات النارية، وأنت نار آكلة كإله من أجل تنازلك غير الموصوف ومحبتك للبشر لم تحرق الخائن الغاش عندما دنا منك بل قبلته قبلة المصاحبة جاذباً إياه إلى التوبة ومعرفة جسارته إجعلنا مستحقين نحن أيضاً يا سيدنا في هذه الساعة المخوفة بفكر واحد بغير شيء من التشكك وبقية الشر أن نقبل بعضنا بعضاً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-slah-slh-llabn-llbtryrk-sawyrs-51-s52-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " بقبلة مقدسة ولا تطرحنا في الحكم، وأن كنا غير أنقياء بالكمال من حمأة الخطية والخبث وتذكار الشر القاتل كما يرضي صلاحك ولكن أنت بتعطفك غير الموصوف ولا مخبر به إذ تعرف ضعف جبلتنا وإنغماسها إلى أسفل، أمح كل ادناس سيئاتنا لكي لا يكون لنا هذا السر الذي للاهوتك دينونة ولا وقوعاً في دينونة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-slah-slh-llabn-llbtryrk-sawyrs-51-s52-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 52,
+            "shapeIndex": 1,
+            "shapeId": 52227,
+            "paragraphIndex": 0,
+            "leftEmu": 71438,
+            "topEmu": 4802188
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: صلوا من أجل السلام الكامل والمحبة والقبلة الطاهرة الرسولية ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

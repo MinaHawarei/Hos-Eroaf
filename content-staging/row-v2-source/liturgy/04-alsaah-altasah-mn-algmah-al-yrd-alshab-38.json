@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-38-s38-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 533400
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱ̀ ⲫⲍⲉ̀ⲧⲁϥϫⲉⲙ ;ⲡⲓ̀ⲙⲫ̀ⲙⲟⲩ 'ⲉⲛ ⲧ̀ϣⲁⲣϭ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ ϧ/ ; ⲉϧⲃⲍⲧⲉⲛ :'ⲱⲧⲉⲃ ⲛ̀ⲛⲉⲛⲗⲟⲅⲓϣⲙⲟϣ   ⲛ̀ϣⲱⲙⲁⲧⲓⲕⲟⲛ : ⲱ̀ⲡⲝϣ? ⲡⲉⲛⲛⲟⲩ'; ⲟ'''ⲩⲟϧ ⲛⲁϧⲙⲉⲛ."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-38-s38-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 38,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 5486400,
+            "topEmu": 2076450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا من ذاق الموت بالجسد فـــي وقت الساعة التاسعة من أجلنا. آمت حواسنا الجسمانية أيها المسيح إلهنا ونجنا. "
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-38-s38-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 38,
+            "shapeIndex": 2,
+            "shapeId": 30724,
+            "paragraphIndex": 0,
+            "leftEmu": -4763,
+            "topEmu": 2060575
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أو في إيتاف جيم تيبي إم افمو خين إتساركس. إم إفناف إن أجب إبسيتي إثفيتين. خوتيب إننين لو جيسموس إنسوما تيكون. أوبي إخرستوس بين نوتي اووه ناهمين. "
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-38-s38-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 38,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 1439863,
+            "topEmu": -82550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

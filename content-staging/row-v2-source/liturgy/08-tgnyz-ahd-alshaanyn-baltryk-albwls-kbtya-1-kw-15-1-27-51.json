@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس قبطياً  (1 كو 15: 1-27)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-s51-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1163786,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ⲧⲁⲙⲟ ⲇⲉ ⲙ̀ⲙⲱⲧⲉⲛ ⲛⲁⲥ̀ⲛⲏⲟⲩ ⲉ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲫⲏⲉ̀ⲧⲁϥ ϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲙ̀ⲙⲟϥ ⲛⲱⲧⲉⲛ ⲫⲏⲉ̀ⲧⲉ ⲡⲉ ⲉⲧⲁ̀ⲣⲉⲧⲉⲛ(ⲓⲧϥ"
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-s51-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1163786,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأنا اعلمكم يا اخوتى ان الانجيل الذى بشرتكم به، هو الذى قبلتموه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-s51-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1163786,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تي طاموذى إمموتين نا إسنيو إيبي إڤ أنجيليون : في إيطاف هي شيننوفي إمموف نوتين: في إيتيه بيه إت آريتين تشيتف",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

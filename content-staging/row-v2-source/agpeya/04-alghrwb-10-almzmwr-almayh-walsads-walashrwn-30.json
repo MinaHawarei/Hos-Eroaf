@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alghrwb-10-almzmwr-almayh-walsads-walashrwn-30",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(10) المزمور المائة والسادس والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alghrwb-10-almzmwr-almayh-walsads-walashrwn-30-s30-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 28675,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إن لم يبن الرب البيتَ فباطلا تعب البناءون، وإن لم يحرس الرب المدينة فباطلا سهر الحراس. باطل هو لكم التبكير. انهضوا من بعد جلوسكم يا آكلي الخبز بالهموم، فإنه يمنح أحباءه نوما. البنون ميراث من الرب أجرة ثمرة البطن. كالسهام بيد القوي كذلك أبناء المتيقظين. مغبوط هو الرجل الذي يملا جعبته منهم. حينئذ لا يخزون إذا كلموا أعداءهم في",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

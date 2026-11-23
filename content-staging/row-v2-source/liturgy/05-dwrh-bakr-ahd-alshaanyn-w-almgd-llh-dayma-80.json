@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-80",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-80-s80-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 80,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وديعاً راكباً على أتان وجحش ابن أتان. فذهب التلميذان وفعلا كما أمرهما يسوع.  وأتيا بالأتان والجحش ووضعا عليهما ثيابهما فجلس عليهما. والجمع الأكثر فرشوا ثيابهم في الطريق. وآخرون قطعوا أغصاناً من الشجر وفرشوها في الطريق. والجموع الذي تقدموا والذين تبعوا كانوا يصرخون قائلين أوصنا لابن داود. مبارك الآتي باسم الرب. أوصنا في الأعالي. ولما دخل أورشليم ارتجت المدينة كلها قائلة من هذا. فقالت الجموع هذا يسوع النبي الذي من ناصرة الجليل. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

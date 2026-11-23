@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن الجسد ثالثة بالإسبادقيون"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 0,
+            "shapeId": 410626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرشم الكاهن الجسد ثالثة بالإسبادقيون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 2,
+            "shapeId": 410628,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي سوما نيم بي إسنوف إنتي إممانوئيل بيننوتي فاي بي خين أوميثي آمين. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 3,
+            "shapeId": 410629,
+            "paragraphIndex": 0,
+            "leftEmu": 5241925,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جسد ودم عمانوئيل إلهنا هذا هو بالحقيقة آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 4,
+            "shapeId": 410630,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 5,
+            "shapeId": 410631,
+            "paragraphIndex": 0,
+            "leftEmu": -304800,
+            "topEmu": 5237163
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أميــــن تي نــــــاهيتي ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415-s415-sh6-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 415,
+            "shapeIndex": 6,
+            "shapeId": 410632,
+            "paragraphIndex": 0,
+            "leftEmu": 5334000,
+            "topEmu": 5278438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حقـــــــــاً نؤمــــــن ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

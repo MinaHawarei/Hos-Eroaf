@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثالثة-مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-s35-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 35,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 249238,
+            "topEmu": 1665288
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يتصيدون على نفس الصديق ويلقون إلى الحكم دم زكي. وسيكافئهم بإثمهم وشرهم ويبيدهم الرب إلهي."
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-s35-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 35,
+            "shapeIndex": 2,
+            "shapeId": 21508,
+            "paragraphIndex": 0,
+            "leftEmu": 1547813,
+            "topEmu": 908050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 15،13:93",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-s35-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 35,
+            "shapeIndex": 3,
+            "shapeId": 21509,
+            "paragraphIndex": 0,
+            "leftEmu": 107950,
+            "topEmu": 3760788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-s35-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 35,
+            "shapeIndex": 4,
+            "shapeId": 21510,
+            "paragraphIndex": 0,
+            "leftEmu": 538163,
+            "topEmu": 4581525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (متي) البشير بركته علينا آمين."
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-s35-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/02 الساعة الثالثة و السادسة و التاسعة من يوم خميس العهد .pptx",
+            "slide": 35,
+            "shapeIndex": 5,
+            "shapeId": 21511,
+            "paragraphIndex": 0,
+            "leftEmu": 285750,
+            "topEmu": 115888
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزامير أبينا داود النبى، بركته على جميعنا"
+        }
+      ]
+    }
+  ]
+}

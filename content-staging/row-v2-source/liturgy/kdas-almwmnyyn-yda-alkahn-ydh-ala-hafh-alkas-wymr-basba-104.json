@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-104",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يضع الكاهن يده على حافة الكأس ويمر بإصبعه على حافتها ويقول"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-104-s104-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 104,
+            "shapeIndex": 0,
+            "shapeId": 103426,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 304800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يضع الكاهن يده على حافة الكأس ويمر بإصبعه على حافتها ويقول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-104-s104-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 104,
+            "shapeIndex": 2,
+            "shapeId": 103428,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باى ريتي أون بي كي أفوت مينينسا بيذيبنون أفئوطف إيفول خين أو إرب نيم أو موؤو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-104-s104-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 104,
+            "shapeIndex": 3,
+            "shapeId": 103429,
+            "paragraphIndex": 0,
+            "leftEmu": 5715000,
+            "topEmu": 1874838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وهكذا أيضاً الكأس بعد العشاء مزجهامن خمر وماء ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

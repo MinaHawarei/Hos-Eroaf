@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-107",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-107-s107-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 107,
+            "shapeIndex": 0,
+            "shapeId": 98306,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "جئت فى ملكوتِك . فقال له يسوع الحق اقول لك انك اليوم تكون معى فى الفردوس. و كان وقت الساعة السادسة، فكانت ظلمة على الارض كلها الى الساعة التاسعة."
+        }
+      ]
+    }
+  ]
+}

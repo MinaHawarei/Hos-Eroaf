@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يرتل الشعب من الأرباع الآتية  ما يلائم شفيع البِيَعَة و قديسي اليوم"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 94,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲁⲣ,ⲏⲁⲅⲅⲉⲗⲟⲥ ̅ⲉ̅;̅ⲩ: Ⲙⲓ,ⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 94,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريه بي إسمو إنتيه ني آرشي آنجيلوس إثوؤاب : ميخائيل نيم غابرييل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 94,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة رئيسي الملائكة المقدسين، ميخائيل وغبريال.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh2-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 2,
+            "shapeId": 97,
+            "paragraphIndex": 0,
+            "leftEmu": 76320,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ختام اللحن (إڤ إيه إي إهري)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh3-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 3,
+            "shapeId": 98,
+            "paragraphIndex": 0,
+            "leftEmu": 468360,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رُبع لرئيسى الملائكة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh4-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 4,
+            "shapeId": 99,
+            "paragraphIndex": 0,
+            "leftEmu": 533520,
+            "topEmu": 4645080
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يرتل الشعب من الأرباع الآتية ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31-s31-sh4-p1",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 31,
+            "shapeIndex": 4,
+            "shapeId": 99,
+            "paragraphIndex": 1,
+            "leftEmu": 533520,
+            "topEmu": 4645080
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يلائم شفيع البِيَعَة و قديسي اليوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

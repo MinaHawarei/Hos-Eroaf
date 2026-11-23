@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-tkws-wslwat-alknysh-alkbtyh-alarthwthksy-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طقوس وصلوات الكنيسة القبطية الأرثوذكسية الليتورجية PowerPoint"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-tkws-wslwat-alknysh-alkbtyh-alarthwthksy-1-s1-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 134938,
+            "topEmu": 5949950
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسخة: يناير 2024",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-tkws-wslwat-alknysh-alkbtyh-alarthwthksy-1-s1-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 1,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4932040,
+            "topEmu": 5949951
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إرشادات هامة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يا قاتلة الانبياء. هذا ليس نبي لكنه إله ودمه يمحى الاثام ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106-s106-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 106,
+            "shapeIndex": 0,
+            "shapeId": 104450,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا قاتلة الانبياء. هذا ليس نبي لكنه إله ودمه يمحى الاثام ."
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106-s106-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 106,
+            "shapeIndex": 1,
+            "shapeId": 104451,
+            "paragraphIndex": 0,
+            "leftEmu": 19050,
+            "topEmu": 2420938
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا"
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106-s106-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 106,
+            "shapeIndex": 1,
+            "shapeId": 104451,
+            "paragraphIndex": 1,
+            "leftEmu": 19050,
+            "topEmu": 2420938
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته"
+        }
+      ]
+    }
+  ]
+}

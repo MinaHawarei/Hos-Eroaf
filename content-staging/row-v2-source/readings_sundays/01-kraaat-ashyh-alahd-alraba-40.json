@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alahd-alraba-40",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 32770,
+            "paragraphIndex": 0,
+            "leftEmu": -1524000,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هاتور4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 32771,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1593850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 85 : 11 ، 9 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 2,
+            "shapeId": 32772,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 3,
+            "shapeId": 32773,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2451100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أعترفُ لكَ أيُّها الربُّ إلهي من كلِّ قلبي. وأُمجدُ أسمكَ إلى الأبدِ. لأنكَ أنتَ عظيمٌ وصانعُ العَجائبِ. أنتَ وحدَكَ الإلهُ العَظيمُ."
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 4,
+            "shapeId": 32774,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 4462463
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s40-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 40,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s41-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 41,
+            "shapeIndex": 0,
+            "shapeId": 28674,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا  متى ( 17 : 14 ـ 21 )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s41-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 41,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولمَّا جاءَ إلي الجَمعِ تَقدَّمَ إليه رَجلٌ جَاثياً على رُكبتيهِ. وقائلاً: \" يا سيِّدُ، ارحم ابني، فإِنَّهُ يُصرعُ ويتألَّمُ شديداً، ويقعُ كثيراً في النَّار وكثيراً في الماء. وأحضرتُهُ إلى تلاميذكَ فلم يقدروا أن يَشفوهُ \". حينئذٍ أجابَ يسوع وقال: \" أيُّها الجِيلُ غير المؤمن الملتوي، إلى متى أكونُ معكُم؟ وحتَّي متَى أحتَملُكُم؟ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s41-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 41,
+            "shapeIndex": 2,
+            "shapeId": 33796,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s42-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 42,
+            "shapeIndex": 0,
+            "shapeId": 34818,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قَدِّمُوهُ إليَّ هُهنَا‍! \" فانتهرهُ يسوع فخرج منهُ الشيطان. وشُفي الغُلامُ مِن تلكَ السَّاعةِ. حينئذٍ أتى التلاميذُ إلى يسوع على انفرادٍ وقالوا له: \" لِماذا لم نقدِر نَحنُ أن نُخرِجَهُ؟ \" فقال لهُم: \" لقلةِ إيمانَكُم. فالحَقَّ أقولُ لكُم: لو كانَ لكُم إيمَانٌ مِثْلُ حَبَّةِ خَرْدلٍ لكُنتُم تَقولونَ لهذا الجَبَل: انتقل من هُنا إلى هُناكَ فينتقل، ولا يكون شيءٌ غيرَ مُمكنٍ لديكم. وأمَّا هذا الجنسُ فلا يَخرجُ إلاَّ بالصَّلاة والصَّوم \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s42-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 42,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-40-s42-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 42,
+            "shapeIndex": 2,
+            "shapeId": 34822,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5332413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-hkmh-yarb-la-adrkha-12",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "حكمة يارب              لا أدركها"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-hkmh-yarb-la-adrkha-12-s12-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 20485,
+            "paragraphIndex": 0,
+            "leftEmu": 395288,
+            "topEmu": 260350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حكمة يارب              لا أدركها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-hkmh-yarb-la-adrkha-12-s12-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 20486,
+            "paragraphIndex": 0,
+            "leftEmu": -423863,
+            "topEmu": 5300663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وحنان قد           تسامى وتناهى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-mzmwr-116",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-s116-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 116,
+            "shapeIndex": 1,
+            "shapeId": 121859,
+            "paragraphIndex": 0,
+            "leftEmu": 500063,
+            "topEmu": 1530350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور 113 : 3 – 5",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-s116-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 116,
+            "shapeIndex": 2,
+            "shapeId": 121860,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-s116-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 116,
+            "shapeIndex": 3,
+            "shapeId": 121861,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أبصرَ البحرَ فهربَ والأُرْدُنّ رجع إلى الخلف. ما لكَ أيها البحرُ أنك هربتَ و أنت أيها الأُرْدُن قد رجعتَ إلى خلفٍ"
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-s116-sh4-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 116,
+            "shapeIndex": 4,
+            "shapeId": 121862,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

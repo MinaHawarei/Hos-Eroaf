@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alakhra-w-almn-gyda-ayn-wda-51",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأخرى و علمن جيدا أين وضع."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alakhra-w-almn-gyda-ayn-wda-51-s51-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 47106,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الأخرى و علمن جيدا أين وضع."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alakhra-w-almn-gyda-ayn-wda-51-s51-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 47107,
+            "paragraphIndex": 0,
+            "leftEmu": 36513,
+            "topEmu": 1989138
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا"
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alakhra-w-almn-gyda-ayn-wda-51-s51-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 47107,
+            "paragraphIndex": 1,
+            "leftEmu": 36513,
+            "topEmu": 1989138
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته"
+        }
+      ]
+    }
+  ]
+}

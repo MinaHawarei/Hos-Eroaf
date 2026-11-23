@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-lhn-hlwl-alrwh-alkds-159",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن حلول الروح القدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-lhn-hlwl-alrwh-alkds-159-s159-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 159,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 654035,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ϧⲉⲛ ⲡ̀ϣⲁⲓ ⲛ̀)ⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ: ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ⲛ̀ⲗⲁⲥ."
+        },
+        {
+          "id": "astkbal-alkhnh-lhn-hlwl-alrwh-alkds-159-s159-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 159,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 654035,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الروح المعزي، حلَّ على الرسل في عيد الخمسين، فتكلَّموا بألسنة كثيرة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-lhn-hlwl-alrwh-alkds-159-s159-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 159,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 654035,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي إبنيـﭭما إمباراكليتون: في إيطاف إي إيـﭽين ني آبوسطولوس: خين إبشاي إنتي بينتيكوستي: آﭭصاﭼـي خين هان ميش إنلاس. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

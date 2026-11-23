@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-balnghmh-alshaanyny-209",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بالنغمة الشعانيني"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-balnghmh-alshaanyny-209-s209-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 209,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲭⲉⲣⲉ Ⲡⲓϥ̀ⲧⲟⲩ ̀ⲛⲍⲱⲟⲛ ̀ⲛⲁ̀ⲥⲱⲙⲁⲧⲟⲥ: ⲉⲧϥⲁⲓ ϧⲁⲡⲓϩⲁⲣⲙⲁ ̀ⲛⲧⲉ Ⲫ): Ⲭⲉⲣⲉ ⲡⲓϫⲟⲩⲧ ϥ̀ⲧⲟⲟⲩ ⲙ̀ⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ: ⲛⲓⲟⲩⲏⲃ ⲛ̀ⲧⲉ )ⲙⲉ;ⲙⲏⲓ."
+        },
+        {
+          "id": "astkbal-alkhnh-balnghmh-alshaanyny-209-s209-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 209,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام للأربعة الحيوانات الغير المتجسدين، الحاملين مركبة الله، السلام للأﺮبعة ﻮالعشرﻴﻦ قسيسًا، كهنة الحق.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-balnghmh-alshaanyny-209-s209-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 209,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيريه بي إفتوو إنزوؤون إن أصوماطوس: إتفاي خا بي هارما إنتيه إفنوتي: شيريه بي جوت إفتوو إم إبريسڤيتيروس: ني أوويب إنتيه تي ميثمي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

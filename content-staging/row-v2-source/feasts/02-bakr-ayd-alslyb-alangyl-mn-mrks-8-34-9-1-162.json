@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alslyb-alangyl-mn-mrks-8-34-9-1-162",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مرقس (8 : 34 ـ 9 : 1)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-alangyl-mn-mrks-8-34-9-1-162-s162-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 162,
+            "shapeIndex": 1,
+            "shapeId": 164867,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alangyl-mn-mrks-8-34-9-1-162-s162-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 162,
+            "shapeIndex": 2,
+            "shapeId": 164868,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2711450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ودَعا الجمع وتلاميذه وقال لهم: \" مَن أراد أن يأتي ورائي فَليُنكر نَفسهُ ويحمل صَليبهُ ويتبعني. لأن مَن أراد أن يُخلِّص نفسهُ يُهلكُها، ومَن يُهلك نفسهُ مِن أجلي ومِن أجل الإنجيل فهو يُخلِّصُها. لأنَّه ماذا يَنتفعُ الإنسان لو رَبح العالم كُلَّه وخسِر نَفسه؟ أو ماذا يُعطي الإنسان فداءً عن نفسه؟ لأن مَن يخزى"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-alangyl-mn-mrks-8-34-9-1-162-s163-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 163,
+            "shapeIndex": 0,
+            "shapeId": 165890,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بأن يعترف بى وبكلامي في هذا الجيل الفاسِد والخاطِئ، فإنَّ ابن البَشر أيضاً يَستَحِي به متى جاءَ في مجد أبيه مع ملائكته القدِّيسينَ \". وكان يقول لهُم: \"الحق أقولُ لكُم أن قَوماً مِن القيام ههُنا لا يذوقون المَوتَ حتى يروا مَلكُوت الله قَد أَتَى بقوَّةٍ\".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-alangyl-mn-mrks-8-34-9-1-162-s163-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 163,
+            "shapeIndex": 1,
+            "shapeId": 165891,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3503613
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

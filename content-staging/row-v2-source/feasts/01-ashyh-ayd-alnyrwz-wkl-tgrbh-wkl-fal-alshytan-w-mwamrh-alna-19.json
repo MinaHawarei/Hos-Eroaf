@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-wkl-tgrbh-wkl-fal-alshytan-w-mwamrh-alna-19",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وكل تجربة وكل  فعل الشيطان و مؤامرة الناس الأشرار وقيام الأعداء الخفيين و الظاهرين إنزعها عنا وعن سائر شعبك  و عن هذه الكنيسة وعن موضعك المقدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-wkl-tgrbh-wkl-fal-alshytan-w-mwamrh-alna-19-s19-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكل تجربة وكل  فعل الشيطان و مؤامرة الناس الأشرار وقيام الأعداء الخفيين و الظاهرين إنزعها عنا وعن سائر شعبك  و عن هذه الكنيسة وعن موضعك المقدس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-wkl-tgrbh-wkl-fal-alshytan-w-mwamrh-alna-19-s19-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 21508,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هوتى . فثونوس نيڤين بى راسموس نيڤين إن  إرجيا نيڤين إنتيه إبساطاناس إبسوتشنى إنتيه هان رومى إف هوؤو نيم إبطونف إى إبشوى إنتيه هان جاچي ني إتهيب نيم ني إثئو اونه إيڤول آليتو إيڤول هارن نيم إيڤول ها بيك لاؤس تيرف نيم إيڤول هاتاى إككليسيا ثاى نيم إيڤول",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

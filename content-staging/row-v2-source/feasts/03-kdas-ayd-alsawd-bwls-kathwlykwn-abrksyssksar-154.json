@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-bwls-kathwlykwn-abrksyssksar-154",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "بولس، كاثوليكون، إبركسيس،سكسار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-bwls-kathwlykwn-abrksyssksar-154-s154-sh0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 154,
+            "shapeIndex": 0,
+            "shapeId": 506,
+            "paragraphIndex": 0,
+            "leftEmu": 9105480,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بولس، كاثوليكون، إبركسيس،سكسار ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-bwls-kathwlykwn-abrksyssksar-154-s154-sh2-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 154,
+            "shapeIndex": 2,
+            "shapeId": 509,
+            "paragraphIndex": 0,
+            "leftEmu": 750960,
+            "topEmu": 1905120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بولس، كاثوليكون، إبركسيس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-bwls-kathwlykwn-abrksyssksar-154-s154-sh4-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+            "slide": 154,
+            "shapeIndex": 4,
+            "shapeId": 512,
+            "paragraphIndex": 0,
+            "leftEmu": 76320,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن أفريك إتفى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-ashayaa-alnby-althalthh-s-26-1-9-86",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "تسبحة أشعياء النبي الثالثة (ص 26 : 1-9)"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-ashayaa-alnby-althalthh-s-26-1-9-86-s86-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 93187,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في ذلك اليوم يسبحون هذا التسبيح في أرض اليهودية قائلين ها المدينة الحصينة وخلاصًا يضع سورًا ومترسة من خارج. افتحوا الأبواب ليدخل الشعب الحافظ العدل والمتكلم بالحق. ينجو البار ويمسك البر ويحفظ السلام. لأنهم توكلوا عليك يا رب إلى الأبد. الله العظيم الأبدي الذي أذللت وأنزلت السكان في المرتفعات. المدن الحصينة هدمتها وأنزلتها إلى التراب وتدوسها أرجل الودعاء والمتواضعين طريق الصديقين مستقيمة طريق",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-ashayaa-alnby-althalthh-s-26-1-9-86-s87-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 87,
+            "shapeIndex": 0,
+            "shapeId": 94210,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصديقين مستعدة لأن طريق الرب عدل. توكلنا على اسمك وعلى ذكرك إن ما قد اشتاقت إليه نفسنا إنما هو تسبحة منذ الليل وروحي ابتكرت إليك يا الله لأن أحكامك نور على الأرض فتعلموا ان تصنعوا البر يا سكان الأرض.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-tsbhh-ashayaa-alnby-althalthh-s-26-1-9-86-s87-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 87,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3497263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

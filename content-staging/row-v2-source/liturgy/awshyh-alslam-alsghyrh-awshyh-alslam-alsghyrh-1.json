@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه السلام الصغيرة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-s1-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1782360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري إفميفئي إبشويس إنتي هيريني إنتي  تيك أوى إم مافتس إثؤواب إن كاثوليكي إن آبوسطوليكي إن إككليسيا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-s1-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 5394240,
+            "topEmu": 1752480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أذكر يا رب سلام كنيستك الواحدة الوحيدة المقدسة الجامعة الرسولية ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-s1-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 3,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 4560480,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اوشيه السلام الصغيرة:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-s1-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 990720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

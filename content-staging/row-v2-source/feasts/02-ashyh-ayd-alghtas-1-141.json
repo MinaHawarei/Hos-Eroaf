@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-alghtas-1-141",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 1,
+            "shapeId": 145411,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 41 : 7 ، 12 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 2,
+            "shapeId": 145412,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 3,
+            "shapeId": 145413,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لذلكَ أَذكُرُكَ ياربُّ في أرضِ الأُردنِّ. يا نفسي تَوكَّلِي على اللهِ فإنِّي أعترِفُ لهُ. خلاصُ وَجهي هو إلهي. "
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh4-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 4,
+            "shapeId": 145414,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 3603625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh5-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-1-141-s141-sh6-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 141,
+            "shapeIndex": 6,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 5407025
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قراءات ثانى يوم عيد الغطاس (12 طوبه)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

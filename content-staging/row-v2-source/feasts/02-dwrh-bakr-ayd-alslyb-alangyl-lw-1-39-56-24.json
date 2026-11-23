@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-39-56-24",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأنجيل لو 1 : 39 – 56"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-39-56-24-s24-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فصلً من بشارةِ معلمنا لوقا البشير التلميذ الطاهر بركاته على جميعنا."
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-39-56-24-s24-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 140292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقامت مريم في تلك الأيام وذهبت بسرعة إلى الجبال إلى مدينة يهوذا ودخلت بيت زكريا وسلمت على اليصابات فلما سمعت اليصابات سلام مريم ارتكض الجنين في بطنها وامتلأت اليصابات من الروح القدس وصرخت بصوت عظيم وقالت: مباركة أنت في النساء ومباركة هي ثمرة بطنك. فمن أين لي هذا أن تأتي أم ربي إلى. فهوذا حين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-lw-1-39-56-24-s25-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38100
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " صار صوت سلامك في أذني ارتكض الجنين بابتهاج في بطني فطوبي للتى آمنت أن يتم ما قيل لها من قبل الرب . فقالت مريم تعظم نفسي الرب وتبتهج روحي بالله مخلصي لأنه نظر إلى اتضاع أمته. فهوذا منذ الآن جميع الأجيال تطوبني لأن القدير صنع بي عظائم واسمه قدوس ورحمته إلى جيل الأجيال للذين يتقونه صنع قوة بذراعه شتت المستكبرين بفكر قلوبهم أنزل الأعزاء عن الكراسى ورفع المتضعين أشبع الجياع من الخيرات وصرف الأغنياء فارغين. عضد إسرائيل فتاه ليذكر رحمته",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-30-11",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "30"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-30-11-s11-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا البشير( 6 : 17 – 23)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-30-11-s11-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-30-11-s11-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 13316,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ونزل معهم ووقف في موضع سهل هو وجمع من تلاميذه وجمهور كثير من الشعب من جميع اليهودية واورشليم وساحل صور وصيدا الذين جاءوا ليسمعوه ويشفوا من امراضهم.والمعذبون من ارواح نجسة وكانوا يبراون.و كل الجمع طلبوا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-30-11-s12-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ان يلمسوه لان قوة كانت تخرج منه وتشفي الجميع. ورفع عينيه الى تلاميذه وقال طوباكم ايها المساكين لان لكم ملكوت الله.طوباكم ايها الجياع الان لانكم تشبعون طوباكم ايها الباكون الان لانكم ستضحكون.طوباكم اذا ابغضكم الناس واذا افرزوكم وعيروكم و اخرجوا اسمكم كشرير من اجل ابن الانسان. افرحوا في ذلك اليوم وتهللوا فهوذا اجركم عظيم في السماء لان اباءهم هكذا كانوا يفعلون بالانبياء.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-30-11-s12-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-30-11-s12-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 14342,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5416550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

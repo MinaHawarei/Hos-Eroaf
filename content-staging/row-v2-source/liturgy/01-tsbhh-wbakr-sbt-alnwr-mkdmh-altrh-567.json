@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-mkdmh-altrh-567",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة الطرح"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mkdmh-altrh-567-s567-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 567,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲛ̀)ⲧ̀ⲣⲓⲁⲥ: ⲛ̀ⲟⲩⲙⲟⲟⲩⲥⲓⲟⲥ: ⲫ̀ⲓⲱⲧ ⲛⲉⲙ ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ;ⲟⲩⲁⲃ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mkdmh-altrh-567-s567-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 567,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "باسم الثالوث، المساوي، الآب والابن، والروح القدس."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mkdmh-altrh-567-s567-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 567,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196975,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "خين إفران إن تي إترياس:إن أومو أوسيوس:إفيوت نيم إبشيري:نيم پى پنيڤما إثؤواب."
+        }
+      ]
+    }
+  ]
+}

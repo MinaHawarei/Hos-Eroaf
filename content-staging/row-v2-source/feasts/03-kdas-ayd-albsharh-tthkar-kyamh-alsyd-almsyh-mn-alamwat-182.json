@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تذكار قيامة السيد المسيح من الأموات."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-s182-sh1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+            "slide": 182,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 756031
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفيه أيضاً من سنة 34م أكمل الرب تدبير الخلاص والفداء بقيامته المقدسة من بين الأموات، وصار بكر الراقدين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-s182-sh1-p1",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+            "slide": 182,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 756031
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسأل إلهنا الصالح أن يقيمنا من موت الخطية ويغفر لنا آثامنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-s182-sh1-p2",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+            "slide": 182,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 756031
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وينعم لنا بالحياة الأبدية. له المجد دائماً أبدياً آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-s182-sh2-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+            "slide": 182,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alahd-alraba-17",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4 طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 77 : 17 ، 20 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 17412,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 3,
+            "shapeId": 17413,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لأنَّهُ ضَرَبَ الصَّخْرَةَ فانحدرت المِيَاه، وفَاَضَت الأَوْدِيَةُ مياهً. فَأَمَرَ السَّحَابَ مِنْ فَوْقُ وفَتَحَ أبَوابَ السَّماءِ. "
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 4,
+            "shapeId": 17414,
+            "paragraphIndex": 0,
+            "leftEmu": 85725,
+            "topEmu": 4132263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s17-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 17,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s18-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا يوحنا ( 5 : 31 ـ 46 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s18-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s18-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 19460,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنْ كُنتُ أشهدُ لنَفسي فَشَهادتِي ليستْ حقَّاً. الذي يَشهدُ لي هو آخرُ، وأنا أعلَمُ أنَّ شَهادَتهُ التي يَشهَدُها لي هيَ حقٌّ. أنتُمْ أرسلتُم إلى يوحنا فَشَهِدَ للحقِّ. وأنا لا أقبَلُ شهادةً مِن إنسانٍ، ولكنِّي أقولُ هذا لِتَخلُصُوا أنتُم. كان هو السِّراجَ المُوقدَ المُنيرَ، وأنتُم أردتُم أن تتهللوا بنُورهِ ساعَةً. وأمَّا أنا فلي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s19-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " شَهادةٌ أعظَمُ مِن يوحنَّا، لأنَّ الأعمالَ التي أعطاني الآبُ لأُكمِّلَهَا، هذه الأعمالُ بعيِنَها التي أنا أعمَلُهَا هيَ تَشهدُ لي أنَّ الآبَ قد أرسلنِي. والآبُ نفسهُ الذي أرسلني يَشهَدُ لي. لم تَسمَعُوا صوتَهُ قطُّ، ولا رأيتم هيئَتَهُ، وليست كلمتهُ ثابتةً فيكُم، لأنَّ الذي أرسَلَهُ هوَ لستم أنتم تؤمنونَ بهِ. فتِّشوا الكتبَ التي تَظُنُّونَ أنَّ لكُم فيها حياةً أبديَّةً. وهيَ التي تَشهَدُ لي. ولا تُريدونَ أن تَأتُوا إليَّ لتكونَ لكُم حياةٌ. مَجداً مِن النَّاسِ لستُ أقبَلُ، ولكنِّي قد عَرَفتكُم أنْ ليستْ لكُمْ محبَّةُ اللهِ في أنفُسِكُم. أنا قد أتيتُ بِاسم أبي ولَستُم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s20-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " تَقبلونَني. إن أتى آخرُ بِاسم نفسِهِ فذلكَ تقبلونَهُ. كيفَ تقدرونَ أن تُؤمُنوا وأنتُم تَقبَـلُونَ المجد بعضُكُم مِن بعضٍ؟ والمجدُ الذي من الإلهِ الواحدِ وحدهُ لستُم تَطلُبونَهُ؟. لا تظنُّوا أنِّي أشكُوكُم عند الآبِ. يوجدُ الذي يشكُوكُم وهو موسى، الذي أنتم جعلتم فيه رَجاؤكُم. لأنَّكُم لو كُنتُم تُصَدِّقونَ موسى لكُنتُم تُصدِّقونَني، لأنَّ ذاكَ كَتَبَ عَنِّي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s20-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-17-s20-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 21510,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4792663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

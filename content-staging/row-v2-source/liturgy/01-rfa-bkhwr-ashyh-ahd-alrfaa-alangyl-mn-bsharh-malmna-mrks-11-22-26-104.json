@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-ahd-alrfaa-alangyl-mn-bsharh-malmna-mrks-11-22-26-104",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا مرقس ( 11 : 22 ـ 26)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ahd-alrfaa-alangyl-mn-bsharh-malmna-mrks-11-22-26-104-s104-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/01 رفع بخور عشية احد الرفاع.pptx",
+            "slide": 104,
+            "shapeIndex": 1,
+            "shapeId": 108547,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأجاب يسوع وقال لهم: \" اجعلوا إيمان اللَّه فيكُمْ. لأنِّي الحقَّ أقولُ لَكُمْ: إنَّ مَنْ يقول لِهذا الجبل: انتَقِلْ وانطرِح في البَحرِ! ولا يَشُكُّ في قَلبِهِ، بل يؤمن أنَّ ما يَقولُهُ يكون، فإنَّهُ يكونُ لَهُ. فلأجل ذلِكَ أقولُ لكُمْ: كُلُّ ما تسألونَهُ في الصَّلاةِ، آمِنوا بأنَّكُمْ تنالونَهُ، فيكون لَكُمْ. ومتى قُمتُمْ للصَّلاةِ، فاغْفِروا لمَن لَكُمْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ahd-alrfaa-alangyl-mn-bsharh-malmna-mrks-11-22-26-104-s104-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/01 رفع بخور عشية احد الرفاع.pptx",
+            "slide": 104,
+            "shapeIndex": 2,
+            "shapeId": 108548,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ahd-alrfaa-alangyl-mn-bsharh-malmna-mrks-11-22-26-104-s105-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/01 رفع بخور عشية احد الرفاع.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 109570,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عليهِ، لكي يَغفِرَ لَكُمْ أيضاً أبوكُمُ الذي في السَّمَواتِ زَّلاتِكُمْ. وإنْ لَمْ تَغفِروا أنتُمْ فأبوكُمُ الذي في السَّمَواتِ أيضاً لا يَغفر لَكُمْ زَّلاتِكُم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ahd-alrfaa-alangyl-mn-bsharh-malmna-mrks-11-22-26-104-s105-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/01 رفع بخور عشية احد الرفاع.pptx",
+            "slide": 105,
+            "shapeIndex": 1,
+            "shapeId": 109571,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2124075
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

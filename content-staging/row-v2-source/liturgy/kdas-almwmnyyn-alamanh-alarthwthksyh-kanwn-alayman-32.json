@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-alamanh-alarthwthksyh-kanwn-alayman-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأمانة الأرثوذكسية ( قانون الايمان )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alamanh-alarthwthksyh-kanwn-alayman-32-s32-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(بالحقيقةِ) نؤمن بإله واحد، الله الآب، ضابطَ الكل، خالق السماء و الأرض، ما يُرى وما لا يُرى. نؤمن بربٍ واحد، يسوع المسيح، ابن الله الوحيد، المولود من الآب قبل كل الدهور. نور من نور، إله حق من إله حق، مولود غير مخلوق، مساوٍ للآب في الجوهر، الذى به كان كل شئ. هذا الذى من أجلنا نحن البشر، ومن أجل خلاصنا، نزل من السماء، وتجسد من الروح القدس، ومن مريم العذراء، وتأنس. وصُلب عنا على عهد بيلاطُس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alamanh-alarthwthksyh-kanwn-alayman-32-s33-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 33,
+            "shapeIndex": 0,
+            "shapeId": 34818,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "البُنطى. تألَّم وقُبر. وقام من بين الأموات فى اليوم الثالث كما فى الكتب. وصَعِدَ إلى السماوات، وجلس عن يمين أبيه، وأيضاً يأتى فى مجدِهِ، ليدين الأحياء والأموات، الذى ليس لمُلْكِهِ إنقضاء. نعم نؤمن بالروح القدس، الرب المحيي، المنبثق من الآب، نسجد له ونمجده مع الآب والابن. الناطق فى الأنبياء. وبكنيسة واحدة، مقدسة، جامعة، رسولية. ونعترف بمعمودية واحدة لمغفرة الخطايا،",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

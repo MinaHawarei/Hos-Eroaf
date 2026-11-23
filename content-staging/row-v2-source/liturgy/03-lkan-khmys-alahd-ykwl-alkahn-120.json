@@ -1,0 +1,381 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-ykwl-alkahn-120",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 0,
+            "shapeId": 124930,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": -76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 458788,
+            "topEmu": 720725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إشليل ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 6227763,
+            "topEmu": 720725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صــــــلِّ ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 3,
+            "shapeId": 124933,
+            "paragraphIndex": 0,
+            "leftEmu": 2811463,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 4,
+            "shapeId": 124934,
+            "paragraphIndex": 0,
+            "leftEmu": -147638,
+            "topEmu": 2252663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبي بروس إڤشي إسطاثيتيه ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 5,
+            "shapeId": 124935,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 2301875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "للصلاة قفوا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh6-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 6,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 352425,
+            "topEmu": 3124200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويرشم الكاهن الشعب غربا قائلا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh7-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 7,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 458788,
+            "topEmu": 3929063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريني باسي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh8-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 8,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 3951288
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام للكل ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh9-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 9,
+            "shapeId": 124939,
+            "paragraphIndex": 0,
+            "leftEmu": 506413,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يجاوبه الشعب قائلين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh10-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 10,
+            "shapeId": 124940,
+            "paragraphIndex": 0,
+            "leftEmu": 458788,
+            "topEmu": 5529263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيطو بنيڤما تي سو ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh11-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 11,
+            "shapeId": 124941,
+            "paragraphIndex": 0,
+            "leftEmu": 5580063,
+            "topEmu": 5494338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولروحِك (أيضاً) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alkahn-120-s120-sh16-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 120,
+            "shapeIndex": 16,
+            "shapeId": 18,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6215380
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطلبة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

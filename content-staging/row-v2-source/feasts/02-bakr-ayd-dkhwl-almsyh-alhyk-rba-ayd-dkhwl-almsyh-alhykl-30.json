@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-dkhwl-almsyh-alhyk-rba-ayd-dkhwl-almsyh-alhykl-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد دخول المسيح الهيكل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-alhyk-rba-ayd-dkhwl-almsyh-alhykl-30-s30-sh0-r0-c0-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/02 باكر عيد دخول المسيح الهيكل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲉⲛⲉⲛⲥⲁ ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ: ⲙ̀ⲡⲁⲣⲁⲇⲟⲍⲟⲛ: ⲁϥϣⲉ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲉⲣⲫⲉⲓ."
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-alhyk-rba-ayd-dkhwl-almsyh-alhykl-30-s30-sh0-r1-c0-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/02 باكر عيد دخول المسيح الهيكل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بعد أربعين يوماً، لميلاده، العجيب، دخل الهيكل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-alhyk-rba-ayd-dkhwl-almsyh-alhykl-30-s30-sh0-r1-c1-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/02 باكر عيد دخول المسيح الهيكل.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ميه نينصا إهميه إن إيه هؤو: إنتيه بيف جين ميسى: إم باراذكصون: أفشيه إيخون إيه خون بى إرفيى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

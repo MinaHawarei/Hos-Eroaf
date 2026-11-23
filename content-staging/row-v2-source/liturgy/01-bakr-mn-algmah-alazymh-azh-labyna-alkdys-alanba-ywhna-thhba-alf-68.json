@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-azh-labyna-alkdys-alanba-ywhna-thhba-alf-68",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عظة لأبينا القديس الأنبا يوحنا ذهبى الفم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-azh-labyna-alkdys-alanba-ywhna-thhba-alf-68-s68-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 68,
+            "shapeIndex": 0,
+            "shapeId": 54274,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 771525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ماذا نقول أيها الإخوة الأحباء عن جحود يهوذا الذى أسلم سيده؟ . قيل إن واحداً من الإثنى عشر، الذى هو يهوذا الإسخريوطى، مضى إلى رؤساء الكهنة وقال لهم: ماذا تريدون أن تعطونى وأنا أسلمه إليكم؟. فساوموه على ثلاثين من الفضة! يا لهذا الجهل ، وما أشر محبة المال الذى هو أصل لكل الشرور! لأن هذا لما إشتهاه باع معلمه الصالح وسيده البار، فطوح بنفسه فى هوة الهلاك، لأنه كمهو ردىء حب المال، فهو مجلبة لكل شر وأردأ من"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-azh-labyna-alkdys-alanba-ywhna-thhba-alf-68-s69-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 56322,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": 44450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "حيل الشياطين، فالنفوس التى يتسلط عليها يجعل أصحابها يجنون ولعاً بها، فلا يعرفون ذواتهم بل ويتعامون عن معرفة الآخرين، ويرفضون ناموس الطبيعة، ويكون قلبهم فزعاً حائراً . أنظروا كم من النعم نزعتها محبة الفضة من نفس يهوذا؟. لأن سيدنا يسوع المسيح كان يخاطبهم علانية عن هول الجحيم ونعيم ملكوت السموات، ويعرف كل واحد مقدار عذاب الخطاة ، ويكرم كل المجاهدين لخلاص نفوسهم "
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-azh-labyna-alkdys-alanba-ywhna-thhba-alf-68-s70-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 58370,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2492375
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنختم عظة أبينا القديس الأنبا يوحنا ذهبى الفم الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

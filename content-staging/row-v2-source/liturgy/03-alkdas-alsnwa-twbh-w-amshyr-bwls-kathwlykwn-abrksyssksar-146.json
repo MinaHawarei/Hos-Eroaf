@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-alsnwa-twbh-w-amshyr-bwls-kathwlykwn-abrksyssksar-146",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "بولس، كاثوليكون، إبركسيس،سكسار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-bwls-kathwlykwn-abrksyssksar-146-s146-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+            "slide": 146,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 304799,
+            "topEmu": 3581400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بولس، كاثوليكون، إبركسيس (الأيام) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-bwls-kathwlykwn-abrksyssksar-146-s146-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+            "slide": 146,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 304799,
+            "topEmu": 765175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بولس، كاثوليكون، إبركسيس (الأحاد) ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

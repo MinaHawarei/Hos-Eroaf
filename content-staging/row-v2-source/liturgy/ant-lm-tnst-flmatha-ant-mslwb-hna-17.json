@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-flmatha-ant-mslwb-hna-17",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فلماذا أنت             مصلوب هنا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-flmatha-ant-mslwb-hna-17-s17-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 15365,
+            "paragraphIndex": 0,
+            "leftEmu": 323850,
+            "topEmu": 404813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلماذا أنت             مصلوب هنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-flmatha-ant-mslwb-hna-17-s17-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 15366,
+            "paragraphIndex": 0,
+            "leftEmu": 2987675,
+            "topEmu": 5300663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأنا الخاطي حر أتباهى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

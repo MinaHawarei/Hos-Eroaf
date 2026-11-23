@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-khams-rba-kbta-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "خامس ربع قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-khams-rba-kbta-32-s32-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 34818,
+            "paragraphIndex": 0,
+            "leftEmu": 5867400,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثالوث كامل مثلث وموحد الآب والابن والروح القدس، روح الحق. أمين هلليلويا."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-khams-rba-kbta-32-s32-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 34819,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أوو إترياس إسچيك إيڤول: إس أوي إن شومت إس أوي إن أوواي: إيتيه فاي بيه إفيوت نيم إبشيري: نيم بي إبنيڤما إثؤواب: بي إبنيڤما إنتيه تي ميثمي. آمين الليلويا. "
+        },
+        {
+          "id": "04-twzya-swm-alrsl-khams-rba-kbta-32-s32-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 32,
+            "shapeIndex": 3,
+            "shapeId": 34821,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 836613
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲧ̀ⲣⲓⲁⲥ ⲉⲥϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲉⲥⲟⲓ ⲛ̀ϣⲟⲙⲧ ⲉⲥⲟⲓ ⲛ̀ⲟⲩⲁⲓ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ;ⲟⲩⲁⲃ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ )ⲙⲉ;ⲙⲏⲓ: ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-khams-rba-kbta-32-s32-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 32,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

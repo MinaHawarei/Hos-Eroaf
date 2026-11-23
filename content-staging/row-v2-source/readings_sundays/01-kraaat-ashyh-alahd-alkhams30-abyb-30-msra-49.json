@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الخامس\n(30 أبيب / 30 مسرى)"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 51202,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد الخامس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 1,
+            "shapeId": 51203,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 92 : 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 2,
+            "shapeId": 51204,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 3,
+            "shapeId": 51205,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رَفَعَت الأنهارُ ياربُّ، رَفَعَت الأنهارُ صوتها  ترفعُ الأنهارُ صوتها مِن صوت مياهٍ كثيرةٍ."
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 4,
+            "shapeId": 51206,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s49-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 49,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s50-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 53250,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا متى ( 14 : 15 ـ 21 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s50-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 50,
+            "shapeIndex": 1,
+            "shapeId": 53251,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s50-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 50,
+            "shapeIndex": 2,
+            "shapeId": 53252,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2776538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولمَّا كان المساء جاءَ إليه تلاميذُه قائلين: \" إن الموضع قفرٌ والوقت قد عبر. اِصرِف الجمع لكي يذهبوا إلى القُرى ويبتاعوا لهُم طعاماً \". أمَّا هو فقال لهُم: \" لا حاجةَ لهُم أن يمضوا. أعطوهُم أنتُم ليأكُلوا \". أمَّا هُم فقالوا له: \" ليس عندنا ها هنا إلاَّ خمسةُ أرغفةٍ وسمكتان \". فقال لهم: \" ائتوني بها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s51-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 54274,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إلى هُنا \". فأمر الجموع أن يتَّكئوا على العُشب. ثمَّ أخذ الخمسةَ أرغفة والسَّمكتين، ورفع نظره نحو السَّماء وباركها وكسَّرها وأعطى الأرغفة للتَّلاميذ، والتَّلاميذ أعطوا الجموع. فأكلت الجموع وشبعوا. ثمَّ رفعوا ما فضل مِن الكِسر: اثنتَيْ عشرةَ قُفَّةً مملوءةً. والآكلون كانوا خمسةِ آلاف رجُل، ما عدا الأولاد والنِّساء.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s51-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 54275,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 4832350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s51-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 51,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s53-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 55298,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s53-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 53,
+            "shapeIndex": 1,
+            "shapeId": 55299,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s53-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 53,
+            "shapeIndex": 2,
+            "shapeId": 55300,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s53-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 53,
+            "shapeIndex": 3,
+            "shapeId": 55301,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alkhams30-abyb-30-msra-49-s53-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/01 قراءات عشية.pptx",
+            "slide": 53,
+            "shapeIndex": 4,
+            "shapeId": 55302,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

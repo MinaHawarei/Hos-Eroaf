@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "aferetin mpicwma `nte Ihc? tote Pilatoc afoua\\ ca\\ni ethif."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 27650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 333375
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲁϥⲉⲣⲉⲧⲓⲛ ⲙⲡⲓϣⲱⲙⲁ ⲛ̀ⲧⲉ Ⲓⲍϣ? ⲧⲟⲧⲉ Ⲡⲓⲗⲁⲧⲟϣ ⲁϥⲟⲩⲁϧ ϣⲁϧⲛⲓ ⲉⲧⲍⲓϥ. "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 1557338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و طلب جسد يسوع، فأمر بيلاطس حينئذ ان يعطى الجسد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 2,
+            "shapeId": 27652,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 1557338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آف إيريتين إم بي سوما إنتي إيسوس توتي بيلاتوس آفؤواه ساهني إنييف. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh4-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲱϣⲧ ̀ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅;̅ⲩ."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh4-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أسجدوا للإنجيل المقدس"
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32-s32-sh4-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 32,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أوؤشت إم پى إڤ أنجيليون إثؤواب"
+        }
+      ]
+    }
+  ]
+}

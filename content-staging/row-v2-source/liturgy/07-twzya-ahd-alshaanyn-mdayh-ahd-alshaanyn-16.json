@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-twzya-ahd-alshaanyn-mdayh-ahd-alshaanyn-16",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ahd-alshaanyn-mdayh-ahd-alshaanyn-16-s16-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/07 توزيع احد الشعانين.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1- اليوم قد تمت الأقوال (مديح لعشية وباكر أحد الشعانين)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-twzya-ahd-alshaanyn-mdayh-ahd-alshaanyn-16-s16-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/07 توزيع احد الشعانين.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "2- الجالس فوق الشاروبيم (مديح أخر لعشية وباكر أحد الشعانين)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-twzya-ahd-alshaanyn-mdayh-ahd-alshaanyn-16-s16-sh3-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/07 توزيع احد الشعانين.pptx",
+            "slide": 16,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3886200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "3- المجد لله الأوحد  (مديح لباكر أحد الشعانين )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "07-twzya-ahd-alshaanyn-mdayh-ahd-alshaanyn-16-s16-sh4-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/07 توزيع احد الشعانين.pptx",
+            "slide": 16,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5410200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4- أوصنا يا ابن داود  (مديح لأحد الشعانين وعيد الصليب)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

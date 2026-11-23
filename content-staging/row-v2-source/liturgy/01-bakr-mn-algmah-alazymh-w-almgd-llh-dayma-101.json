@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-w-almgd-llh-dayma-101",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-almgd-llh-dayma-101-s101-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 101,
+            "shapeIndex": 0,
+            "shapeId": 99330,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولدت. ومن أجل هذا أتيت إلي العالم لأشهد للحق . فكل من هو من الحق يسمع صوتى. فقال له بيلاطس. ما هو الحق ؟! قال هذا وخرج إلي اليهود و قال لهم : إنني لا أجد علة ما فى هذا الإنسان . وعادتكم أن أطلق لكم واحداً فى الفصح ، أفتريدون ان أطلق لكم ملك اليهود ؟! فصرخوا جميعاً قائلين: لا تطلق هذا، بل أطلق باراباس ، وكان بارباس لصاً . "
+        }
+      ]
+    }
+  ]
+}

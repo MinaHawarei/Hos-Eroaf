@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alslyb-2-152",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "2"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-2-152-s152-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 152,
+            "shapeIndex": 1,
+            "shapeId": 155651,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 98 : 8 ، 4 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-2-152-s152-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 152,
+            "shapeIndex": 2,
+            "shapeId": 155652,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-2-152-s152-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 152,
+            "shapeIndex": 3,
+            "shapeId": 155653,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ارفعوا الربَّ إلهنا واسجدوا في جبلهِ المقدس. فإنَّ الربَّ إلهنا قدوس. ارفعوا الربَّ إلهنا. واسجدوا لموطئ قدمَيْهِ."
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-2-152-s152-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 152,
+            "shapeIndex": 4,
+            "shapeId": 155654,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 3609975
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-2-152-s152-sh5-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 152,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-alghtas-alangyl-mn-bsharh-malmna-lwka-3-21-22-147",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا لوقا ( 3 :21 ـ 22)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-alghtas-alangyl-mn-bsharh-malmna-lwka-3-21-22-147-s147-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 147,
+            "shapeIndex": 1,
+            "shapeId": 151555,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكانَ لمَّا اعتَمَدَ جميعُ الشَّعبِ واعتَمَدَ يسوعُ أيضا. وإذ كانَ يُصلِّي انفتحت السَّماءُ، ونزلَ عَليهِ الرُّوحُ القُدُس بهيئَةٍ جسميَّةٍ مثل حمامة. وكانَ صوتٌ مِنَ السَّماءِ قائلا : \"أنتَ هو ابني حبيبي، الذي بِكَ سُررتُ\".",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alangyl-mn-bsharh-malmna-lwka-3-21-22-147-s147-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 147,
+            "shapeIndex": 2,
+            "shapeId": 151556,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-ashyh-ayd-alghtas-alangyl-mn-bsharh-malmna-lwka-3-21-22-147-s147-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/02 عشية عيد الغطاس.pptx",
+            "slide": 147,
+            "shapeIndex": 3,
+            "shapeId": 151557,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6070600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

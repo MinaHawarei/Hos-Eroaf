@@ -1,0 +1,975 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-angyl-ywhna-1-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s2-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s2-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الكلمة صار جسدًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s2-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1في البَدءِ كانَ الكلِمَةُ، والكلِمَةُ كانَ عِندَ اللهِ، وكانَ الكلِمَةُ اللهَ. 2هذا كانَ في البَدءِ عِندَ اللهِ. 3كُلُّ شَيءٍ بهِ كانَ، وبغَيرِهِ لَمْ يَكُنْ شَيءٌ مِمّا كانَ. 4فيهِ كانتِ الحياةُ، والحياةُ كانتْ نورَ النّاسِ، 5والنّورُ يُضيءُ في الظُّلمَةِ، والظُّلمَةُ لَمْ تُدرِكهُ. 6كانَ إنسانٌ مُرسَلٌ مِنَ اللهِ اسمُهُ يوحَنا. 7هذا جاءَ للشَّهادَةِ ليَشهَدَ للنّورِ، لكَيْ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s3-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s3-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يؤمِنَ الكُلُّ بواسِطَتِهِ. 8لَمْ يَكُنْ هو النّورَ، بل ليَشهَدَ للنّورِ. 9كانَ النّورُ الحَقيقيُّ الّذي يُنيرُ كُلَّ إنسانٍ آتيًا إلَى العالَمِ. 10كانَ في العالَمِ، وكوِّنَ العالَمُ بهِ، ولَمْ يَعرِفهُ العالَمُ. 11إلَى خاصَّتِهِ جاءَ، وخاصَّتُهُ لَمْ تقبَلهُ. 12وأمّا كُلُّ الّذينَ قَبِلوهُ فأعطاهُمْ سُلطانًا أنْ يَصيروا أولادَ اللهِ، أيِ المؤمِنونَ باسمِهِ. 13الذينَ وُلِدوا ليس مِنْ دَمٍ، ولا مِنْ مَشيئَةِ جَسَدٍ، ولا مِنْ مَشيئَةِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s4-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s4-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 4,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رَجُلٍ، بل مِنَ اللهِ. 14والكلِمَةُ صارَ جَسَدًا وحَلَّ بَينَنا، ورأينا مَجدَهُ، مَجدًا كما لوَحيدٍ مِنَ الآبِ، مَملوءًا نِعمَةً وحَقًّا. 15يوحَنا شَهِدَ لهُ ونادَى قائلًا: «هذا هو الّذي قُلتُ عنهُ: إنَّ الّذي يأتي بَعدي صارَ قُدّامي، لأنَّهُ كانَ قَبلي». 16ومِنْ مِلئهِ نَحنُ جميعًا أخَذنا، ونِعمَةً فوقَ نِعمَةٍ. 17لأنَّ النّاموسَ بموسَى أُعطيَ، أمّا النِّعمَةُ والحَقُّ فبيَسوعَ المَسيحِ صارا. 18اللهُ لَمْ يَرَهُ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s5-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 5,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s5-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحَدٌ قَطُّ. الِابنُ الوَحيدُ الّذي هو في حِضنِ الآبِ هو خَبَّرَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s5-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يوحنا المعمدان يعلن أنه ليس المسيح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s5-sh2-p2",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "19وهذِهِ هي شَهادَةُ يوحَنا، حينَ أرسَلَ اليَهودُ مِنْ أورُشَليمَ كهَنَةً ولاويّينَ ليَسألوهُ: «مَنْ أنتَ؟». 20فاعتَرَفَ ولَمْ يُنكِرْ، وأقَرَّ: «إنّي لَستُ أنا المَسيحَ». 21فسألوهُ: «إذًا ماذا؟ إيليّا أنتَ؟». فقالَ: «لَستُ أنا». «ألنَّبيُّ أنتَ؟».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s6-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s6-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 6,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأجابَ: «لا». 22فقالوا لهُ: «مَنْ أنتَ، لنُعطيَ جَوابًا للّذينَ أرسَلونا؟ ماذا تقولُ عن نَفسِكَ؟». 23قالَ: «أنا صوتُ صارِخٍ في البَرّيَّةِ: قَوِّموا طريقَ الرَّبِّ، كما قالَ إشَعياءُ النَّبيُّ». 24وكانَ المُرسَلونَ مِنَ الفَرّيسيّينَ، 25فسألوهُ وقالوا لهُ: «فما بالُكَ تُعَمِّدُ إنْ كُنتَ لَستَ المَسيحَ، ولا إيليّا، ولا النَّبيَّ؟». 26أجابَهُمْ يوحَنا قائلًا: «أنا أُعَمِّدُ بماءٍ، ولكن في وسطِكُمْ قائمٌ الّذي لَستُمْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s7-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s7-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعرِفونَهُ. 27هو الّذي يأتي بَعدي، الّذي صارَ قُدّامي، الّذي لَستُ بمُستَحِقٍّ أنْ أحُلَّ سُيورَ حِذائهِ». 28هذا كانَ في بَيتِ عَبرَةَ في عَبرِ الأُردُنِّ حَيثُ كانَ يوحَنا يُعَمِّدُ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s7-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يسوع حمل الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s7-sh2-p2",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29وفي الغَدِ نَظَرَ يوحَنا يَسوعَ مُقبِلًا إليهِ، فقالَ: «هوذا حَمَلُ اللهِ الّذي يَرفَعُ خَطيَّةَ العالَمِ! 30هذا هو الّذي قُلتُ عنهُ: يأتي بَعدي، رَجُلٌ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s8-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s8-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صارَ قُدّامي، لأنَّهُ كانَ قَبلي. 31وأنا لَمْ أكُنْ أعرِفُهُ. لكن ليُظهَرَ لإسرائيلَ لذلكَ جِئتُ أُعَمِّدُ بالماءِ». 32وشَهِدَ يوحَنا قائلًا: «إنّي قد رأيتُ الرّوحَ نازِلًا مِثلَ حَمامَةٍ مِنَ السماءِ فاستَقَرَّ علَيهِ. 33وأنا لَمْ أكُنْ أعرِفُهُ، لكن الّذي أرسَلَني لأُعَمِّدَ بالماءِ، ذاكَ قالَ لي: الّذي ترَى الرّوحَ نازِلًا ومُستَقِرًّا علَيهِ، فهذا هو الّذي يُعَمِّدُ بالرّوحِ القُدُسِ. 34وأنا قد رأيتُ وشَهِدتُ أنَّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s9-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 9,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s9-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذا هو ابنُ اللهِ».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s9-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التلاميذ الأولون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s9-sh2-p2",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "35وفي الغَدِ أيضًا كانَ يوحَنا واقِفًا هو واثنانِ مِنْ تلاميذِهِ، 36فنَظَرَ إلَى يَسوعَ ماشيًا، فقالَ: «هوذا حَمَلُ اللهِ!». 37فسمِعَهُ التِّلميذانِ يتَكلَّمُ، فتبِعا يَسوعَ. 38فالتَفَتَ يَسوعُ ونَظَرَهُما يتبَعانِ، فقالَ لهُما: «ماذا تطلُبانِ؟». فقالا: «رَبّي» الّذي تفسيرُهُ: يا مُعَلِّمُ. «أين تمكُثُ؟».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s10-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s10-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "39فقالَ لهُما: «تعالَيا وانظُرا». فأتَيا ونَظَرا أين كانَ يَمكُثُ، ومَكَثا عِندَهُ ذلكَ اليومَ. وكانَ نَحوَ السّاعَةِ العاشِرَةِ. 40كانَ أندَراوُسُ أخو سِمعانَ بُطرُسَ واحِدًا مِنَ الِاثنَينِ اللَّذَينِ سمِعا يوحَنا وتَبِعاهُ. 41هذا وجَدَ أوَّلًا أخاهُ سِمعانَ، فقالَ لهُ: «قد وجَدنا مَسيّا» الّذي تفسيرُهُ: المَسيحُ. 42فجاءَ بهِ إلَى يَسوعَ. فنَظَرَ إليهِ يَسوعُ وقالَ: «أنتَ سِمعانُ بنُ يونا. أنتَ تُدعَى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s11-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s11-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صَفا» الّذي تفسيرُهُ: بُطرُسُ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s11-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "دعوة فيلبس ونثنائيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s11-sh2-p2",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "43في الغَدِ أرادَ يَسوعُ أنْ يَخرُجَ إلَى الجَليلِ، فوَجَدَ فيلُبُّسَ فقالَ لهُ: «اتبَعني». 44وكانَ فيلُبُّسُ مِنْ بَيتِ صَيدا، مِنْ مدينةِ أندَراوُسَ وبُطرُسَ. 45فيلُبُّسُ وجَدَ نَثَنائيلَ وقالَ لهُ: «وجَدنا الّذي كتَبَ عنهُ موسَى في النّاموسِ والأنبياءُ يَسوعَ ابنَ يوسُفَ الّذي مِنَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s12-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s12-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "النّاصِرَةِ». 46فقالَ لهُ نَثَنائيلُ: «أمِنَ النّاصِرَةِ يُمكِنُ أنْ يكونَ شَيءٌ صالِحٌ؟». قالَ لهُ فيلُبُّسُ: «تعالَ وانظُرْ». 47ورأى يَسوعُ نَثَنائيلَ مُقبِلًا إليهِ، فقالَ عنهُ: «هوذا إسرائيليٌّ حَقًّا لا غِشَّ فيهِ». 48قالَ لهُ نَثَنائيلُ: «مِنْ أين تعرِفُني؟». أجابَ يَسوعُ وقالَ لهُ: «قَبلَ أنْ دَعاكَ فيلُبُّسُ وأنتَ تحتَ التّينَةِ، رأيتُكَ». 49أجابَ نَثَنائيلُ وقالَ لهُ: «يا مُعَلِّمُ، أنتَ ابنُ اللهِ! أنتَ مَلِكُ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-angyl-ywhna-1-2-s13-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل يوحنا - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-angyl-ywhna-1-2-s13-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/04 انجيل يوحنا.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسرائيلَ!». 50أجابَ يَسوعُ وقالَ لهُ: «هل آمَنتَ لأنّي قُلتُ لكَ إنّي رأيتُكَ تحتَ التّينَةِ؟ سوفَ ترَى أعظَمَ مِنْ هذا!». 51وقالَ لهُ: «الحَقَّ الحَقَّ أقولُ لكُمْ: مِنَ الآنَ ترَوْنَ السماءَ مَفتوحَةً، ومَلائكَةَ اللهِ يَصعَدونَ ويَنزِلونَ علَى ابنِ الإنسانِ».",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

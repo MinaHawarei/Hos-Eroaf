@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-anhyghwmynws-ka-nynwta-am-abrysfytyrws-n-56",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنهيغومينوس كى نينوتى إم إبريسفيتيروس نيم نين إسنيو إنذياكون نينيوتى إم موناخوس كي نينيوتى إنلايكوسنيم إى إهرى إيجين تى آنابافسيس تيرس إنتيه نى إخرستوس بيننوتى تى إمطون إن نو إبسيشى تيرو خين بى باراذيسوسإنتيه إبؤونوف أنون ذى هو"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anhyghwmynws-ka-nynwta-am-abrysfytyrws-n-56-s56-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 59394,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنهيغومينوس كى نينوتى إم إبريسفيتيروس نيم نين إسنيو إنذياكون نينيوتى إم موناخوس كي نينيوتى إنلايكوسنيم إى إهرى إيجين تى آنابافسيس تيرس إنتيه نى إخرستوس بيننوتى تى إمطون إن نو إبسيشى تيرو خين بى باراذيسوسإنتيه إبؤونوف أنون ذى هو",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anhyghwmynws-ka-nynwta-am-abrysfytyrws-n-56-s56-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 59395,
+            "paragraphIndex": 0,
+            "leftEmu": 5334000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وآبائنا القسوس وإخوتنا الشمامسة آبائنا الرهبان وآباءنا العلمانيين وعن نياح كل المسيحيين لكي المسيح إلهنا يُنيِّح نفسوهم أجمعين في فردوس النعيم ونحن أيضًا يصنع معنا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

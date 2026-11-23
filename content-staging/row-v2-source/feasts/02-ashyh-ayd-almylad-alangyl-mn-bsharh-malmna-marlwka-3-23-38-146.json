@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-almylad-alangyl-mn-bsharh-malmna-marlwka-3-23-38-146",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا مارلوقا ( 3 : 23 ـ 38 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-almylad-alangyl-mn-bsharh-malmna-marlwka-3-23-38-146-s146-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 146,
+            "shapeIndex": 1,
+            "shapeId": 151555,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولمَّا ابتدأ يسوعُ أن يصير ابن ثلاثينَ سنةً، وكان يُظنُّ أنه ابن يوسُفَ بن هالي، بن مَتثاتَ بن لاوي بن مَلكِي بن يَنَّا بن يوسُفَ، بن متَّاثيا بن عاموصَ بن ناحومَ بن حَسلِي بن نجَّاي، بن مآث بن متَّاثيَا بن سميان، بن يوسيك، بن يهوذا، بن يوحنَّا بن ريسَا بن زرُبَّابلَ، بن شألتيئيل بن نيري، بن ملكي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-ashyh-ayd-almylad-alangyl-mn-bsharh-malmna-marlwka-3-23-38-146-s146-sh2-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 146,
+            "shapeIndex": 2,
+            "shapeId": 151556,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-almylad-alangyl-mn-bsharh-malmna-marlwka-3-23-38-146-s147-sh0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/02 عشية عيد الميلاد.pptx",
+            "slide": 147,
+            "shapeIndex": 0,
+            "shapeId": 152578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " بن أدِّي بن قوصام بن ألمودام بن عير، بن يُوسي بن أليعازر بن يُوريمَ بن متثاتَ بن لاوي، بن شمعون بن يهوذا بن يوسف بن يونان بن ألياقيم، بن مليا بن مينان بن متَّاثَا بن ناثان بن داودَ، بن يَسَّى بن عوبيدَ بن بوعـز بن سَلمُونَ بن نَحشـونَ، بن عمِّينـادابَ بن أرام بن حصـرونَ بن فارصَ بن يهوذا، بن يعقوبَ بن إسحقَ بن إبراهيمَ بن تارح بن ناحور، بن سروج بن رعو بن فالج بن عابر بن شالح، بن قينان بن أرفكشاد بن سام بن نوح بن لامك، بن متوشالح بن أخنوخَ بن ياردَ بن مهللئيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

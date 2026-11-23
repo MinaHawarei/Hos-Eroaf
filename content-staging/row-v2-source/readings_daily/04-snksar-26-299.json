@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-26-299",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "26"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-26-299-s299-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "26 بؤونه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-26-299-s299-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تكريس كنيسة الملاك غبريال بجبل النقلون بالفيوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-26-299-s299-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 688265
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في مثل هذا اليوم تم تكريس كنيسة رئيس الملائكة الجليل غبريال المبشر الكائنة بديره بجبل النقلون بالفيوم. ومازالت هذه الكنيسة قائمة حتى الآن. وكانت هذه المنطقة قديماً عامرة بالرهبان وبها أديرة كثيرة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-26-299-s299-sh2-p1",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 688265
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شفاعة رئيس الملائكة الجليل جبرائيل فلتكن معنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-26-299-s299-sh2-p2",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 688265
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولربنا المجد دائماً أبدياً آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-26-299-s299-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 299,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

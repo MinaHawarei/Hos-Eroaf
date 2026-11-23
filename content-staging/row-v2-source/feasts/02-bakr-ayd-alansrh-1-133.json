@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alansrh-1-133",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alansrh-1-133-s133-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/02 باكر عيد العنصرة.pptx",
+            "slide": 133,
+            "shapeIndex": 1,
+            "shapeId": 139267,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 103 : 28 ، 29 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alansrh-1-133-s133-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/02 باكر عيد العنصرة.pptx",
+            "slide": 133,
+            "shapeIndex": 2,
+            "shapeId": 139268,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-bakr-ayd-alansrh-1-133-s133-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/02 باكر عيد العنصرة.pptx",
+            "slide": 133,
+            "shapeIndex": 3,
+            "shapeId": 139269,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تُرسِلُ رُوحك فيُخلَقُون، وتُجدِّدُ وجه الأرض دُفعةً أخرى. فليكُنْ مَجدُ الرَّبِّ إلى الأبد."
+        },
+        {
+          "id": "02-bakr-ayd-alansrh-1-133-s133-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/02 باكر عيد العنصرة.pptx",
+            "slide": 133,
+            "shapeIndex": 4,
+            "shapeId": 139270,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3567113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alansrh-1-133-s133-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/02 باكر عيد العنصرة.pptx",
+            "slide": 133,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

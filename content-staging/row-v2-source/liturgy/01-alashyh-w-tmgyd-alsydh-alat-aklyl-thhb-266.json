@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-aklyl-thhb-266",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إكليلٌ ذهب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-aklyl-thhb-266-s266-sh1-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 266,
+            "shapeIndex": 1,
+            "shapeId": 327683,
+            "paragraphIndex": 0,
+            "leftEmu": 3657600,
+            "topEmu": 228600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "✝إكليلٌ ذهب وإكليلٌ فضة و إكليلٌ جوهري على رأس القديسة العذراء مريم و(رئيس الملائكة ميخائيل..)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-aklyl-thhb-266-s266-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 266,
+            "shapeIndex": 2,
+            "shapeId": 327684,
+            "paragraphIndex": 0,
+            "leftEmu": 3851275,
+            "topEmu": 3695700
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس"
+        }
+      ]
+    }
+  ]
+}

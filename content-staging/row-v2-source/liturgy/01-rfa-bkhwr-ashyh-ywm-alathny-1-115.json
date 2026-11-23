@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115-s115-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 115,
+            "shapeIndex": 1,
+            "shapeId": 119811,
+            "paragraphIndex": 0,
+            "leftEmu": 382588,
+            "topEmu": 1295400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 95 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115-s115-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 115,
+            "shapeIndex": 2,
+            "shapeId": 119812,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115-s115-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 115,
+            "shapeIndex": 3,
+            "shapeId": 119813,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هلمُّوا فلنبتَهِج بالربِّ، ولنُهلِّل للَّـه مُخلِّصنا. نُبادِر فنبلغ إلى وجهه بالاعتراف، ونُهلِّلُ له بالمزاميرِ."
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115-s115-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 115,
+            "shapeIndex": 4,
+            "shapeId": 119814,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-1-115-s115-sh5-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/01 رفع بخور عشية يوم الاثنين من صوم نينوى.pptx",
+            "slide": 115,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

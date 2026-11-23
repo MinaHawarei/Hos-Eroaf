@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-alklb-aw-balfal-aw-balkwl-aw-bsghr-alklb-163",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القلب او بالفعل أو بالقول أو بصغر القلب فأنت أيها السيد العارف بصعف البشر كصالح ومحب البشر اللهم أنعم علينا بغفران خطايانا باركنا طهرنا حللنا وحالل سائر شعبك إملأنا من خوفك وقومنا إلى إرادتك المقدسة الصالحة لأنك أنت إلهنا ويليق بك المجد والكرامة والعز والسجود مع أبيك الصالح والروح القدس المحيي المساوي لك الآن وكل اوان وإلى دهر الدهور آمين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alklb-aw-balfal-aw-balkwl-aw-bsghr-alklb-163-s163-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 163,
+            "shapeIndex": 0,
+            "shapeId": 166914,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القلب او بالفعل أو بالقول أو بصغر القلب فأنت أيها السيد العارف بصعف البشر كصالح ومحب البشر اللهم أنعم علينا بغفران خطايانا باركنا طهرنا حللنا وحالل سائر شعبك إملأنا من خوفك وقومنا إلى إرادتك المقدسة الصالحة لأنك أنت إلهنا ويليق بك المجد والكرامة والعز والسجود مع أبيك الصالح والروح القدس المحيي المساوي لك الآن وكل اوان وإلى دهر الدهور آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

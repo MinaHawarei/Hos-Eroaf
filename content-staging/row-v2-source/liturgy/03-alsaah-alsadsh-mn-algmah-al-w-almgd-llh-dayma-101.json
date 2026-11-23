@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101-s101-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 101,
+            "shapeIndex": 0,
+            "shapeId": 92162,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "خلص نفسك، إن كنت أنت هو ابن الـله فإنزل عن الخشبة. و كذلك رؤساء الكهنة و الكتبة و الشيوخ كانوا يستهزؤون به قائلين: خلص آخرين ولم يقدر أن يخلص نفسه، إن كان هو ملك اسرائيل فلينزل الآن عن الصليب لنؤمن به. إن كان متوكلاً علي الـله فلينقذه الآن إن كان يريده . لأنه قال أنا هو ابن الـله. و كذلك اللصان اللذان صلبا معه كان يعيرانه، و من وقت الساعة السادسة إلي وقت الساعة التاسعة.",
+          "unresolved": {
+            "text": "كانت ظلمة علي كل الأرض كلها ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101-s101-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 101,
+            "shapeIndex": 2,
+            "shapeId": 92164,
+            "paragraphIndex": 0,
+            "leftEmu": 4356100,
+            "topEmu": 6408738
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عند هذه الجملة : تطفأ أنوار الكنيسة و الشموع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

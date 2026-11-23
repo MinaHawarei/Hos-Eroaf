@@ -1,0 +1,664 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-8-swm-w-ayd-alrsl-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "8- صوم و عيد الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh0-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 33,
+            "paragraphIndex": 0,
+            "leftEmu": 1940163,
+            "topEmu": 5296237
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لقان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 19462,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 2157413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "24 بشنس دخول المسيح أرض مصر ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh3-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 2176786
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh4-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 4,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 2176786
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh5-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 5,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 2176786
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh8-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 8,
+            "shapeId": 19474,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 3495675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 بشنس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh9-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 9,
+            "shapeId": 38,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 3589461
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh11-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 11,
+            "shapeId": 19485,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 555625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من عيد العنصرة إلى 4 أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh11-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 11,
+            "shapeId": 19485,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 555625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " صوم الرسل",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh12-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 12,
+            "shapeId": 51,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh13-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 13,
+            "shapeId": 52,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh14-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 14,
+            "shapeId": 53,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh16-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 16,
+            "shapeId": 19496,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 4365625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 باؤونه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh17-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 17,
+            "shapeId": 58,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 4432423
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh18-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 18,
+            "shapeId": 19506,
+            "paragraphIndex": 0,
+            "leftEmu": 7235825,
+            "topEmu": 5191125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "5 أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh18-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 18,
+            "shapeId": 19506,
+            "paragraphIndex": 1,
+            "leftEmu": 7235825,
+            "topEmu": 5191125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " عيد الرسل",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh19-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 19,
+            "shapeId": 30,
+            "paragraphIndex": 0,
+            "leftEmu": 5444393,
+            "topEmu": 5296117
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh20-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 20,
+            "shapeId": 31,
+            "paragraphIndex": 0,
+            "leftEmu": 3669591,
+            "topEmu": 5296237
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh21-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 21,
+            "shapeId": 32,
+            "paragraphIndex": 0,
+            "leftEmu": 101796,
+            "topEmu": 5296237
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh22-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 22,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 3584251
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh23-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 23,
+            "shapeId": 29,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 4432423
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh24-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 24,
+            "shapeId": 34,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 3583428
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-8-swm-w-ayd-alrsl-18-s18-sh25-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 18,
+            "shapeIndex": 25,
+            "shapeId": 35,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 4436668
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

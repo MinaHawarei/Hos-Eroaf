@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-alabrksys-kbta-mn-aamal-abayna-alrsl-alk-159",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإبركسيس (قبطى) من أعمال آبائنا الرسل القديسين (13: 26 - 33)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-alabrksys-kbta-mn-aamal-abayna-alrsl-alk-159-s159-sh1-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 159,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1324629,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲣⲱⲙⲓ ⲛⲉⲛⲥ̀ⲛⲏⲟⲩ ⲛⲓϣⲏⲣⲓ ⲛ̀ⲧⲉ ⲡ̀ⲅⲉⲛⲟⲥ ⲛ̀Ⲁⲃⲣⲁⲁⲙ: ⲟⲩⲟϩ ⲛⲏ ⲉⲧⲉⲣϩⲟ) ϧⲉⲛ ;ⲏⲛⲟⲩ ϧⲁⲧ̀ϩⲏ ⲙ̀Ⲫ)"
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-alabrksys-kbta-mn-aamal-abayna-alrsl-alk-159-s159-sh1-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 159,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1324629,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الرجال الاخوة بني جنس ابراهيم والذين بينكم يتقون الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-alabrksys-kbta-mn-aamal-abayna-alrsl-alk-159-s159-sh1-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 159,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1324629,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني رومي نين اسنيو ني شيري انتى ابجينوس ان أبرآم: أووه ني اتيرهوتي خين ثينوو خا اتهي ام افنوتي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

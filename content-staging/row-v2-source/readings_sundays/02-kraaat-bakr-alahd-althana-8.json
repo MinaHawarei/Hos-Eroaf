@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-althana-8",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الثانى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبيب 2",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 40 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 9220,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 3,
+            "shapeId": 9221,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طُوبى للذي يتفهَّمُ في أمرِ المسكينِ والفقيرِ، في يوم السوءِ يُنجِّيهِ الربُّ. الربُّ يحفظهُ ويحييهِ، ويجعلهُ في الأرضِ مغبوطاً."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 4,
+            "shapeId": 9222,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s8-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s9-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا مرقس ( 16 : 2 ـ 8 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s9-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 9,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s9-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وباكراً جدّاً في أوّل الأسبوع أتينَ إلى القبر، إذ طلعت الشَّمس. وكُنَّ يُقلنَّ لبعضهنَّ: \" مَن يُدحرج لنا الحجر عن باب القبر \". فرفعنَ عيونهنَّ ورأينَ أنَّ الحجر قد دُحرج! لأنَّه كان عظيماً جدّاً. ولمَّا دخلنَ القبر رأينَ شابّاً جالساً عن اليمين لابساً حُلَّةً بيضاء فاندهشنَ. أمَّا هو فقال لهُنَّ: \" لا تخفنَ! ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s10-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنتنَّ تطلبنَ يسوع النَّاصريَّ المصلوب. قد قام! ليس هو ههنا. هوذا الموضع الذي وضعوه فيه. لكن اذهبنَ، وقُلنَ لتلاميذه ولبطرس إنَّه يسبقكم إلى الجليل. هناك ترونه كما قال لكم \". فخرجنَ سريعاً وهربنَ من القبر، لأنَّ الرِّعدة والحيرة أخذتاهنَّ. ولم يَقلنَ لأحدٍ شيئاً، لأنَّهُنَّ كُنَّ خائفاتٍ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s10-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althana-8-s10-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 12294,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 4106863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-29-msra-6",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "29 مسرى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 برمهات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 6147,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 71 : 5 ، 6 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh2-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 2,
+            "shapeId": 6148,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh3-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 3,
+            "shapeId": 6149,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مثلَ المطر على الجُزَّة، ومثل قطراتٍ تقطر على الأرض. يُشرِقُ في أيَّامِهِ العدلُ، وكثرةُ السَّلامة."
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh4-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 4,
+            "shapeId": 6150,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3814763
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s6-sh5-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 6,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s7-sh0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا لوقا ( 11 : 20 ـ 28 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s7-sh1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 7171,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وإن كُنتُ أنا بأَصْبع اللَّه أُخرِجُ الشَّياطِينَ، فإذن قَد بلغت إليكُم مَلَكُوتُ اللَّهِ. إنَّهُ إذا تَسلَّح القويُّ ليحافظ على دارَهُ، فأموَالُهُ تكُون في أمانٍ. فإذا أتاه مَن هو أَقوَى مِنهُ وغلبه يأخذُ سِلاحَهُ الذي كان مُتكِلاً عليه ويُقسم غَنَائِمَهُ. مَنْ لَيسَ مَعي فقد عاندني، ومَنْ لا يَجْمَعُ مَعي فَهُو يُفرق. إن الرُّوحُ النَّجِسُ إذا خرج",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s7-sh2-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 7172,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s8-sh0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مِن الإنسانِ، يَجتَازُ في أمَاكنَ عديمة الماء يَطلُبُ رَاحةً، وإذا لم يَجِدُ يَقولُ حينئذٍ: أَرجِعُ إلى بَيتي الذي خَرَجتُ مِنهُ. فإذا جاءَ ووجده فارغاً مَكنوساً مُزيَّناً. حينئذٍ يمضي ويَأخُذُ سَبعَة أرواحٍ أُخَر شرَّاً مِنه، فيدخلُون ويسكنُون هناكَ، فتكُون آواخِر ذلك الإنسان شراً مِن أوائِلِهِ! وفِيمَا هُوَ يَتكلَّمُ بهذا رَفَعت امرَأَةٌ صَوتَهَا مِن الجَمع وقالت لَهُ: \" طُوبَى للبَطنِ الَّذي حَمَلكَ وللثَّديَيْنِ اللَّذين أرضعانك \". أَمَّا هُوَ فَقَال لها: \" بل طُوبَى للَّذينَ يَسمَعُونَ كَلامَ اللَّه ويَحفَظونَه \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s8-sh1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 3173413,
+            "topEmu": 6092825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s8-sh2-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s10-sh0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s10-sh1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s10-sh2-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 9220,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s10-sh3-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 3,
+            "shapeId": 9221,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-29-msra-6-s10-sh4-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/قراءات الأحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 4,
+            "shapeId": 9222,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

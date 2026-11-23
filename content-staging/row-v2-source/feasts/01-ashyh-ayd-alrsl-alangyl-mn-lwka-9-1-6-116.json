@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alrsl-alangyl-mn-lwka-9-1-6-116",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من لوقا ( 9 : 1 ـ 6 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-alangyl-mn-lwka-9-1-6-116-s116-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 116,
+            "shapeIndex": 1,
+            "shapeId": 118787,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-alangyl-mn-lwka-9-1-6-116-s116-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 116,
+            "shapeIndex": 2,
+            "shapeId": 118788,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2708275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ودَعَا تلامِيذَهُ الاثني عَشرَ، وأعطَاهُم قُوَّةً وسُلطاناً على جَمِيع الشَّياطِين وشِفَاءِ الأمراض، وأرسلهُم ليَكرزوا بملَكُوتِ اللهِ ويَشفُوا المَرضى. وقال لهُم: \" لا تَحمِلوا شيئاً للطَّريقِ، لا عصاً ولا مزوداً ولا خُبزاً ولا فضَّةً، ولا يكُونُ للواحِد ثوبان. وأي بَيتٍ دخَلتُمُوهُ فهُناكَ أقِيموا، ومِنْ هُناكَ أخرُجوا. وكلُّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

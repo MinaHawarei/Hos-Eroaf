@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alkhtan-alangyl-mn-bsharh-malmna-marlwka-2-15-20-124",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا مارلوقا ( 2 : 15 ـ 20 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alkhtan-alangyl-mn-bsharh-malmna-marlwka-2-15-20-124-s124-sh1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 124,
+            "shapeIndex": 1,
+            "shapeId": 129027,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولمَّا مضت عنهمُ الملائكةُ إلى السَّماءِ، تكلَّم الرُّعاةُ مع بعضهُم قائلينَ: \" هلمَّ بنا إلى بيتِ لحمُ لننظرَ هذا الكلام الذى كانَ. الذى أعلَّمنا بهِ الرَّبُّ \". فجاءوا مُسرعينَ ووجدوا مريمَ ويُوسفَ والصبيَّ موضوعاً في مذودٍ. فلمَّا رأوهُ عَلِموا أنَّ الكلامُ الَّذي قِيلَ لهُم كانَ عن هذا الصبيِّ. وكُلُّ الَّذينَ سمعوا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alangyl-mn-bsharh-malmna-marlwka-2-15-20-124-s124-sh2-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 124,
+            "shapeIndex": 2,
+            "shapeId": 129028,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مباركٌ الآتي باسم الربِّ، ربنا و إلهنا ومخلِّصنا وملكنا كلنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alkhtan-alangyl-mn-bsharh-malmna-marlwka-2-15-20-124-s125-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 125,
+            "shapeIndex": 0,
+            "shapeId": 130050,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعجبوا ممَّا قيلَ لهُم من الرُّعاةِ. وأمَّا مريمُ فكانت تحفظُ جميعَ هذا الكلام مُتفكِّرَةً بهِ في قلبها. ثُمَّ رجعَ الرَّعاةُ وهم يمجِّدونَ اللـهَ ويسبِّحونهُ على كُلِّ ما سمعوهُ ورأوهُ كما قِيلَ لهُم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alkhtan-alangyl-mn-bsharh-malmna-marlwka-2-15-20-124-s125-sh1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/01 عشية عيد الختان.pptx",
+            "slide": 125,
+            "shapeIndex": 1,
+            "shapeId": 130051,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2782888
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

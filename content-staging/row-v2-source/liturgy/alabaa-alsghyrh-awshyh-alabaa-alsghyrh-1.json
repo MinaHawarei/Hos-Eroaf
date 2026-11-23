@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الأباء الصغيرة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1-s1-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 4647960,
+            "topEmu": -360
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اوشيه الأباء الصغيرة:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1-s1-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 63360,
+            "topEmu": 1569960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أرى أفميفئى إبشويس إم بين بطريارشيس إنيوت إتطايوت إن أرشى إيرفس بابا آفا (…..)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1-s1-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5181480,
+            "topEmu": 1569960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أذكر يا رب بطريركنا الآب المكرم رئيس الكهنة البابا الأنبا (..)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1-s1-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأباء الصغيرة.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 762120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

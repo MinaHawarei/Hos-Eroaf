@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-arshadat-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إرشادات"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "start-arshadat-2-s2-sh1-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 723900
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "✝ الملفات تعمل على اصدارات البوربوينت من 2007 و احدث و لكن لاقصى استفادة ننصح باسخدام او احدث",
+          "unresolved": {
+            "text": "Powerpoint 2013  ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-arshadat-2-s2-sh1-p1",
+          "source": {
+            "file": "start.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 723900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "✝ ",
+          "unresolved": {
+            "text": "يجب تنزيل الFonts القبطى أولاً لعرض اللغة القبطية بشكل صحيح.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "start-arshadat-2-s2-sh1-p2",
+          "source": {
+            "file": "start.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 723900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "✝",
+          "unresolved": {
+            "text": " ممنوع منعًا باتا إعادة نسخ المحتوى على إسطوانات أو بيعها بمقابل مادي أو عيني ولا يسمح بنسخها مطلقًا إلا بإذن مكتوب من الأب الكاهن المسئول عن الخدمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "start-arshadat-2-s2-sh2-p0",
+          "source": {
+            "file": "start.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "Fonts Folder",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-alsadsh-5-almzmwr-alsads-walstwn-21",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(5) المزمور السادس والستون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-5-almzmwr-alsads-walstwn-21-s21-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/02 الساعة السادسة.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليتراءف الله علينا ويباركنا، وليظهر وجه علينا ويرحمنا. لتعرف في الأرض طريقك، وفى جميع الأمم خلاصك. فلتعترف لك الشعوب يا الله، فلتعترف لك الشعوب كلها. لتفرح الأمم وتبتهج، لأنك تحكم في الشعوب بالاستقامة، وتهدى الأمم في الأرض. فلتعترف لك الشعوب يا الله، فلتعترف لك الشعوب جميعا. الأرض أعطت ثمرتها، فليباركنا الله إلهنا. ليباركنا الله، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

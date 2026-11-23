@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-139",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الكاهن هذه الطلبة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-139-s139-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 139,
+            "shapeIndex": 0,
+            "shapeId": 141314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الرب الرؤوف محب البشر، القابل إليه التائبين، العارف أن فكر الإنسان مائل إلى الشر منذ صباه، الذي لا يشاء موت الخاطىء حتى يرجع إليه ويحيا، الذي تأنس من أجل خلاص البشر، الذي قال أني لم آت لأدع الصديقين بل الخطاة إلى التوبة، الذي طلب الخروف الضال والدرهم المفقود ووجدهما، الذي قال من يقبل إلىَّ لا أخرجه خارجاً، الذي غفر خطايا الزانية التي تابت قديماً، وهكذا المقعد أعطيته غفران خطاياه وصحة جسده. أنت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-139-s140-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 140,
+            "shapeIndex": 0,
+            "shapeId": 142338,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الذي قلت أنه يكون فرح في السماء بخاطىء واحد يتوب. وقلت أيضاً أن كل مرة تسقط قم فتخلص. أطلع أيها المتحنن من سماك المقدسة، وحل في عبيدك المعترفين بزلاتهم، المقبلين إليك بأمانة ورجاء. و أغفر لهم غلطاتهم، إن كان بالفعل أو بالقول أو بالفكر. طهرهم من كل خطية، وأحفظهم بقية زمان حياتهم سالكين في وصاياك، لكي لا يفرح بهم العدو دفعة أخري. وبهذا يتمجد أسمك القدوس، ويليق بك المجد والعز والسجود الآن وكل أوان وإلى دهر الدهور آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

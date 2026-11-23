@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alawasha-bad-angyl-rfa-bkhwr-althlath-awasha-maa-29",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الثلاث أواشى معا:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-althlath-awasha-maa-29-s29-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأواشى بعد إنجيل رفع بخور.pptx",
+            "slide": 29,
+            "shapeIndex": 1,
+            "shapeId": 26627,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 1425575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري كاطاسكين إبشويس ني آإيرإنتي إتفي نيم ني كاربوس إنتي إبكاهي نيم ني موؤو إنتي إفيارو نيم نيسيتي نيم ني سيم نيم ني روت إنتي إتكوي ايتخين تاي رومبي ثاي إزمو إيروؤو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-althlath-awasha-maa-29-s29-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأواشى بعد إنجيل رفع بخور.pptx",
+            "slide": 29,
+            "shapeIndex": 2,
+            "shapeId": 26628,
+            "paragraphIndex": 0,
+            "leftEmu": 5562601,
+            "topEmu": 1416050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفضل يا رب أهوية السماء وثمرات الأرض صعود مياه الأنهار والزروع والعشب ونبات الحقل في هذه السنة، باركها.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-althlath-awasha-maa-29-s29-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/الأواشى بعد إنجيل رفع بخور.pptx",
+            "slide": 29,
+            "shapeIndex": 4,
+            "shapeId": 26630,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

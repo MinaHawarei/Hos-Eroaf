@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-alabrksys-mn-aamal-abayna-alrsl-alkdysyn-180",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإبركسيس من أعمال آبائنا الرسل القديسين\u000b(2: 22 - 35)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alabrksys-mn-aamal-abayna-alrsl-alkdysyn-180-s180-sh0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 180,
+            "shapeIndex": 0,
+            "shapeId": 176130,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإبركسيس من أعمال آبائنا الرسل القديسين(2: 22 - 35)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alabrksys-mn-aamal-abayna-alrsl-alkdysyn-180-s180-sh1-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 180,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲣⲱⲙⲓ ⲛⲓⲒ̀ⲥⲣⲁⲏ̀ⲗⲓⲧⲏⲥ ⲥⲱⲧⲉⲙ ⲉ̀ⲛⲁⲥⲁϫⲓ ⲛⲁⲓ: Ⲓ̅ⲏ̅ⲥ ⲡⲓⲚⲁⲍⲱⲣⲉⲟ̀ⲥ Ⲟⲩⲣⲱⲙⲓ ⲉ̀ⲁ̀ Ⲫ̀ⲛⲟⲩ)"
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alabrksys-mn-aamal-abayna-alrsl-alkdysyn-180-s180-sh1-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 180,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أَيُّهَا الرِّجَالُ الإِسْرَائِيلِيُّونَ اسْمَعُوا هَذِهِ الأَقْوَالَ: يَسُوعُ النَّاصِرِيُّ رَجُلٌ قَدْ تَبَرْهَنَ لَكُمْ مِنْ قِبَلِ اللهِ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alabrksys-mn-aamal-abayna-alrsl-alkdysyn-180-s180-sh1-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 180,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 1752600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني رومي ني إسرائيليتيس صوتيم إن صاجى ناى : إيسوس بي نازوريئوس أورومى إيه أه إفنوتى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alkahn-76",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-76-s76-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 76,
+            "shapeIndex": 0,
+            "shapeId": 75778,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-76-s76-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 76,
+            "shapeIndex": 1,
+            "shapeId": 75779,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 765175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الكائن السيد الرب، الإله الحق من الإله الحق، الذي أظهر لنا نور الآب، الذي أنعم علينا بمعرفة الروح القدس الحقيقة، الذي أظهر لنا هذا السر العظيم الذي للحياة، الذي ثبت قيام صفوف غير المتجسدين في البشر، الذي أعطي الذين على الأرض تسبيح السيرافيم، إقبل منا نحن أيضاً أصواتنا مع غير المرئيين،إحسبنا مع القوات السمائية ولنقل نحن إيضاً مع أولئك إذ قد طرحنا عنا كل أفكار الخواطر الشريرة، ونصرخ بما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

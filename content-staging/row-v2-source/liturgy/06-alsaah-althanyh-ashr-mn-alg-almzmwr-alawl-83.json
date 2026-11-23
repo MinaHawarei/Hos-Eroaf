@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83-s83-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 0,
+            "shapeId": 45058,
+            "paragraphIndex": 0,
+            "leftEmu": 974,
+            "topEmu": 1988840
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوبي للرجل الذي لم يسلك في مشورة المنافقين، وفي طريق الخطاة لم يقف، وفي مجلس المستهزئين لم يجلس، لكن في ناموس الرب إرادته، وفي ناموسه يلهج نهاراً وليلاً فيكون كالشجرة المغروسة علي مجاري المياه التي تعطي ثمرها في حينه وورقها لا ينتثر، وكل ما يصنع ينجح فيه، ليس كذلك المنافقون، ليسوا كذلك."
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83-s83-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 83,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": -1,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يقرأ الكهنة أول 3 مزامير حتى جملة ( ... أنا اضجعت و نمت . هلليلويا ) فى المزمور الثالث:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

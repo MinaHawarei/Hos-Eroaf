@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alsaah-althalthh-allhm-agalna-msthkyn-an-nkwl-bshkr-55",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "اللهم اجعلنا مستحقين أن نقول بشكر:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alsaah-althalthh-allhm-agalna-msthkyn-an-nkwl-bshkr-55-s55-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/01 الساعة الثالثة.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 985838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبانا الذي في السموات. ليتقدس اسمك. ليأت ملكوتك. لتكن مشيئتك. كما في السماء كذلك على الأرض. خبزنا الذي للغد أعطنا اليوم. وأغفر لنا ذنوبنا كما نغفر نحن أيضا للمذنبين إلينا. ولا تدخلنا في تجربة. لكن نجنا من الشرير. بالمسيح يسوع ربنا لأن لك الملك والقوة والمجد إلى الأبد. آمين. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

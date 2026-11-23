@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-agyws-166",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أجيوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-agyws-166-s166-sh0-r0-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲟⲧⲓ ⲏⲩⲇⲟⲕⲏⲥⲉ ⲥⲁⲣⲕⲓ: ̀ⲁⲛⲉⲗ;ⲓⲛ ⲉⲛ ⲧⲱ ̀ⲥⲧⲁⲩⲣⲟ: ⲕⲉ ;ⲁⲛⲁⲧⲟⲛ ̀ⲩⲡⲟⲙⲓⲛⲉ: ⲕⲉ ̀ⲉⲅⲓⲣⲉ ⲧⲟⲩⲥ ⲧⲉ;ⲛⲉⲱ̀ⲟ̀: ⲧⲁⲥ ⲉⲛ ⲧⲏ ⲉⲛⲇⲟⲝⲱ ̀Ⲁⲛⲁⲥⲧⲁⲥⲓ ⲁⲩⲧⲟⲩ."
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-agyws-166-s166-sh0-r1-c0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لأنه سر وإرتضى بالجسد أن يعلو على الصليب: يحتمل الموت وينهض الموتى بقيامته المجيدة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-agyws-166-s166-sh0-r1-c1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+            "slide": 166,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوتي إفذوكي سى ساركي: أنيلثين إندو إستافرو كى ثاناتون إيبو ميني: كى إيجيري تـوس تيثنى أوأوو: طاس إنتي إنذوكسو أناستاسي أفتو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

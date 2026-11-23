@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الكاهن هذه الطلبة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-s312-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 312,
+            "shapeIndex": 0,
+            "shapeId": 318466,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 757238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيضاً نسألك أيها الرب إله القوات، المتحنن القادر على كل شيء، لكي تطلع لعبيدك وتقيمهم من سرير أمراضهم وفراشهم، كما أقمت حماة سمعان من حُمتها الصعبة. أنعم بهم على كنيستك، لكي يتمجد أسمك القدوس أيها الآب والابن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-s312-sh2-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 312,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4800600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يارب اسمعنا.يا رب ارحمنا.يارب باركنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-s312-sh2-r0-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 312,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4800600,
+            "cellRow": 0,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبتشويس سوتيم إيرون :إبتشويس ناى نان :إبتشويس إسمو إيرون.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

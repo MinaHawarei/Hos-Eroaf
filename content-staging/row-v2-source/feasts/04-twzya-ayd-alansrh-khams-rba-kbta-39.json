@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-alansrh-khams-rba-kbta-39",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "خامس ربع قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-khams-rba-kbta-39-s39-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 41986,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثالوث كامل مثلث وموحد الذي هو الآب والابن والروح القدس، روح الحق. أمين هلليلويا."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-khams-rba-kbta-39-s39-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 39,
+            "shapeIndex": 1,
+            "shapeId": 41987,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2627313
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أو إترياس اسجيك إيفول ، إس أوي إن شومت إس أوي إن أوّاي ، إينى فاي بيه إفيوت نيم إبشيري ، نيم بي إبنفما إثؤواف ، بي إبنفما إنتى تي ميثمي. آمين الليلويا. "
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-khams-rba-kbta-39-s39-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 39,
+            "shapeIndex": 3,
+            "shapeId": 41989,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 836613
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲧ̀ⲣⲓⲁⲥ ⲉⲥϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲉⲥⲟⲓ ⲛ̀ϣⲟⲙⲧ ⲉⲥⲟⲓ ⲛ̀ⲟⲩⲁⲓ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ;ⲟⲩⲁⲃ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ )ⲙⲉ;ⲙⲏⲓ: ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-khams-rba-kbta-39-s39-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 39,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

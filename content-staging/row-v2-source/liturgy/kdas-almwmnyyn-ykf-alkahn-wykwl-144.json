@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykf-alkahn-wykwl-144",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقف الكاهن ويقول"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykf-alkahn-wykwl-144-s144-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 144,
+            "shapeIndex": 0,
+            "shapeId": 143362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 688975
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آريتين إن إيم إبشاتيرين بين نيب إتشي إيفولخين نيئثؤواب إنتاكإي أوطوفو إنتي نين إبسيشي نيم نين سوما نيم نين إبنيفما آهينا إنتين شوبي إن اوسوما إن أوأوت نيم أو إبنيفما إن أوأوت إنتين جيمي إن أوميروس نيم أو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykf-alkahn-wykwl-144-s144-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 144,
+            "shapeIndex": 1,
+            "shapeId": 143363,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقف الكاهن ويقول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-ykf-alkahn-wykwl-144-s144-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 144,
+            "shapeIndex": 3,
+            "shapeId": 143365,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اجعلنا مستحقين كلنا يا سيدنا أن نتناول من قدساتك طهارة لأنفسنا ولأجسادنا ولأرواحنا لكي نكون جسداً واحداً وروحاً واحداً ونجد نصيباً وميراثاً مع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

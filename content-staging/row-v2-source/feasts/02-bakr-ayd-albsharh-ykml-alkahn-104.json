@@ -1,0 +1,366 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-albsharh-ykml-alkahn-104",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يكمل الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh0-r0-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 0,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ."
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh0-r1-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 0,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و اسمعنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh0-r1-c1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 0,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صوتيم إيرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 3200400,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يكمل الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh2-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 2,
+            "shapeId": 109576,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 5486400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب: أمين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh3-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 3,
+            "shapeId": 109577,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب: أمين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh4-r0-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3276600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲉϩ ⲉ̀ⲣⲟⲛ ⲁⲣⲓⲃⲟⲏ̀;ⲓⲛ ⲉ̀ⲣⲟⲛ"
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh4-r1-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3276600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باركنا، واحفظنا، وأعنا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s104-sh4-r1-c1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 104,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3276600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمو إيرون: آريه إيرون: آري ڤو يثين إيرون.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s105-sh0-r0-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱ̀ⲗⲓ ⲙ̀ⲡⲉⲕϫⲱⲛⲧ ⲉ̀ⲃⲟⲗϩⲁⲣⲟⲛ ϫⲉⲙⲡⲉⲛϣⲓⲛⲓ ϧⲉⲛ ⲡⲉⲕⲟⲩϫⲁⲓ ⲟⲩⲟϩ ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s105-sh0-r1-c0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وارفع غضبك عنا، وافتقدنا بخلاصك، واغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s105-sh0-r1-c1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أولي إمبيك جونت ايڤول هارون: چيم بين شيني خين بيك اوجاى: أووه كا نين نوڤى نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-albsharh-ykml-alkahn-104-s105-sh1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/02 باكر عيد البشارة.pptx",
+            "slide": 105,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 3200400,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يكمل الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

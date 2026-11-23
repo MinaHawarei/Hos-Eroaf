@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-ya-kl-alsfwf-158",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن يا كل الصفوف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-ya-kl-alsfwf-158-s158-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 158,
+            "shapeIndex": 1,
+            "shapeId": 153603,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1169988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا كل الصفوف السمائيين . رتلوا لإلهنا بنغمات التسبيح وابتهجوا معنا اليوم فرحين. بقيامة السيد المسيح. اليوم قد كملت النبوات . وتمت اقوال الأباء الأولين بقيامة الرب من بين الأموات وهو بدء المتضجعين . قد قام الرب مثل النائم. وكالثمل من الخمرة ، ووهبنا النعيم الدائم، وعتقنا من العبودية المرة. "
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-ya-kl-alsfwf-158-s158-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 158,
+            "shapeIndex": 2,
+            "shapeId": 172036,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "وسبي الجحيم سبياً)",
+          "unresolved": {
+            "text": "تكملة اللحن (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-ya-kl-alsfwf-158-s159-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 159,
+            "shapeIndex": 0,
+            "shapeId": 154626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وسبي الجحيم سبياً. وحطم ابوابه النحاس. وكسر متاريسه الحديد كسراً. وأبدل لنا العقوبة بالخلاص. وأعاد آدم إلى الفردوس. بفرح وبهجة ومسرة. وهو وبنيه الذين كانوا في الحبوس لمحل النعيم دفعة أخري. اليوم انتشرت أعلام الخلاص وتجددت الأجسام والأرواح. وفاز المؤمنون برفع القصاص. ومجدوا الله بالتسابيح والأفراح. اليوم ابتهجت إبنة داود. واستضاءت قلوب الرسل الأبرار. حينما بشرتهم النسوة"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-lhn-ya-kl-alsfwf-158-s160-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+            "slide": 160,
+            "shapeIndex": 0,
+            "shapeId": 155650,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بتمام الموعود. وما سمعوه من الملائكة الأطهار. أن يسوع المسيح قد قام. ليس هو ههنا كما ترين. فذهبت النسوة وبشرن تلاميذه الكرام بقيامة خالق البرايا أجمعين. وظهر لتلاميذه وابهجهم. ببهاء نظره متجلياً بمجد لاهوته. وأفرحهم لما شاهدوه حياً . نسبحه ونزيد رفعته . ونعترف بمجد قيامته. ونشكره على عظيم نعمته. لأن إلى الأبد رحمته."
+        }
+      ]
+    }
+  ]
+}

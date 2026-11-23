@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-mn-sfr-alkhrwg-lmwsa-alnba-mlkhs-llashah-65",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر الخروج  لموسى النبى \u000bمُلخص للأصحاحين( خر14، 15 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-mn-sfr-alkhrwg-lmwsa-alnba-mlkhs-llashah-65-s65-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 65,
+            "shapeIndex": 0,
+            "shapeId": 66562,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من سفر الخروج  لموسى النبى مُلخص للأصحاحين( خر14، 15 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-mn-sfr-alkhrwg-lmwsa-alnba-mlkhs-llashah-65-s65-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 65,
+            "shapeIndex": 1,
+            "shapeId": 66563,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1408113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حينما عبر إسرائيل البحر الأحمر، و داست أرجلهم البحر و إنطمس أعدائهم في العمق ، و إنغمست أرجل العساكر في الماء قسراً، و أما أرجل إسرائيل و جميع بيت يعقوب رقصت و نجوا من الهلاك ، و قالوا هذه التسبحة  فلنسبح الرب لأنه بالمجد قد تمجد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-mn-sfr-alkhrwg-lmwsa-alnba-mlkhs-llashah-65-s65-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 65,
+            "shapeIndex": 2,
+            "shapeId": 66564,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5021263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

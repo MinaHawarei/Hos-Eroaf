@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يشير الكاهن إلى الخبز و ثمرة الكرمة بيده  و يقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311-s311-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 306178,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يشير الكاهن إلى الخبز و ثمرة الكرمة بيده ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311-s311-sh0-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 306178,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يقول:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311-s311-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 311,
+            "shapeIndex": 1,
+            "shapeId": 306179,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "   قرابينك هذه المكرمة التي بدأنا بوضعها أمامك، هذا الخبز وهذه الكأس.لأن ابنك الوحيد ربنا والهنا ومخلصنا وملكنا كلنا يسوع المسيح، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311-s311-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 311,
+            "shapeIndex": 2,
+            "shapeId": 306180,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3536950
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يضع الكاهن بخور فى المجمرة و يبخر يديه عليها ثلاث دفعات كالعادة و يقول:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-311-s311-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 311,
+            "shapeIndex": 3,
+            "shapeId": 306181,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5030788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "   في الليلة التي اسلم ذاته فيها ليتألم عن خطايانا والموت الذي قبله بذاته بإرادته وحده عنا كلنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

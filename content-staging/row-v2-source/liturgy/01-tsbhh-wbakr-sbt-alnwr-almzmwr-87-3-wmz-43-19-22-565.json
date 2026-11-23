@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 87: 3 ومز 43: 19 ، 22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-s565-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 565,
+            "shapeIndex": 0,
+            "shapeId": 484354,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 788988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صرت مثل إنسان ليس له معين. صرت حرًا بين الأموات استيقظ يا رب لماذا تنام. قم ولا تقصنا عنك إلى الانقضاء. قم يا رب أعنا وإنقذنا من أجل إسمك القدوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-s565-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 565,
+            "shapeIndex": 1,
+            "shapeId": 484355,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حينئذ امتلأ فمنا فرحًا ولساننا تهليلًا، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم. أكثر الرب الصنيع معنا فصرنا فرحين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-s565-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 565,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3532188
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مز 125: 3",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-s565-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 565,
+            "shapeIndex": 4,
+            "shapeId": 579590,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3148013
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-s565-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 565,
+            "shapeIndex": 5,
+            "shapeId": 579591,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5943600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

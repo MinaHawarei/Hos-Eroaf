@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alhan-altmgyd-wslam-allh-214",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "وسلامُ الله"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alhan-altmgyd-wslam-allh-214-s214-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/ألحان التمجيد.pptx",
+            "slide": 214,
+            "shapeIndex": 0,
+            "shapeId": 206850,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "✝ وسلامُ الله يكونْ معكم يا شعبَ المسيح بأجمعكم و بِصوتِه الفَرِح (يُسمِّعنا و) يسمِّعكم القائل إدخلوا إلى فرحِ الفردوس بشفاعات مريم العذراء (و..)"
+        }
+      ]
+    }
+  ]
+}

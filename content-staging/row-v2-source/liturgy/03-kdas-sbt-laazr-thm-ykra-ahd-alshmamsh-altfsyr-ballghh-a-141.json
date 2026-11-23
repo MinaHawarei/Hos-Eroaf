@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-sbt-laazr-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-141",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقرأ أحد الشمامسة التفسير باللغة العربية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-141-s141-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+            "slide": 141,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 754063,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذه الإثنتا عشرة فضيلة التي للروح القدس المكتوبة في الكتب المقدسة قد اشتملتَ بها يا سيدي الأب المُكرَّم البطريرك المُعظَّم أنبا (...) آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-sbt-laazr-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-141-s141-sh0-r0-c0-p1",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+            "slide": 141,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 754063,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأولي المحبة.الثانية الرجاء.الثالثة الإيمان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-sbt-laazr-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-141-s141-sh0-r0-c0-p2",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+            "slide": 141,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 754063,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذه الفضائل تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-sbt-laazr-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-141-s141-sh0-r0-c0-p3",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+            "slide": 141,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 3,
+            "leftEmu": 0,
+            "topEmu": 754063,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب ( آمين )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

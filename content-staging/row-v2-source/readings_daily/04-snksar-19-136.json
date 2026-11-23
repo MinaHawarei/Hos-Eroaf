@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-19-136",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "19"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-snksar-19-136-s136-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/القراءات/04 سنكسار.pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 3074,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "19 أمشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-19-136-s136-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/القراءات/04 سنكسار.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 3075,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تذكار نقل أعضاء القديس مرتيانوس الراهب إلى أنطاكية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-19-136-s136-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/القراءات/04 سنكسار.pptx",
+            "slide": 136,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1447800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " في مثل هذا اليوم تُعيِّد الكنيسة بتذكار نقل أعضاء القديس مرتيانوس الراهب من أثينا إلى أنطاكية. كان راهباً في أنطاكية وفي نهاية حياته ذهب إلى أثينا وتنيَّح هناك. ولما جلس القديس ديمتريوس بطريركاً على أنطاكية اهتم بنقل جسد القديس مرتيانوس إلى أنطاكية، فأرسل كهنة إلى أثينا وحملوا الجسد الطاهر إلى أنطاكية بإكرام وتبجيل عظيمَيْن حيث وضعه البطريرك في تابوت ليتبارك",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-snksar-19-136-s137-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/القراءات/04 سنكسار.pptx",
+            "slide": 137,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 18661
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "منه الشعب.  بركة صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-19-136-s137-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/القراءات/04 سنكسار.pptx",
+            "slide": 137,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-althalth-13",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الثالث"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبيب 3",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 14339,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 144 : 12، 13)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 14340,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 3,
+            "shapeId": 14341,
+            "paragraphIndex": 0,
+            "leftEmu": 609600,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الربُ عادلٌ في كل طرقهِ . و قدوسٌ في سائر أعمالهِ . الربُ قريبٌ لسائر المُستغيثين به . و لكل الذين يدعون إليه . "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 4,
+            "shapeId": 14342,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s13-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 13,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s14-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا لوقا البشير ( 10:9ـ17)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s14-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s14-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 16388,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم لما عاد الرسلُ حدثوه بجميع ما فعلوا فأخذهم و انصرف منفرداً إلى موضع خلاءٍ بالمدينة تسمى بيت صيدا . فالجموع إذ علموا تبعوهُ فقبلهم و كان يُخاطبهم عن ملكوت الله والمُحتاجون إلى الشفاءِ كان يشفيهم . و كان النهار قد بدأ يميلُ فتقدم إليه الإثنا عشر و قالوا له اصرف الجمعَ ليذهبوا إلى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s15-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " القرى و الضياع حوالينا فيبيتوا و يجدوا طعاماً لأننا ههنا في موضع خلاءٍ . فقال لهم أعطوهم انتم ليأكلوا . فقالوا ليس عندنا اكثر من خمسةِ أرغفةٍ وسمكتين إلا أن نذهب و نبتاع طعاماً لهذا الشعب كلهُ . لأنهم كانوا نحو خمسة آلاف رجل . فقال لتلاميذه اتكئوهم فرقاً خمسين خمسين . ففعلوا هكذا و اتكئوا الجميع . فاخذ الأرغفة الخمسة و السمكتين و رفع نظره نحو السماءِ و باركهن ثم كسر و أعطى التلاميذ ليقدموا للجمع . فأكلوا وشبعوا جميعاً ‎. و رفعوا ما فضل عنهم من الكسر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s16-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " اثنتا عشر قفة مملوءة .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s16-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 760413
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-althalth-13-s16-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

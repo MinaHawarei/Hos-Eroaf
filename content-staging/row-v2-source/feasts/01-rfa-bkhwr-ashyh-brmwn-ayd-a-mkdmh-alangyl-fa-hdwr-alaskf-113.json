@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-brmwn-ayd-a-mkdmh-alangyl-fa-hdwr-alaskf-113",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإنجيل فى حضور الأسقف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-brmwn-ayd-a-mkdmh-alangyl-fa-hdwr-alaskf-113-s113-sh0-p0",
+          "source": {
+            "file": "04 برمون عيد الميلاد/01 رفع بخور عشية برمون عيد الميلاد.pptx",
+            "slide": 113,
+            "shapeIndex": 0,
+            "shapeId": 118786,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قفوا بخوف الله لنسمع من فم أبينا المُكرَّم البار ، المثلث الطوبى ، أبينا المُكرَّم الأسقف أنبا ( ... ) أسقف المدينة المحبة للمسيح ( ... ) و تخومها.إله السماء يُثبِّتهُ على كرسيه سنين عديدة و أزمنة سلامية . و يضع جميع أعداءه تحت قدميه سريعاً. و يعطيه زماناً هادئاً بهيجاً و يعطينا نعمة و رحمة بصلواته و طلباته . الإنجيل المقدس فصلٌ من بشارةِ الانجيلِ لِمُعلِّمِنا ( ... ) البشير، التلميذ الطاهر بركاته ... على جميعنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

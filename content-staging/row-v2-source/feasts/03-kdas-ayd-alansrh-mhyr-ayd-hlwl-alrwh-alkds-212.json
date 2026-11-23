@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مُحيَّر عيد حلول الروح القدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-s212-sh1-r0-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 212,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲁ(ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ;ⲛⲏⲟⲩ ϧⲉⲛ ⲧⲉϥⲙⲁϩⲥ̀ⲛⲟⲩ) ̀ⲙⲡⲁⲣⲟⲩⲥⲓⲁ: ̀ⲁⲣⲓⲟⲩⲛⲁⲓ ̀ⲛⲁ̀ⲅⲁⲡⲏ ⲛⲉⲙⲁⲛ: ϧⲉⲛ ⲡⲉⲕⲃⲏⲙⲁ ⲉⲧⲟⲓ ̀ⲛϩⲟ)."
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-s212-sh1-r1-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 212,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربي يسوع المسيح، الآتي في ظهوره الثاني، إصنع معنا رحمة مُحبة، في منبرك المخوف.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-s212-sh1-r1-c1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 212,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باتشويس ايسوس بخريستوس في اثنيو خين تيف ماه اسنوتي امباروسيا: آري أووناي ان أغابي نيمان: خين تيك فيما ات أوي انهوتي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-s212-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 212,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أجيوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-27",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من متى ص 5: 3-13"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-27-s27-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 29698,
+            "paragraphIndex": 0,
+            "leftEmu": 19050,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوبى للمساكين بالروح لأن لهم ملكوت السماوات. طوبى للحزانى لأنهم يتعزون. طوبى للودعاء لأنهم يرثون الأرض. طوبى للجياع و العطاش إلى البر لأنهم يشبعون. طوبى للرحماء لأنهم يرحمون. طوبى للأنقياء القلب لأنهم يعاينون الله. طوبى لصانعي السلام لأنهم أبناء الله يدعون. طوبى للمطرودين من أجل البر لأن لهم ملكوت السماوات. طوبى لكم إذا عيروكم و طردوكم وقالوا عليكم كل كلمة شريرة من أجلي كاذبين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

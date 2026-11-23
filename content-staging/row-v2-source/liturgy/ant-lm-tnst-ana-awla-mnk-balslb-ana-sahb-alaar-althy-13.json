@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أنا أولى منك بالصلب أنا   صاحب العار الذي لوث"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 11269,
+            "paragraphIndex": 0,
+            "leftEmu": -649288,
+            "topEmu": 260350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا أولى منك بالصلب أنا   صاحب العار الذي لوث",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 11271,
+            "paragraphIndex": 1,
+            "leftEmu": 390525,
+            "topEmu": 2708275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من ضيع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh2-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 11271,
+            "paragraphIndex": 2,
+            "leftEmu": 390525,
+            "topEmu": 2708275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  ويحي يومه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh2-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 11271,
+            "paragraphIndex": 3,
+            "leftEmu": 390525,
+            "topEmu": 2708275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في ضلال مثلما                 ضيع أمسه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 3,
+            "shapeId": 11272,
+            "paragraphIndex": 0,
+            "leftEmu": 7019925,
+            "topEmu": 1989138
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أنا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s13-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 13,
+            "shapeIndex": 4,
+            "shapeId": 11273,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 1412875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " نفسه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12293,
+            "paragraphIndex": 0,
+            "leftEmu": 138113,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا من يسعى إلى الموت وفي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh1-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12293,
+            "paragraphIndex": 1,
+            "leftEmu": 138113,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                              نشوة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh1-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12293,
+            "paragraphIndex": 2,
+            "leftEmu": 138113,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                                أو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh1-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12293,
+            "paragraphIndex": 3,
+            "leftEmu": 138113,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                                سكرة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh1-p4",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 12293,
+            "paragraphIndex": 4,
+            "leftEmu": 138113,
+            "topEmu": 31750
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                                         يحفر رمسه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 12295,
+            "paragraphIndex": 0,
+            "leftEmu": 222250,
+            "topEmu": 2789238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh2-p1",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 12295,
+            "paragraphIndex": 1,
+            "leftEmu": 222250,
+            "topEmu": 2789238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  ظمآن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh2-p2",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 12295,
+            "paragraphIndex": 2,
+            "leftEmu": 222250,
+            "topEmu": 2789238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "     تولى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh2-p3",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 12295,
+            "paragraphIndex": 3,
+            "leftEmu": 222250,
+            "topEmu": 2789238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "        مسرعًا        يرتجي الحية أن تملأ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ant-lm-tnst-ana-awla-mnk-balslb-ana-sahb-alaar-althy-13-s14-sh2-p4",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/انت لم تنصت.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 12295,
+            "paragraphIndex": 4,
+            "leftEmu": 222250,
+            "topEmu": 2789238
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "                                 كأسه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

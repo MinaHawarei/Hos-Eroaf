@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "القطعة السادسة عشر ( لأجل القيامة )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1265238,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲙ ⲅⲁⲣ ϧⲉⲛ ⲛⲓⲛⲟⲩ): ⲉⲧⲟ̀ⲛⲓ ⲙ̀ⲙⲟⲕ Ⲡ̀(ⲟⲓⲥ: ⲛ̀;ⲟⲕ ⲡⲉ Ⲫ̀ⲛⲟⲩ) ⲙ̀ⲙⲏⲓ: ⲉⲧⲓ̀ⲣⲓ ⲛ̀ϩⲁⲛϣ̀ⲫⲏⲣⲓ"
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1265238,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مَنْ في الآلهة، يشبهك يا رب، أنت هو الإله الحقيقي، الصانع العجائب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1265238,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيم غار خين ني نوتي: إتؤني إمموك إبشويس: إنثوك بيه إفنوتي إممي: إتئيري إنهان إشفيري.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 4038600,
+            "topEmu": 5287963
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تقال كل يوم من الخمسين المقدسة و بعدها فى الأحاد فقط إلى الأحد الأخير من شهر هاتور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh2-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6121924
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (مراحمك يا إلهي)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s240-sh3-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 240,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 5351002
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مقدمة الدفنار (أمويني مارين)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s241-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 241,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲟⲩⲱⲛϩ ⲛ̀ⲧⲉⲕϫⲟⲙ: ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲓⲗⲁⲟⲥ: ⲁⲕⲥⲱ) ⲙ̀ⲡⲉⲕⲗⲁⲟⲥ: ⲛ̀ϩ̀ⲣⲏⲓ ϧⲉⲛ ⲡⲉⲕϣⲱⲃϣ."
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s241-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 241,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أظهرت قوتك، في الشعوب، وخلصت شعبك، بذراعك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s241-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 241,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكؤ أونه إنتيك جوم: إيڤول خين ني لاؤس: أكسوتي إمبيك لاؤس: إن إهري خين بيك شوبش.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s242-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 242,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕϣⲉⲛⲁⲕ ⲉ̀Ⲁ̀ⲙⲉⲛ): ⲁⲕⲓ̀ⲛⲓ  ⲉ̀ⲡ̀ϣⲱⲓ: ⲛ̀)ⲉ,ⲙⲁⲗⲱⲥⲓⲁ: ϧⲉⲛ ⲡⲓⲙⲁ ⲉ̀ⲧⲉ ⲙ̀ⲙⲁⲩ."
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s242-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 242,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مضيت إلى الجحيم، وأصعدتَ، السبي من ذلك، المكان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s242-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 242,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكشيناك إيه أمينتي: أكئيني إيه إبشوي: إن تي إخمالوسيا: خين بي ما إيتيه إمماڤ.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s243-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 243,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲕⲉⲣϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲛ̀ⲕⲉⲥⲟⲡ: ⲛ̀)ⲉ̀ⲗⲉⲩ;ⲉⲣⲓⲁ: ϩⲱⲥ Ⲛⲟⲩ) ⲛ̀ⲁ̀ⲅⲁ;ⲟⲥ: ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱ) ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s243-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 243,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأنعمت علينا، مرة أخرى بالحرية، كإله صالح، لأنك قُمت وخلصتنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-alktah-alsadsh-ashr-lagl-alkyamh-240-s243-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 243,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1189038,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آك إر إهموت نان إنكيسوب: إن تي إيليڤ ثيريا: هوس نوتي  إن آغاثوس: چيه أكتونك أكسوتي إممون.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

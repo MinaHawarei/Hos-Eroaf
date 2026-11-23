@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-mn-aywb-alsdyk-s2129-s130-10-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أيوب الصديق ص21:29 ،ص1:30-10"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aywb-alsdyk-s2129-s130-10-38-s38-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 38,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لما سمعوني أنصتوا وسكتوا عند مشورتي، وعلى كلامي لم يريدوا، ويفرحون إذاً كلمتهم كمثل أرض منتظرة للمطر، هكذا هؤلاء أيضاً كانوا ينتظرون كلامي وإذا ضحكت معهم لا يصدقوني، والنور لا يسقط من وجهى، ثم اخترت طريقهم وجلست رئيساً وكنت أسكن كملك في الحصون ومثل قوم نائحين أعزيهم، أما الآن فقد هزء بي أصاغر الناس، والآن يعلمونني شيئاً أولئك الذين رذلت آباءهم، الذين كنت أتركهم وأحبسهم كأنهم غير"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aywb-alsdyk-s2129-s130-10-38-s39-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "موجودين، الذين كنت آنفاً من أن أجعل آبائهم مع كلاب الرعاة، لأنهم ليسوا من هذا الموضع ماذا يفعلون بي بقوة أيديهم. الذين فسدت عليهم آخرتهم بالعوز والغلاء والعقم، الهاربون بالأمس في موضع بلا ماء، فساد وشقاء للذين يطلبون العشب من المواضع التي تظن وأصول الرتم طعامهم، أولئك الأردياء الأشرار عادمي جميع الخيرات يمضغون جذور الحطب من شدة الغلاء قام علىّ اللصوص الذين جعلوا مساكنهم مغائر الصخور صارخين في مواضع حسنة الطنين، الساكنون في"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aywb-alsdyk-s2129-s130-10-38-s40-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مواضع موحشة وأبناء الحمقى أصحاب الإسم المرذول والذبيحة المنطفئة على الأرض، وأنا الآن صرت لهم قيثارة وعندهم مثلاً، وهم أبغضوني وإبتعدوا عني ولم يشفقوا وبصقوا في وجهي."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-mn-aywb-alsdyk-s2129-s130-10-38-s40-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 40,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 2852738
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

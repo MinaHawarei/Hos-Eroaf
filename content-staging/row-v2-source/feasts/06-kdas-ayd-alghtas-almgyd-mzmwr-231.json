@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-mzmwr-231",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-mzmwr-231-s231-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 231,
+            "shapeIndex": 1,
+            "shapeId": 221187,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 1438275
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 103 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-mzmwr-231-s231-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 231,
+            "shapeIndex": 2,
+            "shapeId": 221188,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير معلمنا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-mzmwr-231-s231-sh3-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 231,
+            "shapeIndex": 3,
+            "shapeId": 221189,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "باركي يا نفسي الرب. أيها الرب الإله قد عظمت جدا. الاعتراف وعظم الجلال تسربلت. اشتملت بالنور مثل الثوب. "
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-mzmwr-231-s231-sh4-p0",
+          "source": {
+            "file": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+            "slide": 231,
+            "shapeIndex": 4,
+            "shapeId": 221190,
+            "paragraphIndex": 0,
+            "leftEmu": 160338,
+            "topEmu": 4129088
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

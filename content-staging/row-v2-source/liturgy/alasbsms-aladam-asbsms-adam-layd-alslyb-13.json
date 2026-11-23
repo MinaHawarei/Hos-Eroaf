@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أسبسمس آدام لعيد الصليب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲩⲉⲛ ⲡⲓϣ̀ⲃⲱⲧ ⲛ̀ⲧⲉ Ⲁⲁ̀ⲣⲱⲛ: ϩⲓϫⲉⲛ ⲡ̀ϣⲉ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉ̀ⲧⲁⲩⲉϣ ⲡⲁ̅ⲟ̅ⲥ ⲉ̀ⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥ ⲥⲱ) ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "جابوا عصا هارون، علي خشبة الصليب، التي صُلب ربي، عليها حتي خلصنا."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 601663,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "افين بى إشفوت إنتى أأرون: هيجين بى شى إنتى بى إستافروس: إيتافيش باشويس إيروف: شا إنتيف سوتى إممون."
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-s13-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الآدام .pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

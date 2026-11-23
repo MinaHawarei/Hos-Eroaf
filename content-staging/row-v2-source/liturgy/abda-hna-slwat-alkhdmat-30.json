@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-slwat-alkhdmat-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلوات الخدمات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المعمودية والميرون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 2093852
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الاكليل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الخطوبة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4644008,
+            "topEmu": 2093852
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مسحة المرضى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh5-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 5,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 134943,
+            "topEmu": 3423000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تبريك منازل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh6-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 6,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 4644959,
+            "topEmu": 3423000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الجناز",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-s30-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 30,
+            "shapeIndex": 8,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 4644005,
+            "topEmu": 4752147
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "استبقال الكهنة الجدد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

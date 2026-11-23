@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63-s63-sh0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/01 عشية عيد دخول المسيح أرض مصر.pptx",
+            "slide": 63,
+            "shapeIndex": 0,
+            "shapeId": 67586,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "موى نؤو نيمان إن أو ميروس نيم أو إكليروس نيم نى إثؤواب تيرو إنتاك. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63-s63-sh1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/01 عشية عيد دخول المسيح أرض مصر.pptx",
+            "slide": 63,
+            "shapeIndex": 1,
+            "shapeId": 67587,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63-s63-sh3-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/01 عشية عيد دخول المسيح أرض مصر.pptx",
+            "slide": 63,
+            "shapeIndex": 3,
+            "shapeId": 67589,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63-s63-sh4-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/01 عشية عيد دخول المسيح أرض مصر.pptx",
+            "slide": 63,
+            "shapeIndex": 4,
+            "shapeId": 67590,
+            "paragraphIndex": 0,
+            "leftEmu": 1314450,
+            "topEmu": 2955925
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-63-s63-sh5-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/01 عشية عيد دخول المسيح أرض مصر.pptx",
+            "slide": 63,
+            "shapeIndex": 5,
+            "shapeId": 67591,
+            "paragraphIndex": 0,
+            "leftEmu": 5995988,
+            "topEmu": 2955925
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

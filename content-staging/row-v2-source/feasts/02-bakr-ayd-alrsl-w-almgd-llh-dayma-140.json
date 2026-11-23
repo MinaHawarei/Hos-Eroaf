@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-w-almgd-llh-dayma-140",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-w-almgd-llh-dayma-140-s140-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 140,
+            "shapeIndex": 1,
+            "shapeId": 142339,
+            "paragraphIndex": 0,
+            "leftEmu": -36513,
+            "topEmu": -26988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " سجدوا له، ولكنَّ بعضهم شَك. فتقدَّم يسوع وخاطبهم قائلا : \"إني قد أُعطِيت طل سُلطان في السَّماء وعلى الأرض، فامضوا الآن وتلمذوا جميع الأُمَم وعمِّدوهم بِاسم الآب والابن والروح القدس. وعلِّموهم أن يحفظوا جميع الأُمور التي أوصيتكم بها. وها أنا معكُم كل الأيَّام إلى إنقضاء الدهر أمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

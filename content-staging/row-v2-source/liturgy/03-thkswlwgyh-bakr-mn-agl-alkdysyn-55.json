@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أجل القديسين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s55-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1204913,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲏ̅ⲉ̅;̅ⲩ ⲛ̀ⲧⲁⲕ: ⲉⲩⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ: ⲉⲩⲉ̀ⲥⲁϫⲓ ⲙ̀ⲡ̀ⲱ̀ⲟ̀ⲩ: ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s55-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1204913,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قديسوك، يباركونك، وينطقون، بمجد ملكوتك.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s55-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1204913,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إثؤاب إنطاك: إف إى إزمو إيروك: إف إى ساچى إم إبؤؤ: إنتى تيك ميت أورو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s56-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1050925,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ ⲡⲁⲚⲟⲩ): ⲟⲩⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲛⲉϩ: ⲟⲩⲟϩ ⲧⲉⲕⲙⲉⲧ̅ⲟ̅ⲥ: ϣⲁ ⲛⲓⲅⲉⲛⲉⲁ̀ ⲧⲏⲣⲟⲩ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s56-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1050925,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ملكوتك يا إلهى، ملكوت أبدى، وربوبيتك، إلى كل الأجيال.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s56-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1050925,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تيك ميت أورو بانوتى: اوميت أورو إن إينيه: أووه تيك ميت شويس: شا ني جينينا تيرو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s57-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϩⲓⲧⲉⲛ ⲛⲓⲉ̀ⲩ,ⲏ: ⲛ̀ⲧⲉ ⲡ̀,ⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ: ⲛⲉⲙ ⲛⲓ;̀ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ: Ⲡ̅ⲟ̅ⲥ ̀ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ: ̀ⲙⲡⲓ,ⲱ ̀ⲉⲃⲟⲗ ̀ⲛⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s57-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بصلوات كافة، مصاف لابسى الصليب، والأبرار والصديقين، يا رب انعم لنا بغفران خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-mn-agl-alkdysyn-55-s57-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 593725,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هيتين ني إفشى: إنتى إبخوروس تيرف إنتى ني استافرفوروس: نيم ني إثميى نيم ني ذيكيئوس: إبتشويس آرى إهموت نان: امبى كو إيڤول إنتى نين نوڤى. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

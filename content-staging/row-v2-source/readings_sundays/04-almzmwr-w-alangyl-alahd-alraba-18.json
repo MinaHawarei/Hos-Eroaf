@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-alraba-18",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبيب 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 5:39،15)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 19460,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 19461,
+            "paragraphIndex": 0,
+            "leftEmu": 609600,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و أنت أيها الرب إلهي جعلت عجائبك كثيرة . و في أفكارك ليس من يُشبهك . و ليَقل في كل حين . الذين يُحبون خلاصك . فليتعظمُ الرب . "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 4,
+            "shapeId": 19462,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4800600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s18-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s19-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا البشير (1:11ـ45)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s19-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s19-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 21508,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2781300
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و كان إنسان مريضاً يُدعى لعازر من بيت عنيا من قرية مريم و مرثا أختها . و كانت مريم هذه هى التى دَهنت الرب بطيبٍ و مسحت رجليه بشعرها . و هى التى كان لعازر أخوها مريضاً فأرسلت الأختان إليه قائلتين له يا سيد هوذا الذى تحبه مريض . فلما سمع يسوع قال المرض ليس للموتِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s20-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " بل لأجل مجد الله ليتمجد ابن الله به . و كان يسوع يحب مرثا و مريم أختها و لعازر . فلما سمع أنه مريضٌ مكث حينئذ في الموضع الذى كان فيه يومين . ثم بعد ذلك قال لتلاميذه هلم بنا إلى اليهودية أيضاً . قال له تلاميذه يا مُعلم الآن كان اليهود يطلبون أن يرجموك و تذهب أيضاً إلى هناك. أجاب يسوع أليست ساعات النهار اثنتى عشر . من يسير في النهار لا يعثر لأنه ينظر نور هذا العالم . و لكن من يمشى في الليل يعثر لأن النور ليس فيه و قال هذا و بعد ذلك قال لهم . لعازر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s21-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حبيبنا قد نام . لكنى أذهب لأوقظه . فقال التلاميذ له يا رب إن كان قد نام فهو يقوم . و كان يسوع يقول عن رقادِ موته . و هم ظنوا أنه يقول عن رقادِ النوم. حينئذ قال لهم يسوع علانية لعازر مات . و أنا افرح أني لم أكن هناك لتؤمنوا . و لكن هلم بنا إليه. فقال توما الذى يُقال له التؤام للتلاميذ رُفقائه هلم بنا نحن أيضاً لكي نموت معه . فلما جاء يسوعُ إلى بيت عنيا وَجد انه قد صار له أربعة أيام في القبر . و كانت بيت عنيا قريبة من أورشليم نحو خمس عشر غلوة . و كان كثيرون من اليهود قد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s22-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جاءوا إلى مرثا و مريم ليعزوهما عن أخيهما . فلما سمعت مرثا أن يسوع آتٍ قامت و لاقته . و أما مريم فاستمرت جالسة في البيتِ . فقالت مرثا ليسوع يا سيد لو كنت ههنا لم يمت أخي . لكنني الآن اعلم أن كل ما تطلبه من الله يُعطيه لك الله . قال لها يسوعُ سيقوم أخوكِ . قالت له مرثا أنا أعلم انه سيقوم في القيامةِ في اليوم الأخير . و قال لها يسوع أنا هو القيامة و الحياة . من آمن بيّ و لو مات فسيحيا . و كل من كان حياً و آمن بي فلن يموت إلى الأبد . أتؤمنين بهذا . قالت له نعم يا سيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s23-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أنا قد آمنت انك أنت هو المسيح ابن الله الآتي إلى العالم . و لما قالت هذا مضت ودعت مريم أختها سريعاً و خرجت إليه . و لم يكن يسوع قد جاء إلى القرية بل كان في المكان الذى لاقته فيه مرثا . ثم إن اليهود الذين كانوا معها في البيتِ يُعزونها لما رأوا مريم قامت عاجلاً و خرجت تبعوها ظانين أنها تذهب إلى القبر لتبكى هناك . فمريم لما أتت إلى حيث كان يسوع و رأته خرّت عند رجليه قائلة له يا سيدي لو كنت ههنا لم يمت أخي . فلما رآها يسوع تبكى و اليهود الذين جاءوا معها يبكون انزعج",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s24-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 26626,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالروح و اضطرب . و قال لهم أين وضعتموه . قالوا له يا سيد تعال و انظر . بكى يسوع . فقال اليهود انظروا كيف كان يحبه . وقال بعض منهم ألم يقدر هذا الذى فتح عيني المولود الأعمى أن يجعل هذا أيضاً لا يموت . فتحنن يسوع أيضاً في نفسهِ و جاء إلى القبر و كان مغارة و قد وضع على بابه حجر عظيم . و قال لهم يسوع ارفعوا الحجر . قالت له مرثا أخت الميت يا سيد قد انتن لأن له أربعة أيام . قال لها يسوع ألم اقل لك إن آمنت ترين مجد الله . فرفعوا الحجر من على باب القبر و رفع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s25-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s25-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 27653,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يسوع عينيه إلى فوق و قال أيها الآب أشكرك لأنك سمعت لي . و أنا علمت انك في كل حين تسمع لي . و لكن لأجل هذا الجمع المحيط بي قلت ليؤمنوا انك أرسلتني . و لما قال هذا صرخ بصوتٍ عظيم : لعازر هلم خارجاً . فخرج الميت و يداه و رجلاه مربوطات بلفائف و وجهه ملفوفٌ بمنديل . فقال لهم يسوع حلوه و دعوه يذهب . فكثيرون من اليهود الذين جاءوا إلى مريم و نظروا ما فعل يسوع آمنوا به . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-18-s25-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 27654,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 5383213
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

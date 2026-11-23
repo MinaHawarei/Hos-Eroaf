@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 25,
+            "paragraphIndex": 0,
+            "leftEmu": 34920,
+            "topEmu": 44280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6-s6-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 5651640,
+            "topEmu": 44280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيء كل حين نزداد في كل عمل صالح",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6-s6-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 6,
+            "shapeIndex": 3,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 3564000,
+            "topEmu": 2276640
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6-s6-sh4-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 6,
+            "shapeIndex": 4,
+            "shapeId": 29,
+            "paragraphIndex": 0,
+            "leftEmu": 1619280,
+            "topEmu": 2987640
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى إليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-ahwyh-alsmaa-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-6-s6-sh5-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية أهوية السماء.ppt",
+            "slide": 6,
+            "shapeIndex": 5,
+            "shapeId": 30,
+            "paragraphIndex": 0,
+            "leftEmu": 6300720,
+            "topEmu": 2987640
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا رب إرحم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-w-almgd-llh-dayma-101",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-w-almgd-llh-dayma-101-s101-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 101,
+            "shapeIndex": 1,
+            "shapeId": 104451,
+            "paragraphIndex": 0,
+            "leftEmu": 6022975,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أيضاً أكون فيهم."
+        }
+      ]
+    }
+  ]
+}

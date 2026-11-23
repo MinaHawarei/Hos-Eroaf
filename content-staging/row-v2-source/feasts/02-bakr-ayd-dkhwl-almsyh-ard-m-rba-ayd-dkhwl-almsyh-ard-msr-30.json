@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-rba-ayd-dkhwl-almsyh-ard-msr-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد دخول المسيح أرض مصر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-rba-ayd-dkhwl-almsyh-ard-msr-30-s30-sh0-r0-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/02 باكر عيد دخول المسيح أرض مصر.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲣⲁϣⲓ ;ⲉⲗⲏⲗ ⲱ̀ ⲛⲓⲣⲉⲙ ⲛ̀Ⲭⲏⲙⲓ : ⲛⲉⲙ ⲛⲉⲥϣⲏⲣⲓ ⲛⲉⲙ ⲛⲉⲥ;ⲱϣ ⲧⲏⲣⲟⲩ : ϫⲉ ⲁϥⲓ̀ ϣⲁⲣⲟ ⲛ̀ϫⲉ ⲡⲓⲙⲁⲓⲣⲱⲙⲓ : ⲫⲏⲉⲧϣⲟⲡ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ."
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-rba-ayd-dkhwl-almsyh-ard-msr-30-s30-sh0-r1-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/02 باكر عيد دخول المسيح أرض مصر.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفرحوا و تهللوا ياآل مصر، و كل أقاليمها، لأنه أتي إليك محب البشر، الكائن قبل كل الدهور.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-rba-ayd-dkhwl-almsyh-ard-msr-30-s30-sh0-r1-c1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/02 باكر عيد دخول المسيح أرض مصر.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 577850,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "راشى ثيليل أو نى ريم إن كيمى نيم: نستوش تيرو: ﭼى أف اى شارو إنﭼى بى ماى رومى: فى إت شوب خاجواوو إنى اى اون تيرو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

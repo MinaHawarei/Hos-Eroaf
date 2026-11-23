@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 1,
+            "shapeId": 178179,
+            "paragraphIndex": 0,
+            "leftEmu": 250825,
+            "topEmu": 1773238
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "كلامه ألين من الدهن وهو نصال ."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh1-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 1,
+            "shapeId": 178179,
+            "paragraphIndex": 1,
+            "leftEmu": 250825,
+            "topEmu": 1773238
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلو كان العدو عيرنى إذاً لاحتملت و لو أن مبغضى عظم على الكلام لاختفيت منه "
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 2,
+            "shapeId": 178180,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 1008063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 1،18:54",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 3,
+            "shapeId": 178181,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3889375
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 4,
+            "shapeId": 178182,
+            "paragraphIndex": 0,
+            "leftEmu": 538163,
+            "topEmu": 4581525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (لوقا) البشير بركته علينا آمين."
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-arba-173-s173-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/01 باكر خميس العهد .pptx",
+            "slide": 173,
+            "shapeIndex": 5,
+            "shapeId": 178183,
+            "paragraphIndex": 0,
+            "leftEmu": 285750,
+            "topEmu": 115888
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزامير أبينا داود النبى، بركته على جميعنا"
+        }
+      ]
+    }
+  ]
+}

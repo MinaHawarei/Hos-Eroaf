@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-althalth-99",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الثالث"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s99-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 99,
+            "shapeIndex": 1,
+            "shapeId": 100355,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 84 : 6 ، 7 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s99-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 99,
+            "shapeIndex": 2,
+            "shapeId": 100356,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s99-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 99,
+            "shapeIndex": 3,
+            "shapeId": 100357,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أَرِنا ياربُّ رحمتَكَ وأَعطِنا خلاصَكَ. سَأسمَعُ ما يتكلَّمُ بهِ الرَّبُّ الإله فيَّ. لأنَّه يتكلَّمُ بالسَّلامِ على شعبِهِ وعلى قدِّيسيهِ."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s99-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 99,
+            "shapeIndex": 4,
+            "shapeId": 100358,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4873625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s99-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 99,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s100-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 100,
+            "shapeIndex": 0,
+            "shapeId": 101378,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2054225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا  متى البشير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s100-sh0-p1",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 100,
+            "shapeIndex": 0,
+            "shapeId": 101378,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 2054225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ( 15 : 21 ـ 31 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s100-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 100,
+            "shapeIndex": 1,
+            "shapeId": 101379,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s100-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 100,
+            "shapeIndex": 2,
+            "shapeId": 101380,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثُمَّ خرجَ يسوعُ من هناكَ وانصرفَ إلى نواحي صُورَ وصيداءَ. وإذا امرأةٌ كنعانيَّةٌ خارجةٌ من تلكَ التخومِ، كانت تصرخُ قائلةً: \" ارحمني ياربُّ يا ابن داوُد. ابنتي مُتَعذبةٌ ومجنونةٌ \". أمَّا هو فلم يُجِبها بكَلمةٍ. فتقدَّمَ تلاميذهُ وطلبوا إليهِ قائلينَ: \" اصرف"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s101-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 101,
+            "shapeIndex": 0,
+            "shapeId": 102402,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " هذه المرأة لأنَّها تصيحُ وراءنا! \" أمَّا هو فأجابَ وقالَ: \" لم أُرسَل إلى أحدٍ إلاَّ إلى خراف بيتُ إسرائيل الضَّالة \". أمَّا هيَ فأتت وسجدت لهُ قائلةً: \" يا سيدي أعنِّي \". فأجابَ وقالَ: \" ليس حسناً أن يُؤخذ خُبز البنينَ ويُعطَى للكلاب \". فقالت: \" نعم يا ربُّ، فإنَّ الكلاب تأكل أيضاً من الفُتاتِ الَّذي يسقُط من مائدة أربابها \". حينئذٍ أجابَ يسوع وقال لها: \" يا امرأةُ، عظيمٌ إيمانكِ! ليكن لكِ كما تُريدينَ \". فشُفيِت ابنتها من تلك الساعةِ. ثم انتقلَ يسوعُ من هُناكَ، وجاءَ إلى شاطئ بحر الجليل، وصعدَ إلى"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s102-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 102,
+            "shapeIndex": 0,
+            "shapeId": 103426,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الجبلِ وجلس هناك. فجاء إليهِ جموعٌ كثيرةٌ، معهم عُرجٌ وعُميٌ وصُمٌّ وشلٌّ وآخرون كثيرونَ، وطرحوهم عند قدميهِ فشفاهُم. حتى تعجبَ الجموعُ إذ رأوا الخُرسَ يتكلَّمونَ، والعُرجَ يمشونَ، والعُميَ يُبصرونَ، والصُّمَ يسمَعُونَ، ومجَّدوا إله إسرائيل."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s102-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 102,
+            "shapeIndex": 1,
+            "shapeId": 103427,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 3468688
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-99-s102-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 102,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

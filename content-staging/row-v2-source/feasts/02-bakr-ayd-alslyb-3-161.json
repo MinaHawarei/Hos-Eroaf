@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alslyb-3-161",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-3-161-s161-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 161,
+            "shapeIndex": 1,
+            "shapeId": 163843,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 73 : 2 ، 11 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-3-161-s161-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 161,
+            "shapeIndex": 2,
+            "shapeId": 163844,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-3-161-s161-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 161,
+            "shapeIndex": 3,
+            "shapeId": 163845,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "افْتَدَيْتَ قضيبَ مِيراثِكَ. جبلُ صهيون هذا الذي سكنتَ فيهِ. أمَّا اللهُ فهو مَلِكُنَا قبلَ الدهورِ. صنعتَ خلاصاً في وسَطِ الأرض."
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-3-161-s161-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 161,
+            "shapeIndex": 4,
+            "shapeId": 163846,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4119563
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-3-161-s161-sh5-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 161,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

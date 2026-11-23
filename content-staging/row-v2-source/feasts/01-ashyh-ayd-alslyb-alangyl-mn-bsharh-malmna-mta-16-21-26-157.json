@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-mta-16-21-26-157",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من بشارة مُعلمنا متى ( 16 : 21 ـ 26 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-mta-16-21-26-157-s157-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 157,
+            "shapeIndex": 1,
+            "shapeId": 159747,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-mta-16-21-26-157-s157-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 157,
+            "shapeIndex": 2,
+            "shapeId": 159748,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2711450
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "منْ ذلك الوقتِ ابتدأ يسوعُ المسيحُ يُخبرُ تلاميذه أنَّهُ يَنبغِي أن يذهبَ إلى أُورشليمَ ويتألَّمَ كثيراً مِنْ الشُّيوخِ ورؤساءِ الكهنةِ والكتبةِ، ويُقتلَ، وبعد ثلاثةِ أيامٍ يقومُ. فمسكه بُطرسُ وبدأ يَنتهِرهُ قائلاً: \" حشاك ياربُّ! لا يكون لك هذا! \" فقال لبُطرسَ: \" اذهب عَنِّي يا شَيطانُ. فإنكَ مَعثرةٌ لِي، لأنَّكَ لا تفتكرُ"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-mta-16-21-26-157-s158-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 158,
+            "shapeIndex": 0,
+            "shapeId": 160770,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيما للهِ بل فيما للنَّاسِ \". حينئذٍ قال يسوع لتلاميذه: \" مَن يُريدُ أن يتبعني فَليُنكِر نَفسهُ ويَحمِل صليبهُ ويَتبعنِي، لأنَّ مَن أراد أن يُخلِّص نَفسهُ يُهلِكُها، ومن يُهلِكُ نفسه مِن أجلي يجدها. لأنَّه ماذا يَنتفعُ الإنسانُ لو رَبِحَ العالمَ كُلَّهُ وخسِرَ نفسه؟ أو ماذا يُعطِي الإنسانُ فِداءً عن نَفسهِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-alangyl-mn-bsharh-malmna-mta-16-21-26-157-s158-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 158,
+            "shapeIndex": 1,
+            "shapeId": 160771,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

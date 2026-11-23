@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى فى السموات..."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh0-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 0,
+            "shapeId": 131074,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى فى السموات..."
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يصرف الكاهن الشعب: ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh1-p1",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والآن محبة الله الآب، ونعمة الابن الوحيد، ربنا وإلهنا وملكنا ومخلصنا يسوع المسيح، وشركة وموهبة الروح القدس تكون مع جميعكم، إمضوا بسلام، سلام الرب مع جميعكم. امين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh2-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh2-p1",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ومع روحِك (أيضًا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh3-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1122680,
+            "topEmu": 6170579
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للصلاة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "astkbal-alkhnh-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-245-s245-sh4-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 245,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 3657600,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عند دخول الأب الأسقف البيعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

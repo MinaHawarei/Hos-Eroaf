@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-sbt-laazr-mn-sfr-zkrya-alnby-s-3-14-20-99",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر زكريا النبي ( ص 3: 14 -20)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-mn-sfr-zkrya-alnby-s-3-14-20-99-s99-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/02 رفع بخور باكر سبت لعازر .pptx",
+            "slide": 99,
+            "shapeIndex": 1,
+            "shapeId": 50179,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ابتهجي جداً يا ابنة صهيون واهتفي يا بنت أورشليم، هوذا ملكك يأتيك عادلاً ومخلصاً وديعاً وراكباً على أتان وجحشٍ ابن أتانٍ. واستأصل المركبة من أفرايم والخيل من أورشليم وتستأصل قوس الرب ويتكلم بالسلام  للأمم يكون سلطانه من البحر إلى البحر ومن النهر إلى أقاصي الأرض. وأنت بدم العهد قد أطلقت أسراك من الجب الذي لا ماء فيه. اسكنوا الحصن يا أسرى الرجاء. وعوض يوم واحد في غربتك أعوضك ضعفين. لأني شددت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-mn-sfr-zkrya-alnby-s-3-14-20-99-s100-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/02 رفع بخور باكر سبت لعازر .pptx",
+            "slide": 100,
+            "shapeIndex": 0,
+            "shapeId": 52226,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يهوذا لي  قوساً وملأت أفرايم وأنهضت بني صهيون على بني ياوان وأقوّيك كسيف محارب ويكون الرب عليهم بسهمه يخرج كالبرق والرب الضابط الكل ينفخ في البوق ويسير بهيجان الغضب. رب الجنود يكون ناصراً لهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-mn-sfr-zkrya-alnby-s-3-14-20-99-s100-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/02 رفع بخور باكر سبت لعازر .pptx",
+            "slide": 100,
+            "shapeIndex": 1,
+            "shapeId": 52227,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

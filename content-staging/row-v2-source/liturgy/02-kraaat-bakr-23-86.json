@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-23-86",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "23"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 0,
+            "shapeId": 89090,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "23 كيهك",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 1,
+            "shapeId": 89091,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 88 : 13 – 15",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 2,
+            "shapeId": 89092,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 3,
+            "shapeId": 89093,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " حِينَئِذٍ بِالْوَحْيِّ تَكَلَّمْتُ مَعَ بَنِيكَ. وَقُلْتُ: إِنِّي وَضَعْتُ عَوْنًا عَلَى الْقَوِيِّ. رَفَعْتُ مُخْتَارًا مِنْ شَعْبِي. وَجَدْتُ دَاوُدَ عَبْدِي، مَسَحْتُهُ بِدُهْنٍ مُقَدَّسٍ، لأَنَّ يَدِي تُعَضِّدَهُ وَسَاعِدِي يُقَوِّيهِ."
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 4,
+            "shapeId": 89094,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s86-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 86,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-23-86-s87-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 87,
+            "shapeIndex": 0,
+            "shapeId": 91138,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا متى  ص12 : 1 – 8",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s87-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 87,
+            "shapeIndex": 1,
+            "shapeId": 91139,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s87-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 87,
+            "shapeIndex": 2,
+            "shapeId": 91140,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " فِي ذَلِكَ الْوَقْتِ ذَهَبَ يَسُوعُ فِي السَّبْتِ بَيْنَ الزُّرُوعِ، فَجَاعَ تَلاَمِيذُهُ وَابْتَدَأُوا يَقْطِفُونَ سَنَابِلَ وَيَأْكُلُونَ. فَالْفَرِّيسِيُّونَ لَمَّا نَظَرُوا قَالُوا لَهُ: \"هُوَذَا تَلاَمِيذُكَ يَفْعَلُونَ مَا لاَ يَحِلُّ فِعْلُهُ فِي السَّبْتِ!\". فَقَالَ لَهُمْ: \"أَمَا قَرَأْتُمْ مَا فَعَلَهُ دَاوُدُ حِينَ جَاعَ هُوَ وَالَّذِينَ مَعَهُ؟ كَيْفَ دَخَلَ بَيْتَ اللَّهِ وَأَكَلَ خُبْزَ التَّقْدِمَةِ الَّذِي لاَ يَحِلُّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-23-86-s88-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 92162,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أَكْلُهُ لَهُ وَلاَ لِلَّذِينَ مَعَهُ، بَلْ لِلْكَهَنَةِ وَحْدَهُمْ. أَوْ أَمَا قَرَأْتُمْ فِي التَّوْرَاةِ أَنَّ الْكَهَنَةَ فِي السَّبْتِ فِي الْهَيْكَلِ يُدَنِّسُونَ السَّبْتَ وَلاَ خَطِيَّةٌ عَلَيْهِمْ؟ وَلَكِنْ أَقُولُ لَكُمْ: إِنَّ هَهُنَا أَعْظَمَ مِنَ الْهَيْكَلِ! فَلَوْ عَلِمْتُمْ مَا هُوَ: إِنِّى أُرِيدُ رَحْمَةً لاَ ذَبِيحَةً، لَمَا حَكَمْتُمْ عَلَى الأَبْرِيَاءِ! فَإِنَّ ابْنَ الإِنْسَانِ هُوَ رَبُّ السَّبْتِ أَيْضًا\".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s88-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 88,
+            "shapeIndex": 1,
+            "shapeId": 92163,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3987800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-23-86-s88-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 88,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

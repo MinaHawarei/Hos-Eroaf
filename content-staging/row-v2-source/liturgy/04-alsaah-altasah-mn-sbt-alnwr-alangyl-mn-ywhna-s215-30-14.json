@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-14",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من يوحنا (ص21:5-30)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-14-s14-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 32770,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنه كما أن الأب يقيم الأموات و يحييهم، كذلك الابن أيضًا يحيي من يشاء. وليس الاب يدين احدا، بل قد اعطى الحكم كله للابن، لكي يكرم كل أحد كما يكرمون الاب.و من لا يكرم الابن فليس يكرم الاب أيضًا الذي ارسله. الحق الحق اقول لكم ان من يسمع كلامي و يؤمن بالذي ارسلني فله الحياة الابدية، و لا يأتي الى دينونة، بل قد انتقل من الموت الى الحياة. الحق الحق اقول لكم انه ستأتي ساعة و هي الان، حين يسمع فيها الاموات صوت",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-14-s15-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 33794,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 28575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ابن الله، و الذين يسمعون يحيون. لانه كما ان للاب الحياة في ذاته كذلك أيضًا اعطى الابن ان تكون له الحياة في ذاته، واعطاه سلطانًا ان يحكم لأنه ابن الانسان. لا تتعجبوا من هذا فإنه ستأتي ساعة حينما يسمع فيها كل من في القبور صوته، فيخرج الذين صنعوا الصالحات الى قيامة الحياة، والذين صنعوا السيئات الى قيامة الدينونة، لأنني لست اقدر ان افعل شيئًا من ذاتي وحدى، و كما اسمع ادين ودينونتي هي عادلة، لانني لست اطلب مشيئتي بل مشيئة الاب الذي ارسلني.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-14-s15-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/04 الساعة التاسعة من سبت النور.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 33795,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

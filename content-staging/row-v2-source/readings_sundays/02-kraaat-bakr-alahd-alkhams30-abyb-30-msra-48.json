@@ -1,0 +1,500 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الخامس\n(30 أبيب / 30 مسرى)"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 0,
+            "shapeId": 50178,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد الخامس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 50179,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 96 : 11 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 2,
+            "shapeId": 50180,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 3,
+            "shapeId": 50181,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نُورٌ أشرق للصِّدِّقينَ، وفرحٌ للمُستقيمينَ بقلبهِم. افرحوا أيُّها الصِّدِّيقونَ بالربِّ، واعترفوا لذِكر قُدسِهِ."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 4,
+            "shapeId": 50182,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s48-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 48,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s49-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 52226,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا مرقس ( 6 : 35 ـ 44 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s49-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 49,
+            "shapeIndex": 1,
+            "shapeId": 52227,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s49-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 49,
+            "shapeIndex": 2,
+            "shapeId": 52228,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2776538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبعدَ ساعاتٍ كثيرةٍ تقدَّم إليه تلاميذه وقالوا: \" الموضع خلاءٌ والوقت قد مضى. اصرفهم لكي يمضوا إلى ول والضِّياع حولنا ويبتاعوا لأنفُسهم ما يأكلونه \". أمَّا هو فأجابَ وقال لهُم: \" أعطوهُم أنتُم ليأكلوا \". فقالوا له: \" أنمضي ونبتاع خُبزاً بمائتي دينارٍ ونُعطيهُم ليأكُلوا؟ \" فقال لهم:\" كم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s50-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 53250,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " رغيفاً عندكُم؟ اذهبوا وانظروا \". ولمَّا علموا قالوا له:\" خمسة أرغفةٍ وسَمَكَتان \". فأمرهم أن يُتكئوا الجمع رفاقاً رفاقاً على العُشب الأخضر. فاتَّكأوا جميعهم جماعاتٍ جماعاتٍ: مئَةً مئَةً وخمسينَ خمسينَ. فأخذ الأرغفة الخمسة والسَّمكتين، وشخصَ نحو السَّماء، وبارك ثمَّ كسَّر الأرغفة، وأعطى التَّلاميذ ليُقدِّموا إليهم، وقسَّم السَّمكتين للجميع، فأكل الجميع وشبعوا. ثمَّ رفعوا اثنتي عشرةَ قُفَّةً مملوءةً من الكِسر، ومن السَّمك. وكان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s51-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 54274,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذين أكلوا من الأرغفة نحو خمسةِ آلافِ رجُل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s51-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 1,
+            "shapeId": 54275,
+            "paragraphIndex": 0,
+            "leftEmu": -25400,
+            "topEmu": 769938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s51-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 51,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s53-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 55298,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s53-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 1,
+            "shapeId": 55299,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s53-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 2,
+            "shapeId": 55300,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s53-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 3,
+            "shapeId": 55301,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-alkhams30-abyb-30-msra-48-s53-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 4,
+            "shapeId": 55302,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

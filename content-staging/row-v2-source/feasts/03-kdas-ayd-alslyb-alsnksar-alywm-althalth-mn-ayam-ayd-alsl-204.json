@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-alsnksar-alywm-althalth-mn-ayam-ayd-alsl-204",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار:   اليوم الثالث من أيام عيد الصليب المجيد."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-alywm-althalth-mn-ayam-ayd-alsl-204-s204-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 199682,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السنكسار:  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-alywm-althalth-mn-ayam-ayd-alsl-204-s204-sh0-p1",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 204,
+            "shapeIndex": 0,
+            "shapeId": 199682,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اليوم الثالث من أيام عيد الصليب المجيد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-alsnksar-alywm-althalth-mn-ayam-ayd-alsl-204-s204-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 204,
+            "shapeIndex": 1,
+            "shapeId": 199683,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " تحتفل الكنيسة اليوم، باليوم الثالث والأخير من أيام عيد الصليب المجيد، ويُصلَّى بالطقس الشعانيني والفرايحي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

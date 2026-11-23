@@ -1,0 +1,2542 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-sfr-alrwya-afss-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أفسس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 14339,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أجل اسمـي ولم تكل. لكن عندي عليك أنك تركت محبتك الأولى. فاذكر مـن أيـن سقطـت وتـب، واعمـل الأعمال الأولى، وإلا فإني آتيك عن قريبٍ وأزحزح منـارتـك مـن مكانهـا، إن لـم تتـب. ولكن عنـدك هذا: أنك تبغض أعمال النقولاويين التي أبغضها أنا أيضًا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 31,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 5,
+            "shapeId": 14347,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 6,
+            "shapeId": 14348,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 7,
+            "shapeId": 14349,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 8,
+            "shapeId": 14350,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 9,
+            "shapeId": 14351,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s14-sh10-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 14,
+            "shapeIndex": 10,
+            "shapeId": 14342,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سميرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " من له أذن فليسمع ما يقوله الـروح للكنائـس. (فى ايتى أوؤن ماشج امموف اى سوتيم ماريف سوتيم، جى أو بى ايتى بى ابنفما جو امموف ان نى اككليسيا)مــن يغــلب فسأعطــيه أن يأكــل مـن شجرة الحياة التي في وسط فردوس الله». ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 3,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 5,
+            "shapeId": 15371,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 6,
+            "shapeId": 15372,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 7,
+            "shapeId": 15373,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 8,
+            "shapeId": 15374,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 9,
+            "shapeId": 15375,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s15-sh10-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 15,
+            "shapeIndex": 10,
+            "shapeId": 15366,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سميرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 38915,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "واكتـب إلـى مـلاك كنيسـة سميـرنا: «هــذا يقـولــه الأول والآخـر، الذي كان ميتًا فعاش. أنا أعرف أعمالك وضيقتك، وفقـرك (مــع أنــك غـني) وتجـديف القائلـين إنهـم يهــود وليسـوا يهـودًا، بــل هـم مجمـع الشيطـان. لا تخـف البتـة مما أنت عتيد أن تتألم بـه. هـوذا إبليـس مزمـع أن يلقـي بعضًا ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 16392,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 4,
+            "shapeId": 16394,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 5,
+            "shapeId": 16395,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 6,
+            "shapeId": 16396,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 7,
+            "shapeId": 16397,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 8,
+            "shapeId": 16398,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s16-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 16,
+            "shapeIndex": 9,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 218114,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "منكم في السجـن لكـي تجربـوا، ويكـون لكـم ضـيق عشرة أيامٍ. كن أمينًا إلى الموت فسأعطيك إكليل الحياة. من له أذن فليسمع ما يقوله الـروح للكنائـس. (فى ايتى أوؤن ماشج امموف اى سوتيم ماريف سوتيم، جى أو بى ايتى بى ابنفما جو امموف ان نى اككليسيا) مـن يغلـب فـلا يؤذيـه الموت الثاني». ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 17416,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 4,
+            "shapeId": 17418,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 5,
+            "shapeId": 17419,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 6,
+            "shapeId": 17420,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 7,
+            "shapeId": 17421,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 8,
+            "shapeId": 17422,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s17-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 17,
+            "shapeIndex": 9,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 40964,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "واكتب إلى ملاك الكنيسة التي في برغامـس: «هـذا يقولـه الذي له السيف الماضي ذو الحدين. أنا عارف أعمالـك، وأيـن تسكن حيث كرسي الشيطان، وأنـت متمسـك باسمـي ولـم تنكر إيماني حتى في الأيام التي فيها كان أنتيـباس شهـيدي الأمين الذي قتل عندكم حيث الشيطان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 18440,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 4,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 3909,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 5,
+            "shapeId": 18443,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 6,
+            "shapeId": 18444,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 7,
+            "shapeId": 18445,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 8,
+            "shapeId": 18446,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s18-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 18,
+            "shapeIndex": 9,
+            "shapeId": 18437,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": -12700,
+            "topEmu": -6350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يسكن. ولكن عندي عليك قليل: أن عندك هناك قومًا متمسكين بتعلـيم بلعـام، الذي كان يعلم بالاق أن يلقي معثرةً أمام بني إسرائيل: أن يأكلـوا مـا ذبـح لـلأوثـان، ويزنـوا. هكـذا عنـدك أنـت أيضـًا قـوم متمسكـون بتعاليـم النقـولاويــين الـذي أبغضـه. فتب وإلا فإني آتيك سريعًا وأحاربهم بسيف فمـي.   ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 19464,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 4,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 3909,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 5,
+            "shapeId": 19467,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 6,
+            "shapeId": 19468,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 7,
+            "shapeId": 19469,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 8,
+            "shapeId": 19470,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s19-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 19,
+            "shapeIndex": 9,
+            "shapeId": 19461,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من له أذن فليسمع ما يقوله الـروح للكنائـس. (فى ايتى أوؤن ماشج امموف اى سوتيم ماريف سوتيم، جى أو بى ايتى بى ابنفما جو امموف ان نى اككليسيا) مــن يغلــب فسأعطيـه أن يأكــل مــن المـن المخفـى، وأعطيـه حصـاةً بيضاء، وعلى الحصاة اسم جديد مكتوب لا يعرفه أحـد",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 20488,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 4,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 3909,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 5,
+            "shapeId": 20491,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 6,
+            "shapeId": 20492,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 7,
+            "shapeId": 20493,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 8,
+            "shapeId": 20494,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s20-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 20,
+            "shapeIndex": 9,
+            "shapeId": 20485,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 49154,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "غـير الذي يأخذ». واكتب إلى ملاك الكنيسـة التـي فـي ثياتيـرا: «هـذا يقولـه ابــن الله، الذي له عينان كلهيب نارٍ، ورجلاه مثل النحـاس النقي. أنا عارف أعمالك ومحبتك وخدمتك وإيمانك وصبرك، وأن أعمالك الأخيرة أكثر مـن الأولـى. لكـن عنــدي عليـك قليل: أنك تسيب المرأة إيزابل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 21512,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 4,
+            "shapeId": 21514,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 5,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 6,
+            "shapeId": 21516,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 7,
+            "shapeId": 21517,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 8,
+            "shapeId": 21518,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s21-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 21,
+            "shapeIndex": 9,
+            "shapeId": 21509,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التـي تقـول إنها نبـية، حتـى تعلـم وتغـوي عبيـدي أن يزنــوا ويأكلـوا ما ذبـح للأوثـان. وأعطيتها زمانًا لكي تتوب عن زناها ولم تتب. ها أنا ألقيها فـي فـراشٍ، والذين يزنون معها في ضيقةٍ عظيمةٍ، إن كانـوا لا يتوبون عن أعمالهم. وأولادهـا أقتلهـم بالمـوت. فستعـرف جميع الكنائس أني أنا هو",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 2,
+            "shapeId": 22536,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 4,
+            "shapeId": 22538,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 5,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 6,
+            "shapeId": 22540,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 7,
+            "shapeId": 22541,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 8,
+            "shapeId": 22542,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s22-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 22,
+            "shapeIndex": 9,
+            "shapeId": 22533,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 12700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الفاحص الكلى والقلوب، وسأعطي كل واحدٍ منكم بحسب أعماله. ولكنني أقول لكم وللباقين في ثياتيرا، كل الذين ليس لهم هذا التعليم، والذين لم يعرفوا أعماق الشيطان، كما يقولون، إني لا ألقي عليكم ثقلًا آخر، وإنما الذي عندكم تمسكوا به إلى أن أجيء. ومن يغلب ويحفظ أعمالي إلى النهاية",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 23560,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 4,
+            "shapeId": 23562,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 5,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 6,
+            "shapeId": 23564,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 7,
+            "shapeId": 23565,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 8,
+            "shapeId": 23566,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s23-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 23,
+            "shapeIndex": 9,
+            "shapeId": 23557,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 222210,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فسأعطيه سلطانًا على الأمم، فيرعاهم بقضيبٍ من حديدٍ، كما تكسر آنية من خزفٍ، كما أخذت أنا أيضًا من عند أبي، وأعطيه كوكب الصبح. من له أذن فليسمع ما يقوله الـروح للكنائـس. (فى ايتى أوؤن ماشج امموف اى سوتيم ماريف سوتيم، جى أو بى ايتى بى ابنفما جو امموف ان نى اككليسيا) ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 24584,
+            "paragraphIndex": 0,
+            "leftEmu": 3750,
+            "topEmu": 2154
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفسس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 4,
+            "shapeId": 24586,
+            "paragraphIndex": 0,
+            "leftEmu": 3911,
+            "topEmu": 3509
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "برغامـس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 5,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4665,
+            "topEmu": 3492
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثياتيـرا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh6-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 6,
+            "shapeId": 24588,
+            "paragraphIndex": 0,
+            "leftEmu": 4923,
+            "topEmu": 3070
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ساردس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh7-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 7,
+            "shapeId": 24589,
+            "paragraphIndex": 0,
+            "leftEmu": 5038,
+            "topEmu": 2352
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فيلادلفـيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh8-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 8,
+            "shapeId": 24590,
+            "paragraphIndex": 0,
+            "leftEmu": 4851,
+            "topEmu": 1818
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللاودكيـن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-afss-14-s24-sh9-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 24,
+            "shapeIndex": 9,
+            "shapeId": 24581,
+            "paragraphIndex": 0,
+            "leftEmu": 5938838,
+            "topEmu": 4257675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيمرنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

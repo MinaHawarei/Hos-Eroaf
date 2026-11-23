@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم المزمور 125: 3\u000bيطرح باللحن السنوى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-s558-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 558,
+            "shapeIndex": 0,
+            "shapeId": 572418,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم المزمور 125: 3يطرح باللحن السنوى ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-s558-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 558,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 3124200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حينئذ امتلأ فمنا فرحاً ولساننا تهليلاً، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-s558-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 558,
+            "shapeIndex": 2,
+            "shapeId": 477187,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3133725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "توتى رون أفموه إن راشى أووه بين لاس خين أوثيليل: توتى إﭪ إيجوس خين نى إثنوس: ﭼـى آ إبشويس تاشى إيرى نيموؤ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-s558-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 558,
+            "shapeIndex": 5,
+            "shapeId": 572423,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲟⲧⲉ ⲣⲱⲛ ⲁϥⲙⲟϩ ⲛ̀ⲣⲁϣⲓ ⲟⲩⲟϩ ⲡⲉⲛⲗⲁⲥ ϧⲉⲛ ⲟⲩ;ⲉⲗⲏⲗ: ⲧⲟⲧⲉ ⲉⲩⲉ̀ϫⲟⲥ ϧⲉⲛ ⲛⲓⲉ;ⲛⲟⲥ: ϫⲉ ⲁ Ⲡ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲱⲟⲩ"
+        }
+      ]
+    }
+  ]
+}

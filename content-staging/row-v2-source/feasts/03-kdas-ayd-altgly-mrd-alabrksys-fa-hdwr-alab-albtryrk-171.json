@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-altgly-mrd-alabrksys-fa-hdwr-alab-albtryrk-171",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإبركسيس فى حضور الآب البطريرك"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-altgly-mrd-alabrksys-fa-hdwr-alab-albtryrk-171-s171-sh0-r0-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 171,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲭⲉⲣⲉ ⲡⲓⲛⲓϣ) ̀̀ⲙⲡⲁⲧⲣⲓⲁⲣ,ⲏⲥ: ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅;̅ⲩ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (...): ⲫⲏⲉⲧⲁ ⲛⲉϥⲥ̀ⲃⲱⲟⲩⲓ̀ ̅ⲉ̅;̅ⲩ: ⲉ̀ⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ."
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-alabrksys-fa-hdwr-alab-albtryrk-171-s171-sh0-r1-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 171,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام للعظيم في البطاركة، أبينا القديس البابا أنبا (...)، الذي بتعاليمه المقدسة، أنار عقولنا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-mrd-alabrksys-fa-hdwr-alab-albtryrk-171-s171-sh0-r1-c1-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 171,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 914400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيريه بي نيشتي إم باطريارشيس: بين يوت إثؤواب بابا أڤا (...): في إيطا نيف إسڤؤوي إثؤواب: إير أوأويني إمبينوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

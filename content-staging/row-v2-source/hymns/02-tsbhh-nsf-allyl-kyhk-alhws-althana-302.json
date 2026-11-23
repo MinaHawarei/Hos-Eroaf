@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "الهوس الثانى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s302-sh1-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 302,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1184275,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲙⲏⲛ ̅ⲁ̅ⲗ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s302-sh1-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 302,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1184275,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين. هلليلويا. يارب ارحم يارب ارحم يارب ارحم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s302-sh1-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 302,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7938,
+            "topEmu": 1184275,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آمين. الليلويا. كيرياليسون كيرياليسون كيرياليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s303-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 303,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲟⲩⲱⲛϩ ̀ⲉⲃⲟⲗ ̀ⲙⲠ̀(ⲟⲓⲥ ϫⲉ ⲟⲩ,̀ⲣⲏⲥⲧⲟⲥ ⲟⲩⲁ̀ⲅⲁ;ⲟⲥ ⲡⲉ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s303-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 303,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أُشكروا الرب لأنه صالح وخيِّر، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s303-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 303,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووأونه إيڤول إم إبشويس چيه أوو أخرستوس أوو آغاثوس بيه: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s304-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 304,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1181100,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲱⲛϩ ̀ⲉⲃⲟⲗ ̀ⲙⲪ̀ⲛⲟⲩ) ̀ⲛⲧⲉ ⲛⲓⲛⲟⲩ): ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s304-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 304,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1181100,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أُشكروا إله الآلهة، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s304-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 304,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1181100,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووأونه إيڤول إم إفنوتي إنتيه ني نوتي: الليلويا چيه بيف ناي شوب شا إينيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s305-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 305,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "  Ⲟⲩⲱⲛϩ ̀ⲉⲃⲟⲗ ̀ⲙⲠ̀(ⲟⲓⲥ ̀ⲛⲧⲉ ⲛⲓ(ⲟⲓⲥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s305-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 305,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أُشكروا رب الأرباب، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s305-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 305,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووأونه إيڤول إم إبشويس إنتيه ني شويس: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s306-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 306,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲏⲉⲧⲓ̀ⲣⲓ ̀ⲛϩⲁⲛⲛⲓϣ) ̀ⲛϣ̀ⲫⲏⲣⲓ ̀ⲙⲙⲁⲩⲁⲧϥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s306-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 306,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الصانع العجائب العظام وحده، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s306-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 306,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في إتئيري إنهانيشتي إن إشفيري إمماڤاطف: الليلويا چيه بيف ناي شوب شا إينيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s307-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 307,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "  Ⲫⲏⲉ̀ⲧⲁϥ;ⲁⲙⲓⲟ̀ ̀ⲛⲛⲓⲫⲏⲟⲩⲓ̀ ϧⲉⲛ ⲟⲩⲕⲁ): ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s307-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 307,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذي خلق السموات بفهم، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s307-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 307,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في إيطاف ثاميو إن ني فيؤي خين أووكاتي: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s308-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 308,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲏⲉ̀ⲧⲁϥⲧⲁϫⲣⲟ ̀ⲙⲡⲓⲕⲁϩⲓ ϩⲓϫⲉⲛ ⲛⲓⲙⲱⲟⲩ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s308-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 308,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذي ثبَّت الأرض على المياه، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s308-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 308,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في إيطاف طاجرو إمبي كاهي هيچين نيموؤو: الليلويا چيه بيف ناي شوب شا إينيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s309-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 309,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲏⲉ̀ⲧⲁϥ;ⲁⲙⲓⲟ̀ ̀ⲛϩⲁⲛⲛⲓϣ) ̀ⲛⲣⲉϥⲉⲣⲟⲩⲱⲓⲛⲓ ̀ⲙⲙⲁⲩⲁⲧϥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s309-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 309,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذي خلق نيرين عظيمين وحده، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s309-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 309,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في إيطاف ثاميو إن هان نيشتي إنريف أيرأوو أويني إمما ڤاطف: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s310-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 310,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲫⲣⲏ ̀ⲉⲟⲩⲉⲣϣⲓϣⲓ ̀ⲛⲧⲉ ⲡⲓⲉ̀ϩⲟⲟⲩ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s310-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 310,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الشمس لحكم النهار، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s310-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 310,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إفري أيه أوو إرشيشي إنتيه بي إهوؤو: الليلويا چيه بيف  ناي شوب شا إينيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s311-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲡⲓⲓⲟϩ ⲛⲉⲙ ⲛⲓⲥⲓⲟⲩ ⲉⲩⲉ̀ⲝⲟⲩⲥⲓⲁ̀ ̀ⲛⲧⲉ ⲡⲓⲉ̀ϫⲱⲣϩ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s311-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القمر والنجوم لحكم الليل، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s311-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 311,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيوه نيم نى سيوه إڤ إكسوسيا إنتي بي إيجوره: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s312-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 312,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲏⲉ̀ⲧⲁϥϣⲁⲣⲓ ̀ⲉⲛⲁ Ⲭⲏⲙⲓ ⲛⲉⲙ ⲛⲟⲩϣⲁⲙⲓⲥⲓ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s312-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 312,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذي ضرب المصريين مع أبكارهم، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s312-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 312,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في إيطاف شاري إينا كيمي نيم نوو شاميسي: الليلويا چيه بيف ناي شوب شا إينيه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s313-sh0-r0-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 313,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲟⲩⲟϩ ⲁϥⲓ̀ⲛⲓ ̀ⲙⲠⲓⲥⲣⲁⲏⲗ ̀ⲉⲃⲟⲗ ϧⲉⲛ ⲧⲟⲩⲙⲏ): ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ϫⲉ ⲡⲉϥⲛⲁⲓ ϣⲟⲡ ϣⲁ ̀ⲉⲛⲉϩ."
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s313-sh0-r1-c0-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 313,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأخرج إسرائيل من وسطهم، هلليلويا لأن إلى الأبد رحمته.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-alhws-althana-302-s313-sh0-r1-c1-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 313,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه أفئيني إمبي إسرائيل إيڤول خين توو ميتي: الليلويا چيه بيف ناي شوب شا إينيه. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

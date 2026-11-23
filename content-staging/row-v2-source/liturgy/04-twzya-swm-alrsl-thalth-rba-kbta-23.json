@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-thalth-rba-kbta-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثالث ربع قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-thalth-rba-kbta-23-s23-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تعالوا يا جميع الشعوب، لنسجد ليسوع المسيح."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-thalth-rba-kbta-23-s23-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آمويني ني لاؤس تيرو: إنتين أووأوشت إن إيسوس بي إخريستوس."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-thalth-rba-kbta-23-s23-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 23,
+            "shapeIndex": 3,
+            "shapeId": 25605,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲙⲱⲓⲛⲓ ⲛⲓⲗⲁⲟⲥ ⲧⲏⲣⲟⲩ: ⲛ̀ⲧⲉⲛⲟⲩⲱϣⲧ ⲛ̀Ⲓⲏⲥⲟⲩⲥ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-thalth-rba-kbta-23-s23-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 23,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

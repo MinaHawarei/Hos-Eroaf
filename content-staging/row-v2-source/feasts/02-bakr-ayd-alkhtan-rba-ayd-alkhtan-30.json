@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alkhtan-rba-ayd-alkhtan-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد الختان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alkhtan-rba-ayd-alkhtan-30-s30-sh0-r0-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/02 باكر عيد الختان.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϧⲉⲛ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ: ⲕⲁⲧⲁ ⲡⲉⲧⲥ̀ϣⲉ ⲙ̀ⲡⲓⲛⲟⲙⲟⲥ."
+        },
+        {
+          "id": "02-bakr-ayd-alkhtan-rba-ayd-alkhtan-30-s30-sh0-r1-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/02 باكر عيد الختان.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في اليوم الثامن، لميلاده المجيد، قبل إليه الختان، كعاده الناموس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alkhtan-rba-ayd-alkhtan-30-s30-sh0-r1-c1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/02 باكر عيد الختان.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -23813,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خين بى ماه إشمين إن إيهواوو: إنتى بيف ﭼين ميسى إمباراذوكسون: أفشوب اروف امبيسيﭭى: كاطا بيت إس شى إمى نوموس. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

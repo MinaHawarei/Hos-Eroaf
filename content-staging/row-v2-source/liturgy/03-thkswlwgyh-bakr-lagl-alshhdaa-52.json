@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "لأجل الشهداء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s52-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1187450,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϩⲁⲛ,̀ⲗⲟⲙ ⲛ̀ⲁ̀ⲧⲗⲱⲙ: ⲁϥⲧⲏⲓⲧⲟⲩ ⲛ̀ϫⲉ Ⲡ̅ⲟ̅ⲥ: ϩⲓϫⲉⲛ ⲡ̀,ⲟⲣⲟⲥ ⲧⲏⲣϥ: ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s52-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1187450,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أكاليل غير مضمحلة، جعلها الرب، على جميع، صفوف الشهداء. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s52-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1187450,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هان إكلوم إن آتلوم: أفتيتو إنچى إبتشويس: هيجين إبخوروس تيرف: إنتى مارتيروس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s53-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1081088,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥⲧⲟⲩϫⲱⲟ̀ⲩ ⲁϥⲛⲁϩⲙⲟⲩ: ϫⲉ ⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ: ⲁⲩⲉ̀ⲣϣⲁⲓ ⲛⲉⲙⲁϥ: ϧⲉⲛ ⲧⲉϥⲙⲉⲧⲟⲩⲣⲟ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s53-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1081088,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنقذهم وخلصهم، لأنهم إلتجاؤا إليه، وعيدوا معه، فى ملكوته.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s53-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 53,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1081088,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أفئو جوؤ أف ناهمو: چى آف فوت هاروف: أف إرشاى ني ماف: خين تيف ميت أورو.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s54-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 54,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 498475,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϩⲓⲧⲉⲛ ⲛⲓⲉ̀ⲩ,ⲏ: ̀ⲛⲧⲉ ̀ⲡ,ⲟⲣⲟⲥ ⲧⲏⲣϥ ̀ⲛⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ: Ⲡ̅ⲟ̅ⲥ ̀ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ: ̀ⲙⲡⲓ,ⲱ ̀ⲉⲃⲟⲗ ̀ⲛⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ."
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s54-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 54,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 498475,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بصلوات جميع، صفوفالشهداء، يا رب انعم لنا، بغفران خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-thkswlwgyh-bakr-lagl-alshhdaa-52-s54-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/03 ذكصولوجية باكر.pptx",
+            "slide": 54,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 498475,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هيتين ني إفشى: إنتى إبخوروس تيرف إنتى ني مارتيروس: إبتشويس آرى إهموت نان: امبى كو إيڤول إنتى نين نوڤى. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

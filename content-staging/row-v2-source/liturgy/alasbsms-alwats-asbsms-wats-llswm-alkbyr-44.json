@@ -1,0 +1,868 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أسبسمس واطس للصوم الكبير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s44-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ⲥⲱⲟ̀ⲩⲛ ϫⲉ ̀Ⲛ;ⲟⲕ ̀ⲟⲩⲁ̀ⲅⲁ;ⲟⲥ: ̀ⲛⲣⲉϥϣⲉⲛϩⲏⲧ ⲟⲩⲟϩ ̀ⲛⲛⲁⲏ̀ⲧ: ̀ⲁⲣⲓⲡⲁⲙⲉⲩⲓ̀ ϧⲉⲛ ⲡⲉⲕⲛⲁⲓ: ϣⲁ ̀ⲉⲛⲉϩ ̀ⲛⲧⲉ ⲛⲓⲉ̀ⲛⲉϩ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s44-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا أعرف أنك صالح، رؤوف ورحيم، أذكرنى برحمتك، إلى أبد الأبد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s44-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تى سو أون چيه انثوك أو آغاثوس: ان ريف شينهيت أووة ان نا إيت: آرى با ميڤئ خين بيك ناى: شا ايه نيه انتيه نى ايه نيه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s44-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 37896,
+            "paragraphIndex": 0,
+            "leftEmu": 563563,
+            "topEmu": -77788
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأسبسمس الواطس للصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s44-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 44,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 155448,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أسبسمس واطس ثانى (بينسوتير إن أغاسوس/ مخلصنا الصالح)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s45-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ⲧⲱⲃϩ ̀ⲙⲙⲟⲕ ⲱ̀ ⲡⲁ(ⲟⲓⲥ Ⲓ̅ⲏ̅ⲥ: ̀ⲙⲡⲉⲣⲥⲟϩⲓ ̀ⲙⲙⲟⲓ ϧⲉⲛ ⲡⲉⲕϫⲱⲛⲧ: ̀ⲟⲩⲇⲉ ⲟⲛ ϧⲉⲛ ⲡⲉⲕⲙ̀ⲃⲟⲛ: ̀ⲙⲡⲉⲣ)̀ⲥⲃⲱ ̀ⲛⲧⲁⲙⲉⲧⲁⲧⲉ̀ⲙⲓ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s45-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أطلب إليك يا ربى يسوع، أن لا تبكتنى بغضبك، ولا برجزك، تؤدب جهالتى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s45-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تي توبه إمموك ؤ باشويس إيسوس: إمبير سوهي إمموي خين بيك جونت: اوذي اون خين بيك إمڤون: إمبيرتي إسڤو إن آميت أت إمي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s46-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲡ̅,̅ⲥ ⲁϥⲉ̀ⲣⲛⲏⲥⲧⲉⲩⲓⲛ"
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s46-sh0-r0-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲉϩ̀ⲣⲏⲓ ̀ⲉϫⲱⲛ: ̀ⲛϩ̀ⲙⲉ ̀ⲛⲉ̀ϩⲟⲟ̀ⲩ ⲛⲉⲙ   ̀ϩⲙⲉ ̀ⲛⲉ̀ϫⲱⲣϩ. Ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣ) ̀ⲛⲛⲁⲓ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s46-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هلليلويا هلليلويا، المسيح صام عنا، أربعين يوماً وأربعين ليلة، ارحمنا كعظيم رحمتك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s46-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 46,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا الليلويا: بى اخرستوس آف إيرنيس تيه ڤين إيه إهرى إيه جون: إن إهميه ان اي هوؤ نيم إهميه ان إجوره: ناى نان كاطا بيك نيشتى إنناى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s47-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 47,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ̀ⲁⲅⲓⲟⲥ ̀ⲁⲅⲓⲟⲥ ̀ⲁⲅⲓⲟⲥ: Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ;: ̀ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ: ⲧⲏⲥ ̀ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s47-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 47,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s47-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 47,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آجيوس آجيوس آجيوس كيريوس سافاؤوت: إبلي ريس أو أورانوس كيإيجي تيس آجياس سوذوكسيس. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s47-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 47,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s49-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲠⲉⲛⲤⲱⲧⲏⲣ ̀ⲛⲁ̀ⲅⲁ;ⲟⲥ ⲁϥⲉ̀ⲣⲛⲏⲥⲧⲉⲩⲓⲛ  "
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s49-sh0-r0-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲉϩ̀ⲣⲏⲓ ̀ⲉϫⲱⲛ: ̀ⲛϩ̀ⲙⲉ ̀ⲛⲉ̀ϩⲟⲟ̀ⲩ ⲛⲉⲙ ̀ϩⲙⲉ ̀ⲛⲉ̀ϫⲱⲣϩ: ϣⲁ ̀ⲛⲧⲉϥⲥⲟⲧⲧⲉⲛ ̀ⲉⲃⲟⲗϩⲁ ⲡⲓⲆⲓⲁⲃⲟⲗⲟⲥ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s49-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مخلصنا الصالح صام عنا، أربعين يوماً وأربعين ليلة، حتي خلصنا من إبليس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s49-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 49,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بينسوتير إن أغاثوس آف إيرنيس تيه ڤين إيه إهرى إيه جون: إن إهميه ان اي هوؤ نيم إهميه ان إجوره: شا إنتيف سوتين إيڤول ها بى ذيافولوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s49-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 49,
+            "shapeIndex": 2,
+            "shapeId": 41992,
+            "paragraphIndex": 0,
+            "leftEmu": 563563,
+            "topEmu": -68263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أسبسمس واطس ثانى للصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s50-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉⲛ ̀ϣⲗⲏⲗ ̀ⲛⲧⲉⲛⲉ̀ⲣⲛⲓⲥⲧⲉⲩⲓⲛ: ϧⲉⲛ ̀ⲟⲩⲧⲟⲩⲃⲟ ⲛⲉⲙ ̀ⲟⲩⲙⲉ;ⲙⲏⲓ: ⲟⲩⲟϩ ̀ⲛⲧⲉϥ) ⲛⲁⲛ ̀ⲛⲟ̀ⲩⲃⲉ,ⲉ ̀ⲛⲁ̀ⲛⲉϥ ϧⲉⲛ ;̀ⲙⲉⲧⲟ̀ⲩⲣⲟ ̀ⲛⲛⲓⲫⲏⲟ̀ⲩⲓ̀."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s50-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنصلي ونصوم، بطهارة وبر، فيعطينا أجراً صالحاً، في ملكوت السماوات.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s50-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارين شليل إنتين إيرنيستيڤين: خين أووتوڤو نيم أوميثمى: أووه إنتيفتى نان إنؤو ڤيشى إن أنيف خين إثميت أورو إن نى فيئوى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s51-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲡ̅,̅ⲥ ⲁϥⲉ̀ⲣⲛⲏⲥⲧⲉⲩⲓⲛ"
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s51-sh0-r0-c0-p1",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲉϩ̀ⲣⲏⲓ ̀ⲉϫⲱⲛ: ̀ⲛϩ̀ⲙⲉ ̀ⲛⲉ̀ϩⲟⲟ̀ⲩ ⲛⲉⲙ   ̀ϩⲙⲉ ̀ⲛⲉ̀ϫⲱⲣϩ. Ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣ) ̀ⲛⲛⲁⲓ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s51-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هلليلويا هلليلويا، المسيح صام عنا، أربعين يوماً وأربعين ليلة، ارحمنا كعظيم رحمتك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s51-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 51,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا الليلويا الليلويا: بى اخرستوس آف إيرنيس تيه ڤين إيه إهرى إيه جون: إن إهميه ان اي هوؤ نيم إهميه ان إجوره: ناى نان كاطا بيك نيشتى إنناى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s52-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ̀ⲁⲅⲓⲟⲥ ̀ⲁⲅⲓⲟⲥ ̀ⲁⲅⲓⲟⲥ: Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ;: ̀ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ: ⲧⲏⲥ ̀ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ ."
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s52-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s52-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 52,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 560388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آجيوس آجيوس آجيوس كيريوس سافاؤوت: إبلي ريس أو أورانوس كيإيجي تيس آجياس سوذوكسيس. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-llswm-alkbyr-44-s52-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/الأسبسمس الواطس .pptx",
+            "slide": 52,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

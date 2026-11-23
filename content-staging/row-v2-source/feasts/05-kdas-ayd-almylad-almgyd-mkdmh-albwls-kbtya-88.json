@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-mkdmh-albwls-kbtya-88",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة البولس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-albwls-kbtya-88-s88-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲁⲩⲗⲟϣ ⲫ̀ⲃⲱⲕ ⲙ̀ⲡⲉⲛⲥⲟⲓϣ Ⲓⲍϣ? Ⲡⲝϣ? : ⲡⲓ✝ⲁⲡⲟϣⲧⲟⲗⲟϣ ⲉⲧϧⲁϧⲉⲙ : ⲫⲍ✝ⲉⲧⲁⲩϧⲁϯϥ  ⲉ̀ⲡⲓϧⲓϯⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲧⲉ ✝Ⲫ;"
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-albwls-kbtya-88-s88-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بولس عبد ربنا يسوع المسيح، الرسول المدعو، المُفرَز لبُشرى اللــــه.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-albwls-kbtya-88-s88-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 88,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باڤلوس إفڤوك إمبين تشويس إيسوس بي إخرستوس: بي آبوسطولوس إيت ثاهيم: في إيتاڤ ثاشف إى بي هي شيننوفي إنتي إفنوتي.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

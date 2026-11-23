@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام البولس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103-s103-sh0-r0-c0-p0",
+          "source": {
+            "file": "04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 103,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲛⲉⲙⲱⲧⲉⲛ ⲛⲉⲙ ⲧ̀ϩⲓⲣⲏⲛⲏ ⲉⲩⲥⲟⲡ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ."
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103-s103-sh0-r1-c0-p0",
+          "source": {
+            "file": "04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 103,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "النعمة معكم و السلام معاً، آمين يكون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103-s103-sh0-r1-c1-p0",
+          "source": {
+            "file": "04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 103,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي إهموت غار نيَموتين نيم إت هيريني إڤسوب : چيه آمين إس إى شوبي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103-s103-sh2-p0",
+          "source": {
+            "file": "04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 103,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 544513,
+            "topEmu": 5486400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن بى إهموت غار الصغير (بي إهموت غار إمبين تشويس)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103-s103-sh3-p0",
+          "source": {
+            "file": "04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 103,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 3097213,
+            "topEmu": 6213553
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان حضور الأسقف",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "liturgy_of_the_word",
+  "title_ar": "قداس الكلمة (الموعوظين والقراءات)",
+  "service_type": "readings",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": null,
+      "label_ar": "فصل البولس (رسالة القديس بولس)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "pauline",
+      "conditions": {
+        "type": "lectionary_pauline"
+      }
+    },
+    {
+      "position": 2,
+      "unit_id": null,
+      "label_ar": "فصل الكاثوليكون (الرسالة الجامعة)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "catholic",
+      "conditions": {
+        "type": "lectionary_catholic"
+      }
+    },
+    {
+      "position": 3,
+      "unit_id": null,
+      "label_ar": "فصل الإبركسيس (سفر أعمال الرسل)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "praxis",
+      "conditions": {
+        "type": "lectionary_praxis"
+      }
+    },
+    {
+      "position": 4,
+      "unit_id": null,
+      "label_ar": "السنكسار المقدس",
+      "orderSource": "library",
+      "status": "available",
+      "section": "synaxarium",
+      "conditions": {
+        "type": "synaxarium",
+        "excludeSeasons": [
+          "holy_week",
+          "pentecost"
+        ]
+      }
+    },
+    {
+      "position": 5,
+      "unit_id": "05-alnwm-althlath-tkdysat-43",
+      "label_ar": "الثلاث تقديسات (أجيوس)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "trisagion"
+    },
+    {
+      "position": 6,
+      "unit_id": null,
+      "label_ar": "مزمور وإنجيل القداس",
+      "orderSource": "library",
+      "status": "available",
+      "section": "gospel",
+      "conditions": {
+        "type": "lectionary_liturgy_gospel"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-231",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-s231-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 231,
+            "shapeIndex": 0,
+            "shapeId": 226306,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": -76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-s231-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 231,
+            "shapeIndex": 1,
+            "shapeId": 226307,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ميس إثروشوبي نان إن أتئير كولين إن أتطاهنو: إثرين آيتو كاطا بيك أوو أوش إثؤواب أووه إم ماكاريون.هاني إن إڤشي: هاني إن توڤو: هاني إن إسمو : آري خاري ذيستيه إموؤو نان إبتشويس نيم نيك إيڤي آيك إثنيو مين إنصون شا إينيه:",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-s231-sh2-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 231,
+            "shapeIndex": 2,
+            "shapeId": 226308,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعطِ أن تكون لنا بغير مانع و لا عائق لنصنعها كمشيئتك المقدسة الطوباوية.بيوت صلاة، بيوت طهارة، بيوت بركة أنعم بها لنا يا رب و لعبيدك الآتيين بعدنا إلى الأبد،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-mz-18-3-w-4-46",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 18: 3 و 4"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mz-18-3-w-4-46-s46-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 46,
+            "shapeIndex": 1,
+            "shapeId": 48131,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 838200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mz-18-3-w-4-46-s46-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 46,
+            "shapeIndex": 2,
+            "shapeId": 139269,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 3286125
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الذين لا تسمع أصواتهم في كل الأرض خرج منطقهم وإلى أقطار المسكونة بلغت أقوالهم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mz-18-3-w-4-46-s46-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 46,
+            "shapeIndex": 3,
+            "shapeId": 48133,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 4770438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mz-18-3-w-4-46-s46-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 دورة باكر عيد الصليب.pptx",
+            "slide": 46,
+            "shapeIndex": 4,
+            "shapeId": 48134,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(6) أمام أيقونات سادتنا الرسل ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-albnty-talm-wkbr-w-kam-mn-byn-alamwat-fy-126",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "البُنطي. تألَّم وقُبر. و قامَ من بين الأموات في اليوم الثالث كما فى الكُتُب. و صَعِدَ إلى السماوات، و جلس عن يمين أبيه، و أيضًا يأتى فى مجدِهِ، ليَدين الأحياء و الأموات، الذى ليس لمُلْكِهِ إنقضاء. نعم نؤمن بالروح القدس، الرب المحيى، المُنبثق من الآب، نسجد له و نمجده مع الآب و الابن. الناطق فى الأنبياء. و بكنيسة واحدة، مقدسة، جامعة، رسولية. و نعترف بمعمودية واحدة لمغفرة الخطايا،"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-albnty-talm-wkbr-w-kam-mn-byn-alamwat-fy-126-s126-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 126,
+            "shapeIndex": 0,
+            "shapeId": 81922,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "البُنطي. تألَّم وقُبر. و قامَ من بين الأموات في اليوم الثالث كما فى الكُتُب. و صَعِدَ إلى السماوات، و جلس عن يمين أبيه، و أيضًا يأتى فى مجدِهِ، ليَدين الأحياء و الأموات، الذى ليس لمُلْكِهِ إنقضاء. نعم نؤمن بالروح القدس، الرب المحيى، المُنبثق من الآب، نسجد له و نمجده مع الآب و الابن. الناطق فى الأنبياء. و بكنيسة واحدة، مقدسة، جامعة، رسولية. و نعترف بمعمودية واحدة لمغفرة الخطايا،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

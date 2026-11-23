@@ -1,0 +1,411 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع (السامرية)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s24-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 104: 2, 3)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s24-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 15364,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s24-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 24,
+            "shapeIndex": 3,
+            "shapeId": 15365,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و لتفرحُ قلوبُ الذينَ يلتمسونَ الربَّ . ابتغوا الربَّ و عزته . اطلبوا وَجهَه في كلِّ حينٍ . اذكروا عجائبَه التي صنعها . آياته و أحكام فيهِ "
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s24-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 24,
+            "shapeIndex": 4,
+            "shapeId": 15366,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4873625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s24-sh5-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 24,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s25-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2054225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من يوحنا (4: 1-42 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s25-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s25-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 16388,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولما عَلم الربُ أن الفريسيين قد سَمعوا أن يَسوعَ يتخذ تلاميذ  و يُعمدُ أكثر مِن يوحنا . مع أنَّ يسوعَ  نفسَه لم يكن يُعمدُ بل تلاميذه . تركَ اليهودية و مضى أيضاً إلى الجليل . و كان لابد له أن يجتاز في السامرة . فأتى إلى مدينةٍ مِن السامرة تُدعَى سوخار بقربِ الضيعةِ التي وَهبَها يعقوبُ ليوسف"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s26-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 26,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " أبنه . وكانت هناك بئرُ يعقوب . و كانَ يسوع قد تعبَ مِن السفرِ فجلسَ على البئرِ . و كانَ نحوَ الساعةِ السادسةِ . فجاءَت امرأة مِن السامرةِ لتستقي ماءً . فقالَ لها يسوع إعطينى لأشرب . و كانَ تلاميذه قد مضوا إلى المدينةِ ليبتاعوا لهم طعاماً . فقالت لهُ المرأة السامرية كيفَ تطلبُ أن تشربَ مني و أنت يهودي و أنا امرأة سامرية . لأن اليهودَ لا يُخالطون السامريينَ . أجابَ يسوعُ و قالَ لها لو كنتِ تعرفينَ عطية اللهِ و مَن الذي قالَ لكِ أعطيني لأشرب لكنتِ أنتِ تسألينه فيُعطيكِ ماءً حياً."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s27-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قالت لهُ المرأة يا سيد أنه ليسَ لكَ دلوٌ تستقي به و البئرُ عَميقة . فمِن أينَ لكَ الماءُ الحيّ . ألعلكَ أعظمُ مِن أبينا يعقوب الذي أعطانا هذه البئر و مِنها شربَ هو و بنوه و ماشيته . فأجابَ يسوعُ و قالَ لها كلُ مَن يشربُ مِن هذا الماءِ يعطشُ أيضاً . و أماَ مَن يشربُ مِن الماءِ الذي أعطيه أنا له فلن يعطش إلى الأبدِ . بل الماءُ الذي أعطيه له يكونُ فيه ينبوعُ ماءٍ ينبعُ إلى الحياةِ الأبديةِ . فقالت له المرأة يا سيد اعطني هذا الماءَ لكي لا أعطش و لا أجئ و استقي مِن ههنا . فقالَ لها يسوعُ اذهبي و"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s28-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 28,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أدعي رجلك و تعالي إلى ههنا . فأجابت المرأة و قالت أنه لا رجل لي . فقالَ لها يسوعُ قد أحسنتِ حيثُ قلتِ أن لا رجل لي . لأنهُ كانَ لكِ خمسة رجال و الذي معك الآن ليس برجلكِ . فبالحق تكلمتِ في هذا . قالت له المرأة يا سيد أرى أنك نبي . آباؤنا سجدوا في هذا الجبلِ وأنتم تقولونَ أن المكانَ الذي ينبغي لأن يُسجد فيه هوَ في أورشليم . فقالَ لها يسوع صدقينى يا أمرأة تأتي ساعة فيها تسجدونَ فيها للآبِ لا في هذا الجبل و لا في أورشليم . أنتم تسجدون لما لا تعلمون أما نحنُ فنسجد لما نعلم ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s29-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لأن الخلاصَ هو مِن اليهودِ . و لكن تأتي ساعة و هى الآن حاضرة إذ الساجدونَ الحقيقيونَ يسجدون للآبِ بالروح و الحق . لأنَّ الآبَ إنما يُريد مثل هؤلاء الساجدين له . اللهُ روحُ و الذينَ يسجدون له فبالروح و الحق ينبغي أن يسجدوا . قالت له المرأة قد علمتُ أن مسيا الذي هو المسيح آتِ . فمتى جاءَ ذلك فهو يُخبرنا بكلِّ شيءٍ . فقالَ لها يسوعُ أنا المتكلم معك هو . و عند ذلك جاء تلاميذه فتعجبوا أنه يتكلم مع امرأةٍ . لكن لم يقل أحد ماذا تريد و لماذا تكلمها. فتركت المرأة جرتها وانطلقت إلى"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s30-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "المدينةِ و قالت للناس: هلموا انظروا رجلاً قال لي  كل ما صنعت . ألعل هذا هو المسيحُ. فخرجوا من المدينةِ و أقبلوا نحوه . و في أثناءَ ذلك سأله تلاميذهُ قائلين يا معلم كُلْ . فقال لهم أن لى طعاماً آكله لستم تعرفونه أنتم . فقال تلاميذه فيما بينهم ألعل أحداً جاءه بما يأكل . فقال لهم يسوع إن طعامي أن أعمل مشيئة الذي أرسلني و أتمم عمله . ألستم تقولون أنه يكون أربعة أشهر ثم يأتى الحصاد . و ها أنا أقول لكم أرفعوا أعينكم و انظروا إلى المزارع . إنها قد ابيضت للحصاد . و الذي"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s31-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يحصد يأخذ الأجرة و يجمع ثماراً للحياةِ الأبديةِ لكي يفرح الزارع و الحاصد معاً . و في هذا يصدق ما قيل أن واحداً يزرع و آخر يحصد . إني أرسلتكم لتحصدوا ما لم تتعبوا فيه . فإن آخرين تعبوا و أنتم دخلتم على تعبهم . فآمن به مِن تلك المدينة سامريون كثيرون  من أجل كلام المرأةِ التي كانت تشهد له أنه قد قال لي كل ما صنعتُ.  و لما جاءَ إليه السامريون سألوه أن يمكث عندهم . فمكث هناك يومين . فآمن به أناس أكثر مِن أولئك جداً مِن أجل كلامه .  و كانوا يقولون للمرأةِ لسنا من أجل"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s32-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " كلامك نؤمن الآن . لأننا نحن قد سمعنا و نعلمُ أن هذا هو بالحقيقةِ المسيحُ مُخلصُ العالم"
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s32-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": -9525,
+            "topEmu": 1471613
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-mzmwr-w-angyl-ahad-alswm-al-alahd-alraba-alsamryh-24-s32-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/القراءات/04 مزمور و إنجيل أحاد الصوم الكبير.pptx",
+            "slide": 32,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

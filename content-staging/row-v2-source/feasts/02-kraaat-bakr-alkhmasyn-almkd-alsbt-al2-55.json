@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السبت الـ2"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السبت 2",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 110 : 1 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 2,
+            "shapeId": 22532,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 76200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 3,
+            "shapeId": 22533,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اعترف لك يارب من كل قلبي. في مشورة المستقيمين وجمعهم. عظيمة هي أعمال الرب ومشيئاته كلها مفحوصة."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 4,
+            "shapeId": 22534,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s55-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s56-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا ( 5 : 37 ـ 46 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s56-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 23555,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s56-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 23556,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والآب الذى أرسلني هو الذى يشهد لي. فما سمعتم صوته قط ولا رأيتم صورته. وكلمته ليست ثابتة فيكم. لان الذى أرسله لم تؤمنوا أنتم به. فتشوا الكتب التي تظنون انتم أن فيها حياة أبدية. وهى التي تشهد لي. ولستم تريدون أن تأتوا إلى لتكون لكم حياة. مجدًا من الناس لست اقبل. لكنني عرفتكم"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s57-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أن محبة الله ليست فيكم. أنا أتيت باسم أبى ولستم تقبلونني. وأن آتى آخر باسم نفسه تقبلونه. كيف يمكنكم أن تؤمنوا وأنتم تقبلون مجدًا بعضكم من بعض. ومجد الاله الواحد لستم تطلبونه . هل تظنون انى انما اشكوكم عند الآب. يوجد من يشكوكم وهو موسى الذى أياه ترجون. لأنكم لو كنتم تؤمنون بموسى لكنتم تؤمنون بي أيضًا لان ذاك كتب عنى . فان كنتم لا تؤمنون بمكتوبات ذاك فكيف تؤمنون بكلامي."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s57-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alsbt-al2-55-s57-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 3172968,
+            "topEmu": 6071552
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

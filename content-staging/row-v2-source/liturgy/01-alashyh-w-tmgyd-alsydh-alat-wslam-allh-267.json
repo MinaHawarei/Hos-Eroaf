@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وسلامُ الله"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267-s267-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 267,
+            "shapeIndex": 0,
+            "shapeId": 328706,
+            "paragraphIndex": 0,
+            "leftEmu": 4191000,
+            "topEmu": 206375
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "✝ وسلامُ الله يكونْ معكم يا شعبَ المسيح بأجمعكم و بِصوتِه الفَرِح يُسمِّعنا و يسمِّعكم القائل إدخلوا إلى فرحِ الفردوس بشفاعات مريم العذراء (ورئيس الملائكه ميخائيل.....)"
+        },
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267-s267-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/01 العشية و تمجيد السيدة العذراء مريم.pptx",
+            "slide": 267,
+            "shapeIndex": 2,
+            "shapeId": 328708,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 5783263
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس"
+        }
+      ]
+    }
+  ]
+}

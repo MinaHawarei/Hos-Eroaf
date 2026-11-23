@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-aksmarwt-9",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إكسمارؤت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-aksmarwt-9-s9-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 9,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 838200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕϣ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲍϧⲱϣ : ⲛⲉⲙ ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁⲅⲁϧⲟϣ : ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉϧ?ⲩ? : ϫⲉ ⲁⲕⲓ̀ ⲁⲕϣⲱ; ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-aksmarwt-9-s9-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك أتيت و خلصتنا."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-aksmarwt-9-s9-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 9,
+            "shapeIndex": 3,
+            "shapeId": 11269,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوس : نيم بي إبنيڨما إثؤواب : چى أك إى أكسوتي إممون."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-aksmarwt-9-s9-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 9,
+            "shapeIndex": 5,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

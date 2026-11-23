@@ -1,0 +1,591 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alahd-lhn-symwta-150",
+  "family": "readings_daily",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن (سيموتى)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s150-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 150,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲉⲙⲟⲩ) ⲉ̀ⲣⲟ ⲇⲓⲕⲉⲟⲥ: ⲱ̀ ;ⲏⲉ;ⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: ϫⲉ )ⲙⲁϩⲥ̀ⲛⲟⲩ) ⲛ̀ⲥ̀ⲕⲏⲛⲏ: ⲛ̀ⲧⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s150-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 150,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مدعوة أنت، بالحقيقة، أيتها القديسة مريم، القبة التي للأقداس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s150-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 150,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سيموتي إيرو ذيكيؤس: أوثي إثؤاب ماريا: جي تي ماه إسنوتي إن إسكيني: إنتى ني إثؤواب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s151-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 151,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ":ⲏⲉ̀ⲧⲟⲩ,ⲏ ̀ⲛϧⲏⲧⲥ: ̀ⲛϫⲉ ⲡⲓϣ̀ⲃⲱⲧ ̀ⲛⲧⲉ ̀Ⲁⲁ̀ⲣⲱⲛ: ⲛⲉⲙ )̀ϩⲣⲏⲣⲓ ⲉ;ⲟⲩⲁⲃ: ̀ⲛⲧⲉ ⲡⲓⲥ̀;ⲟⲓⲛⲟⲩϥⲓ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s151-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 151,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تلك الموضوع فيها، عصا هرون، والزهرة المقدسة، التي للبخور.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s151-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 151,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثي إيتوكي إنخيتس: إنجي بي إشفوت إنتى آآرون: نيم تي إهريري إثؤواب: إنتى بي إسطوي نوفي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s152-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 152,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉϫⲟⲗϩ ⲙ̀ⲡⲓⲧⲟⲩⲃⲟ: ⲥⲁϧⲟⲩⲛ ⲛⲉⲙ ⲥⲁⲃⲟⲗ: ⲱ̀ )ⲥ̀ⲕⲏⲛⲏ ⲛ̀ⲕⲁ;ⲁⲣⲟⲥ: ⲫ̀ⲙⲁ ⲛ̀ϣⲱⲡⲓ ⲛ̀ⲛⲓⲇⲓⲕⲉⲟⲥ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s152-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 152,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت مشتملة بالطهارة، من داخل ومن خارج، أيتها القبة النقية، مسكن الصديقين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s152-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 152,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تي جوله إمبي توفو: ساخون نيم صافول: أوتي إسكيني إنكاثاروس: إفما إنشوبي إنني ذيكيئوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s153-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 153,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲧⲉ ⲡ̀(ⲓⲥⲓ: ⲛⲉⲙ ⲡ̀,ⲟⲣⲟⲥ ⲛ̀ⲧⲉ ⲛⲓ;̀ⲙⲏⲓ: ⲥⲉⲉⲣⲉⲩⲇⲟⲝⲁⲍⲓⲛ: "
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s153-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 153,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طغمات العلاء، وصفوف الأبرار، يمجدون، طوباويتك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s153-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 153,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1149350,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني طاغما إنتى إبتشيسي: نيم إيخوروس إنتى ني إثمي:سي إيريف ذوكصازين: إن ني ماكاريزموس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s154-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 154,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉ;ⲃⲉ ⲫⲁⲓ ⲧⲉⲛ(ⲓⲥⲓ: ⲙ̀ⲙⲟ ⲁⲝⲓⲱⲥ: ϧⲉⲛ ϩⲁⲛⲩⲙⲛⲟⲗⲟⲅⲓⲁ: ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s154-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 154,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من أجل هذا، نعظمِك، بإستحقاقٍ، بتماجيد نبوية.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s154-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 154,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1203325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إثفي فاي تين تشيسي: إممو أكسيوس: خين هان إيمنولوجيا: إمبرفيتيكون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s155-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 155,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1062038,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ϫⲉ ⲁⲩⲥⲁϫⲓ ⲉ;ⲃⲏ): ̀ⲛϩⲁⲛϩ̀ⲃⲏⲟⲩⲓ̀ ⲉⲩⲧⲁⲓⲏⲟⲩⲧ: )ⲃⲁⲕⲓ ⲉ;ⲟⲩⲁⲃ: ̀ⲛⲧⲉ ⲡⲓⲛⲓϣ) ̀ⲛⲞⲩⲣⲟ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s155-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 155,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1062038,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنهم تكلموا، من أجلِك بأعمال كريمة، أيتها المدينة المقدسة، التي للملك العظيم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s155-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 155,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1062038,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جي أفصاجي إثفيتي: إنهان إهفي أوي إفطايووت: تي فاكي إثؤواب: إنتى بي نيشتي إن أوورو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s156-sh0-r0-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 156,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1123950,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛ)ϩⲟ ⲧⲉⲛⲧⲱⲃϩ: ⲉ;ⲣⲉⲛϣⲁϣⲛⲓ ⲉⲩⲛⲁⲓ: ϩⲓⲧⲉⲛ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲛ̀ⲧⲟⲧϥ ⲙ̀Ⲡⲓⲙⲁⲓⲣⲱⲙⲓ."
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s156-sh0-r1-c0-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 156,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1123950,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسأل ونطلب، أن نفوز برحمةٍ، بشفاعاتِك، عند محب البشر.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "ywm-alahd-lhn-symwta-150-s156-sh0-r1-c1-p0",
+          "source": {
+            "file": "25 تسبحة/الأيام/يوم الأحد.pptx",
+            "slide": 156,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1123950,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين تيهو تين طوبه: إثرين شاشني إفناي: هيتين ني بريسفيا: إن طوتف إمبي ماي رومي. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

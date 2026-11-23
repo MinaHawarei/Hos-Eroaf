@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-awshyh-alasakfh-241",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الأساقفة:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-awshyh-alasakfh-241-s241-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 241,
+            "shapeIndex": 0,
+            "shapeId": 234498,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عليها من قبلك كإراداتك المقدسة الطوباوية.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-awshyh-alasakfh-241-s241-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 241,
+            "shapeIndex": 1,
+            "shapeId": 234499,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 2705100
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشماس: أطلبوا عن آبائنا الأساقفة الأرثوذكسيين الذين في كل مواضع المسكونة كلها القمامصة والقسوس والشمامسة وكل طغمات الكنيسة لكي يحفظهم المسيح إلهنا من كل شر ويغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-awshyh-alasakfh-241-s241-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 241,
+            "shapeIndex": 2,
+            "shapeId": 234500,
+            "paragraphIndex": 0,
+            "leftEmu": -14288,
+            "topEmu": 1352550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن: أذكر يا رب الأساقفة الأرثوذكسيين الذي في كل موضع.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-awshyh-alasakfh-241-s241-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 241,
+            "shapeIndex": 3,
+            "shapeId": 234501,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب: يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-sbt-alnwr-tkdym-alhml-19",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "تقديم الحمل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-tkdym-alhml-19-s19-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/05 قداس سبت النور.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 2857500,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لـــحن (آبيناف شوبي)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

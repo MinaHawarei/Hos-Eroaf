@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-mkdmh-kanwn-alayman-81",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة قانون الايمان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-mkdmh-kanwn-alayman-81-s81-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/استقبال الكهنة.pptx",
+            "slide": 81,
+            "shapeIndex": 1,
+            "shapeId": 78851,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نعظمك يا أم النور الحقيقى. و نمجدك أيتها العذراء القديسة والدة الاله. لأنك ولدت لنا مخلص العالم. أتى و خلص نفوسنا. المجد لك يا سيدنا و ملكنا المسيح: فخر الرسل، اكليل الشهداء، تهليل الصديقين، ثبات الكنائس، غفران الخطايا. نبشر بالثالوث القدوس: لاهوت واحد. نسجد له ونمجده. يارب ارحم. يارب ارحم. يارب بارك. آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

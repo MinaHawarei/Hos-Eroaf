@@ -1,0 +1,457 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 4648200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوباك يا ستىدميانة الشهيدةعذابًا كثيرًا نلتىمن الجنود العنيدة"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 1,
+            "leftEmu": 4648200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوباك يا مسمية دميانة القديسة عذاباتك قوية وأكاليلك نفيسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أيتها العفيفةدميانة المختارة الجنود العنيفةمنك صارت محتارة"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تركتى الأرضياتوكل ما فيهاوطلبتى السمائيات محبة فى باريها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أحببتى البتوليةمنذ أن كنت صغيرةفى سن الطفوليةيا نجمة منيرة"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحببتى الطهارةأيتها القديسةوصرت كمنارةلأولاد الكنيسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أحببتى الاعتزالعن الجبلة البشرية وتحليتى بالكمال كالطقوس النورانية"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحببتى البرارى وسكنتى نواحيها وأيضًا الرب البارى أسطع نورك فيها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طلبت من أبيكِبرجًا منفردًالتعبدى باريكِ وتركتى العالم أجمع"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأجاب لكِ طلبكوبنى لكِ قصر جميل حسب سؤال قلبك للتسابيح والتراتيل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اخترت أربعين عذراء موصوفات بالطهارة وظفرتنَّ بالنعمة ونطقتنَّ بمهارة"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حتى جعلتنَّ الجنود من أفعالكنَّ مخزية لما تبعتنَّ المعبوديا بكر ونقية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وأيضًا مرقس أبيك لما تبع الكافرردتيه بمعانيكِولفظك الباهر"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوباكِ طوباكِيا من عاليتىأنرينى بضياكىلأنك قويتى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوباكِ طوباكِيا من انتصرتى اقبلينى فى حماكِ لأنك ظفرتى"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سألت أنا المسكين من بكر نقيةتكون لى صدر حنون يا شهيدة و نقية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "سألت أنا الخاطىمن بكر وبتولأن ترفع خطواتى وتساعدنى حين أقول"
+        },
+        {
+          "id": "mdyhh-alkdysh-dmyanh-1-liturgical-unit-2-s10-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديحة القديسة دميانة_1.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير اسمك فى أفواه كل المؤمنينالكل يقولون يا إله الشهيدة دميانةأعنا أجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

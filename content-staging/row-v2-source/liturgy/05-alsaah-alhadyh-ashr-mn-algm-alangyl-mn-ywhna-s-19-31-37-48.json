@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-ywhna-s-19-31-37-48",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من يوحنا ص 19 : 31 - 37"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-ywhna-s-19-31-37-48-s48-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 48,
+            "shapeIndex": 1,
+            "shapeId": 47107,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فأما اليهود إذ كان يوم الجمعة ، ولكي لا تبقى الأجساد على الصليب في السبت. لأن يوم ذلك السبت كان عظيما، فسألوا بيلاطس أن تكسر سيقانهم و يرفعوا. فأتي العسكر و كسروا ساقي الأول و الآخر اللذان صلبا معه ، و أما يسوع  فلما جاءوا إليه لم يكسروا ساقيه لأنهم رأوه قد مات ، لكن واحداً من العسكر طعن جنبه بحربة و للوقت خرج دم و ماء و الذي عاين شهد شهادته حق ، وهو يعلم أيضا ً أنه يقول الحق لتؤمنوا أنتم أيضاً"
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-ywhna-s-19-31-37-48-s48-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 48,
+            "shapeIndex": 2,
+            "shapeId": 47108,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر الإنجيل عربى 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

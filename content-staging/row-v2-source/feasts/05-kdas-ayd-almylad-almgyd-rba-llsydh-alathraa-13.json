@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa-13",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "رُبع للسيدة العذراء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa-13-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049338,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀):ⲉⲟ̀ⲧⲟⲕⲟⲥ: Ⲙⲁⲣⲓⲁ :̀ⲙⲁⲩ ̀ⲛⲒ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ."
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa-13-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049338,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة والدة الإله مريم، أم يسوع المسيح.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa-13-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1049338,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa-13-s13-sh1-p0",
+          "source": {
+            "file": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ختام اللحن (إڤ إيه إي إهري)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

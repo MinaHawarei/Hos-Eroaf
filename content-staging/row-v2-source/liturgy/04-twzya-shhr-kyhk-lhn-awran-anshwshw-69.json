@@ -1,0 +1,839 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن أوران إنشوشو"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s69-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 817563,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲣⲁⲛ ̀ⲛϣⲟⲩϣⲟⲩ ⲡⲉ ⲡⲉⲕⲣⲁⲛ: ⲱ̀ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ̀ⲛⲈⲙⲙⲁⲛⲟⲩⲏⲗ: ̀ⲛ;ⲟⲕ ⲟⲩⲛⲓϣ) ϧⲉⲛ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s69-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 817563,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسم فخر هو اسمك، يا نسيب عمانوئيل، انت عظيم في جميع القديسين، يا يوحنا المعمدان. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s69-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 69,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 817563,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوران إنشوشو بي بيكران: أوبي سينجينيس إن إممانوئيل: إنثوك أونشتي خين ني إثؤواب تيرو: يوأنس بي ريف تي اومس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s69-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 69,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s69-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 69,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s70-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕ̀(ⲟⲥⲓ ⲉ̀ⲛⲓⲡⲁⲧⲣⲓⲁⲣ,ⲏⲥ: ⲕ̀ⲧⲁⲓⲏⲟⲩⲧ ⲉ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ϫⲉ ⲙ̀ⲡⲉⲟⲩⲟⲛ ⲧⲱⲛϥ ϧⲉⲛ ⲛⲓϫⲓⲛⲙⲓⲥⲓ: ⲛ̀ⲧⲉ ⲛⲓϩⲓⲟⲙⲓ ⲉϥⲟ̀ⲛⲓ ⲙ̀ⲙⲟⲕ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s70-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنت مرتفع أكثر من رؤساء الآباء، ومكرم أكثر من الأنبياء، لأنه لم يقم في مواليد النساء، مَنْ يشبهك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s70-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 70,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " إكتشوسى إينى باطريارشيس: إكطايوت إنى إبروفيتيس: ﭼـى إمبى أوأون طونف خين نى ﭼين ميسى: إنتى نى هيومى إف اؤنى إموك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s70-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 70,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s70-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 70,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s71-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 71,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲙⲱⲓⲛⲓ ⲥⲱⲧⲉⲙ ⲉ̀ⲡⲓⲥⲟⲫⲟⲥ: ⲡⲓⲗⲁⲥ ⲛ̀ⲛⲟⲩⲃ :ⲉⲟ̀ⲇⲟⲥⲓⲟⲥ: ⲉϥϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ ⲙ̀ⲡⲓⲃⲁⲡⲧⲏⲥⲧⲏⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ"
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s71-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 71,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تعالوا إسمعوا الحكيم، لسان الذهب ثاودوسيوس، ينطق بكرامة الصابغ، يوحنا المعمدان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s71-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 71,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أموينى سوتيم اى بى سوفوس: بى لاس إننوب ثيؤدوسيوس: إفجو إم إبطايو إمبى ﭭابتيس تيس: يوأنس بى رفتى أومس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s71-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 71,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s71-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 71,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s72-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 72,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ⲁⲓⲛⲁⲙⲟⲩ) ⲉ̀ⲣⲟⲕ: ϫⲉ ⲛⲓⲙ ⲁⲓⲛⲁⲧⲁⲓⲟⲕ ⲛ̀ⲁϣ ⲛ̀ⲣⲏ): ⲁⲓⲛⲁ,ⲁⲕ ⲛ̀ⲁϣ ⲛ̀ⲥ̀ⲙⲟⲧ: ⲱ̀ ⲫⲏⲉ̀ⲧⲉⲙ̀ⲡ̀ϣⲁ ⲛ̀ⲧⲁⲓⲟ ⲛⲓⲃⲉⲛ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s72-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 72,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\"ماذا أدعوك، وبأي نوع أكرمك، وبأي شبه أشبهك، يا مستحق كل كرامة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s72-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 72,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ﭼـى ايناموتى إيروك: ﭼـى نيم أي ناطايوك إن أش إنريتى: أيناخاك إن آش إن إسموت: أوفى إيتى إم إبشا إنطايو نيـﭭين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s72-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 72,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s72-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 72,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s73-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 73,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛ̀;ⲟⲕ ⲡⲉ ⲡ̀ϩⲟⲗϫ ⲛ̀ⲛⲓⲕⲁⲣⲡⲟⲥ: ⲛ̀;ⲟⲕ ⲡⲉ ⲡ̀ⲕⲓⲙ ⲛ̀ⲧⲉ ⲛⲓⲕ̀ⲗⲁⲇⲟⲥ: ⲛ̀;ⲟⲕ ⲡⲉ ⲡⲓⲫⲓⲣⲓ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲓϣ̀ϣⲏⲛ: ⲉⲧⲣⲏⲧ ϧⲉⲛ ⲡ̀ⲕⲁϩⲓ ⲛ̀ⲧⲉ ⲡⲓ,̀ⲣⲓⲛⲟⲛ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s73-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 73,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنتَ هو طيبة الأثمار، أنتَ هو مُحرِّك الأغصان، أنت هو الزاهر من الأشجار، النابتة في أرض السوسن.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s73-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 73,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنثوك بيه إب إهلوج إننى كاربوس: إنثوك بيه إبكيم إنتى نى إكلاذوس: إنثوك بيه بى فيرى إﭭول إنتى نى إششين: إتريتى خين إبكاهى إنتى نى إخرينون. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s73-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 73,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s73-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 73,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s74-sh0-r0-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ ⲙ̀ⲃⲁⲡⲧⲓⲥⲧⲏⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥ)ⲱⲙⲥ: ⲛ̀ⲧⲉϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s74-sh0-r1-c0-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إشفع فينا أمام الرب، أيها السابق الصابغ، يوحنا المعمدان، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s74-sh0-r1-c1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 74,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري إبريسڤيڤين إى إهري إيجون : أوبي برودرموس إمڤابتيس تيس : يوأنس بي ريفتي أومس : إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s74-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 74,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-shhr-kyhk-lhn-awran-anshwshw-69-s74-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/04 توزيع شهر كيهك.pptx",
+            "slide": 74,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

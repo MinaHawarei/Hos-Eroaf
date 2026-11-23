@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 87 : 3 ، 5 ، 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-s50-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 50,
+            "shapeIndex": 0,
+            "shapeId": 231,
+            "paragraphIndex": 0,
+            "leftEmu": -2133720,
+            "topEmu": 72720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "16مسرى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-s50-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 50,
+            "shapeIndex": 2,
+            "shapeId": 233,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 380880
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-s50-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 50,
+            "shapeIndex": 3,
+            "shapeId": 234,
+            "paragraphIndex": 0,
+            "leftEmu": 239760,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أعمال مجيدة قد قيلت لأجلك، يا مدينة الله، وهو العلى الذي أسسها إلى الأبد، لأن سكنى الفريحين جميعهم فيك."
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-s50-sh4-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 50,
+            "shapeIndex": 4,
+            "shapeId": 235,
+            "paragraphIndex": 0,
+            "leftEmu": 11160,
+            "topEmu": 4950000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-s50-sh6-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 50,
+            "shapeIndex": 6,
+            "shapeId": 238,
+            "paragraphIndex": 0,
+            "leftEmu": 4419720,
+            "topEmu": 6095880
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى حضور الأسقف (فليرفعوه)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-awshyh-alagtmaaat-199",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الاجتماعات"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alagtmaaat-199-s199-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 199,
+            "shapeIndex": 1,
+            "shapeId": 210947,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالين أون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إمبين  تشويس اووه بيننوتي اووه بينسوتير إيسوس بي إخرستوس تين تيهو اووه  تين طوبه إنتيك ميت آغاثوس بي ماي رومي آري إفميڤئي إبتشويس إننين  جين ثوؤوتي. إسمو إيروؤو ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alagtmaaat-199-s199-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 199,
+            "shapeIndex": 2,
+            "shapeId": 210948,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وأيــــــضاً فلنسأل الله  ضابط الكل أبا ربنا  وإلهنا ومخلصنا  يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب اجتماعاتنا باركها",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alagtmaaat-199-s199-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 199,
+            "shapeIndex": 4,
+            "shapeId": 210950,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

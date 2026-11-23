@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-26-s26-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 26,
+            "shapeIndex": 0,
+            "shapeId": 127,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أَوْ بِمَا تَتَكَلَّمُونَ لأَنَّكُمْ تُعْطَوْنَ فِي تِلْكَ السَّاعَةِ مَا تَتَكَلَّمُونَ بِهِ. لأَنْ لَسْتُمْ أَنْتُمُ الْمُتَكَلِّمِينَ بَلْ رُوحُ أَبِيكُمُ الَّذِي يَتَكَلَّمُ فِيكُمْ. وَسَيُسْلِمُ الأَخُ أَخَاهُ إِلَى الْمَوْتِ وَ يسلم الأَبُ وَلَدَهُ وَيَقُومُ الأَوْلاَدُ عَلَى وأبآئهم وَيَقْتُلُونَهُمْ.  وَتَكُونُونَ مُبْغَضِينَ مِنَ الْجَمِيعِ مِنْ أَجْلِ اسْمِي. وَ الَّذِي يَصْبِرُ إِلَى الْمُنْتَهَى فَهَذَا يَخْلُصُ. فإذا طَرَدُوكُمْ فِي هَذِهِ الْمَدِينَةِ فَاهْرُبُوا إِلَى الأُخْرَى. فَإِنِّي الْحَقَّ أَقُولُ لَكُمْ لاَ تتمون جولان مُدُنَ إِسْرَائِيلَ حَتَّى يَأْتِيَ ابْنُ الإِنْسَانِ."
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-26-s26-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 26,
+            "shapeIndex": 3,
+            "shapeId": 131,
+            "paragraphIndex": 0,
+            "leftEmu": 272880,
+            "topEmu": 6126120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن فاى إيتاف اينف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s80-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 80,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1171575,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲁⲓ ⲉ̀ⲧⲁϥⲉ̀ⲛϥ ⲉ̀ⲡ̀ϣⲱⲓ: ⲛ̀ⲟ̀ⲩ;ⲩⲥⲓⲁ ⲉⲥϣⲏⲡ: ϩⲓϫⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ϧⲁ ⲡ̀ⲟ̀ⲩϫⲁⲓ ⲙ̀ⲡⲉⲛⲅⲉⲛⲟⲥ."
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s80-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 80,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1171575,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذا الذى أصعد ذاته، ذبيحة مقبولة، على الصليب، عن خلاص جنسنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s80-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 80,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1171575,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فاى أيتاف اينف إى ابشوى: إن أوثيسيا ايس شيب: هيجين بى استافروس: خا اب أوجاى أم بين جينوس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s80-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 80,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2438398,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الهيتينيات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s80-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 80,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين اواوشت ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s81-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 81,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁϥϣⲱⲗⲉⲙ ̀ⲉⲣⲟϥ: ̀ⲛϫⲉ ⲠⲉϥⲒⲱⲧ ̀ⲛⲁ̀ⲅⲁ;ⲟⲥ: ̀ⲙⲫ̀ⲛⲁⲩ ̀ⲛⲧⲉ ϩⲁⲛⲁ̀ⲣⲟⲩϩⲓ ϩⲓϫⲉⲛ )ⲅⲟⲗⲅⲟ;ⲁ."
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s81-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 81,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فاشتمه، أبوه الصالح، وقت المساء، على الجلجثة.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s81-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 81,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اف شوليم ايروف: انجى بيف يوت أن اغاثوس: إيم إيف ناف انتى هان آروهى: هيجين تى غولغوثا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s82-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 531813,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ̀ⲁⲗⲏ;ⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ̀ⲛⲁ̀ⲅⲁ;ⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅;̅ⲩ: ϫⲉ ⲁϥⲁϣⲕ ⲁⲕⲥⲱ) ̀ⲙⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s82-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 531813,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مبارك أنت بالحقيقة، مع أبيك الصالح، و الروح القدس،لأنك صلبت و خلصتنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s82-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 531813,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أك ازماروؤوت آليثوس: نيم بيك يوت أن أغاثوس: نيم بى ابنيڤما اثؤواب: جى آف أشك أكسوتى أممون ناى نان.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-lhn-faa-aytaf-aynf-80-s82-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 82,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين اواوشت ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

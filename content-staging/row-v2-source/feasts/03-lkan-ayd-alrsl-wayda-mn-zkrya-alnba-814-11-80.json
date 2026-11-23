@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-wayda-mn-zkrya-alnba-814-11-80",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأيضا من زكريا النبى (8:14-11)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-wayda-mn-zkrya-alnba-814-11-80-s80-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 80,
+            "shapeIndex": 1,
+            "shapeId": 89091,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفى ذلك اليوم يخرج من أورشليم ماء محيى نصفه البحر الاول (الشرقى) ونصفه الآخر للبحر الاخير (الغربى) فى الصيف وفى الخريف هكذا تكون، ويكون الرب ملكاً على كل الأرض فى ذلك اليوم يكون الرب واحداّ وإسمه واحداً ويحيط بكل الأرض والبرارى من جابال الى حرمون فى ميمن جنوب أورشليم وراما ترتفع وتعمر فى مكانها، من باب بنيامين إلى مكان الباب الاول الى باب الزاوية، ومن برج حننئيل الى معاصر الملك. فيسكن فيها ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

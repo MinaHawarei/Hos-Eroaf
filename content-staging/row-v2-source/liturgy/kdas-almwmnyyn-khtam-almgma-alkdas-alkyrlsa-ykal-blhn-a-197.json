@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-khtam-almgma-alkdas-alkyrlsa-ykal-blhn-a-197",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "ختام المجمع (القداس الكيرلسى) يقال بلحن أيوب (بلحن الحزن)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": "ختام المجمع (القداس الكيرلسى) يقال بلحن أيوب (بلحن الحزن)",
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-khtam-almgma-alkdas-alkyrlsa-ykal-blhn-a-197-s197-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 197,
+            "shapeIndex": 0,
+            "shapeId": 191490,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إننا يا سيدنا لسنا أهلاً أن نتشفع في طوباوية اولئك القديسين بل هم القيام أمام منبر إبنك الوحيد ليكونوا هم عوضاً عنا يتشفعون في مسكنتنا وضعفنا (يصرخ هنا ويقول) كن غافراً لخطايانا تاركاً لآثامنا من أجل طلباتهم المقدسة ومن أجل إسمك العظيم المبارك الذي دعي علينا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

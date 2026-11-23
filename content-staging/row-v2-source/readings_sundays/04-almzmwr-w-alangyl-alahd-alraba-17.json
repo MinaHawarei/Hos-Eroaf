@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-almzmwr-w-alangyl-alahd-alraba-17",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "4 طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور (35 : 8)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 17412,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 3,
+            "shapeId": 17413,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لأنَّ يَنبوعَ الحياةِ عندكَ . بنورِكَ يا ربُ نُعاينُ النورَ . فابسِط رحمتكَ على الذينَ يَعرفونكَ . و عدلكَ على المستقيمينَ في قلوبـِـهمْ . "
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 4,
+            "shapeId": 17414,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s17-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 17,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s18-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة معلمنا يوحنا البشير (1:9ـ38)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s18-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s18-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 19460,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و فيما هو مُجتازٌ نظرَ رجلاً مولوداً أعمى . فسألهُ تلاميذهُ قائلينَ : يا مُعلمُ مَن أخطأ هذا أم أبواهُ حتى وُلدَ أعمى . أجابَ يسوع : لا هذا أخطأ و لا أبواهُ ، لكنْ لتظهرَ أعمالُ اللهِ فيهِ ، ينبغي لي أن أعملَ أعمالَ الذي أرسلني مادامَ النهارُ . يأتي ليلٌ حينَ لا يستطيعُ أحدٌ أنْ يعملَ عملاً فيهِ . ما دُمتُ في العالمِ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s19-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " فأنا نورُ العالمِ . قالَ هذا و تفلَ على الأرضِ ، و صنعَ طيناً ، و طلى بهِ عيني المولودِ أعمى . و قالَ لهُ : امضِ و اغسلْ وجهَكَ في بركةِ سلوام الذي تفسيرُهُ مُرسلٌ . فمضى و غسلَ وجهَهُ و أتى بصيراً . و أما جيرانه و الذينَ كانوا يَعرفونهُ قبلاً أنهُ كانَ يَستعطي ، كانوا يَقولونَ : أليسَ هذا هوَ الذي كانَ يَجلسُ و يَستعطي . فقومٌ كانوا يَقولونَ : أنهُ هوَ . و آخرونَ كانوا يقولونَ: لا و إنما يُشبههُ ، و أمَّا هوَ فقالَ : أنا هو . فقالوا له : كيفَ انفتحت عيناكَ . أجابَ ذاكَ و قالَ : إنسانٌ يُقالُ لهُ يسوعُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s20-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صنعَ طيناً و طلى عيني بهِ و قالَ لي : اذهبْ و اغسلْ وجهَكَ في سلوامَ ، فمضيتُ و غسلتُ وجهي فأبصرتُ . فقالوا لهُ : مِن أينَ ذاكَ الرجلُ . فقالَ : لا أعلمُ . فأتوا إلى الفريسيينَ بذاكَ الذي كانَ أعمى زماناً. وكانَ سبتٌ حينَ صنعَ يسوعُ الطينَ و فتحَ عينيهِ . فسألهُ الفريسيونَ أيضاً : كيفَ أبصرَ . فقالَ لهم : وضعَ طيناً على عينيَّ ، و اغتسلتُ فأبصرتُ. فقالَ قومٌ مِن الفريسيين : هذا الإنسانُ ليسَ مِن اللهِ لأنهُ لا يَحفظ السبتَ . آخرونَ قالوا : كيفَ يَقدرُ إنسانٌ خاطئٌ أنْ يَعملَ مثلَ هذهِ الآيات ، و كان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s21-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بينهم انشقاق . فقالوا أيضاً للأعمى : ماذا تقولُ أنتَ عنه مِن حيثُ أنهُ فتحَ عينيكَ . فقالَ : إنهُ نبيٌ . فلمْ يُصدق اليهودُ أنهُ كانَ أعمى فأبصرَ حتى دَعوا أبويه . فسألوهما قائلينَ : أهذا ابنكما الذي تقولانَ : أنهُ وُلدَ أعمى . فكيفَ أبصرَ الآن . أجابَ أبواهُ و قالا : نعلمُ أنَّ هذا ابننا و أنهُ وُلدَ أعمى . و أما كيفَ يُبصر الآنَ فلا نعلمُ . أو مَن فتحَ عينيهِ فلا نعلمُ . هو كاملُ السنِّ . اسألوهُ . فهو يتكلمُ عن نفسِهِ . قالَ أبواهُ هذا لأنهما كانا يخافان مِن اليهودِ . لأنَّ اليهودَ كانوا قد قرروا أنه إن اعترفْ أحدٌ بأنهُ المسيحُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s22-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يَخرجُ مِن المجمعِ . لذلكَ قالَ أبواهُ : إنه كاملُ السنِّ. اسألوهُ . فدعوا مرة ثانية الرجلَ الذي كانَ أعمى ، و قالوا لهُ : اعطِ مجداً للهِ ، نحنُ نعلمُ أنَّ هذا الإنسانَ خاطئٌ . فأجابَ الذي كانَ أعمى قائلاً : إن كانَ خاطئاً لستُ أعلمُ . إنما أعلمُ شيئاً واحداً إني كنتُ أعمى و الآنَ اُبصرُ . فقالوا لهُ أيضاً : ماذا صنعَ بكَ . كيفَ فتحَ عينيكَ . أجابهم : قد قلتُ لكمْ و لم تسمعوا . ماذا تريدونَ أن تسمعوا . ألعلكم أنتم تريدونَ أنْ تصيروا لهُ تلاميذ . فشتموهُ قائلينَ : أنتَ تلميذ ذاكَ ، و أما نحنُ فإننا تلاميذ موسى .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s23-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 24578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نحنُ نعلمُ أنَّ موسى كلـَّمهُ اللهُ . و أما هذا فلا نعلمُ مِن أينَ هوَ . أجابَ الرجلُ و قالَ لهم : إنَّ في هذا عجباً أنكم لستمْ تعرفونَ مِن أينَ هوَ ، و قد فتحَ عينيَّ ، ونعلمُ أنَّ اللهَ لا يسمعُ للخطاةِ . و لكنَّ إن كانَ أحدٌ يعبدُ اللهَ و يصنعُ إرادتهُ ، فلهذا يسمعُ . مُنذ الدهرِ لمْ يُسمعْ أنَّ أحداً فتحَ عيني مولودٍ أعمى، لو لمْ يكنْ هذا مِنَ اللهِ ، لم يقدِرْ أنْ يفعلَ شيئاً . أجابوا و قالوا لهُ : في الخطيةِ وُلدتَ أنتَ . بجملتكَ و أنتَ تُعلمنا . فأخرجوهُ خارجاً . فسمِعَ يسوع أنهم أخرجوه خارجاً ، فوجدَهُ و قالَ لهُ :",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s24-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أتؤمنُ بابنِ اللهِ . أجابَ و قالَ لهُ : مَن هوَ يا سيدي لأؤمنَ بهِ . فقالَ لهُ يسوع : قد رأيتهُ و هو الذي يتكلمُ معكَ . فقالَ أؤمنُ يا سيدي و سجدَ لهُ . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s24-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 25603,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 2152650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-almzmwr-w-alangyl-alahd-alraba-17-s24-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/04 المزمور و الإنجيل.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

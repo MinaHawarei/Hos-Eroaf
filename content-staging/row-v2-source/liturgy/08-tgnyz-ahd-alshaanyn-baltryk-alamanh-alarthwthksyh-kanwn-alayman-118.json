@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-alamanh-alarthwthksyh-kanwn-alayman-118",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأمانة الأرثوذكسية ( قانون الايمان )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alamanh-alarthwthksyh-kanwn-alayman-118-s118-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 118,
+            "shapeIndex": 1,
+            "shapeId": 122883,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "( بالحقيقةِ ) نؤمن بإله واحد ، الله الآب ، ضابطَ الكل ، خالق السماء و الأرض ، ما يُرى و ما لا يُرى . نؤمن بربٍ واحد، يسوع المسيح ، ابن الله الوحيد ، المولود من الآب قبل كل الدهور . نور من نور ، إله حق من إله حق ، مولود غير مخلوق ، مساوٍ للآب (فى الجوهر) ، الذى به كان كل شئ . هذا الذى من أجلنا نحن البشر ، و من أجل خلاصنا ، نزل من السماء ، و تجسد من الروح القدس ، و من مريم العذراء ، و تأنس .",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alamanh-alarthwthksyh-kanwn-alayman-118-s119-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/08 تجنيز احد الشعانين بالطريقة الحزايني.pptx",
+            "slide": 119,
+            "shapeIndex": 0,
+            "shapeId": 123906,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و صُلب عنا على عهد بيلاطُس البُنطى . تألَّم وقُبر. و قام من بين الأموات فى اليوم الثالث كما فى الكتب. و صَعِدَ إلى السماوات ، و جلس عن يمين أبيه ، و أيضاً يأتى فى مجدِهِ ، ليدين الأحياء و الأموات، الذى ليس لمُلْكِهِ إنقضاء .نعم نؤمن بالروح القدس، الرب المحيي، المنبثق من الآب، نسجد له و نمجده مع الآب و الابن . الناطق فى الأنبياء . و بكنيسة واحدة , مقدسة , جامعة , رسولية . و نعترف بمعمودية واحدة لمغفرة الخطايا ،",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

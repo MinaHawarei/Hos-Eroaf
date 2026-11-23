@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-w-ygalna-msthkyn-an-nkf-amam-hyklk-almkd-17",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و يجعلنا مستحقين أن نقف أمام هيكلك المُقدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-w-ygalna-msthkyn-an-nkf-amam-hyklk-almkd-17-s17-sh0-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيف آيتين إن إم إبشا إثرين أوهي إيراتين إمباى كيه إيه راذيون إثؤواب: ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-w-ygalna-msthkyn-an-nkf-amam-hyklk-almkd-17-s17-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و يجعلنا مستحقين أن نقف أمام هيكلك المُقدس ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

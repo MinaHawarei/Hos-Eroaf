@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-s179-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 179,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 762000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "أ بتشويس أو أورب ان غبرييل)",
+          "unresolved": {
+            "text": "الأحد الأول (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-s179-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 179,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2286000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "تين تي ني إمبي شيري تيسموس)",
+          "unresolved": {
+            "text": "الأحد الثانى ( ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-s179-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 179,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3810000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "تين إتشيسي إمموخين أو إم إبشا)",
+          "unresolved": {
+            "text": "الأحد الثالث (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-s179-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+            "slide": 179,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5334000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "إيليصافيت إسميسي إن أوشيري)",
+          "unresolved": {
+            "text": "الأحد الرابع ( ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

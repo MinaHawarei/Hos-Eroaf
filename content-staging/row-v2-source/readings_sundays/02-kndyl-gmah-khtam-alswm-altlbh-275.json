@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-altlbh-275",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الطلبة:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-altlbh-275-s275-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 275,
+            "shapeIndex": 0,
+            "shapeId": 280578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -4763
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\t    يا إله الأرواح والأجساد ورب القوات، إله كل عزاء، ملك جميع الملوك، سامع كل الذين يصرخون نحو معونتك. نحن عبيدك نسأل ونتضرع إليك، لكي تذكر عبيدك برحمتك الكثيرة، تعهدهم بخلاصك. أنزع عنهم كل مرض. أقمهم من رقاد أسقامهم. أنعم بهم على كنيستك معافين النفس والجسد والروح. أنهضهم لينطقوا بالمجد بمحبة البشر التي لأبنك الوحيد، هذا الذي تباركت معه ومع الروح القدس المحيي المساوي معك الآن وكل أوان وإلى دهر الدهور آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-alangyl-kbta-2-36",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -الإنجيل قبطى 2"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-alangyl-kbta-2-36-s36-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 36,
+            "shapeIndex": 1,
+            "shapeId": 34819,
+            "paragraphIndex": 0,
+            "leftEmu": 5724525,
+            "topEmu": 2060575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و إنشق حجاب الهيكل الى اثنين من فوق الى اسفل. و لما رأى قائد المئة القائم مقابله أنه قد اسلم الروح",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-alangyl-kbta-2-36-s36-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 36,
+            "shapeIndex": 2,
+            "shapeId": 34820,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 2060575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه بى كاطا بى طازما انتى بى ارفى  آف فوخ خين اسناف: يسيجين إى ابشوى إى اخرى. ايطاف ناف ذى انجى بى كاطانارخوس فى إيت أوهى إيراطف إم بيف إمثو جى أفتى امبى إبنفما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-alangyl-kbta-2-36-s36-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 36,
+            "shapeIndex": 4,
+            "shapeId": 34822,
+            "paragraphIndex": 0,
+            "leftEmu": 517525,
+            "topEmu": 23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الانجيل من مرقس ص 15 : 38 - 41",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-alangyl-kbta-2-36-s36-sh5-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/05 الساعة الحادية عشر من الجمعة العظيمة .pptx",
+            "slide": 36,
+            "shapeIndex": 5,
+            "shapeId": 34823,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϧ ⲡⲓⲕⲁⲧⲁⲡⲉⲧⲁϣⲙⲁ ⲛ̀ⲧⲉ ⲡⲓⲉⲣⲫⲉⲓ ⲁϥⲫⲱ' 'ⲉⲛ ϣ̀ⲛⲁⲩ : ⲓϣϫⲉⲛ ⲉ̀ⲡ̀ϯⲱⲓ ⲉ̀'̀ⲣⲍⲓ. ̀ Ⲉⲧⲁϥⲛⲁⲩ ⲇⲉ ⲛ̀ϫⲉ ⲡⲓⲉ̀ⲕⲁⲧⲟⲛⲧⲁⲣⲝⲟϣ ⲫⲍⲉⲧⲟ̀ϧⲓ ⲉ̀ⲣⲁⲧϥ ⲙⲡⲉϥⲙ̀ϧⲟ ϫⲉ ⲁϥ; ⲙ̀ⲡⲓⲡⲛ?ⲁ?: "
+        }
+      ]
+    }
+  ]
+}

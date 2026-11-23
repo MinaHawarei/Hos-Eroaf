@@ -1,0 +1,570 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أبوه كان قسيسمقامه رفيع ونفيسطاهر ورجل قديسبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طلب كزكريامن إله كل عطيةأن يرزقه ذريةبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أمه نسل الأبراربكت بدموع غزارفى عيد الرسل الأطهاربنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رأت فى رؤيا المناممن بشرها بغلامبطرس وبولس الكرامبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رزقت بهذا النذيروكان فصيح وقديرفى العلم والتبشيربنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رسمه البابا ثاؤناسفى رتبة الشماسفكاهن لقدس الأقداسبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اختارته السماءمدبرًا فرئيس آباءهو خاتم الشهداءبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "راعى صالح وأمينحصّن شعبه تحصينمن بدع المبتدعينبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "منهم أسقف أسيوطميليتوس مربوطبمجمع جمعه المغبوطبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويسوع فى رؤياه ناداهعن آريوس قد نهاهمن أنكر ابن اللهبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إياك يا قديستقبل أريوس قسيسده فيه روح إبليسبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأطاع لصوت السماءوجمع مجمع آباءفنَّدوا كل الآراءبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "حرموا آريوس حرمانمع حزب الشيطانوحفظوا لنا الإيمانبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "رأيت قوة إيسوسعلى كرسى مارمرقسفأبيت الجلوسبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طلبت من إله السماءأن تحقن الدماءوتكون آخر الشهداءبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أعطيت سؤل قلبكومضيت إلى ربكاختارك وأحبكبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لك يا أفا بيتروسيا راعى شعب إيسوسوموصلهم إلى الفردوسبنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s10-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لك يا قديسيا ابن القسيسيا حبر ونفيسبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s11-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لك يا مختاريا رئيس الأحباريا مؤتمن على الأسراربنيوت آفا بيتروس"
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s11-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوباك ثم طوباكأكسيوس أكسيوس أكسيوسيا من أكملت مسعاكبنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s12-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "أذكرنا يا أبانالنكمل مسعاناونحظى برجانا",
+          "unresolved": {
+            "text": "بنيوت آفا بيتروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "mdyh-albaba-btrs-khatm-alshhda-liturgical-unit-2-s12-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/مديح البابا بطرس خاتم الشهداء.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 25602,
+            "paragraphIndex": 1,
+            "leftEmu": 5029200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير اسمك في أفواهكل المؤمنينالكل يقولون يا الهالبابا بطرس أعنا أجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

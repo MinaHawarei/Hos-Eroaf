@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نياحة البابا مركيانوس البطريرك الثامن من بطاركة الكرازة المرقسية"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185-s185-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 185,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفيه أيضاً من سنة 152م تنيَّح الأب القديس مركيانوس البطريرك الثامن من بطاركة الكرسي المرقسي. وُلِدَ هذا القديس بالإسكندرية وتعلَّم بها، ولكثرة علمه جعلوه مديراً لمدرسة الإسكندرية اللاهوتية. وقد اشتهر بالفضيلة، فلما خلا الكرسي المرقسي بنياحة الأنبا أومانيوس، انتخبوه بطريركاً سنة 141م، فحقق آمال ناخبيه حيث اهتم بتعليم الشعب وحثهم على المثابرة أمام الاضطهاد الوثني",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185-s186-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 186,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " وبعد أن أقام على الكرسي عشر سنوات وشهرين تنيَّح بسلام ودُفن بالكنيسة المرقسية بالإسكندرية.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185-s186-sh0-p1",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 186,
+            "shapeIndex": 0,
+            "shapeId": 172034,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة صلواته فلتكن معنا. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alahd-althalth-10",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الثالث"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "3 طوبه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 96 : 6 ، 4 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 10244,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 3,
+            "shapeId": 10245,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أَخبرت السَّمَواتُ بعدلهِ ورأى جميعُ الشُّعوبِ مَجدَهُ. أضاءت بروقُهُ المَسْكُونَةَ، نظرت الأرضُ فتزلزلت."
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 4,
+            "shapeId": 10246,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4343400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s10-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 10,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s11-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا (3 : 1 ـ 21 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s11-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 12291,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s11-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 12292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكانَ إنسانٌ من الفرِّيسيِّينَ اسمهُ نيقوديموس، رئيسٌ لليهود. هذا أتى إلى يسوعَ ليلاً و قالَ لهُ: \" يا معلِّمُ، نعلمُ أنَّكَ قد أتيتَ من اللـه مُعلِّماً، لأنَّ ليسَ أحدٌ يقدرُ أن يعملَ هذه الآياتِ التي أنتَ تعملها إنْ لم يكُن اللـهُ معهُ \". أجابَ يسوع وقال لهُ: \" َّ َّ أقولُ لكَ: إنْ كانَ أحدٌ لا يُولدُ ثانيةً من فوقُ لا يقدرُ أنْ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s12-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يرى ملكوتَ اللـهِ \". قال لهُ نيقوديموس: \" كيف يمكنُ الإنسانُ أنْ يُولدَ ثانيةً بعد أن صارَ شيخاً ؟ ألعلهُ يقدر أنْ يدخلَ بطنَ أُمِّهِ ثانيةً ويُولدَ؟ \" أجابَ يسوعُ وقال لهُ:\" َّ َّ أقولُ لكَ إنْ كانَ أحدٌ لا يُولدُ من الماءِ والرَّوح لا يقدرُ أن يدخُلَ ملكوتَ اللـهِ. المولودُ من الجسدِ جسدٌ هو، والمولودُ من الرَّوح هو رُوحٌ. لا تتعجب أنِّي قلتُ لكَ: ينبغي أنْ تولَدوا مرةً ثانيةً. الرِّيحُ تَهُبُّ حيثُ تشاءُ، وتَسمعُ صوتَها، ولكنَّكَ لا تعلمُ من أين تأتي ولا إلى أين تذهبُ. هكذا كلُّ مولودٍ من الرُّوح \". أجابَ نيقوديموس وقال",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s13-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لهُ: \" كيفَ يُمكِنُ أنْ يكونَ هذا ؟ \" أجابَ يسوعُ وقالَ لهُ: \" أنتَ مُعلِّمُ إسرائيلَ و لستَ تعلَّمُ هذا !  أقولُ لكَ: إنَّنا إنَّما نتكـلَّمُ بما نَعلَمُ ونشـهَدُ بما رأينا، ولسـتُم تَقبَلونَ شـهادتنا. إنْ كُنـتُ قلتُ لكُم الأرضيَّاتِ ولستم تؤمنونَ، فكيف تؤمنونَ إنْ قُلتُ لكُم السَّماويَّاتِ؟ وليسَ أحدٌ صَعِدَ إلى السَّماءِ إلاَّ الذي نزل من السَّماءِ، ابنُ الإنسانِ الذي هو في السَّماءِ. وكما رَفعَ موسى الحيَّةَ في البَرِّيَّةِ هكذا يَنبغي أن يُرفَعَ ابنُ البشرِ، لكي ينال كُلُّ مَن يؤمنُ بهِ حياةٌ أبديِّةٌ. لأنَّهُ هكذا أحبَّ اللهُ العالمَ حتَّى بذلَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s14-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 15362,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ابنهُ الوحيدَ، لكي لا يَهلِكَ كُلُّ مَن يؤمنُ بهِ، بلْ تكونَ لهُ الحياةُ الأبديِّةُ. لأنَّهُ لم يُرسِل اللهُ ابنهُ إلى العالم ليَدينَ العالمَ، بلْ ليَخلُصَ بهِ العالمُ. الذي يؤمنُ بهِ لا يُدانُ، والذي لا يُؤمنُ بهِ قد دِينَ، لأنَّهُ لم يؤمنْ بِاسم ابنِ اللـهِ الوحيدِ. وهذه هيَ الدِّينونةُ: إنَّ النُّورَ قد جاءَ إلى العالمِ، وأحبَّ النَّاسُ الظُّلمةَ أكثرَ من النُّورِ، لأنَّ أعمالهُم كانت شرِّيرةً. لأنَّ كُلَّ مَن يعملُ الشرَّ يُبغِضُ النُّورَ، ولا يأتي إلى النُّورِ، لئلاَّ توبَّخَ أعمالُهُ. لأنَّها شريرةٌ. وأمَّا من يصنعُ َّ فيُقبِلُ إلى النُّورِ، لكي تظهرَ أعمالُهُ أنَّها باللهِ معمولةٌ \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alahd-althalth-10-s14-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أحاد/02 قراءات باكر.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

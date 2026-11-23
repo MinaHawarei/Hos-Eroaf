@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح عيد البشارة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1- أبدأ باسم الله القدوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh0-p1",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 152400,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  (في إيتاف اتشى ساركس خين تي بارثينوس)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh2-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "2- المجد للآب خالقنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh3-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 3733800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "3-المجد للقوة السمائية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh4-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 155222,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-ayd-albsharh-mdayh-ayd-albsharh-17-s17-sh5-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/04 توزيع عيد البشارة.pptx",
+            "slide": 17,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 5190067
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ألحان التمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

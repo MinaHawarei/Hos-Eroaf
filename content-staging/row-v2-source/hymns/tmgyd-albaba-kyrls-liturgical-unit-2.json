@@ -1,0 +1,851 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tmgyd-albaba-kyrls-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رشح للأسقفية فغادر الاكليريكية مفضلا البريةبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فضل حياة الخلوة سلك طريقها كربة أعطاه الله حكمةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أشفق عليه الأباء صلي القديس برجاء ساندته عناية السماءبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خرج الرهبان السبعة فوهب نفسه لخدمة للذين طردوه بالقوةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و لما جاء الحين رجع الرهبان فرحين إلى ديرهم مسرعينبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلي في الطاحونة باكر و عشية أعطاه الله معونةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أرشده عمانوئيل قام بعمل جليل في دير الأنبا صموئيلبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اختارته عناية اللـه ليكون راعي الرعاة كان يبكي بمرارةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "عظيم في جهاده حكيم في إرشاده اختاره الرب الههبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سمع قول الرسول ووبخ الكسول خدم نفسه البتولبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أشفق علي القطيع لم يتركه يضيع رافقه بقلب وديعبنيوت أفا كيرلس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لم يخطب ود المادحين أرشد المنافقينكان الرجل الأمينبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "متضع بالحقيقة محب للخليقة صديق الملائكةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قام وقت الأسحار في القوة و الأمراض ليسبح رب القواتبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اللـه اشتم صلواته وبخوره مع أصوامه قبلها قدامهبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "السلام لرجل الصلاه السلام لمحب الاله و قابل الخطاهبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لأرميا الجديد صاحب النسك الشديد ذو الدموع و التنهيدبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s10-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نلت نعمة موسي وكهنوت هارون و حكمة سولومونبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s11-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الي النور هدانا لصداقة مارمينا و كنيسته بناهابنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s11-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "في مدة قصيرة قام بأعمال كثيرة بمعونة رب الخليقةبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s12-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بني الكاتدرائية و كنائس كثيرة لنشر المسيحيةبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s12-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بأعجوبة أعاد لنا رفات حبيبنا مارمرقس كاروزنابنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s13-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المساكين أعطاهم المرضي شافاهم الحزاني عزاهمبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s13-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أحب أهل الحبشة راعى الكنيسةعاملهم بمحبةبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s14-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في كنيسة الزيتون ظهرت الأم البتول في عهد الراعى الحنونبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s14-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بيده عمل الميرون بين المؤمنين من بعد طول السنينبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s15-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سمي انتقال الأبرار الي السماء اسفار طلب رب الأنواربنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s15-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ترك وثيقة ان يدفن في ديره بجوارشفيعهبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s16-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "دعته السماء فلبي النداء و رحل للآباءبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s16-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "في ساعة إنتقاله قال الرب يرعاكم و اكمل جهادهبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s17-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اذكر وحدة الإيمان وأذكرنا في كل اوان أمام الله الديانبنيوت أفا كيرلس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s17-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا ابناء التسبيحأنظموا اليوم مديحلحبيب يسوع المسيحبنيوت أفا كيرلس"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s18-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "طوباك ثم طوباكأيها الحبر المأنوسالملائكة ترتل لكأكسيوس اكيوس أكسيوس"
+        },
+        {
+          "id": "tmgyd-albaba-kyrls-liturgical-unit-2-s18-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد البابا كيرلس.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير اسمك فى افواه كل المؤمنين الكل يقولون يا اله البابا كيرلس اعنا اجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

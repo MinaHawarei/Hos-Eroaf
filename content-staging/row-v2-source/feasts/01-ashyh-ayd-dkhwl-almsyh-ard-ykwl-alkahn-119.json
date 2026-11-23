@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-dkhwl-almsyh-ard-ykwl-alkahn-119",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-ykwl-alkahn-119-s119-sh0-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/01 عشية عيد دخول المسيح ارض مصر فى الخماسين.pptx",
+            "slide": 119,
+            "shapeIndex": 0,
+            "shapeId": 114690,
+            "paragraphIndex": 0,
+            "leftEmu": 3276600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-ykwl-alkahn-119-s119-sh1-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/01 عشية عيد دخول المسيح ارض مصر فى الخماسين.pptx",
+            "slide": 119,
+            "shapeIndex": 1,
+            "shapeId": 114691,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه آ أوأون إنني إستي تيريون إنتيه نين إبسيشي أووه مارين إير إب إمبشا إنشوبي او مونون إنريف صوتيم آللا إنريف إريى أون إننيك أو آه صاهني إثؤواب كاطا إبتي ماتي إمفنوتي بيك يوت إن أغاثوس فاي إيتيك إك إسمارؤوت نيماف نيم بي ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-ykwl-alkahn-119-s119-sh2-p0",
+          "source": {
+            "file": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/01 عشية عيد دخول المسيح ارض مصر فى الخماسين.pptx",
+            "slide": 119,
+            "shapeIndex": 2,
+            "shapeId": 114692,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 681038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و افتح حواس نفوسنا و لنستحق أن نكون ليس فقط سامعين بل عاملين أيضاً بأوامرك المُقدَّسة كمسرة الله أبيك الصالح هذا الذي أنت مُبارك معه، مع الروح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار 24 بشنس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-s177-sh1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 177,
+            "shapeIndex": 1,
+            "shapeId": 172035,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجىء العائلة المقدسة الى مصر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-s177-sh1-p1",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 177,
+            "shapeIndex": 1,
+            "shapeId": 172035,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نياحة حبقوق النبي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-s177-sh1-p2",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 177,
+            "shapeIndex": 1,
+            "shapeId": 172035,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 2057400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إستشهاد الراهب القديس بشنونة المقاري",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-s177-sh2-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 177,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-s177-sh3-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 177,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المحير (أبنشويس)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

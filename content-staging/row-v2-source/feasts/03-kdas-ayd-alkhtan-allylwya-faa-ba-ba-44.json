@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الليلويا فاى بى بى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s44-sh0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 44,
+            "shapeIndex": 0,
+            "shapeId": 43010,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 76200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب في الأعياد و كلَّ أيام الإفطار (مز 117 : 24- 26)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s44-sh2-r0-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ. Ⲫⲁⲓ ⲡⲉ ⲡⲓⲉ̀ϩⲟⲟⲩ ̀ⲉⲧⲁ Ⲡ̅ⲟ̅ⲥ ;ⲁⲙⲓⲟϥ: ⲙⲁⲣⲉⲛ;ⲉⲗⲏⲗ ̀ⲛⲧⲉⲛⲟ̀ⲩⲛⲟϥ"
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s44-sh2-r0-c0-p1",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲙⲙⲟⲛ ̀ⲛϧⲏⲧϥ:"
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s44-sh2-r1-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا هذا هو اليوم الذي صَنَعهُ الرب، فلنفرح ونبتهج فيهِ،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s44-sh2-r1-c1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 44,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا: فاى بيه بي إيهوؤو إيطا إبتشويس ثاميوف: مارين ثيه ليل إنتين أونوف إممون إنخيتف:",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s45-sh0-r0-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲱ̀ Ⲡ̀̅ⲟ̅ⲥ ⲉⲕⲉ̀ⲛⲁϩⲙⲉⲛ: ⲱ̀ Ⲡ̀̅ⲟ̅ⲥ ⲉⲕⲉ̀ⲥⲟⲩⲧⲉⲛ ⲛⲉⲛⲙⲱⲓⲧ: ̀ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ̀ⲛϫⲉ ⲫⲏⲉ̀;ⲛⲏⲟⲩ ϧⲉⲛ ̀ⲫⲣⲁⲛ ⲙ̀Ⲡ̀̅ⲟ̅ⲥ: ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s45-sh0-r1-c0-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ خلصنا، يا رب سهِّل سُبُلنا، مبارك الآتي باسم الرب، هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-allylwya-faa-ba-ba-44-s45-sh0-r1-c1-p0",
+          "source": {
+            "file": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+            "slide": 45,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "او إبتشويس إيك إيه ناهمين: او إبتشويس إيك إيه سوتين نين مويت: إف إسماروؤت إنچيه في إثنيّو خين إفران إم إبتشويس: الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

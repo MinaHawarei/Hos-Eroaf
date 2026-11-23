@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-sfr-alrwya-tyn-awwsht-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "تين أؤوشت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-sfr-alrwya-tyn-awwsht-1-s1-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 5867400,
+            "topEmu": 2760663
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسجد لآب النور، وإبنه الوحيد، والروح المعزي، الثالوث المساوي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-tyn-awwsht-1-s1-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 1028,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2770188
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين أوؤشت إمفيوت إمبى أوؤينى: نيم بيف شيرى إمونوجينيس: نيم بى إبنفما إمباراكليتون: تى إترياس إن أوموسيوس.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-sfr-alrwya-tyn-awwsht-1-s1-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 1,
+            "shapeIndex": 5,
+            "shapeId": 1031,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲟ̀ⲩⲱϣⲧ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲙ̀ⲡⲓⲟ̀ⲩⲱⲓⲛⲓ: ⲛⲉⲙ ⲠⲉϥϢⲏⲣⲓ ⲙ̀ⲙⲟⲛⲟⲅⲉⲛⲏⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ "
+        },
+        {
+          "id": "03-sfr-alrwya-tyn-awwsht-1-s1-sh5-p1",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/03 سفر الرؤيا.pptx",
+            "slide": 1,
+            "shapeIndex": 5,
+            "shapeId": 1031,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "  ⲙ̀Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: )Ⲧ̀ⲣⲓⲁⲥ ⲛ̀ⲟⲙⲟⲟⲩⲥⲓⲟⲥ"
+        }
+      ]
+    }
+  ]
+}

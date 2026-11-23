@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alghrwb-knt-aklmhm-kanwa-ykatlwnny-batla-18",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "كنت أكلمهم كانوا يقاتلونني باطلا."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alghrwb-knt-aklmhm-kanwa-ykatlwnny-batla-18-s18-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 16386,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كنت أكلمهم كانوا يقاتلونني باطلا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-knt-aklmhm-kanwa-ykatlwnny-batla-18-s18-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 830263
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-knt-aklmhm-kanwa-ykatlwnny-batla-18-s18-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-knt-aklmhm-kanwa-ykatlwnny-batla-18-s18-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

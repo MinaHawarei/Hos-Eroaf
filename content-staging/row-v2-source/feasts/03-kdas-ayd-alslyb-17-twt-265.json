@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-17-twt-265",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "17 توت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-17-twt-265-s265-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 265,
+            "shapeIndex": 1,
+            "shapeId": 256003,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 64 : 1 ، 2 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-17-twt-265-s265-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 265,
+            "shapeIndex": 2,
+            "shapeId": 256004,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-17-twt-265-s265-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 265,
+            "shapeIndex": 3,
+            "shapeId": 256005,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لك ينبغي التسبيحُ يا اللهُ في صهيون . و لك توفى النذورُ في أورشليمَ . استمع يا اللهُ صلواتي . لأنه إليك يأتي كلُ بشرٍ . "
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-17-twt-265-s265-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 265,
+            "shapeIndex": 4,
+            "shapeId": 256006,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4273550
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-17-twt-265-s265-sh5-p0",
+          "source": {
+            "file": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+            "slide": 265,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

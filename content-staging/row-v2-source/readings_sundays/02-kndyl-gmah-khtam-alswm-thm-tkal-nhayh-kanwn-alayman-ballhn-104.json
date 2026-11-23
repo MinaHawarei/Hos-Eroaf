@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-thm-tkal-nhayh-kanwn-alayman-ballhn-104",
+  "family": "readings_sundays",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم تقال نهاية قانون الإيمان باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-tkal-nhayh-kanwn-alayman-ballhn-104-s104-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 104,
+            "shapeIndex": 0,
+            "shapeId": 105474,
+            "paragraphIndex": 0,
+            "leftEmu": 365125,
+            "topEmu": 730250
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ''ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ' ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ ."
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-tkal-nhayh-kanwn-alayman-ballhn-104-s104-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 104,
+            "shapeIndex": 1,
+            "shapeId": 105475,
+            "paragraphIndex": 0,
+            "leftEmu": 6248400,
+            "topEmu": 2551113
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و ننتظرُ قيامة الأموات، وحياة الدهر الآتى. آمين"
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-tkal-nhayh-kanwn-alayman-ballhn-104-s104-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 104,
+            "shapeIndex": 2,
+            "shapeId": 105476,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 2551113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين جوشت إيڤول خا إت هينتي آناسطاسيس إنتيه نى ريفموؤوت: نيم بي أونخ إنتيه بى إيه أون إثنيو آمين .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدء قداس الكلمة (قداس الموعوظين)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية:",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p2",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 838200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم تبدأ صلوات الأجبية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 5784850,
+            "topEmu": 2366010
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لحن البركة (تين أوأوشت)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 3498850,
+            "topEmu": 2366010
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيريه ماريا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 2366010
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلامُ لمريم الملكة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh5-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 4805848,
+            "topEmu": 5789141
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثالثة وسادسة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh6-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 6,
+            "shapeId": 18448,
+            "paragraphIndex": 0,
+            "leftEmu": 4580423,
+            "topEmu": 4078288
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى الأحاد و السبوت تصلى:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh7-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 7,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 483703,
+            "topEmu": 5776288
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثالثة للنوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh8-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+            "slide": 18,
+            "shapeIndex": 8,
+            "shapeId": 18452,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى الاثنين الأول و جمعة ختام الصوم تصلى:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

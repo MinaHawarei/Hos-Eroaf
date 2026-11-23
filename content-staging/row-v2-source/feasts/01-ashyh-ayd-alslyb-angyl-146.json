@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alslyb-angyl-146",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "إنجيل:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-angyl-146-s146-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 146,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 914400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "17 توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-angyl-146-s146-sh1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 146,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "18 توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-angyl-146-s146-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 146,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 3800947
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "19 توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-angyl-146-s146-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 146,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 5257047
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "10 برمهات",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

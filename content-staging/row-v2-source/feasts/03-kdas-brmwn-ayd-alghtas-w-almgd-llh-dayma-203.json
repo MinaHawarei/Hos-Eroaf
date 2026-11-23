@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-brmwn-ayd-alghtas-w-almgd-llh-dayma-203",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-brmwn-ayd-alghtas-w-almgd-llh-dayma-203-s203-sh0-p0",
+          "source": {
+            "file": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+            "slide": 203,
+            "shapeIndex": 0,
+            "shapeId": 199682,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الشَّعبَ بها."
+        }
+      ]
+    }
+  ]
+}

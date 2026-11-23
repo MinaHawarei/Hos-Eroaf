@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-mn-aamws-alnba-s-8-9-12-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من عاموس النبى ص 8 : 9 - 12"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-aamws-alnba-s-8-9-12-26-s26-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 26,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و يكون فى ذلك اليوم ، يقول السيد الرب تغيب الشمس وقت الظهيرة و يظلم النور على الأرض فى النهار و أحول أعيادكم نوحاً و جميع تسابيحكم رثاء ، و أجعل على كل حقوٍ مسحاً و على كل رأس قرحاً ، و أجعله مثل حزن الحبيب و الذين معه كمثل يوم الحزن . هوذا ستأتى أيام ، يقول السيد الرب أنى أرسل غلاءاً على الأرض و ليس هو غلاء إلى الخبز ، أو غلاء إلى الماء ، بل هو غلاء إلى إستماع كلمة الرب ، فتتحول المياه إلى قاع"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-aamws-alnba-s-8-9-12-26-s27-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 27,
+            "shapeIndex": 0,
+            "shapeId": 14338,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "البحر ، و يجرون من الشمال إلى المشرق و يطلبن كلمة الرب فلا يجدونها ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-aamws-alnba-s-8-9-12-26-s27-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 14339,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 1557338
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

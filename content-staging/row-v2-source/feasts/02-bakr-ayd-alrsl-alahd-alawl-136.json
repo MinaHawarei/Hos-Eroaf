@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-alahd-alawl-136",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الاحد الاول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-alahd-alawl-136-s136-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 138243,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مز 30: 26، 19",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-alahd-alawl-136-s136-sh2-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 136,
+            "shapeIndex": 2,
+            "shapeId": 138244,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-alahd-alawl-136-s136-sh3-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 136,
+            "shapeIndex": 3,
+            "shapeId": 138245,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أحبُّوا الربَّ يا جميعَ قديسيه، لأنَّ الربَّ يحفظُ الأُمناء . ما أعظمَ جُودَك ياربُّ الذي ذَخَرتَهُ للذينَ يَخافونَك."
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-alahd-alawl-136-s136-sh4-p0",
+          "source": {
+            "file": "21 عيد الرسل/02 باكر عيد الرسل.pptx",
+            "slide": 136,
+            "shapeIndex": 4,
+            "shapeId": 138246,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4873625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-ykwl-alshab-61",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-ykwl-alshab-61-s61-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/02 رفع بخور باكر احد الرفاع.pptx",
+            "slide": 61,
+            "shapeIndex": 0,
+            "shapeId": 65538,
+            "paragraphIndex": 0,
+            "leftEmu": 533400,
+            "topEmu": -152400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-ykwl-alshab-61-s61-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/02 رفع بخور باكر احد الرفاع.pptx",
+            "slide": 61,
+            "shapeIndex": 1,
+            "shapeId": 65539,
+            "paragraphIndex": 0,
+            "leftEmu": 1695450,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريه ليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-ahd-alrfaa-ykwl-alshab-61-s61-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/02 رفع بخور باكر احد الرفاع.pptx",
+            "slide": 61,
+            "shapeIndex": 2,
+            "shapeId": 65540,
+            "paragraphIndex": 0,
+            "leftEmu": 6376988,
+            "topEmu": 863600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا ربُّ ارحَمْ ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

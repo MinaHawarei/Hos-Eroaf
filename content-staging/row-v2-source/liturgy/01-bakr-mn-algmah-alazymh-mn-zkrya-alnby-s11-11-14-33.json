@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من زكريا النبي ص11: 11-14"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-s33-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196752,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲟϩ ⲁⲩⲉ̀ⲙⲓ ̀ⲛϫⲉ ⲛⲓ,ⲁⲛⲁⲛⲉⲟⲥ: ⲛⲓⲉⲥⲱⲟⲩ ̀ⲉⲧⲟⲩⲁ̀ⲣⲉϩ ̀ⲉⲣⲱⲟⲩ: ϫⲉ ⲟⲩⲥⲁϫⲓ ̀ⲛⲧⲉ Ⲡ̀(ⲟⲓⲥ ⲡⲉ"
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-s33-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196752,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وعلم الكنعانيون، الأغنام التي يحرسونها، إنها كلمة الرب"
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-s33-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1196752,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أووه أڤئيمي إنچيه ني كانانيؤس: ني إسوؤو إيطو آريه إيروؤو: چيه أوو صاچي إنتيه إبتشويس بيه"
+        }
+      ]
+    }
+  ]
+}

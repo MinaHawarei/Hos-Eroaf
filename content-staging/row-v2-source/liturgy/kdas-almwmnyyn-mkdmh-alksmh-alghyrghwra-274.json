@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-mkdmh-alksmh-alghyrghwra-274",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة القسمة الغيرغورى"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-mkdmh-alksmh-alghyrghwra-274-s274-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 274,
+            "shapeIndex": 0,
+            "shapeId": 268290,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -23813
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن مقدمة القسمة: ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-mkdmh-alksmh-alghyrghwra-274-s274-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 274,
+            "shapeIndex": 2,
+            "shapeId": 268292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيننيب بيسنوتير بي ماى رومي إن آغاثوس. بي ريف تانخو إنتي نين إبسيشي إفنوتي فيئيتافتيف إم مين إمموف إنسوتي خارون إثفي نيننوفي. فيئيتي إيفول هيتين إب آشاى إنتي بيف ناي أف فول أيقول إنتي ميتجاجي إنتي ني رومي بي",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "kdas-almwmnyyn-mkdmh-alksmh-alghyrghwra-274-s274-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/قداس المؤمنيين.pptx",
+            "slide": 274,
+            "shapeIndex": 3,
+            "shapeId": 268293,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا سيدنا ومخلصنا محب البشر الصالح محيي أنفسنا يا الله الذي أسلم ذاته عنا خلاصاً من أجل خطايانا الذي بكثرة رحمته حل عداوة البشر أيها الإله",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

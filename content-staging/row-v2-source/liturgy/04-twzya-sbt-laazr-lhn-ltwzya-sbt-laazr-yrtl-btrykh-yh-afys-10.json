@@ -1,0 +1,1957 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن لتوزيع سبت لعازر (يُرتل بطريقة \"چيه إفيسماروؤت\" أو لحن \"بي أوُيْك\")"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s10-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲗⲁⲍⲁⲣⲟⲥ ̀ⲁⲙⲟⲩ ̀ⲉⲃⲟⲗ: Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲙⲟⲩ) ̀ⲉⲣⲟⲕ: ϧⲉⲛ ⲧⲉϥⲫⲱⲛⲓ ̀ⲛⲣⲉϥⲧⲁⲛϧⲟ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ̀ⲁⲙⲟⲩ ̀ⲉⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s10-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\"لعازر هلم خارجاً،\" المسيح دعاك، بصوته المحييقائلاً، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s10-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1295400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لازاروس آموو إيڤول: بي إخريستوس أفموتي إيروك: خين تيف فوني إنريف طانخو: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s10-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s10-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 10,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 1828800,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s11-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲗⲁⲍⲁⲣⲟⲥ ⲁϥⲙⲟϩ ⲟⲩⲟϩ ⲁⲩ,ⲁϥ: ϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ ⲛ̀ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲁ̀ )ⲥ̀ⲙⲏ ⲛ̀ⲧⲉ Ⲡ̀(ⲟⲓⲥ ⲫⲟϩ ϣⲁⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s11-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لعازر مات ووُضع، في القبر أربعة أيام، صوت الرب بلغ إليه، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s11-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لازاروس أفموه أووه أڤكاف: خين بي إمهاڤ إن إفطوو إن إيهوؤو: آ تي إسمي إنتيه إبتشويس فوه شاروف: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s11-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s11-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s12-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲙⲏϣ ⲉ̀ⲧⲁⲩ;ⲱⲟⲩ) ⲙ̀ⲙⲁⲩ: ⲉ;ⲣⲟⲩⲛⲟⲙ) ⲛ̀ⲧⲉϥⲥⲱⲛⲓ: ⲁⲩⲥⲱⲧⲉⲙ ⲙ̀Ⲡ̀(ⲟⲓⲥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s12-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الجموع الذين إجتمعوا هناك، ليعزوا أخته، سمعوا الرب قائلاً، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s12-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني ميش إيطاڤ ثؤوتي إمماڤ: إثرو نومتي إنتيف صوني: أڤ صوتيم إم إبتشويس: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s12-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s12-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲉϫⲉ Ⲙⲁⲣ;ⲁ ⲙ̀Ⲡⲉⲛ(ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲁ̀ ⲛⲁⲕ,ⲏ ⲙ̀ⲡⲁⲓⲙⲁ: ⲛⲁⲣⲉⲡⲁⲥⲟⲛ ⲙⲟⲩ ⲁⲛ ⲁⲗⲗⲁ )ⲛⲁⲉ̀ⲙⲓ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقالت مرثا لربنا يسوع، لو كنت ههنا لم يموت أخي، بل انا أعلم أنك تدعو، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيه چيه مارثا إم بين تشويس إيسوس: آ ناك كي إم بايما: ناريه باصون موو أن أللا تي نا إيمي: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s13-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s13-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s14-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲉϫⲁϥ ⲛⲁⲥ ⲛ̀ϫⲉ Ⲡⲉⲛ(ⲟⲓⲥ: ϫⲉ ⲁ̀ⲣⲉϣⲁⲛ ⲛⲁϩ) ⲛ̀ϧⲏⲧ: ⲓⲥ ϩⲏⲡⲡⲉ )ⲛⲁⲙⲟⲩ) ⲉ̀ⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s14-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فقال لها ربنا، \"إن آمنتِ بي، ها هوذا أدعوه، لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s14-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بيه جاف ناس إنچيه بين تشويس: چيه آريشان ناهتي إنخيت: يس هيببيه تي ناموتي إيروف: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s14-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s14-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s15-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲓⲛⲁϩ) ϫⲉ ⲛ̀;ⲟⲕ ⲡⲉ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩ): ⲫⲏⲉ̀ⲧⲉⲟⲩⲟⲛ ϣ̀ϫⲟⲙ ⲙ̀ⲙⲟⲕ: ⲉ;ⲣⲉⲕⲙⲟⲩ) ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲧⲉⲕϫⲟⲙ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s15-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "\"آمنت أنك أنت هو إبن الله، تستطيع أن، تدعوه بقوتك، لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s15-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيناهتي چيه إنثوك بيه إبشيري إم إفنوتي: في إيتيه أوو أون إشجوم إمموك: إثريك موتي إيروف خين تيك جوم: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s15-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s15-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s16-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϫⲟⲧⲟⲩ ⲁϥϥⲁⲓ ⲛ̀ⲛⲉϥⲃⲁⲗ: ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁ;ⲟⲥ: ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲓϣ) ⲛ̀ⲥ̀ⲙⲏ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s16-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لما قال هذا رفع عينيه، إلى فوق نحو أبيه الصالح، صارخاً بصوت عظيم، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s16-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ناي إيطاف جوطو أف فاي إن نيف ڤال: إيه إبشوي ها بيف يوت إن آغاثوس: إفئوش إيڤول خين أوو نيشتي إن إسمي: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s16-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s16-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s17-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 304800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲓⲗⲉⲅⲉⲟⲛ ⲉ̀ⲧⲁⲩⲥⲟⲛϩ ⲙ̀ⲙⲟϥ: ϧⲉⲛ ⲟⲩⲙⲉⲧⲃⲱⲕ ⲙ̀ⲡⲓⲓ̀ⲧⲁⲣⲧⲁⲣⲟⲥ: ⲡⲉϫⲱⲟⲩ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ ⲉ;ⲛⲁ ϫⲉ ⲡⲁⲓⲥⲁϫⲓ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s17-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 304800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جنود الشر الذين أوثقوه، في عبودية أسفل السافلين، قائلين \"مَنْ هو هذا المتكلم، لعازر هلم خارجاً.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s17-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 304800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني ليجيؤن إيطاڤ صونه إمموف: خين أوو ميت ڤوك إمبي إي طار طاروس: بيه جوؤو چيه نيم بيه فاي إثنا چيه باي صاچي: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s17-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s17-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s18-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 17206,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ ⲉ̀ⲧⲁ ⲧⲉϥⲥ̀ⲙⲏ: ⲁϥⲕⲱϣ ⲛ̀ϩⲁⲛⲡⲉⲇⲏⲥ ⲛ̀ⲛⲓⲣⲉϥⲥⲱⲛϩ: ϫⲉ ⲁϥϫⲟⲥ ⲛⲁϥ ϧⲉⲛ ⲟⲩⲙⲉⲧⲁⲧϩⲟ): ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s18-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 17206,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مَنْ هو الذي صوته، كسر قيود المربوطين، وقال له بغير خوف، لعازر هلم خارجاً.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s18-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 17206,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "چيه نيم بيه فاي إيطا تيف إسمي: أفكوش إنهان بيذيس إنني ريف صونه: چيه أفجوس ناف خين أوو ميت أتهوتي: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s18-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s18-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s19-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲱⲟⲩⲛⲟⲩ ,ⲁϥ ⲙ̀ⲙⲟϥ ⲟⲩⲟϩ ⲉⲛⲫⲱⲧ: ⲫⲁⲓ ⲡⲉ ⲫⲏⲉⲧⲧⲁⲛϧⲟ ⲛ̀ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲁϥ) ⲛ̀ⲧⲉϥⲥ̀ⲙⲏ ⲟⲩⲟϩ ⲁϥϩⲟⲛϩⲉⲛ ⲙ̀ⲙⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s19-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قوموا لنتركه ونهرب، لأن هذا هو محيي الأموات، أعلن صوته وأمره، لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s19-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوؤو نوو كاف إمموف أووه إنفوت: فاي بيه في إت طانخو إنني ريف موؤوت: أفتي إنتيف إسمي أووه أفهون هين إمموف: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s19-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s19-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 19,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 2743200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s20-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲁⲧⲟⲧϥ Ⲗⲁⲍⲁⲣⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲃⲟⲗ: ⲉϥⲙⲏⲣ ⲛ̀ⲟⲩⲥⲟⲇⲁⲣⲓⲟⲛ: ϧⲉⲛ ⲡ̀ϫⲓⲛ;̀ⲣⲉ Ⲡ̀(ⲟⲓⲥ ⲙⲟⲩ) ⲉ̀ⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s20-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فخرج لعازر لوقته، مربوطاً بعمامة، عندما دعاه الرب قائلاً، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s20-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صا طوتف لازاروس أفئي إيڤول: إفمير إنؤو صو ذاريون: خين إبچين إثريه إبتشويس موتي إيروف: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s20-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s20-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s21-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲛⲏⲉ̀ⲧⲁⲩⲓ̀ ϩⲁ Ⲙⲁⲣⲓⲁ: ⲁⲩⲛⲁϩ) ⲉ;ⲃⲉ ⲛⲏⲉ̀ⲧⲁⲩⲁⲓⲧⲟⲩ: ⲛⲉⲙ ⲉ;ⲃⲉ )ⲥ̀ⲙⲏ ⲉ̀ⲧⲁⲩⲥⲟ;ⲙⲉⲥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s21-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأولئك الذين أتوا إلى مريم، أمنوا من أجل ما صنع، ومن أجل الصوت الذي سمعوه، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s21-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 21,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ني إيطاڤئي ها ماريا: أڤناهتي إثڤيه ني إيطاڤ أيطو: نيم إثڤيه تي إسمي إيطاڤ صوثميس: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s21-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s21-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 21,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s22-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉⲛ;ⲱⲟⲩ) ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϩⲱⲥ: ⲙ̀Ⲡⲉⲛ(ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ: ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲙ̀ⲫⲏⲉ̀ⲧⲁϥϫⲟⲥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s22-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنجتمع ونسبح، ربنا يسوع المسيح، ونصرخ لمَنْ قال، \"لعازر هلم خارجاً.\"",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s22-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارين ثوؤوتي أووه إنتين هوس: إمبين تشويس إيسوس بي إخريستوس: تين أوش إيڤول إمفي إيطاف جوس: چيه لازاروس آموو إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s22-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s22-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 22,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s23-sh0-r0-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲭⲱ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲁ̀ⲛⲟⲙⲓⲁ: ⲟⲩⲟϩ ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲥⲱⲧⲏⲣⲓⲁ: ϩⲓⲧⲉⲛ ⲛⲉⲛⲧⲱⲃϩ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲛ̀ⲧⲉ ⲧⲉⲛ(ⲟⲓⲥ ⲛ̀ⲛⲏⲃ )ⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ."
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s23-sh0-r1-c0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إغفر لنا آثامنا، وأعطنا خلاصاً، بطلبات وشفاعات، سيدتنا كلنا القديسة مريم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s23-sh0-r1-c1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 695325,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كو نان إيڤول إن نين آنوميا: أووه موي نان إنؤو صوتيريا: هيتين نين طوبه نيم نين إبريسڤيا: إنتيه تين تشويس إن نيب تي آجيا ماريا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s23-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-twzya-sbt-laazr-lhn-ltwzya-sbt-laazr-yrtl-btrykh-yh-afys-10-s23-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/04 توزيع سبت لعازر.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 7696200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثانية عشر -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-s39-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 1,
+            "shapeId": 34819,
+            "paragraphIndex": 0,
+            "leftEmu": 250825,
+            "topEmu": 3968750
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "كرسيك يا الله إلى دهر الدهور، قضيب الإستقامة  هو قضيب ملكك.المر و الميعة و السليخة من ثيابك. "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-s39-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 2,
+            "shapeId": 34820,
+            "paragraphIndex": 0,
+            "leftEmu": 1547813,
+            "topEmu": 3203575
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 6:44 ،8",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-s39-sh3-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 3,
+            "shapeId": 34821,
+            "paragraphIndex": 0,
+            "leftEmu": 303213,
+            "topEmu": 1025525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "جعلونى فى جب سفلي . فى مواضع مظلمة و ظلال الموت. و ان سلكت فى وسط ظلال الموت فلا أخشى من الشر لأنك معى . "
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-s39-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 4,
+            "shapeId": 34822,
+            "paragraphIndex": 0,
+            "leftEmu": 989013,
+            "topEmu": 260350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 88 : 6 , و المزمور 23 : 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-s39-sh5-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/06 الساعة الثانية عشر من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 5,
+            "shapeId": 34823,
+            "paragraphIndex": 0,
+            "leftEmu": -71438,
+            "topEmu": 5759450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

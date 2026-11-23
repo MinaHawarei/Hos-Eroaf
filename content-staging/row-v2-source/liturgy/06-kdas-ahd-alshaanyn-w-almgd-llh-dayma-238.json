@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-w-almgd-llh-dayma-238",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-w-almgd-llh-dayma-238-s238-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 238,
+            "shapeIndex": 0,
+            "shapeId": 228354,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "داود الآتية باسم الرب . أوصنا في الأعالي . فدخل يسوع أورشليم إلى الهيكل و لما نظر حوله إلى كل شئ إذ كان الوقت قد أمسى ، خرج إلى بيت عنيا مع الإثنى عشر . "
+        }
+      ]
+    }
+  ]
+}

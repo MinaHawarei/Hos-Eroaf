@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "and-dkhwl-alab-alaskf-and-dkhwl-alab-alaskf-ala-albyah-yrtl-al-1",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "عند دخول الآب الأسقف إلى البِيَعَة يرتل الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "and-dkhwl-alab-alaskf-and-dkhwl-alab-alaskf-ala-albyah-yrtl-al-1-s1-sh1-r0-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان/عند دخول الآب الأسقف.pptx",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 893763,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ̀ⲁⲗⲏ;ⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ̀ⲛⲁ̀ⲅⲁ;ⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ;ⲟⲩⲁⲃ: ϫⲉ (ⲁⲕⲓ̀) ⲁⲕⲥⲱ) ̀ⲙⲙⲟⲛ."
+        },
+        {
+          "id": "and-dkhwl-alab-alaskf-and-dkhwl-alab-alaskf-ala-albyah-yrtl-al-1-s1-sh1-r1-c0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان/عند دخول الآب الأسقف.pptx",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 893763,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك (أتيت) و خلصتنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "and-dkhwl-alab-alaskf-and-dkhwl-alab-alaskf-ala-albyah-yrtl-al-1-s1-sh1-r1-c1-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان/عند دخول الآب الأسقف.pptx",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 893763,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوس: نيم بي إبنيڨما إثؤواب: چيه أك (إى) أكسوتي إممون.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "and-dkhwl-alab-alaskf-and-dkhwl-alab-alaskf-ala-albyah-yrtl-al-1-s1-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان/عند دخول الآب الأسقف.pptx",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 3328416,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إڤلوجيمينوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39-s39-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 0,
+            "shapeId": 31746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉⲛⲡⲁ;ϧⲟ 'ⲱⲛⲧ ⲙ̀ⲡⲉⲕⲙϧⲟ Ⲡⲟϣ? : ⲙⲁⲕⲁ; ⲛⲍⲓ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ: Ⲉϥⲉ̀ⲓ̀ⲉ̀'ⲟⲩⲛ ⲙ̀ⲡⲉⲕⲙ̀ϧⲟ ⲛ̀ϫⲉ ⲡⲁⲁ̀ϭⲓⲱ̀ⲙⲁ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ ⲙⲁⲧⲁⲛ'ⲟⲓ."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39-s39-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 1,
+            "shapeId": 31747,
+            "paragraphIndex": 0,
+            "leftEmu": 5508625,
+            "topEmu": 2530475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلتدنُ وسيلتى قدامك يارب كقولك فهمنى. فلتدخل طلبتى إلى حضرتك. ككلمتك أحينى."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39-s39-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 2,
+            "shapeId": 31748,
+            "paragraphIndex": 0,
+            "leftEmu": -4763,
+            "topEmu": 2514600
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مارين با تى هو خونت ام بيك ام ثو ابشويس: ما كاتى نى كاتا بيك ساجى: اف اى ايخون ام بيك امثو انجى با أكسيو ما كاطا بيك ساجى ماطان خوى."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39-s39-sh4-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 39,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 1439863,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

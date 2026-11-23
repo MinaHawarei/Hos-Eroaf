@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-ykwn-mwt-labydk-bl-hw-antkal-wan-kan-lhk-60",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يكون موتٌ لعبيدك بل هو انتقالٌ. وإن كان لحقهم توانٍ أو تفريطٍ كبشر وقد لبسوا جسدًا وسكنوا في هذا العالم. فأنت كصالح و محبِّ البشر اللهم تفضل يا رب عبيدك المسيحيين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ykwn-mwt-labydk-bl-hw-antkal-wan-kan-lhk-60-s60-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 60,
+            "shapeIndex": 0,
+            "shapeId": 63490,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيك أللا أو أو وتيب ايڤول بى يسجى ذى أؤون أوميتاميليس إتشى إيرؤوو بى أوميت أتتى إهثيف هوس رومى إى أفئيرفورين إن أو ساركس أووه أفشوبى خين باى كوزموس. إنثوك ذىهوس أغاثوس أووه إم ماى رومى إفنوتى أريكاتاكسين كونؤ ايڤول إن نيك إيفى أيك إن",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ykwn-mwt-labydk-bl-hw-antkal-wan-kan-lhk-60-s60-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 60,
+            "shapeIndex": 1,
+            "shapeId": 63491,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يكون موتٌ لعبيدك بل هو انتقالٌ. وإن كان لحقهم توانٍ أو تفريطٍ كبشر وقد لبسوا جسدًا وسكنوا في هذا العالم. فأنت كصالح و محبِّ البشر اللهم تفضل يا رب عبيدك المسيحيين",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

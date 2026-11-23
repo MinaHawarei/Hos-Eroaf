@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 99 : 6"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38-s38-sh0-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 38,
+            "shapeIndex": 0,
+            "shapeId": 180,
+            "paragraphIndex": 0,
+            "leftEmu": -2133720,
+            "topEmu": 72720
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "13مسرى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38-s38-sh2-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 38,
+            "shapeIndex": 2,
+            "shapeId": 182,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 380880
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38-s38-sh3-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 38,
+            "shapeIndex": 3,
+            "shapeId": 183,
+            "paragraphIndex": 0,
+            "leftEmu": 239760,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "موسى وهارون فى كهنته، وصموئيل فى الذين يدعون باسمه، كانوا يدعون الرب، وهو يستجيب لهم، بعامود الغمام كان يكلمهم."
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38-s38-sh4-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 38,
+            "shapeIndex": 4,
+            "shapeId": 184,
+            "paragraphIndex": 0,
+            "leftEmu": 11160,
+            "topEmu": 4950000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-99-6-38-s38-sh6-p0",
+          "source": {
+            "file": "24 عشية و تمجيد السيدة العذراء/مزمور و إنجيل عشية و تمجيد السيدة العذراء.ppt",
+            "slide": 38,
+            "shapeIndex": 6,
+            "shapeId": 187,
+            "paragraphIndex": 0,
+            "leftEmu": 4419720,
+            "topEmu": 6095880
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى حضور الأسقف (فليرفعوه)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

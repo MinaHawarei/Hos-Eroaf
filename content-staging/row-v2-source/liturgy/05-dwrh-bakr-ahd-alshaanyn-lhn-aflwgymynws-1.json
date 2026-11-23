@@ -1,0 +1,548 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن إفلوجيمينوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s1-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1143000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲩⲗⲟⲅⲓⲙⲉⲛⲟⲥ ⲟ̀ ⲉⲣ,ⲟⲙⲉⲛⲟⲥ ⲉⲛ ⲟ̀ⲛⲟⲙⲁⲧⲓ ⲕⲩⲣⲓⲟⲩ: ⲡⲁⲗⲓⲛ ⲉⲛ ⲟ̀ⲛⲟⲙⲁⲧⲓ ⲕⲩⲣⲓⲟⲩ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s1-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1143000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مبارك الآتي بإسم الرب، وأيضاً مبارك الآتي بإسم الرب.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s1-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1143000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إڤلوجيمينوس أو إرخومينوس: إن أو نوماتي كيريو: بالين إن أو نوماتي كيريو. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 227013,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱⲥⲁⲛⲛⲁ ⲧⲱ ⲩ̀ⲓⲱ̀ Ⲇⲁⲩⲓⲇ: ⲡⲁⲗⲓⲛ ⲧⲱ ⲩ̀ⲓⲱ̀ Ⲇⲁⲩⲓⲇ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 227013,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصنا لإبن داود، وأيضاً أوصنا لابن داود.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 227013,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصاننا طو إيو داڤيد : بالين طو إيو داڤيد. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3289300,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱⲥⲁⲛⲛⲁ ⲉⲛ ⲧⲓⲥ ⲩ̀'ⲓⲥⲧⲓⲥ: ⲡⲁⲗⲓⲛ ⲉⲛ ⲧⲓⲥ ⲩ̀'ⲓⲥⲧⲓⲥ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3289300,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصنا في الأعالي، وأيضاً أوصنا في الأعالي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s2-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3289300,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أوصاننا إن تيس إبسيس تيس: بالين إن تيس إبسيس تيس. "
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s3-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱⲥⲁⲛⲛⲁ ⲃⲁⲥⲓⲗⲓ ⲧⲟⲩ Ⲓⲥⲣⲁⲏⲗ: ⲡⲁⲗⲓⲛ ⲃⲁⲥⲓⲗⲓ ⲧⲟⲩ Ⲓⲥⲣⲁⲏⲗ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s3-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصنا ملك إسرائيل، وأيضاً أوصنا ملك إسرائيل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s3-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1182688,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أوصاننا ڤاسيليتو إسرائيل: بالين ڤاسيليتو إسرائيل."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s4-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 442913,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲉⲣ'ⲁⲗⲓⲛ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ:"
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s4-sh0-r0-c0-p1",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 442913,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩ) ⲡⲉ ⲡⲁⲗⲓⲛ ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩ) ⲡⲉ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s4-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 442913,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلنرتل قائلين، هلليلويا هلليلويا هلليلويا، المجد هو لإلهنا، وأيضاً المجد هو لإلهنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s4-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 442913,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تين إيريبصالين إنجو امموس الليلويا الليلويا الليلويا : بي أوأوو فا بين نوتي بي : بالين بي أوأوو فا بين نوتي بي. "
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s5-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲱⲥⲁⲛⲛⲁ ϧⲉⲛ ⲛⲏⲉⲧ(ⲟⲥⲓ: ⲫⲁⲓ ⲡⲉ ⲡ̀ⲟⲩⲣⲟ ⲙ̀ⲡⲒⲥⲣⲁⲏⲗ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲫⲏⲉ;ⲛⲏⲟⲩ: ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̅ⲟ̅ⲥ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s5-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصنا فى الأعالى، هذا هو ملك إسرائيل، مبارك الآتى، باسم رب القوات.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s5-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوصنـا خين ني إتتشوسى: فاى بى إبؤرو إمبي إسرائيل: إف إسمارؤوت إنچى في إثنيو: خين إفران إم إبتشويس إنتى نيجوم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s6-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 1790700,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الجالس فوق الشاروبيم،اليوم ظهر في اورشليم،راكباً علي جحشٍ بمجد عظيم،وحوله طقوس ني انجيلوس."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s6-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 7171,
+            "paragraphIndex": 0,
+            "leftEmu": 1790700,
+            "topEmu": 3379788
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "في الطريق فرشوا قمصان.ومن الشجر قطعوا أغصان.وهم يصيحون بالألحان. أوصنا إبشري إن داﭭيد."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-lhn-aflwgymynws-1-s7-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": 1485900,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اليوم تمت الأقوال،من النبوات والأمثال، كما تنبأ زكريا وقال،نبوة عن إيسوس بي إخرستوس."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alrsl-antyf-kanyn-nwy-nan-aywl-15",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنتيف كانين نوڤي نان إيڤول."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-antyf-kanyn-nwy-nan-aywl-15-s15-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيف كانين نوڤي نان إيڤول. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-antyf-kanyn-nwy-nan-aywl-15-s15-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 5334000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كل حين. و يغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-antyf-kanyn-nwy-nan-aywl-15-s17-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنتيف آريه إيه نيم إبطاهو إيراتف إم بينيوت إتطايوت إن أرشي إيريڤس بابا أڤا (...) نيم بيف كيه إشفير إن ليتورغوس بينيوت إن إيبيسكوبوس أڤا (...) : إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-antyf-kanyn-nwy-nan-aywl-15-s17-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/01 عشية عيد الرسل.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 5638800,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و أن يحفظ حياة و قيام أبينا المُكرَّم البابا الأنبا (...) و شريكه فى الخدمة أبينا الأسقف أنبا (...) و يغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

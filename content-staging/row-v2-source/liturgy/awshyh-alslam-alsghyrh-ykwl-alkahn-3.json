@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-alslam-alsghyrh-ykwl-alkahn-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "awshyh-alslam-alsghyrh-ykwl-alkahn-3-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 63360,
+            "topEmu": 808200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثاى إتشوب يسجين أفريجس إنتى إيكومينى شا أفريجس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-ykwl-alkahn-3-s3-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 5181480,
+            "topEmu": 808200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذه الكائنة من أقاصي المسكونة إلى أقصاها ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-ykwl-alkahn-3-s3-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية السلام الصغيرة.ppt",
+            "slide": 3,
+            "shapeIndex": 3,
+            "shapeId": 25,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-raba-rba-kbta-28",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "رابع ربع قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-kbta-28-s28-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 28,
+            "shapeIndex": 0,
+            "shapeId": 30722,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "هذا هو الله مخلصنا، ورب كل جسد."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-kbta-28-s28-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 28,
+            "shapeIndex": 1,
+            "shapeId": 30723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فاي بيه إفنوتي بين سوتير: أووه إبتشويس إنساركس نيڤين. "
+        },
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-kbta-28-s28-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 28,
+            "shapeIndex": 3,
+            "shapeId": 30725,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲫⲁⲓ ⲡⲉ Ⲫ̀ⲛⲟⲩ) Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲟⲩⲟϩ Ⲡ̀(ⲟⲓⲥ ⲛ̀ⲥⲁⲣⲝ ⲛⲓⲃⲉⲛ."
+        },
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-kbta-28-s28-sh5-p0",
+          "source": {
+            "file": "20 صوم الرسل/04 توزيع صوم الرسل.pptx",
+            "slide": 28,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

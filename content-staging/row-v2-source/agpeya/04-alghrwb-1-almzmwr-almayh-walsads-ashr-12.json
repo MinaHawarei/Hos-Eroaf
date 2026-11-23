@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alghrwb-1-almzmwr-almayh-walsads-ashr-12",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(1) المزمور المائة والسادس عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alghrwb-1-almzmwr-almayh-walsads-ashr-12-s12-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوا الربَّ يا جميع الأمم ولتباركه كافة الشعوب. لأن رحمته قد ثبتت علينا وحق الرب يدوم إلى الأبد.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-1-almzmwr-almayh-walsads-ashr-12-s12-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 10244,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2990850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-1-almzmwr-almayh-walsads-ashr-12-s12-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 12,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alghrwb-1-almzmwr-almayh-walsads-ashr-12-s12-sh4-p0",
+          "source": {
+            "file": "صلوات الأجبية/04 الغروب.pptx",
+            "slide": 12,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 6172200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "21-almzamyr-100-334",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "100"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "21-almzamyr-100-334-s334-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 334,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور المئة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-100-334-s334-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 334,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مَزمورُ حَمدٍ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "21-almzamyr-100-334-s334-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد قديم/21 المزامير.pptx",
+            "slide": 334,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1اِهتِفي للرَّبِّ يا كُلَّ الأرضِ. 2اعبُدوا الرَّبَّ بفَرَحٍ. ادخُلوا إلَى حَضرَتِهِ بترَنُّمٍ. 3اعلَموا أنَّ الرَّبَّ هو اللهُ. هو صَنَعَنا، ولهُ نَحنُ شَعبُهُ وغَنَمُ مَرعاهُ. 4ادخُلوا أبوابَهُ بحَمدٍ، ديارَهُ بالتَّسبيحِ. احمَدوهُ، بارِكوا اسمَهُ. 5لأنَّ الرَّبَّ صالِحٌ، إلَى الأبدِ رَحمَتُهُ، وإلَى دَوْرٍ فدَوْرٍ أمانَتُهُ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

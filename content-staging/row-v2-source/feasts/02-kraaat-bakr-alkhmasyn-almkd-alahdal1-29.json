@@ -1,0 +1,352 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد\u000bالـ1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 0,
+            "shapeId": 17410,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد 1",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 1,
+            "shapeId": 17411,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 95 : 1 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 2,
+            "shapeId": 17412,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 3,
+            "shapeId": 17413,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "سَبِّحُوا الرَّبَّ تَسْبِيحاً جَديداً، سَبِّحِي الرَّبَّ يا كُلَّ الأرضِ. سَبِّحُوا الرَّبَّ وبارِكوا اسْمَهُ، بَشِّروا مِنْ يومٍ إلى يومٍ بخَلاَصِهِ. "
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 4,
+            "shapeId": 17414,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 5029200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s29-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 29,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s30-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا ( 21 : 1 ـ 14 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s30-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s30-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 18436,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ثُمَّ بعد هذا أيضًا أَظهَرَ يسوع نَفسهُ لتلاميذه على بَحرِ طَبَرِيَّةَ. وهكذا أظْهَرَ نَفْسَهُ: كان سِمعَانُ بُطْرُسُ، وتوما الذي يُدعى التَّوأمُ، ونَثَنَائِيلُ الذي مِنْ قانا الجَليلِ، وابْنا زَبْدِي، واثْنَانِ آخَرانِ مِنْ تَلامِيذِهِ مُجتمعين معًا. فقال لهُمْ سِمْعانُ بُطرُسُ: \" أنا أذهبُ لأتَصَيَّدَ سمكًا \". قالوا له: \" نأتي نحنُ"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s31-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 31,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " أيضًا مَعَكَ \". فخرجوا ورَكِبوا السَّفِينَةَ. وفي تِلْكَ اللَّيْلَةِ لم يصيدوا شيئًا. فلمَّا كان الصُّبْحُ، وقَفَ يَسوعُ على الشَّاطِئ. ولم يَعلم التَّلاميذ أنَّهُ يسوع. فقال لهم يسوع: \" أيُّها الفتيان أعندكم شيءٌ يؤكل؟ \". أجابوهُ: \" لا! \" قال لهُمْ: \" ألقوا الشَّبكةَ عن يمين السَّفِينةِ فتَجِدوا \". فألقوا، ولَمْ يقدِروا أنْ يَجذِبوها إلى فوق مِنْ كثرةِ السَّمَكِ. فقال التِّلميذ الذي كان يسوع يُحِبُّهُ لِبُطرس: \" إنَّهُ الرَّبّ \". فلمَّا سَمِعَ سِمعان بُطرس أنَّهُ الرَّبُّ، اتَّزَرَ بلباسِهِ، لأنَّهُ كانَ عاريًا، وألقى نَفسهُ في البَحرِ. أمَّا التَّلاميذ"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s32-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الآخَرون فجاءوا في السَّفِينةِ، لأنَّهُمْ لَمْ يكونوا مُتباعدين مِنَ الشاطئ إلاَّ نَحوَ مِئَتَيْ ذِراعٍ، وهُمْ يَجذبون شَبَكةَ السَّمكِ. فلمَّا أتوا إلى الأرضِ تطلَّعوا فرأوا جمراً مَوضوعاً وسَمَكاً عليه وخُبزاً. قال لهُمْ يسوع: \" قَدِّموا مِنَ السَّمَكِ الذي صدتموه الآن \". فَصَعِدَ سِمعانُ بُطرُسُ وجَذَبَ الشَّبَكَةِ إلى فوق الأرضِ، وهى مملوءة سَمَكًا كبيرًا وكان فيها ثلاثة وخمسون ومائة. وبهذا العدد لم تتمزَّق الشَّبكةُ. قال لهُمْ يَسوعُ: \" تعالوا كُلوا \". ولم يَكن أحدٌ مِنْ تلاميذه يَجْسُرْ أنْ يسأله: مَنْ أنتَ؟ عالمين أنَّهُ هو"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s33-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 33,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " الرَّبُّ. فجاء يسوع وأخذ الخُبزَ وأعطاهم وكذلِكَ السَّمَك أيضاً. هذه هيَ المرَّة الثَّالِثة التي أظهر يسوع نفسه لِتلامِيذِهِ، لمَّا قامَ مِنَ الأمواتِ."
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s33-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 33,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2117725
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-alkhmasyn-almkd-alahdal1-29-s33-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/02 قراءات باكر الخماسين المقدسة.pptx",
+            "slide": 33,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

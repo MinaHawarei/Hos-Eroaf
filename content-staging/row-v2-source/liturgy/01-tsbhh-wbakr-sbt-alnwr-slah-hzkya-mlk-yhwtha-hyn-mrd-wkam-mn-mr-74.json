@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-slah-hzkya-mlk-yhwtha-hyn-mrd-wkam-mn-mr-74",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة حزقيا ملك يهوذا حين مرض وقام من مرضه (أش ص 38 : 10 – 20 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-hzkya-mlk-yhwtha-hyn-mrd-wkam-mn-mr-74-s74-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 74,
+            "shapeIndex": 1,
+            "shapeId": 80899,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1374775
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أنا قلت في ارتفاع أيامي أني امضي في أبواب الجحيم وأترك السنين الباقية. قلت لست أنظر بعد خلاص الله على الأرض. ولست أنظر أيضًا إنسانًا من جنسي، تركت عني بقية حياتي فخرجت ومضت منى مثل خيمة وقد حلها، روحي في صارت مثل منسج قد قرب قطعه في ذلك اليوم أسلمت للغداء كأني لأسد هكذا سحق عظامي. من النهار إلى الليل أسلمت. مثل عصفور هكذا أصوت ومثل حمامة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-hzkya-mlk-yhwtha-hyn-mrd-wkam-mn-mr-74-s75-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 75,
+            "shapeIndex": 0,
+            "shapeId": 81922,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هكذا أهدر. عيني فنيتا من أن أنظر إلى علو السماء نحو الرب الذي خلصني ونزع وجع نفسي. يا رب من أجلها أخبرت وأيقظت نسمتي عزيتني فعشت لأنك خلصت نفسي لكي لا تهلك وطرحت ورائي كل خطاياي لأن ليس الذين في الجحيم يسبحونك ولا الأموات يباركونك ولا الذين في الجحيم يترجون رحمتك لكن الأحياء تباركك مثلى أنا لأني منذ اليوم أصنع صبيانًا هؤلاء يخبرون بعدلك يا رب خلاصي ولست أكف مباركًا لك بمزمار جميع أيام حياتي أمام بيت إلهي.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-hzkya-mlk-yhwtha-hyn-mrd-wkam-mn-mr-74-s75-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 75,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح لله دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

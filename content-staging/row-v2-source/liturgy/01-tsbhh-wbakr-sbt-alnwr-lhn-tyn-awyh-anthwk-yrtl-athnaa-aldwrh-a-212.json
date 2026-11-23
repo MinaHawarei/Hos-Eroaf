@@ -1,0 +1,592 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن تين أويه إنثوك يُرتل أثناء الدورة الثانية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s212-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 212,
+            "shapeIndex": 1,
+            "shapeId": 223235,
+            "paragraphIndex": 0,
+            "leftEmu": 11113,
+            "topEmu": 4800600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "✠ هذا المديح هو جزء من صلاة عزاريا التي صلاها بمفرده وهو مع حنانيا وميصائيل في وسط اتون النار  ويعلن فيه ايمانه وتبعيته للرب في كل الظروف وفي اي مكان حتى في اتون النار وهى تكملة سفر دانيال النبى وهذا الجزء من الاسفار القانونية الثانية ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s212-sh2-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 212,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲉⲛⲟⲩⲉϩ ̀ⲛⲥⲱⲕ ϧⲉⲛ ⲡⲉⲛϩⲏⲧ ⲧⲏⲣϥ: ⲧⲉⲛⲉⲣϩⲟ) ϧⲁⲧⲉⲕϩⲏ: ⲟⲩⲟϩ ⲧⲉⲛⲕⲱ) ̀ⲛⲥⲁ ⲡⲉⲕϩⲟ: ̀Ⲫⲛⲟⲩ) ̀ⲙⲡⲉⲣ)ϣⲓⲡⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s212-sh2-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 212,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نتبعك بكل قلوبنا، ونخافك، ونطلب وجهك، يا الله لا تخزنا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s212-sh2-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 212,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين أويه إنسوك خين بين هيت تيرف: تين إرهوتي خا تيك هي: أووه تين كوتي إنصا بيك هو: إفنوتي إمبير تي شيبي نان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s213-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 213,
+            "shapeIndex": 0,
+            "shapeId": 224258,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4303713
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " ✠و في طواف الكهنة والشمامسة في البيعة بالصلبان  ، صورة واشارة جميلة علي اننا نتبع الرب الهنا حاملين صليبه بفرح بالحقيقة يا رب نتبعك يا من صلبت عنا ، وبموتك وقيامتك خلصتنا ، نتبعك بكل قلوبنا لأنك ذبحت واشتريتنا بدمك ، نتبعك حاملين صليبك رمز افتخارنا وقوتنا ، نتبعك بفرح كل ايام حياتنا .",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s213-sh1-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 213,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁⲗⲗⲁ ̀ⲁⲣⲓⲟⲩⲓ̀ ⲛⲉⲙⲁⲛ: ⲕⲁⲧⲁ ⲧⲉⲕⲙⲉⲧⲉ̀ⲡⲓⲕⲏⲥ: ⲛⲉⲙ ⲕⲁⲧⲁ ̀ⲡⲁ̀ϣⲁⲓ ̀ⲛⲧⲉ ⲡⲉⲕⲛⲁⲓ: Ⲡ̀(ⲟⲓⲥ ̀ⲁⲣⲓⲃⲟⲏ̀;ⲓⲛ ̀ⲉⲣⲟⲛ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s213-sh1-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 213,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بل إصنع معنا، بحسب دعتك، وكثرة رحمتك، يا رب أعنَّا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s213-sh1-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 213,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آللا آري أوي نيمان: كاطا تيك ميت إيبي كيس: نيم كاطا إبآشاي إنتىَ بيك ناي: إبشويس آري فوإيثين إيرون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s214-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 214,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲙⲁⲣⲉ ⲧⲉⲛⲡ̀ⲣⲟⲥⲉⲩ,ⲏ Ⲡⲉⲛⲛⲏⲃ: ̀ⲓ ̀ⲉⲡ̀ϣⲱⲓ ̀ⲙⲡⲉⲕⲙ̀;ⲟ: ̀ⲙⲫ̀ⲣⲏ) ̀ⲛϩⲁⲛ(ⲗⲓⲗⲛ̀ⲧⲉ ϩⲁⲛⲱⲓⲗⲓ: ⲛⲉⲙ ϩⲁⲛⲙⲁⲥⲓ ⲉⲩⲕⲉⲛⲓⲱ̀ⲟⲩⲧ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s214-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 214,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فلتصعد صلاتنا، أمامك يا سيدنا، مثل محرقات كباش، وعجول سِمان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s214-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 214,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مارىَ تين إبروس إفشي بين نيب: إي إىَ إبشوي إمبيك إمثو: إمفريتي إنهان إتشليل إنتىَ هان أويلي: نيم هان ماسي إفكينى أوؤوت. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s215-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 215,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲙⲡⲉⲣⲉⲣⲡⲱⲃϣ ⲛ̀)ⲇⲓⲁ;ⲏⲕⲏ: ;ⲏⲉ̀ⲧⲁⲕⲥⲉⲙⲛⲏⲧⲥ ⲛⲉⲙ ⲛⲉⲛⲓⲟ): Ⲁⲃⲣⲁⲁⲙ ̀Ⲓⲥⲁⲁⲕ Ⲓⲁⲕⲱⲃ: Ⲡⲓⲥⲣⲁⲏⲗ ⲡⲉⲉ;ⲟⲩⲁⲃ ̀ⲛⲧⲁⲕ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s215-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 215,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لا تنس العهد الذي، قطعته مع آبائنا، إبراهيم وإسحق ويعقوب، إسرائيل قديسك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s215-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 215,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إمبير إر إبؤبش انتي ذياثيكى: ثي إيطاك سيَم نيتس نيم نين يوتي: آبراآم إيساك ياكوب: بي إسرائيل بي إثؤواب إنطاك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s216-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 216,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ̀ⲉⲠ̀(ⲟⲓⲥ ⲛⲓⲗⲁⲟⲥ ⲧⲏⲣⲟⲩ: ⲛⲓⲫⲩⲗⲏ ⲛⲓⲁⲥⲡⲓ ̀ⲛⲗⲁⲥ: ϩⲱⲥ ̀ⲉⲣⲟϥ ⲙⲁⲱ̀ⲟⲩ ⲛⲁϥ: ̀ⲁⲣⲓϩⲟⲩⲟ̀ (ⲁⲥϥ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s216-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 216,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باركوا الرب يا جميع الشعوب، والقبائل ولغات الألسن، سبحوه ومجدوه، وزيدوه علواً إلى الآباد.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s216-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 216,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمو إىَ إبشويس ني لاؤس تيرو: ني فيلي ني أسبي إنلاس: هوس إيروف ما أوأوناف :آري هوؤتشاسف شاني إينيه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s217-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 217,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲱⲃϩ ̀ⲙⲠ̀(ⲟⲓⲥ ̀ⲉϩ̀ⲣⲏⲓ ̀ⲉϫⲱⲛ: ⲱ̀ ⲡⲓϣⲟⲙⲧ ̀ⲛⲁ̀ⲗⲟⲩ ̀ⲛⲁ̀ⲅⲓⲟⲥ: Ⲥⲉⲇⲣⲁⲕ Ⲙⲓⲥⲁⲕ Ⲁⲃⲇⲉⲛⲁⲅⲱ: ̀ⲛⲧⲉϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ⲉⲃⲟⲗ."
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s217-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 217,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أُطلبوا من الرب عنا، أيها الثلاثة فتية القديسين، سدراك وميساك وأبدناغو، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s217-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 217,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 579438,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طوبه أم إبشويس إىَ إهري إيجون: اوبي شُمت إن آلو إن آجيوس: سيدراك ميصاك أبديناغو: إنتيف كا نين نوفي نان إيفول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-lhn-tyn-awyh-anthwk-yrtl-athnaa-aldwrh-a-212-s217-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 217,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نتبعك بكل قلوبنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

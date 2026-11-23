@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-albsharh-1-123",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-albsharh-1-123-s123-sh1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 123,
+            "shapeIndex": 1,
+            "shapeId": 129027,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور ( 143 : 5 ، 7 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-albsharh-1-123-s123-sh2-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 123,
+            "shapeIndex": 2,
+            "shapeId": 129028,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من مزاميرِ أبينا داود النبى بركاته على جميعنا"
+        },
+        {
+          "id": "01-ashyh-ayd-albsharh-1-123-s123-sh3-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 123,
+            "shapeIndex": 3,
+            "shapeId": 129029,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ياربُّ طأْطِئْ السَّمَوات وانزل، المِس الجبال فلتُدَخِّنَ. أَرسِلْ يدكَ مِن العلو. أنقذني ونَجِّني مِن المياه الكثيرة."
+        },
+        {
+          "id": "01-ashyh-ayd-albsharh-1-123-s123-sh4-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 123,
+            "shapeIndex": 4,
+            "shapeId": 129030,
+            "paragraphIndex": 0,
+            "leftEmu": 182563,
+            "topEmu": 4183063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-albsharh-1-123-s123-sh5-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 123,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105",
+  "family": "readings_daily",
+  "type": "reading",
+  "titles": {
+    "ar": "قراءات فصح نينوى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 0,
+            "shapeId": 103426,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فصح يونان",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 1,
+            "shapeId": 103427,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 3,
+            "shapeId": 103431,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور من ( 30 : 10 ، 11 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 4,
+            "shapeId": 103432,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "سمعَ الربُّ فرحَمني. الربُّ صار لي عوناً. ردَدْتَ نَوْحي إلى فرحٍ لي. مزَّقتَ مِسْحِي ومَنْطَقْتَنِي سروراً."
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s105-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 105,
+            "shapeIndex": 5,
+            "shapeId": 103433,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s106-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 106,
+            "shapeIndex": 0,
+            "shapeId": 105474,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من إنجيل معلمنا مرقس البشير ( 8 : 10 ـ 21 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s106-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 106,
+            "shapeIndex": 1,
+            "shapeId": 105475,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2776538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وللوقتِ ركب السَّفينة مع تلاميذه وجاء إلى نواحي دَلمَانُوثا. فَخَرَجَ الفرِّيسيُّون وابتدأُوا يُباحثونه طالبين مِنهُ آيةً من السَّماء، ليجرِّبوه. فتنَهَّدَ برُوحِهِ وقال: \" ما بال هذا الجيل يَطلُبُ آيةً؟ الحق أقول لكم: أنه لن يُعطَى هذا الجيل آية! \". ثم تركهم وركب السَّفينة أيضاً ومضى إلى العَبر. فنسوا أن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s106-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 106,
+            "shapeIndex": 2,
+            "shapeId": 105476,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s107-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 107,
+            "shapeIndex": 0,
+            "shapeId": 106498,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " يأخذوا خُبزاً ولم يَكُن مَعَهُمْ في السَّفينة سوى رغيف واحد. وأوصاهُم قائلاً: \" انظروا وتَحرَّزوا من خَمير الفرِّيسيِّين وخمير هيرودس \" فكانوا يفكِّرون قائلين بعضهم لبعض: \" إنه ليس عندهم خُبزٌ \". فعلِم يسوع وقال لهم: \" ما بالكم تُفكِّرون أن ليس عندكم خُبزٌ؟ ألا تعلمون بَعْدُ ولا تفهمون؟ أحتَّى الآن قلوبكُم غليظة؟ لكُم أعيُنٌ ولا تُبصرون، ولكُم آذانٌ ولا تَسمعون ولا تذكرون؟ حين كَسَّرْتُ الخمسة الأرغفة للخمسة الآلاف، كم قُفَّةً مملُوَّةً كِسراً رَفعتُم؟ \" قالوا له: \" اثنتي عشر \". وحين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s108-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 108,
+            "shapeIndex": 0,
+            "shapeId": 107522,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كَسَّرْتُ السَّبعة الأرغفة للأربعة الآلاف، كم سلة مملوءة من الكِسر رفعتُم؟ \" قالوا له: \" سبعة \". فقال لهم: \" كيف لا تفهمون \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s108-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 108,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر  ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s108-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 108,
+            "shapeIndex": 2,
+            "shapeId": 107526,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2140764
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s110-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 110,
+            "shapeIndex": 0,
+            "shapeId": 108546,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s110-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 110,
+            "shapeIndex": 1,
+            "shapeId": 108547,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -3175
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s110-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 110,
+            "shapeIndex": 2,
+            "shapeId": 108548,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s110-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 110,
+            "shapeIndex": 3,
+            "shapeId": 108549,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-kraaat-fsh-nynwa-105-s110-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/شهرى طوبه و أمشير/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 110,
+            "shapeIndex": 4,
+            "shapeId": 108550,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

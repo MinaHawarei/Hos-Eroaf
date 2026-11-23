@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ارباع الناقوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23-s23-sh0-r0-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3475038,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲩⲣⲓⲉ̀ ̀ⲉⲗⲉⲍ̀ϣⲟⲛ"
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23-s23-sh0-r1-c0-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3475038,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ياربُ إرحَم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23-s23-sh0-r1-c1-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 12,
+            "paragraphIndex": 0,
+            "leftEmu": -76200,
+            "topEmu": 3475038,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى ليسون",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23-s23-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 23,
+            "shapeIndex": 3,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 4876800,
+            "topEmu": 6019800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أدام (أموينى مارين)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alslyb-arbaa-alnakws-23-s23-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/01 عشية عيد الصليب.pptx",
+            "slide": 23,
+            "shapeIndex": 4,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6019800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "واطُس (تين أؤوشت)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

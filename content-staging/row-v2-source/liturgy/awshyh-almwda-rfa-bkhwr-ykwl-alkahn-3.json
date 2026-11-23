@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-almwda-rfa-bkhwr-ykwl-alkahn-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "awshyh-almwda-rfa-bkhwr-ykwl-alkahn-3-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية الموضع (رفع بخور.ppt",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": -14400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الكاهن ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-almwda-rfa-bkhwr-ykwl-alkahn-3-s3-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية الموضع (رفع بخور.ppt",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 63360,
+            "topEmu": 884160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيم بولس نيفين نيم خورا نيفين نيم نى تيمى نيم بو سولسيل تيرف أووه ناهمين تيرين إيفول ها أو إهفون نيم او مونيم أو منمين نيم أو كاطا بونتسموس نيم او إكروم نيم أو إخمالوسيا إنتى هان فرفاروس نيم إيفول ها إتسيفى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awshyh-almwda-rfa-bkhwr-ykwl-alkahn-3-s3-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/الأواشى/أوشية الموضع (رفع بخور.ppt",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 5943600,
+            "topEmu": 884160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وكل مدينة وكل كورة والقري وكل زينتها ونجنا كلنا من الغلاء والوباء والزلازل والغرق والحريق وسبي البربر ومن",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-wayda-mn-ashayaa-alnba-s-9-1-2-71",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأيضا من اشعياء النبى ص 9 : 1 – 2"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-wayda-mn-ashayaa-alnba-s-9-1-2-71-s71-sh1-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 71,
+            "shapeIndex": 1,
+            "shapeId": 74755,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إسمعوا هذا أولا واعلموا سريعاً يا كورة زبولون وارض نفتاليم طريق البحر وبقية السكان فى الساحل وعبر الاردن، جليل الأمم الشعب الجالس فى الظلمة أبصر نوراً عظيماً. الساكنون فى الكورة وظلال الموت. أضاء النور عليهم .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-wayda-mn-ashayaa-alnba-s-9-1-2-71-s71-sh2-p0",
+          "source": {
+            "file": "09 عيد الغطاس/04 لقان عيد الغطاس.pptx",
+            "slide": 71,
+            "shapeIndex": 2,
+            "shapeId": 74756,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4164013
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجدًا للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

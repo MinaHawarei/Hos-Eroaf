@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-alkdys-mty-10-1-8-169",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مُعلمنا القديس متي (10 : 1 – 8 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-alkdys-mty-10-1-8-169-s169-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 169,
+            "shapeIndex": 1,
+            "shapeId": 172035,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-alkdys-mty-10-1-8-169-s169-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 169,
+            "shapeIndex": 2,
+            "shapeId": 172036,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "\" ثم دعا تلاميذه الاثنى عشر و أعطاهم سلطاناً على الأرواح النجسة لكى يخرجوها، ويشفوا كل الأمراض وكل العلل . وهذه أسماء الأثنى عشر رسولا: الأول سمعان المسمى بطرس ، و اندراوس أخوه . يعقوب بن زبدى ، ويوحنا أخوه . فيلبس ، وبرثولماوس ، وتوما ، ومتى العشار . يعقوب بن"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-alkdys-mty-10-1-8-169-s170-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 170,
+            "shapeIndex": 0,
+            "shapeId": 173058,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 38100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "حلفا تداوس. سمعان القانوى ، ويهوذا الاسخريوطى الذى أسلمه. هؤلاء الاثنا عشر أرسلهم يسوع وأمرهم قائلا : لا تسلكوا طريق الأمم ولا تدخلوا مدينة للسامريين بل أنطلقوا خاصة إلى الخراف الضالة من بيت اسرائيل وفيما أنتم ذاهبون أكرزوا قائلين : أنه اقترب منكم ملكوت السموات أشفوا المرضى طهروا البرص أقيموا الموتى أخرجوا الشياطين مجاناً أخذتم مجاناً أعطوا. "
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-alangyl-mn-malmna-alkdys-mty-10-1-8-169-s170-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/02 قنديل جمعة ختام الصوم.pptx",
+            "slide": 170,
+            "shapeIndex": 1,
+            "shapeId": 173059,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

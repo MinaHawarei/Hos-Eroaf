@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-ywm-mn-ashayaa-alnby-s-19-19-25-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من إشعياء النبي ص 19 : 19 ـ 25"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-mn-ashayaa-alnby-s-19-19-25-18-s18-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 620713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فى ذلك اليوم يكون مذبح للرب فى مصر وعمود الرب عند تخومها ويكون علامة أبدية للرب فى كورة مصر ويصرخون إلى الرب من أجل مضايقيهم ويحكم ويكون الرب معروفاً للمصريين ويخاف المصرين الرب فى ذلك اليوم ويقدمون ذبائح وينذرون نذوراً ويضرب الرب المصريين ضربة ويشفيهم شفاء فيرجعون إلى الرب فيستجيبهم ويشفيهم . فى ذلك اليوم يكون طريقه من مصر إلى الأشوريين فيأتى الأشوريون إلى"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-mn-ashayaa-alnby-s-19-19-25-18-s19-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 26988,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " مصر والمصريوٍن إلى الأشوريين ويخدم المصريون الأشوريين فى ذلك اليوم ويكون إسرائيل ثالثاً للأشوريين والمصريين مباركاً فى الأرض التى باركها رب الجنود قائلاً : مبارك شعبى فى مصر والأشوريون وإسرائيل ميراثى ."
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-mn-ashayaa-alnby-s-19-19-25-18-s19-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/05 الساعة الحادية عشر من يوم خميس العهد .pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 3351213
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

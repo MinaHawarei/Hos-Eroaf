@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-mn-ashayaa-alnba-s-161-26-67",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "من أشعياء النبى (ص 16:1-26)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-mn-ashayaa-alnba-s-161-26-67-s67-sh1-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 67,
+            "shapeIndex": 1,
+            "shapeId": 74755,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اغتسلوا . تطهروا .انزعوا الشرور من قلوبكم. كفوا عن فعل الشر. تعلموا فعل الخير. اطلبوا الحق. انصفوا المظلوم. إقضوا لليتيم. حاموا عن الأرملة. ولصطلح بعضكم مع بعض قال الرب. وإن كانت خطاياكم كالقرمز تبيض كالثلج. إن كانت حمراء كالدودى تصير كالصوف. وإن شئتم وسمعتم تاكلون خيرات الارض. وإن أبيتم وتمردتم تؤكلون بالسيف لأن فم رب الصباؤوت تكلم بهذا. كيف صارت مدينة الله صهيون زانية. الممتلئة ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-mn-ashayaa-alnba-s-161-26-67-s68-sh0-p0",
+          "source": {
+            "file": "21 عيد الرسل/03 لقان عيد الرسل.pptx",
+            "slide": 68,
+            "shapeIndex": 0,
+            "shapeId": 75778,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "حكمة. والعدل ثابت فيها. الآن صار أهلها قتلة وباعتها يخلطون الخمر بالماء. رؤساؤها متمردون يشاركون اللصوص، يحبون العطايا ويطلبون الرشوة. لا يقضون لليتيم ودعوى الأرملة لا تصل إليهم. من أجل هؤلاء قال الرب : الويل لأقوياء إسرائيل. لم يزل غضبى على الذين يقاوموننى وانتقم من أعدائى، وأرد يدى عليك، واسبكك بطهارة. وأهلك غير السامعين، وانزع منك كل آثامك وجميع المتعظمين. واقيم لك حاكماً مثل الأول كما فى البداية ومن بعد هذا تدعى مدينة العدل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

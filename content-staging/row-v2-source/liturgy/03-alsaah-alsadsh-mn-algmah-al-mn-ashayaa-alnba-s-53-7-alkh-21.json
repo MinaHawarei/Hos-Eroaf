@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-mn-ashayaa-alnba-s-53-7-alkh-21",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من إشعياء النبى ص 53 : 7 إلخ"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-ashayaa-alnba-s-53-7-alkh-21-s21-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 21,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مثل خروف سيق إلى الذبح ، و كحمل صامت أمام الذى يجزه ، هكذا لم يفتح فاه . فرفع حكمه فى تواضعه و جيله من يقدر ان يصفه . ستنزع حياته من الأرض ، و لأجل آثام الشعب جاء إلى الموت ، و سأعطى المتجاوزى الناموس مجازاة دفنه و الأغنياء مكافأة موته لأنه لم يصنع إثماً ، و لم يوجد فى فمه غش أما الرب فشاء أن يشفيه من الكلوم ، و إذا ما أسلمتم ذواتكم ذبيحة عن الخطية فسترى نفوسكم زرعاً عزه كثير ، و شاء الرب أن"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-ashayaa-alnba-s-53-7-alkh-21-s22-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ينزع الآلام من نفسه و يريه النور و يوجد الفهم و يصنع البر و يكون عبداً حسنًا للجماعة ، إذ يحمل خطاياهم ، و من أجل هذا هو يرث الكثيرين و يقسم غنائم الأقوياء حيث أسلم نفسه للموت و احصى مع الأثمة ، و هو قد حمل خطايا كثيرين و أسلم من أجل الإثم ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mn-ashayaa-alnba-s-53-7-alkh-21-s22-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 4221163
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

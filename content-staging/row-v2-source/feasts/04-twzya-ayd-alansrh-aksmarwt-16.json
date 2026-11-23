@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-alansrh-aksmarwt-16",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إكسمارؤت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-aksmarwt-16-s16-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 838200
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕϣ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲍϧⲱϣ : ⲛⲉⲙ ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁⲅⲁϧⲟϣ : ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉϧ?ⲩ? : ϫⲉ ⲁⲕⲧⲟⲛⲕ ⲁⲕϣⲱ; ⲙ̀ⲙⲟⲛ."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-aksmarwt-16-s16-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 18436,
+            "paragraphIndex": 0,
+            "leftEmu": 5181600,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك قمت و خلصتنا."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-aksmarwt-16-s16-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 16,
+            "shapeIndex": 3,
+            "shapeId": 18437,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوس : نيم بي إبنيڨما إثؤواب : چى أكتونك إى أكسوتي إممون."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-aksmarwt-16-s16-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 16,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

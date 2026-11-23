@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-unit-219",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "...."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-unit-219-s219-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 219,
+            "shapeIndex": 1,
+            "shapeId": 215043,
+            "paragraphIndex": 0,
+            "leftEmu": 5486400,
+            "topEmu": 15875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مار إغناطيوس (...) بطريرك أنطاكيه، و أبونا (...) بطريرك إريتريا و يغفر لنا خطايانا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

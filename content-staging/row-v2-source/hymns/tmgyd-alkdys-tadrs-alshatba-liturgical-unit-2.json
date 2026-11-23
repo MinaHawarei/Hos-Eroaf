@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 0,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اصله من بيت امراءاسم ابيه يوانسبلده شطب الحمرابى اثؤاب تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 4098,
+            "paragraphIndex": 1,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مركوبه سرج ذهبمن القصعة للكربوسوحصانه احمر اشهببى اثؤاب تاودروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 0,
+            "leftEmu": 4830763,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "جاءت له امراة تشتكىمن مدينة اوخيتوسوقالت له ارحمنىيا امير تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 5122,
+            "paragraphIndex": 1,
+            "leftEmu": 4830763,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سالت يا استاذىباسم الرب القدوستخلص لى اولادىيا امير تاودروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 0,
+            "leftEmu": 4840288,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اخذوا اولادى منى للتنين المنجوساسالك تنقذنىيا امير تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 6146,
+            "paragraphIndex": 1,
+            "leftEmu": 4840288,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لما سمعها القديس شفق قلبه عليهاقتل التنين ابليسو خلص ولديها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 0,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "شكا كل الكهنة لدقلديانوسوقالوا عظيم الالهةقتله تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 7170,
+            "paragraphIndex": 1,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "غضب دقلديانوسفارسل ساعى مخصوصفحضر عنده القديس بى اثؤاب تاودروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": 4794250,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نزل وسط الميدانانتى تى ميت مارتيروسواهلك عباد الاوثانبى اثؤاب تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 1,
+            "leftEmu": 4794250,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تلطف به الامراءودقلديانوسواعطوه شيئا بكثرةفلم يرضى تاودروس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "رما سلاحه فى الحضرةواعترف باسم القدوسانا مسيحي يا كفرةبى اثؤاب تاودروس"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 1,
+            "leftEmu": 4821238,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اخيرا اخذوا راسهباسم الرب القدوس وانقهر جلاسهبى اثؤاب تاودروس",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 0,
+            "leftEmu": 4802188,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يسوع المسيح جالهباكليل مخصوصوالملائكة بتهلل له(اكسيوس)3"
+        },
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 1,
+            "leftEmu": 4802188,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لتاودروسابن يوحنا الشطبى السلام لتاودروسابشوشوانى مارتيروس ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-alkdys-tadrs-alshatba-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد القديس تادرس الشاطبى .pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 4802188,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تفسير اسمك فى افواةكل المؤمنينالكل يقولون يا الهتاودروس اعنا اجمعين"
+        }
+      ]
+    }
+  ]
+}

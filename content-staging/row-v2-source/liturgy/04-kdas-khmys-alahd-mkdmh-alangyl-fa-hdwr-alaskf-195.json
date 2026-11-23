@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-mkdmh-alangyl-fa-hdwr-alaskf-195",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإنجيل فى حضور الأسقف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alangyl-fa-hdwr-alaskf-195-s195-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 195,
+            "shapeIndex": 0,
+            "shapeId": 190466,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قفوا بخوف الله لنسمع من فم أبينا المُكرَّم البار ، المثلث الطوبى ، أبينا المُكرَّم الأسقف أنبا ( ...) أسقف المدينة المحبة للمسيح ( ...) و تخومها.إله السماء يُثبِّتهُ على كرسيه سنين عديدة و أزمنة سلامية .و يضع جميع أعداءه تحت قدميه سريعاً.و يعطيه زماناً هادئاً بهيجاً و يعطينا نعمة و رحمة بصلواته و طلباته .الإنجيل المقدس فصلٌ من بشارةِ الانجيلِ لِمُعلِّمِنا ( ...) البشير، التلميذ الطاهر بركاته ...على جميعنا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

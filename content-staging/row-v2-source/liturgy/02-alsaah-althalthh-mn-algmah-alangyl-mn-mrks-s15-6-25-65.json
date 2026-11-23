@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-alangyl-mn-mrks-s15-6-25-65",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مرقس ص15: 6-25"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alangyl-mn-mrks-s15-6-25-65-s65-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 65,
+            "shapeIndex": 1,
+            "shapeId": 47107,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وكان فى كل عيد يطلق لهم أسيراً من طلبوه وكان المدعو باراباس موثقاً مع مثيرى الفتنة الذين إرتكبوا القتل فى الفتنة، فلما صعد الجمع طفقوا يطلبون مثل ما كان يفعل لهم، فأجابهم بيلاطس قائلاً: أتريدون أن أطلق لكم ملك اليهود؟!. لأنه كان يعلم أن رؤساء الكهنة إنما أسلموه حسداً، أما رؤساء الكهنة فهيجوا الجمع لكى يطلقوا لهم بالحرى باراباس، فأجاب بيلاطس أيضاً وقال لهم: ماذا أصنع بالذى تقولون عنه أنه ملك اليهود؟!."
+        },
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alangyl-mn-mrks-s15-6-25-65-s65-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 65,
+            "shapeIndex": 2,
+            "shapeId": 47108,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الثالثة الإنجيل عربى 2",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-alangyl-mn-mrks-s15-6-25-65-s66-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/02 الساعة الثالثة من الجمعة العظيمة .pptx",
+            "slide": 66,
+            "shapeIndex": 0,
+            "shapeId": 48130,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " أما هم فصاحوا أيضاً : أصلبه أصلبه. فقال لهم بيلاطس: وأى شر عمل؟ أما هم فإزدادوا صراخاً: أصلبه. أما بيلاطس وهو يريد أن ينفذ مشيئة الجمع فأطلق لهم باراباس، وأسلم يسوع ليجلد كى يصلب، فأخذه الجند إلى داخل دار الولاية ودعوا كل الكتيبة عليه، وألبسوه ثوباً أرجوانياً وضفروا إكليلاً من شوك ووضعوه عليه، وإبتدأوا يسلمون عليه قائلين: السلام   يا ملك اليهود. وكانوا يضربون رأسه بقصبة ويبصقون فى وجهه ويجثون على ركبهم ساجدين له، وبعدما هزأوا به نزعوا عنه"
+        }
+      ]
+    }
+  ]
+}

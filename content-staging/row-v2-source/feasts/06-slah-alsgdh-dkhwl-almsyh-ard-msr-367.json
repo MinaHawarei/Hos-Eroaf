@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-dkhwl-almsyh-ard-msr-367",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "دخول المسيح ارض مصر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-dkhwl-almsyh-ard-msr-367-s367-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 367,
+            "shapeIndex": 1,
+            "shapeId": 374787,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور )104: 11 ، 12 (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-slah-alsgdh-dkhwl-almsyh-ard-msr-367-s367-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 367,
+            "shapeIndex": 2,
+            "shapeId": 374788,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "06-slah-alsgdh-dkhwl-almsyh-ard-msr-367-s367-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 367,
+            "shapeIndex": 3,
+            "shapeId": 374789,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فدخلَ إسرائيلُ إلى مصرَ. ويعقوبُ سكنَ أرض حام. جعلَ فيهما أقوالُ آياته. وعجائبه في مصرَ."
+        },
+        {
+          "id": "06-slah-alsgdh-dkhwl-almsyh-ard-msr-367-s367-sh4-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 367,
+            "shapeIndex": 4,
+            "shapeId": 374790,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4873625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

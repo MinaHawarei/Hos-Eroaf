@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "`mmet\\ebreoc je Gabbaqa >"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 0,
+            "shapeId": 88066,
+            "paragraphIndex": 0,
+            "leftEmu": -17463,
+            "topEmu": 404813
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ⲙ̀ⲙⲉⲧϧⲉⲃⲣⲉⲟϣ ϫⲉ Ⲅⲁⲃⲃⲁϧⲁ :"
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 1,
+            "shapeId": 88067,
+            "paragraphIndex": 0,
+            "leftEmu": 5651500,
+            "topEmu": 1054100
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبالعبرية جباثا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 2,
+            "shapeId": 88068,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 1054100
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "امميتهي فريؤس جي غافاثا:",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh4-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲟⲩⲱϣⲧ ̀ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅;̅ⲩ."
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh4-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أسجدوا للإنجيل المقدس"
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-mmetebreoc-je-gabbaqa-97-s97-sh4-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/03 الساعة السادسة من الجمعة العظيمة .pptx",
+            "slide": 97,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": -34925,
+            "topEmu": 4751388,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أوؤشت إم پى إڤ أنجيليون إثؤواب"
+        }
+      ]
+    }
+  ]
+}

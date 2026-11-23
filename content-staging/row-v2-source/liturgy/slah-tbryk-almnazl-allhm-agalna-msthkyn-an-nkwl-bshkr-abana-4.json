@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى في السموات..."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-s4-sh0-r0-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2514600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "”“Ϧⲉⲛ   Ⲡⲝⲥ?    Ⲓϩⲥ?     Ⲡⲉⲛϣⲟⲓⲥ"
+        },
+        {
+          "id": "slah-tbryk-almnazl-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-s4-sh0-r1-c0-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2514600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالمسيح يسوع ربنا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-s4-sh0-r1-c1-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2514600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خين بخرستوس إيسوس بين تشويس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "slah-tbryk-almnazl-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-s4-sh1-p0",
+          "source": {
+            "file": "صلوات الخدمات/صلاة تبريك المنازل.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 6151,
+            "paragraphIndex": 0,
+            "leftEmu": 609600,
+            "topEmu": 30163
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى في السموات..."
+        }
+      ]
+    }
+  ]
+}

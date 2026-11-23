@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-60",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من حكمة سليمان ص 2: 12-22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-60-s60-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 60,
+            "shapeIndex": 1,
+            "shapeId": 38915,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 655638
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لنكمن للصديق لأنه ثقيل علينا، لأنه يقاوم أعمالنا ويرذلنا على مخالفتنا للناموس، ويظهر علينا خطايا العصيان، وأن عنده علم من عند الله، ويسمى نفسه إبن الله يصير مبكتاً لنا على أفكارنا ومنظره ثقيل علينا أن نراه، لأجل أن شعبه لا يشبه غيره وطرقه مخالفة لنا وحسبنا عنده متأخرين وهو متباعد عن طرقنا كتباعده عن الوحوش، ويغضب على القوم الأحرار ويفتخر بأن الله أبوه، فلننظر لعل كلامه حق، ولنختبر ما سيكون عند"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-60-s61-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 61,
+            "shapeIndex": 0,
+            "shapeId": 40962,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "نهايته، فإن كان هو حقاً إبن الله فهو يخلص نفسه وينقذها من أيدى المضادين، فلنمتحنه بالشتم والعذاب حتى نعلم بهذا تواضعه ونختبر دعته وصبره، ونحكم عليه بأشنع ميته لكى تكون الحجة عليه من كلامه. هذا ما إرتأوه فضلوا لأن فخرهم أعماهم ولم يدركوا أسرار الله ولم يرجوا أجرة الأبرار ولم يفكروا فى رقاد النفوس التى لا عيب فيها."
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-60-s61-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 61,
+            "shapeIndex": 1,
+            "shapeId": 40963,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 5373688
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

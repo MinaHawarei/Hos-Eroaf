@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-fsl-mn-amthal-slyman-alhkym-am9-1-11-63",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فصل من أمثال سليمان الحكيم ( أم9: 1-11 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-fsl-mn-amthal-slyman-alhkym-am9-1-11-63-s63-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 63,
+            "shapeIndex": 1,
+            "shapeId": 64515,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الحكمة بنت لها بيتاً و دعمته بسبعة أعمدة. و ذبحت ذبائحها و مزجت خمرها في البواطى، و هيأت مائدتها و أرسلت عبيدها لتدعو بصوت عالٍ على الزوايا قائلة : من كان جاهل فيكم فليأت إلى ، و الناقص علماً فليقبل نحوى فأقول لهم تعالوا إلىَّ، وكلوا من خبزى، و إشربوا من خمرى التى مزجتها لكم أتركوا الجهل فتحيوا. أطلبوا الحكمة فتعمروا و أنهضوا الفهم بالعلم. من يوبخ مستهزئاً يكسب لنفسه هواناً ، و من ينذر شريراً يكسب عيباً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-fsl-mn-amthal-slyman-alhkym-am9-1-11-63-s64-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 64,
+            "shapeIndex": 0,
+            "shapeId": 65538,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لا توبخ مستهزئاً لئلا يبغضك، وبخ حكيماً فيحبك. وبخ الجاهل فيمقتك أعط الحكيم سبباً فيزداد حكمة علًم صديقاً فيزداد قبولاً. بدء الحكمة مخافة الرب، و مشورة الأبرار فهم ، معرفة الناموس للفطنة الجيدة و بهذا النوع تعيش زمناً كثيراً و تزداد سنو حياتك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-lkan-khmys-alahd-fsl-mn-amthal-slyman-alhkym-am9-1-11-63-s64-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/03 لقان خميس العهد.pptx",
+            "slide": 64,
+            "shapeIndex": 1,
+            "shapeId": 65539,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

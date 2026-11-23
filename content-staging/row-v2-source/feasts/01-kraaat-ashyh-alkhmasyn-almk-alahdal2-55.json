@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد\u000bالـ2"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأحد 2",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 1828800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزمور  ( 110 : 1 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 2,
+            "shapeId": 21508,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 76200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh3-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 3,
+            "shapeId": 21509,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2667000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أعترِفُ لكَ ياربُّ مِنْ كُلِّ قَلبِي، في مَشورة المُستَقِيمِينَ ومَجمَعهِم، عَظِيمَةٌ هيَ أعمَالُ الرَّبِّ، ومَشيئاتهُ كُلّها مَفحُوصَةٌ. "
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh4-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 4,
+            "shapeId": 21510,
+            "paragraphIndex": 0,
+            "leftEmu": 239713,
+            "topEmu": 4724400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s55-sh5-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 55,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s56-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 0,
+            "shapeId": 22530,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1981200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا ( 6 : 16 ـ 23 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s56-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 1,
+            "shapeId": 22531,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s56-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 56,
+            "shapeIndex": 2,
+            "shapeId": 22532,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2703016
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فلمَّا كانَ المَساءُ نَزلَ تَلامِيذُهُ إلى البَحْرِ، ورَكِبوا السَّفينةَ ذاهبين إلى عَبرِ البَحرِ إلى كَفرِ نَاحُومَ. وكانَ الظَّلامُ قَدْ حَلَّ، ولَمْ يَكُنْ يَسوعُ قَدْ جاء إليْهِمْ بعدُ. وكان البَحرُ هَائجًا ورِيحٍ شديدةٍ تَهُبُّ. فلمَّا ابتعدوا نَحوَ خَمْسٍ وعِشرِينَ غَلْوةً أوْ ثَلاثِينَ، نَظروا يَسوعَ مَاشِيًا على البَحرِ مُقتَرِبًا إلى السَّفِينةِ،"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s57-sh0-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 0,
+            "shapeId": 23554,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 5360988
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و المجد للـه دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s57-sh1-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alkhmasyn-almk-alahdal2-55-s57-sh2-p0",
+          "source": {
+            "file": "16 الخماسين حتى عيد الصعود/قراءات/01 قراءات عشية الخماسين المقدسة.pptx",
+            "slide": 57,
+            "shapeIndex": 2,
+            "shapeId": 23558,
+            "paragraphIndex": 0,
+            "leftEmu": 22225,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " فخافوا. فقالَ لهُمْ: \" أنا هوَ لا تَخافوا \". وكانوا يَريدُون أنْ يَحملُوه معهُمْ في السَّفينةِ. وللوقتِ جاءت السَّفينةُ إلى شاطئ الأرضِ التي كانوا ذاهِبينَ إليها. وفي الغَدِ رَأى الجَمعُ الذي كان واقفًا عِندَ عَبْر البَحْرِ أنَّهُ لمْ تَكُن هُناك سَفينةٌ أُخرَى سِوَى واحدةٍ، وأنَّ يسوعَ لمْ يَركب السَّفينة مع تلامِيذهِ بل مَضَى تَلامِيذُهُ وَحدَهُمْ. وجَاءتْ سُفُنٌ أُخرى مِنْ طَبَرِيَّةَ عند المَوضِعِ حيث أكَلوا الخُبزَ الذي شَكَرَ عليه الرَّبُّ."
+        }
+      ]
+    }
+  ]
+}

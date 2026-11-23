@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-ayda-132",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقال هذا الطرح أيضًا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-ayda-132-s132-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 132,
+            "shapeIndex": 0,
+            "shapeId": 136194,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لما قرب يسوع المسيح من منحدر جبل الزيتون صاعدًا إلي أورشليم ابتدأ كل جمع التلاميذ يفرحون ويسبحون الله بصوت عظيم من اجل القوات التي رأوها صارخين قائلين \"اوصنا لابن داود. اوصنا في الأعالي هذا هو ملك اسرائيل.\" وللغد الجمع الكثير الذي جاء الي العيد لما سمعوا أن يسوع سيأتي إلي أورشليم، اخذوا سعفًا بأيديهم وخرجوا للقائه يصرخون قائلين اوصنا لابن داود. والجمع الكثير الذي من العبرانيين خرجوا قدامة وفرشوا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-ayda-132-s133-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 137218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 7938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثيابهم في الطريق التي يسلكها المخلص. وآخرون منهم قطعوا أغصانًا من الشجر وجاءوا بها بفرح وفرشوها في الطريق. والذين كانوا يسيرون أمامه والذين خلفه كانوا يصرخون قائلين أوصنا لابن داود افرحي يا ابنة صهيون فانه قد جاء ملكك بمجد وكرامة وعظم بهاء راكبًا على جحش. والجمع يمشي أمامه صارخين قائلين: أوصنا لابن داود. مبارك الملك الآتي باسم الرب. أوصنا في الأعالي هذا هو ملك اسرائيل. يزهر قضيب من أصل يسى وتصعد زهرة وتطلع من وسطه",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-thm-ykal-htha-altrh-ayda-132-s134-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/02 عشية احد الشعانين.pptx",
+            "slide": 134,
+            "shapeIndex": 0,
+            "shapeId": 138242,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 7938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ويستريح عليه روح الله روح الحكمة وروح القوة، روح الفهم والمشورة، روح العبادة. ويملأه الروح من مخافة الله. يا لهذه الأعجوبة العظيمة. الجالس على الشاروبيم والسيرافيم يسبحونه ويغطون وجوههم من أجل لاهوته، تفضل اليوم وركب على جحش أتان كالتدبير من أجل خلاصنا. يباركونك في السموات ويمجدونك على الأرض و يصرخون قائلين: أوصنا لابن داود أوصنا في الأعالي هذا هو ملك اسرائيل مبارك الآتي باسم رب القوات. ولعظمته المجد دائمًا آمين.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

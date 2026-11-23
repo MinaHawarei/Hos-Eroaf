@@ -1,0 +1,360 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-kraaat-ashyh-alahd-alraba-22",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الرابع"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 0,
+            "shapeId": 18434,
+            "paragraphIndex": 0,
+            "leftEmu": -1371600,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بابه 4",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1593850
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 118 : 4 ، 5 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 2,
+            "shapeId": 18436,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 3,
+            "shapeId": 18437,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2451100
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "أَعترِفُ لكَ ياربُّ باستقامةِ قلبي، إذْ عرَفتُ أحكامَ عدلِكَ. وحقوقَكَ أحفظُها."
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 4,
+            "shapeId": 18438,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 3897313
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s22-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 22,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور  (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s23-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 23,
+            "shapeIndex": 0,
+            "shapeId": 19458,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا متى ( 14 : 22 ـ 36 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s23-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 23,
+            "shapeIndex": 1,
+            "shapeId": 19459,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وللوقتِ ألزمَ تَلاميذهُ أن يَركبوا السَّفينةَ ويسبقُوهُ إلى العبرِ حتَّى يَصرفَ الجموعَ. وبعد ما صرف الجموع صَعِدَ إلى الجبل على انفردٍ ليُصلِّيَ، ولمَّا صار المساءُ كان هناكَ وحدهُ. وأمَّا السَّفينةُ فكانت بعيدةً عن البَرِّ بنحو خمسة وعشرين غلوة مُعذَّبةً من الأمواج. لأنَّ الرِّيحَ كانت مُضادَّةً. وفي الهزيع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s23-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 23,
+            "shapeIndex": 2,
+            "shapeId": 19460,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s24-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 24,
+            "shapeIndex": 0,
+            "shapeId": 20482,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الرَّابع من اللَّيل جاءَ إليهُم ماشياً على البحر. فلمَّا رآهُ تلاميذهُ ماشياً على البحر اضطربوا وقالوا: \" إنَّهُ خيالٌ \". ومِن الخوفِ صرخوا! فللوقت كلَّمهم قائلاً: \" تشجَّعوا! أنا هو. لا تَخَافُوا \". فأجاب بُطرسُ وقال له: \" ياربُّ، إن كُنتَ أنتَ هوَ، فَمُرني أن آتي إليك على الماء \". فقال له: \" تعـال \". فنـزل بُطـرسُ من السَّفيـنةِ ومشـى على الماء ليأتي إلى يسوعَ. ولمَّا رأى الرِّيحَ خاف. وإذ ابتدأ يغرقُ، صرخ قائلاً: \" يا ربُّ نجِّني \". فللوقت مدَّ يسوعُ يَدهُ وأمسكهُ وقال له: \" يا قليل الإيمان، لماذا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s25-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 25,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " شككت؟ \" فلمَّا ركب السَّفينةَ سكنت الرِّيحُ. والذين كانوا في السَّفينةِ سجدوا لهُ قائلين: \" بيقةِ أنتَ ابن الله ! \". فلمَّا عبروا دخلوا إلى أرض جَنِّيسَارَتَ، فعَرفَهُ رجالُ ذلكَ المكان. وأرسلوا إلى جَميع تلك الكورةِ المُحيطةِ، وقدَّموا إليهِ جميع السُّقماء. وطلبوا إليهِ أن يلمسوا طرف ثوبه فقط. فجميعُ الذينَ لمسُوهُ خلصوا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s25-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للعشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-kraaat-ashyh-alahd-alraba-22-s25-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/قراءات الأحاد/01 قراءات عشية.pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 21510,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4800600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

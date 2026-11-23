@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "التمجيد. أيها الآب والإبن والروح القدس الكائن منذ البدء والآن وإلى الآبد. آمين.    جيد هو الإعتراف للرب، والترتيل لإسمك أيها العلى. أن يخبر برحمتك فى الغدوات وحقك فى كل ليلة."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66-s66-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 66,
+            "shapeIndex": 0,
+            "shapeId": 69634,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التمجيد. أيها الآب والإبن والروح القدس الكائن منذ البدء والآن وإلى الآبد. آمين. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66-s66-sh0-p1",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 66,
+            "shapeIndex": 0,
+            "shapeId": 69634,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "  جيد هو الإعتراف للرب، والترتيل لإسمك أيها العلى. أن يخبر برحمتك فى الغدوات وحقك فى كل ليلة.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

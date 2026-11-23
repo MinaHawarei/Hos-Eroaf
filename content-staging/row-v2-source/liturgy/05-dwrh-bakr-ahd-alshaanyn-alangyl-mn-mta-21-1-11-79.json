@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-21-1-11-79",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى 21: 1 –11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-21-1-11-79-s79-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 79,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فصلً من بشارةِ معلمنا متى البشير التلميذ الطاهر بركاته على جميعنا."
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-21-1-11-79-s79-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/05 دورة باكر احد الشعانين.pptx",
+            "slide": 79,
+            "shapeIndex": 2,
+            "shapeId": 140292,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2025650
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ولما قربوا من أورشليم وجاءوا إلى بيت فاجي عند جبل الزيتون. حينئذ أرسل يسوع تلميذين قائلاً لهما اذهبا إلى القرية التي أمامكما فللوقت تجدان أتاناً مربوطة وجحشاً معها فحلاهما وأتياني بهما. إن قال لكما أحد شيئاً قولا الرب محتاج إليهما، فللوقت يرسلهما. وكان هذا كله لكي يتم ما قيل بالنبي القائل . قولوا لإبنة صهيون هو ذا ملكك يأتيك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

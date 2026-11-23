@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-kmwaaydk-alhkykyh-ghyr-alkathbh-hb-lhm-k-59",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "كمواعيدك الحقيقية غيرِ الكاذبة. هَبْ لهم خيرات مواعيدك مالم ترَهُ عينٌ ولم تسمع به  أذنٌ ولم يخطر علي قلب بشرٍ. ما أعددته يا الله لمُحبي اسمك القدوس. لأنه لا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-kmwaaydk-alhkykyh-ghyr-alkathbh-hb-lhm-k-59-s59-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 59,
+            "shapeIndex": 0,
+            "shapeId": 62466,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1588
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه إن أتمثينوج. إكئى إرخاريزستى نؤو إن نى آغاثون إنتيه نيك إب أنجيليا نى إيتى إمبى  فال ناف إيروؤواوذى إمبى ماشج سوثمو أوذى إمبو إى إهرى إيجين إبهيت إن رومى. نى إيتاك سيفطوطو إفنوتى إن نيئثمى إم بيكران إثوواب. جى إممون موشوب إن نيك إيفى",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-kmwaaydk-alhkykyh-ghyr-alkathbh-hb-lhm-k-59-s59-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/01- عشية عيد النيروز.pptx",
+            "slide": 59,
+            "shapeIndex": 1,
+            "shapeId": 62467,
+            "paragraphIndex": 0,
+            "leftEmu": 5521325,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كمواعيدك الحقيقية غيرِ الكاذبة. هَبْ لهم خيرات مواعيدك مالم ترَهُ عينٌ ولم تسمع به  أذنٌ ولم يخطر علي قلب بشرٍ. ما أعددته يا الله لمُحبي اسمك القدوس. لأنه لا",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

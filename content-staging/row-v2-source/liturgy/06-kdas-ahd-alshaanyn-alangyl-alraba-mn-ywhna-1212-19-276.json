@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-alangyl-alraba-mn-ywhna-1212-19-276",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل الرابع من يوحنا (12:12 ـ 19)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-alangyl-alraba-mn-ywhna-1212-19-276-s276-sh0-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 276,
+            "shapeIndex": 0,
+            "shapeId": 266242,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alangyl-alraba-mn-ywhna-1212-19-276-s276-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/06 قداس احد الشعانين.pptx",
+            "slide": 276,
+            "shapeIndex": 1,
+            "shapeId": 266243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وفى الغدِ سمعَ الجمعُ الكثيرُ الذى جاء إلى العيد أن يسوعَ آتٍ إلى أورشليم . فأخذوا سعفَ النخل وخرجوا للقائهِ . وكانوا يصرخون قائلين : أوصنا مُباركُ الآتي باسم الربِ ملك إسرائيل . و وَجدَ يسوعُ جحشاً فركبهُ كما هو مَكتوبُ : لا تخافي يا ابنة صهيون ، هوذا ملكُكِ يأتيكِ راكباً على جحشٍ"
+        }
+      ]
+    }
+  ]
+}

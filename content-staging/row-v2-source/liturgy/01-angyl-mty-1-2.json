@@ -1,0 +1,451 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-angyl-mty-1-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s2-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s2-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نسب يسوع المسيح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s2-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1كِتابُ ميلادِ يَسوعَ المَسيحِ ابنِ داوُدَ ابنِ إبراهيمَ: 2إبراهيمُ ولَدَ إسحاقَ. وإسحاقُ ولَدَ يعقوبَ. ويعقوبُ ولَدَ يَهوذا وإخوَتَهُ. 3ويَهوذا ولَدَ فارِصَ وزارَحَ مِنْ ثامارَ. وفارِصُ ولَدَ حَصرونَ. وحَصرونُ ولَدَ أرامَ. 4وأرامُ ولَدَ عَمّينادابَ. وعَمّينادابُ ولَدَ نَحشونَ. ونَحشونُ ولَدَ سلمونَ. 5وسَلمونُ ولَدَ بوعَزَ مِنْ راحابَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s3-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s3-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وبوعَزُ ولَدَ عوبيدَ مِنْ راعوثَ. وعوبيدُ ولَدَ يَسَّى. 6ويَسَّى ولَدَ داوُدَ المَلِكَ. وداوُدُ المَلِكُ ولَدَ سُلَيمانَ مِنَ الّتي لأوريّا. 7وسُلَيمانُ ولَدَ رَحَبعامَ. ورَحَبعامُ ولَدَ أبيّا. وأبيّا ولَدَ آسا. 8وآسا ولَدَ يَهوشافاطَ. ويَهوشافاطُ ولَدَ يورامَ. ويورامُ ولَدَ عُزّيّا. 9وعُزّيّا ولَدَ يوثامَ. ويوثامُ ولَدَ أحازَ. وأحازُ ولَدَ حِزقيّا. 10وحِزقيّا ولَدَ مَنَسَّى. ومَنَسَّى ولَدَ آمونَ. وآمونُ ولَدَ يوشيّا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s4-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s4-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 4,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "11ويوشيّا ولَدَ يَكُنيا وإخوَتَهُ عِندَ سبيِ بابِلَ. 12وبَعدَ سبيِ بابِلَ يَكُنيا ولَدَ شألتِئيلَ. وشألتِئيلُ ولَدَ زَرُبّابِلَ. 13وزَرُبّابِلُ ولَدَ أبيهودَ. وأبيهودُ ولَدَ ألياقيمَ. وألياقيمُ ولَدَ عازورَ. 14وعازورُ ولَدَ صادوقَ. وصادوقُ ولَدَ أخيمَ. وأخيمُ ولَدَ أليودَ. 15وأليودُ ولَدَ أليعازَرَ. وأليعازَرُ ولَدَ مَتّانَ. ومَتّانُ ولَدَ يعقوبَ. 16ويعقوبُ ولَدَ يوسُفَ رَجُلَ مَريَمَ الّتي وُلِدَ مِنها يَسوعُ الّذي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s5-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 5,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s5-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يُدعَى المَسيحَ. 17فجميعُ الأجيالِ مِنْ إبراهيمَ إلَى داوُدَ أربَعَةَ عشَرَ جيلًا، ومِنْ داوُدَ إلَى سبيِ بابِلَ أربَعَةَ عشَرَ جيلًا، ومِنْ سبيِ بابِلَ إلَى المَسيحِ أربَعَةَ عشَرَ جيلًا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s5-sh2-p1",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ميلاد يسوع المسيح",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s5-sh2-p2",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "18أمّا وِلادَةُ يَسوعَ المَسيحِ فكانتْ هكذا: لَمّا كانتْ مَريَمُ أُمُّهُ مَخطوبَةً ليوسُفَ، قَبلَ أنْ يَجتَمِعا، وُجِدَتْ حُبلَى مِنَ الرّوحِ القُدُسِ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s6-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s6-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 6,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "19فيوسُفُ رَجُلُها إذ كانَ بارًّا، ولَمْ يَشأْ أنْ يُشهِرَها، أرادَ تخليَتَها سِرًّا. 20ولكن فيما هو مُتَفَكِّرٌ في هذِهِ الأُمورِ، إذا مَلاكُ الرَّبِّ قد ظَهَرَ لهُ في حُلمٍ قائلًا: «يا يوسُفُ ابنَ داوُدَ، لا تخَفْ أنْ تأخُذَ مَريَمَ امرأتَكَ. لأنَّ الّذي حُبِلَ بهِ فيها هو مِنَ الرّوحِ القُدُسِ. 21فستَلِدُ ابنًا وتَدعو اسمَهُ يَسوعَ. لأنَّهُ يُخَلِّصُ شَعبَهُ مِنْ خطاياهُمْ». 22وهذا كُلُّهُ كانَ لكَيْ يتِمَّ ما قيلَ مِنَ الرَّبِّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-angyl-mty-1-2-s7-sh1-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 467544,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "انجيل متى - الإصحاح الأول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-angyl-mty-1-2-s7-sh2-p0",
+          "source": {
+            "file": "الكتاب المقدس/عهد جديد/01 انجيل متي.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 840904
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بالنَّبيِّ القائلِ: 23«هوذا العَذراءُ تحبَلُ وتَلِدُ ابنًا، ويَدعونَ اسمَهُ عِمّانوئيلَ» الّذي تفسيرُهُ: اللهُ معنا. 24فلَمّا استَيقَظَ يوسُفُ مِنَ النَّوْمِ فعَلَ كما أمَرَهُ مَلاكُ الرَّبِّ، وأخَذَ امرأتَهُ. 25ولَمْ يَعرِفها حتَّى ولَدَتِ ابنَها البِكرَ. ودَعا اسمَهُ يَسوعَ.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

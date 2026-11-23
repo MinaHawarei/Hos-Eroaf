@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "ختام اللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 760413,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲣⲓⲡⲣⲉⲥⲃⲉⲩⲓⲛ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ: ⲱ̀ ⲧⲉⲛ̅ⲟ̅ⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ );ⲉⲟⲧⲟⲕⲟⲥ: Ⲙⲁⲣⲓⲁ ;̀ⲙⲁⲩ"
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13-s13-sh0-r0-c0-p1",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 760413,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀̀ⲛⲒⲏⲥⲟⲩⲥ Ⲡ̅,̅ⲥ: ⲛ̀ⲧⲉϥ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 760413,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اشفعي فينا ، يا سيدتنا كلنا والدة الإله، مريم أم يسوع المسيح، ليغفر لنا خطايانا."
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 760413,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "آري إبريسڤيڤين إي إهري إيجون: أوتين تشويس إنيب تيرين تي ثيؤطوكوس: ماريا إثماڤ إن إيسوس بي إخرستوس: إنتيف كانين نوڤي نان إيڤول .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-khtam-allhn-13-s13-sh2-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "السلام لمريم الملكة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

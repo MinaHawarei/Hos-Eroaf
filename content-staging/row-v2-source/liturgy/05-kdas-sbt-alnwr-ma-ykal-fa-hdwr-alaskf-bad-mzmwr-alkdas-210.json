@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-sbt-alnwr-ma-ykal-fa-hdwr-alaskf-bad-mzmwr-alkdas-210",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ما يقال فى حضور الأسقف بعد مزمور القداس"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-ma-ykal-fa-hdwr-alaskf-bad-mzmwr-alkdas-210-s210-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/05 قداس سبت النور.pptx",
+            "slide": 210,
+            "shapeIndex": 0,
+            "shapeId": 204802,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-sbt-alnwr-ma-ykal-fa-hdwr-alaskf-bad-mzmwr-alkdas-210-s210-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/05 قداس سبت النور.pptx",
+            "slide": 210,
+            "shapeIndex": 2,
+            "shapeId": 204804,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-sbt-alnwr-ma-ykal-fa-hdwr-alaskf-bad-mzmwr-alkdas-210-s210-sh3-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/05 قداس سبت النور.pptx",
+            "slide": 210,
+            "shapeIndex": 3,
+            "shapeId": 204805,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-kdas-sbt-alnwr-ma-ykal-fa-hdwr-alaskf-bad-mzmwr-alkdas-210-s210-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/05 قداس سبت النور.pptx",
+            "slide": 210,
+            "shapeIndex": 4,
+            "shapeId": 204806,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "القطعة الرومى الثالثة - لحن تين آناسطاسين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-s205-sh1-r0-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 205,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲏⲛ ̀Ⲁⲛⲁⲥⲧⲁⲥⲓⲛ ⲥⲟⲩ Ⲭ̀ⲣⲓⲥⲧⲉ Ⲥⲱⲧⲏⲣ: ⲁⲅⲅⲉⲗⲓ ⲩⲙⲛⲟⲩⲥⲓⲛ ⲉⲛ ⲟⲩⲣⲁⲛⲓⲥ: ⲕⲉ ̀ⲏⲙⲁⲥ ⲧⲟⲩⲥ ̀ⲉⲡⲓ ⲅⲩⲥ ⲕⲁⲧⲁⲝⲓⲱⲥⲟⲛ: ⲉⲛ ⲕⲁ;ⲁⲣⲁ ⲕⲁⲣⲇⲓⲁ ⲥⲉ ⲇⲟⲝⲁⲍⲓⲛ."
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-s205-sh1-r1-c0-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 205,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها المسيح مخلصنا، أن الملائكة لا يزالون في السماء يسبحون قيامتك، ولذلك نضرع إليك فأهلنا، نحن الذين على الأرض، أن نكون ممجدين إياك بقلوب نقية أبداً.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-s205-sh1-r1-c1-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 205,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تين أناسطاسين سو خريستي: سوتير انجيلي ايمنوسين ان اورانيس: كى ايماس توس ايبي جيس كاطا اكسيو سون: ان كاثارا كارذيا سى ذوكسازين. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

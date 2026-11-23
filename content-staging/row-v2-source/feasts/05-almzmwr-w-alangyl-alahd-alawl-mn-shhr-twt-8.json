@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأحد الأول من شهر توت"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 8194,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الاحد الاول من توت",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 8195,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1292225
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 26:30،19)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 8196,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh3-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 3,
+            "shapeId": 8197,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2149475
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "احبوا الربَّ يا جميعَ قديسيهِ . لأن الربَّ ابتغى الحقائقَ . ما أعظمَ كثرة صلاحِكَ يا ربُ . الذي ادخرتهُ للذين يَخافونك . "
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh4-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 4,
+            "shapeId": 8198,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s8-sh5-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 8,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s9-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 9218,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الانجيل من بشارة معلمنا لوقا البشير ( 28:7ـ35)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s9-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 9,
+            "shapeIndex": 1,
+            "shapeId": 9219,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2743200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أقولُ لكم أنهُ ليسَ أحدٌ في مواليدِ النساءِ أعظمَ مِن يوحنا المعمدان . و لكنَّ الأصغرَ منهُ في ملكوتِ السمواتِ أعظمُ منه . و جميعُ الشعبِ إذ سمعوا والعشارون برروا اللهَ مُعتمدينَ بمعموديةِ يوحنا ‎. و أما الفريسيون والناموسيون فرفضوا مَشورة اللهِ من جهةِ أنفسهم و لم يَعتمدوا منهُ . بماذا أشبهُ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s9-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 9220,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s10-sh0-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 10242,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " أناسَ هذا الجيل و بمن يُشبهون ؟ يُشبهون أولاداً جالسينَ في السوق ، يُنادون بَعضهمْ بعضاً قائلين : زمرنا لكمُ فلم ترقصوا ، نُحنا لكم فلم تبكوا . لأنهُ جاءَ يوحنا المعمدان لا يأكلُ خبزاً و لا يشربُ خمراً فتقولون بهِ شيطانٌ . جاءَ ابنُ البشر يأكلُ و يشربُ فتقولون هوذا إنسانٌ أكولٌ وشريبُ خمر ، مُحبٌ للعشارين و الخطاةِ . و الحكمة تبررت من جميع بَنيها. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s10-sh1-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4868863
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-almzmwr-w-alangyl-alahd-alawl-mn-shhr-twt-8-s10-sh2-p0",
+          "source": {
+            "file": "01 عيد النيروز إلى 16 توت/قراءات/05 المزمور و الإنجيل.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

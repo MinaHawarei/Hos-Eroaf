@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alksm-1-alksmh-alwgyzh-ya-allh-altha-anam-alyn-10",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1)   القسمة الوجيزة. (يا الله الذى أنعم علينا نحن الخطاة...)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alksm-1-alksmh-alwgyzh-ya-allh-altha-anam-alyn-10-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 13314,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 714375
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا الله الذى أنعم علينا نحن الخطاة بميقات الخلاص وذبيحة ناطقة سمائية. التى هى الجسد الإلهى والدم الكريم اللذان لمسيحك. هذا الذى صار لنا طهراً وخلاصاً ونعمة وغفراناً للخطايا. لكى بشكر نصرخ نحــوك أيهـــا الآب القدوس الذى فى السموات ونقول آبانا الذى فى السموات ....\t",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-1-alksmh-alwgyzh-ya-allh-altha-anam-alyn-10-s10-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 13315,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "unbalanced-brackets-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1) القسمة الوجيزة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-1-alksmh-alwgyzh-ya-allh-altha-anam-alyn-10-s10-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-1-alksmh-alwgyzh-ya-allh-altha-anam-alyn-10-s10-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 10,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 6012160,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبانا الذى قبطيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

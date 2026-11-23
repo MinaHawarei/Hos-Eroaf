@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "5"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246-s246-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 246,
+            "shapeIndex": 1,
+            "shapeId": 172035,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 2133600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مز 141 : 1",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246-s246-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 246,
+            "shapeIndex": 2,
+            "shapeId": 172036,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246-s246-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 246,
+            "shapeIndex": 3,
+            "shapeId": 172037,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "بصَوتي إلى الرَّبِّ هتفت، بِصوتي إلى الرَّبِّ تَضَرَّعتُ. أسْكُبُ أمَامَهُ تَوَسُّلِي، وحزني قُدَّامهُ أُفرغُ ."
+        },
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246-s246-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 246,
+            "shapeIndex": 4,
+            "shapeId": 172038,
+            "paragraphIndex": 0,
+            "leftEmu": 388938,
+            "topEmu": 5094288
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-5-246-s246-sh5-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/01 صلاة عشية و مساء أحاد الصوم .pptx",
+            "slide": 246,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

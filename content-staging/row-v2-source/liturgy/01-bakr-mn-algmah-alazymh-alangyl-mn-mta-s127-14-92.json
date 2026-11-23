@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-mta-s127-14-92",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى ص1:27-14"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-mta-s127-14-92-s92-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 92,
+            "shapeIndex": 1,
+            "shapeId": 90115,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 690563
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و لما كان الغد تشاور جميع رؤساء الكهنة و شيوخ الشعب على يسوع لكى يقتلوه. فأوثقوه وأخذوه وأسلموه إلي بيلاطس الوالى. حينئذ لما رأى يهوذا الذى أسلمه أنه قد دين ندم و رد الثلاثين من الفضة الى رؤساء الكهنة والشيوخ  قائلاً : إني قد أخطأت إذ سلمت دماً زكياً . فقالوا له. ما شأننا ؟ ما لنا ؟ ما علينا ؟ أبصر أنت. فطرح الفضة في الهيكل، ومضى فخنق نفسه. فأخذ رؤساء الكهنة الفضة وقالوا: لايحل لنا أن نلقيها"
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-mta-s127-14-92-s92-sh2-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 92,
+            "shapeIndex": 2,
+            "shapeId": 90116,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الأولى الإنجيل عربى 1",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alangyl-mn-mta-s127-14-92-s93-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/01 باكر من الجمعة العظيمة.pptx",
+            "slide": 93,
+            "shapeIndex": 0,
+            "shapeId": 91138,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": -26988
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": " فى بيت القربان . لأنها ثمن دم. فتشاوروا و إبتاعوا بها حقل الفخارى مقبرة للغرباء. ولذلك دعى إسم ذلك الحقل ، حقل الدم الى هذا اليوم. حينئذ تم ما قيل بأرمياء النبى القائل أخذوا الثلاثين من الفضة ثمن المثمن الذى ثمنة بنو اسرائيل. و دفعوها عن حقل الفخارى . كما أمرنى الرب . فوقف يسوع أمام الوالى فسأله الوالي قائلاً: أأنت ملك اليهود؟! فقال يسوع له : أنت قلت. وفيما كان رؤساء الكهنة و الشيوخ يشتكون عليه لم يجب بشئ . فقال له بيلاطس: أما تسمع كم يشهدون"
+        }
+      ]
+    }
+  ]
+}

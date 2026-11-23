@@ -1,0 +1,2369 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "altwzya-alsnwa-almzmwr-150-2",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 150"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s2-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 4373636,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s2-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 4373636,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s2-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4054947
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s2-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4068836
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s3-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 266700,
+            "topEmu": 4865001,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ⲙⲟⲩ ⲉ̀Ⲫ) ϧⲉⲛ ⲛⲏ̅ⲉ̅;̅ⲩ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲁϥ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s3-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 266700,
+            "topEmu": 4865001,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوا الله في جميع قديسيه.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s3-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 266700,
+            "topEmu": 4865001,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو افنوتى خين نى اثوواب تيرو انتاف.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s3-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4054947
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s3-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -2458,
+            "topEmu": 4054947
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s4-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 4023360,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه في جلد قوته. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s4-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 304800,
+            "topEmu": 4023360,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين بى تاجرو انتى تيف جوم الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s4-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 4,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 10822862,
+            "topEmu": 4020383
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s4-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 4,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4054947
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s4-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 4,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 1526460,
+            "topEmu": 4747015
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲡⲓⲧⲁϫⲣⲟ ⲛ̀ⲧⲉ ⲧⲉϥϫⲟⲙ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s5-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 190500,
+            "topEmu": 4876800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ⲉ̀ϩ̀ⲣⲏⲓ ϩⲓϫⲉⲛ ⲧⲉϥⲙⲉⲧϫⲱⲣⲓ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s5-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 190500,
+            "topEmu": 4876800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه على مقدرته. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s5-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 190500,
+            "topEmu": 4876800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف اايهرى هيجين  تيف ميتجورى الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s5-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 5,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4036243
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s5-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 5,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s6-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 376084,
+            "topEmu": 4532671,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه ككثرة عظمته. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s6-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 376084,
+            "topEmu": 4532671,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف كاطا ابشاى انتى تيف ميتنيشتى الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s6-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 6,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10815488,
+            "topEmu": 4038600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s6-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 6,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4026310
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s6-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 6,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 4800600
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ⲕⲁⲧⲁ ⲡ̀ⲁ̀ϣⲁⲓ ⲛ̀ⲧⲉ ⲧⲉϥⲙⲉⲧⲛⲓϣ). Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s7-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 313434,
+            "topEmu": 4175124,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصوت البوق. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s7-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 313434,
+            "topEmu": 4175124,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين او اسمى  انسالبينغوس الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s7-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 7,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s7-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 7,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 1,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s7-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 7,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 1447801,
+            "topEmu": 4800600
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀̀Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲥⲁⲗⲡⲓⲅⲅⲟⲥ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s8-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 609599,
+            "topEmu": 4648200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بمزمار و قيثار. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s8-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 609599,
+            "topEmu": 4648200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين او ابسالتريون نيم اوكيثارا الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s8-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 8,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4109884
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s8-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 8,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s8-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 8,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 696050,
+            "topEmu": 4929718
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲟⲩ'ⲁⲗⲧⲏⲣⲓⲟⲛ ⲛⲉⲙ ⲟⲩⲕⲩ;ⲁⲣⲁ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s9-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 446139,
+            "topEmu": 4495800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بدفوف وصفوف. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s9-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 446139,
+            "topEmu": 4495800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين هان كيم كيم نيم هان خورس. الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s9-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 9,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10832690,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s9-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 9,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s9-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 9,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 723900,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲉⲙⲕⲉⲙ ⲛⲉⲙ ϩⲁⲛ,ⲟⲣⲟⲥ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s10-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲁⲡ ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s10-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بأوتار وأرغن. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s10-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين هان كاب نيم اورغانون الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s10-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 10,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4191000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s10-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 10,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4191000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s11-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 5029200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀Ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ⲉ̀ⲛⲉⲥⲉ ⲧⲟⲩⲥ̀ⲙⲏ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s11-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصنوج حسنة الصوت. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s11-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 11,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين هان كيم فالون ان سى تو اسمى الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s11-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 11,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4137385
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s11-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 11,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4160838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s12-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀̀̀Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ⲛ̀ⲧⲉ ⲟⲩⲉ̀ϣ̀ⲗⲏⲗⲟⲩⲓ̀. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s12-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبحوه بصنوج التهليل. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s12-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 12,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 4967922,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اسمو ايروف خين هان كيمفالون انتى اوى اشيللوى الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s12-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 12,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4137385
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s12-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 12,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4160838
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 838201,
+            "topEmu": 5029200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀Ⲛⲓϥⲓ ⲛⲓⲃⲉⲛ ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ⲧⲏⲣⲟⲩ ⲉ̀ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̅ⲟ̅ⲥ ⲡⲉⲛⲛⲟⲩ). Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 838201,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كل نسمة فلتسبح اسم الرب الهنا. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 838201,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيفى نيفين مارو اسمو تيرو أي افران امبشويس بينوتى الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 1,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 5029200,
+            "topEmu": 4112343
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 150 عربياً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4106257
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s13-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 13,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 0,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 5257800,
+            "topEmu": 4194629
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور 150 عربياً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh1-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 838200,
+            "topEmu": 5105400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "̀̀Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩ̀ⲓⲱ̀ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh1-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 838200,
+            "topEmu": 5105400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المجد للآب والأبن و الروح القدس. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh1-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 838200,
+            "topEmu": 5105400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ذوكسا باترى كى ايو كى اجيو ابنفما تى الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 2,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4191000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s14-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 14,
+            "shapeIndex": 3,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4191000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s15-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4953000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s15-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4953000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن وكل أوان وإلى دهر الداهرين آمين. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s15-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 15,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4953000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيه نين كيه آ إي كيه إسطوس إيه أوناس طون إيه أونون أمين الليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s15-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4144963
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s15-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4144963
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s16-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1143000,
+            "topEmu": 5029200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: ⲇⲟⲝⲁ ⲥⲓ ⲟ :ⲉⲟⲥ ⲏ̀ⲙⲱⲛ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s16-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1143000,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(الليلويا )2 المجد لالهنا. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s16-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 16,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 1143000,
+            "topEmu": 5029200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(الليلويا ) 2 ذوكصاصى اوثي اوس ايمون الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s16-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4144963
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s16-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4144963
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s17-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 4937124,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: ⲡⲓⲱ̀ⲟⲩ ⲫⲁ ⲡⲉⲛⲚⲟⲩ) ⲡⲉ. Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s17-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 4937124,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(الليلويا )2 المجد لالهنا. هلليلويا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s17-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 17,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 1600200,
+            "topEmu": 4937124,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(الليلويا )2 بى اوفا بينوتى بى. الليلويا ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s17-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 17,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 10815488,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s17-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 17,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": -4916,
+            "topEmu": 4112343
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s18-sh0-r0-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4876800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫ) ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ."
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s18-sh0-r1-c0-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4876800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يسوع المسيح اب الله اسمعنا وارحمنا.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s18-sh0-r1-c1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 18,
+            "shapeIndex": 0,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 914400,
+            "topEmu": 4876800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ايسوس بى اخريستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s18-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 10820404,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القائمة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "altwzya-alsnwa-almzmwr-150-2-s18-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/معدل/التوزيع السنوى.pptx",
+            "slide": 18,
+            "shapeIndex": 2,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4114800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

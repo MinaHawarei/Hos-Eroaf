@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-btrs-alawla-163",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الكاثوليكون من رسالة مُعلمنا بطرس الأولى\u000bص 4: 3 – 11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-btrs-alawla-163-s163-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 163,
+            "shapeIndex": 0,
+            "shapeId": 158722,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الكاثوليكون من رسالة مُعلمنا بطرس الأولىص 4: 3 – 11",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-btrs-alawla-163-s163-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 163,
+            "shapeIndex": 1,
+            "shapeId": 158723,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1358900
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لأنه يكفيكم ذلك الزمان الذي عبر إذ كنتم تعلمون بهوى الأمم متسكعين في الدعارة والشهوات وإدمان الخمر بأنواع كثيرة واللهو والدنس وعبادة الأوثان الأمر الذي يستغربون أنكم لستم تركضون معهم إلي فيض الخلاعة مجدفين. أولئك الذين سيعطون جوابًا للمستعد أن يدين الأحياء والأموات. فإنه من أجل هذا قد بشر الأموات أيضًا لكي يدانوا مثل الناس بالجسد ويحيوا حسب الله بالروح. وإنما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alkathwlykwn-mn-rsalh-malmna-btrs-alawla-163-s164-sh0-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+            "slide": 164,
+            "shapeIndex": 0,
+            "shapeId": 159746,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نهاية كل شيء قد اقتربت فتعقلوا واصحوا بالصلوات. ولكن قبل كل شيء لتكن المحبة دائمة فيكم بعضكم لبعض لأن المحبة تغطي كثرة الخطايا. وكونوا محبين ضيافة بعضكم لبعض وتكونوا بغير تذمر. كل واحد وواحد فبحسب النعمة التي أخذها تخدمون بها من تلقاء نفوسكم كوكلاء صالحين لنعمة الله ذات الأنواع الكثيرة. ومن يتكلم فعلى حسب الله ومن يخدم فعلى حسب القوة المهيأة من الله لكيما يتمجد الله في كل شيء بيسوع المسيح ذلك الذي له المجد والعز إلي أبد الآبدين آمين. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

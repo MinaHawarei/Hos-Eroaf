@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl-27",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للآباء الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl-27-s27-sh1-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 27,
+            "shapeIndex": 1,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ختام اللحن (إڤ إيه إي إهري)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl-27-s27-sh2-r0-c0-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ  ⲛ̀ⲛⲁ̅ⲟ̅ⲥ ⲛ̀ⲓⲟ) ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲛ̀ⲧⲉ ⲛⲓⲙⲁ;ⲏⲧⲏⲥ."
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl-27-s27-sh2-r1-c0-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة سادتي الآباء الرسل، وبقية التلاميذ.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl-27-s27-sh2-r1-c1-p0",
+          "source": {
+            "file": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+            "slide": 27,
+            "shapeIndex": 2,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1066800,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إيريه بي إسمو إننا تشويس إنيوتي إن آبوسطولوس : نيم إبسيبي إنتيه ني ماثيتيس.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

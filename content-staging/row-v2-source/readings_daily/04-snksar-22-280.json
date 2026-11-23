@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-22-280",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-280-s280-sh0-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 280,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "22 بؤونه",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-22-280-s280-sh1-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 280,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تكريس كنيسة الشهيدين قزمان ودميان وإخوتهما وأمهما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-22-280-s280-sh2-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 280,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في هذا اليوم تُعيِّد الكنيسة بتذكار تكريس كنيسة الشهيدين قزمان ودميان وإخوتهما أنتيموس ولاونديوس وأبرابيوس وأمهم ثاؤدوتى الذين استشهدوا في عهد دقلديانوس وحفظ المؤمنين أجسادهم الطاهرة وبعد انقضاء زمان الاضطهاد تم تكريسها في مثل هذا اليوم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-22-280-s280-sh2-p1",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 280,
+            "shapeIndex": 2,
+            "shapeId": 11268,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1371600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بركة صلواتهم فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-snksar-22-280-s280-sh3-p0",
+          "source": {
+            "file": "20 صوم الرسل/قراءات أيام/04 سنكسار .pptx",
+            "slide": 280,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

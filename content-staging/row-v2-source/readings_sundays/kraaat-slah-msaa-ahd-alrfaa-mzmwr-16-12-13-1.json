@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kraaat-slah-msaa-ahd-alrfaa-mzmwr-16-12-13-1",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور ( 16 : 12 ـ 13 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kraaat-slah-msaa-ahd-alrfaa-mzmwr-16-12-13-1-s1-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/قراءات صلاة مساء أحد الرفاع.pptx",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 135172,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 381000
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "kraaat-slah-msaa-ahd-alrfaa-mzmwr-16-12-13-1-s1-sh2-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/قراءات صلاة مساء أحد الرفاع.pptx",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 135173,
+            "paragraphIndex": 0,
+            "leftEmu": 419100,
+            "topEmu": 2971800
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "امتلأت بطونهم من خفاياتك، وأفعموا بطونهم من لحم الخنازير. وتركوا الفضلات لاطفالهم."
+        },
+        {
+          "id": "kraaat-slah-msaa-ahd-alrfaa-mzmwr-16-12-13-1-s1-sh3-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/قراءات صلاة مساء أحد الرفاع.pptx",
+            "slide": 1,
+            "shapeIndex": 3,
+            "shapeId": 135174,
+            "paragraphIndex": 0,
+            "leftEmu": -228600,
+            "topEmu": 4953000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "kraaat-slah-msaa-ahd-alrfaa-mzmwr-16-12-13-1-s1-sh4-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/قراءات صلاة مساء أحد الرفاع.pptx",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

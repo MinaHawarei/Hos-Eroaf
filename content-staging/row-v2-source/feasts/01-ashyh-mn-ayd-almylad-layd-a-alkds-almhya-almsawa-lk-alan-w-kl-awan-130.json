@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh0-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 0,
+            "shapeId": 136194,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh1-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 1,
+            "shapeId": 136195,
+            "paragraphIndex": 0,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "القدس المُحيى المساوى لك.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh1-p1",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 1,
+            "shapeId": 136195,
+            "paragraphIndex": 1,
+            "leftEmu": 5364163,
+            "topEmu": 9525
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الآن و كل أوانٍ ...",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh3-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 3,
+            "shapeId": 136197,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يُطرح ( يُرتل ) المزمور باللحن باللغة القبطية وبعدها",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh4-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 4,
+            "shapeId": 14,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 4411629
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s130-sh5-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 130,
+            "shapeIndex": 5,
+            "shapeId": 13,
+            "paragraphIndex": 0,
+            "leftEmu": 120266,
+            "topEmu": 3657600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "leading-punctuation-review",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": ")",
+          "unresolved": {
+            "text": "طواف عشية (إف اى اى إيبيسيت",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s132-sh0-r0-c0-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 132,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1676400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲉϥⲉ̀ⲓ̀ ̀ⲉⲡⲉⲥⲏⲧ ̀ⲙⲫ̀ⲣⲏ) ̀ⲛⲟⲩⲙⲟⲩⲛϩⲱⲟⲩ ̀ⲉϫⲉⲛ ⲟⲩⲥⲟⲣⲧ: ⲛⲉⲙ ̀ⲙⲫ̀ⲣⲏ) ̀ⲛϩⲁⲛⲧⲉⲗⲧⲓⲗⲓ ⲉⲩ;ⲗⲏ ϩⲓϫⲉⲛ ̀ⲡⲕⲁϩⲓ."
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s132-sh0-r1-c0-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 132,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1676400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ينزل مثل المطر على الجز ومثل قطرات الندى على الأرض",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s132-sh0-r1-c1-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 132,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1676400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إف اى اى إيبيسيت إمفريتى إن أومونهوأوو إيـچين أوسوبت:نيم إمفريتى إنهان تيل تيلى إﭫ إثلاه هيـچين إبكاهى.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s132-sh1-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 132,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الطوَّاف الذي يُطرح عندما يطوف الكاهن حول المذبح بالبخور بعد طرح المزمور فى عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s133-sh0-r0-c0-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥ̀ϣⲟⲡ ⲛⲉⲙⲁⲕ ⲛ̀ϫⲉ )ⲁⲣ,ⲏ ϧⲉⲛ ⲡ̀ⲉ̀ϩⲟⲟⲩ ⲛ̀ⲧⲉ ⲧⲉⲕϫⲟⲙ: ϧⲉⲛ ⲫ̀ⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲉ ⲛⲏⲉ;ⲟⲩⲁⲃ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ;̀ⲛⲉϫⲓ: ϧⲁϫⲱϥ ⲙ̀ⲡⲓⲥⲓⲟⲩ ⲛ̀ⲧⲉ ϩⲁⲛⲁ̀ⲧⲟⲟⲩⲓ̀ ⲁ̀ⲛⲟⲕ ⲁⲓϫⲫⲟⲕ."
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s133-sh0-r1-c0-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "معك الرئاسة في يوم قوتك في بهاء القديسين من البطن قبل كوكب الصبح أنا ولدتك. هلليلويا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s133-sh0-r1-c1-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 381000,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إس شوب نيمك إنـچـى تى أرشى خين إب إيهوأوو إنتى تيك جوم:خين إف أووأوينى إنتى نى إثؤاب إﭭول خين إثنيـچـى: خاجوف إمبى سيو إنتى هان أت أوأوى أنوك إى إجفوك. الليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-alkds-almhya-almsawa-lk-alan-w-kl-awan-130-s133-sh1-p0",
+          "source": {
+            "file": "06 من عيد الميلاد لعيد الختان/01 عشية من عيد الميلاد لعيد الختان.pptx",
+            "slide": 133,
+            "shapeIndex": 1,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 120268,
+            "topEmu": 6162675
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "source-language-unresolved",
+            "translation-alignment-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "co": "ماروتشاسف)",
+          "unresolved": {
+            "text": "فى حضور الأسقف (",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

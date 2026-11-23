@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام الإبركسيس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s173-sh0-r0-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 173,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 838200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲡⲓⲥⲁϫⲓ ⲇⲉ ⲛ̀ⲧⲉ Ⲡ̀̅ⲟ̅ⲥ ⲉϥⲉ̀ⲁ̀ⲓⲁ̀ⲓ ⲟⲩⲟϩ ⲉϥⲉ̀ⲁ̀ϣⲁⲓ: ⲉϥⲉ̀ⲁ̀ⲙⲁϩⲓ ⲟⲩⲟϩ ⲉϥⲉⲧ̀ⲁϫⲣⲟ: ϧⲉⲛ )ⲁ̀ⲅⲓⲁ ⲛ̀Ⲉ̀ⲕⲕⲗⲏⲥⲓⲁ ⲛ̀ⲧⲉ Ⲫ̀). Ⲁ̀ⲙⲏⲛ."
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s173-sh0-r1-c0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 173,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 838200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و كلمة الرب تنمو وتعتز وتثبت في بِيَعَة الله المقدسة. آمين.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s173-sh0-r1-c1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 173,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": -26988,
+            "topEmu": 838200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي صاچي ذيه إنتيه إبتشويس إف إيه آى آى اووه إف إيه آشاي : إف إى آماهي اووه إف إي طاجرو : خين تي آجيا إن إى  إكليسيا إنتيه إفنوتي : آمين  . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s174-sh0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 174,
+            "shapeIndex": 0,
+            "shapeId": 168962,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإبركسيس من أعمال آبائنا الرسل ( 7 : 20 – 34) الأطهار المشمولين بنعمة الروح القدس ، بركتهم المقدسة فلتكن مع جميعنا أمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s174-sh1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 174,
+            "shapeIndex": 1,
+            "shapeId": 168963,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و في ذلك الوقت ولد موسى و كان جميلاً مرضياً عند الله ، هذا رُبي ثلاثة أشهر في بيت أبيه و لما طرح أخذته ابنة فرعون و ربته لنفسها ابناً فتهذب موسى بكل حكمة المصرين و كان مقتدراً في كلامه و في أعماله و لما كملت له مدة أربعين سنة خطر على باله أن يفتقد اخوته بني إسرائيل . و إذ رأى واحداً مظلوماً فتحنن عليه و انتقم للمغلوب إذ قتل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s175-sh0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 175,
+            "shapeIndex": 0,
+            "shapeId": 169986,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " المصري . فظن أن اخوته يفهمون أن الله على يديه يعطيهم خلاصاً. أما هم فلم يفهموا . و في الغد ظهر لآخرين و هم يتخاصمون فوفقهم للصلح قائلاً أنتم رجال أخوة لماذا تظلمون بعضكم بعضاً . فجحده المعتدي على صاحبه قائلاً من أقامك رئيساً أو قاضياً علينا . أتريد أن تقتلني أنت كما قتلت أمس المصري . فهرب موسى بسبب هذه الكلمة و صار غريباً في أرض مديان حيث ولد له هناك ابنان. و لما كملت أربعون سنة ظهر له ملاك في برية طور سيناء في لهيب نار على عليقة . فلما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s176-sh0-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 176,
+            "shapeIndex": 0,
+            "shapeId": 171010,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " رأى موسى الرؤية تعجب و فيما هو يتقدم ليتأمل صار صوت الرب قائلاً :  \" أنا هو إله آبائك إله إبراهيم و إله أسحق و إله يعقوب \" فأرتعد موسى و لم يجسر أن يتأمل . فقال له الرب اخلع نعل رجليكَ لأن الموضع الذي أنت واقفٌ عليه هو أرضٌ مقدسة . قد رأيت عياناً مشقة شعبي الذين في مصر و سمعت أنينهم و نزلت لأخلصهم فهلم الآن لأرسلك إلى مصر . ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-thm-khtam-alabrksys-kbtya-173-s176-sh1-p0",
+          "source": {
+            "file": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+            "slide": 176,
+            "shapeIndex": 1,
+            "shapeId": 171011,
+            "paragraphIndex": 0,
+            "leftEmu": 990600,
+            "topEmu": 5511800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "لم تزل كلمة الرب تنمو وتكثر وتعتز وتثبت، في بيعة الله المقدسة آمين ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

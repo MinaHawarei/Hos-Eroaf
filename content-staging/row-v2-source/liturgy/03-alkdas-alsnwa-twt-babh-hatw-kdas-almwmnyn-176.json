@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-alsnwa-twt-babh-hatw-kdas-almwmnyn-176",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "قداس المؤمنين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-kdas-almwmnyn-176-s176-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+            "slide": 176,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 1066800,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس المؤمنين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-kdas-almwmnyn-176-s176-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+            "slide": 176,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 1875366,
+            "topEmu": 3886200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "التوزيع السنوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-kdas-almwmnyn-176-s176-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+            "slide": 176,
+            "shapeIndex": 2,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 1122680,
+            "topEmu": 6170579
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للصلاة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-kdas-almwmnyn-176-s176-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+            "slide": 176,
+            "shapeIndex": 3,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 3657600,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عند دخول الأب الأسقف البيعة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

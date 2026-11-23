@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-albsharh-fathhby-bslam-128",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "فاذهبي بسلامٍ \"."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-albsharh-fathhby-bslam-128-s128-sh0-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 134146,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فاذهبي بسلامٍ \".",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-ashyh-ayd-albsharh-fathhby-bslam-128-s128-sh1-p0",
+          "source": {
+            "file": "13 عيد البشارة 29 برمهات/01 عشية عيد البشارة.pptx",
+            "slide": 128,
+            "shapeIndex": 1,
+            "shapeId": 134147,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 769938
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

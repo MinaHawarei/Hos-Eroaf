@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-slah-dawd-alnby-29-10-3-92",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة داود النبي ( 29 : 10 – 3 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-dawd-alnby-29-10-3-92-s92-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 92,
+            "shapeIndex": 1,
+            "shapeId": 99331,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 806450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مبارك أنت أيها الرب إله إسرائيل أبينا من الأزل وإلى الأبد. لك يا رب العظمة والجبروت والجلال والبهاء والمجد. لأن لك كل ما في السماء والأرض. لك يا رب الملك وقد ارتفعت رأسنا على الجميع. والغني والكرامة من لدنك. وأنت تتسلط على الجميع وبيدك القوة والجبروت وبيدك تعظيم وتشديد الجميع. والآن إلهنا نحمدك ونسبح أسمك الجليل.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-slah-dawd-alnby-29-10-3-92-s92-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 92,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والسبح للـه دائمًا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

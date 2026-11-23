@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-alangyl-mn-mta-s4-12-17-368",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى )ص4 : 12 – 17("
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-alangyl-mn-mta-s4-12-17-368-s368-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 368,
+            "shapeIndex": 1,
+            "shapeId": 375811,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "06-slah-alsgdh-alangyl-mn-mta-s4-12-17-368-s368-sh2-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 368,
+            "shapeIndex": 2,
+            "shapeId": 375812,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2779713
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولمَّا سمع يسوع أن يوحنا أُسلم، مَضى إلى الجليل. وترك النَّاصرة. فأتى وسكن في قفر ناحوم التي على شاطئ البحر في تُخُوم زَبُولون ونفتاليمَ، لكى يتمَّ ما قيل بإشعياء النَّبيِّ القائل: أرض زَبُولون، وأرض نفتاليمَ، طريق البحر، عبرالأردنَّ، جليل الأُمم. الشَّعب الجالس في الظُّلمة أبصر نوراً"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-alangyl-mn-mta-s4-12-17-368-s369-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 369,
+            "shapeIndex": 0,
+            "shapeId": 376834,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "عظيماً، والجالسون في الكورة وظلال الموت أشرق عليهم نورٌ. مِن ذلك الزَّمان ابتدأ يسوع يكرز و يقول: توبوا لأنه قد اقترب ملكوت السَّموات."
+        },
+        {
+          "id": "06-slah-alsgdh-alangyl-mn-mta-s4-12-17-368-s369-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/06 صلاة السجدة .pptx",
+            "slide": 369,
+            "shapeIndex": 1,
+            "shapeId": 376835,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2049463
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

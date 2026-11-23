@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1",
+  "family": "hymns",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/طاى شوري.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -3214800,
+            "topEmu": 160200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر -مزمور قبطى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/طاى شوري.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 4640400,
+            "topEmu": 23760
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طاى شوري إننوب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/طاى شوري.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": -657360,
+            "topEmu": 31680
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هذه المجمرة الذهب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh4-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/طاى شوري.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1268280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ لحن ( طاى شوري الحزايني )",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "taa-shwry-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh4-p1",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/طاى شوري.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1268280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ يرتل هذا اللحن تقديراً للسيدة العذراء التى كانت واقفة تحت الصليب ، ترفع أعينها لتبصر ابنها  و ربها معلقاً على الصليب ، حيث تألمت العذراء لأجل هذا المنظر و بنعمة الروح القدس استطاع آباء الكنيسة تجسيد هذه المشاعر ليس بكلمات أو قراءات ، إنما بمجموعة هزات موسيقية فى هذا اللحن البديع",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

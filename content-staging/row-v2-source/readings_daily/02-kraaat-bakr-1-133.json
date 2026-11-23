@@ -1,0 +1,360 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-1-133",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 0,
+            "shapeId": 136194,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "1 نسى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 1,
+            "shapeId": 136195,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1600200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 36 : 15 ، 16 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 2,
+            "shapeId": 136196,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh3-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 3,
+            "shapeId": 136197,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 2362200
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "الربُّ يُعضِّدُ الصدِّيقين، الربُّ يعرفُ طريقَ الذين لا عيبَ فيهِم. وميراثهُم يكونُ إلى الأبـدِ. "
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh4-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 4,
+            "shapeId": 136198,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 4267200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s133-sh5-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 133,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-1-133-s134-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 134,
+            "shapeIndex": 0,
+            "shapeId": 138242,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل من بشارة مُعلمنا يوحنا ( 1 : 1 ـ 17 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s134-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 134,
+            "shapeIndex": 1,
+            "shapeId": 138243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2776538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "في البدءِ كان الكلِمةُ، والكلِمةُ كان عندَ اللـهِ، وكان الكلمة اللـه. هذا كان في البدءِ عند اللـهِ. كلُّ شيءٍ بهِ كان، وبغيرهِ لم يكن شيءٌ مِمَّا كان. فيهِ كانت الحياةُ، والحياةُ كانت نورَ النَّاس، والنُّورُ أضاء في الظُّلمَةِ، والظُّلمَةُ لم تُدركهُ. كان إنسانٌ مُرسلٌ من اللـهِ اسمُهُ يوحنَّا. هذا جاء للشَّهادةِ ليشهدَ للنُّور،",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s134-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 134,
+            "shapeIndex": 2,
+            "shapeId": 138244,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-1-133-s135-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 135,
+            "shapeIndex": 0,
+            "shapeId": 139266,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " لكي يُؤمنَ الكلُّ بواسِطتِهِ. لم يكُن هو النُّور، بل ليشهد للنُّور. كان النُّورُ الحقيقيُّ الذي يُنيرُ كلَّ إنسانٍ آتياً إلى العالم. كان في العالم، وكوِّنَ العالم به، ولـم يَعـرفهُ العالمُ. إلى خاصَّتِهِ جاءَ، وخاصَّتُهُ لم تقبَلهُ. وأمَّا كـلُّ الـذين قَبِلُوهُ فأعطاهُم سُـلطاناً أن يَصيروا أولاد اللـهِ، الذين يؤمنون باسـمِهِ. الـذينَ وُلِدوا ليسَ من دم، ولا من مَشِيئةِ جسدٍ، ولا من مشيئةِ رجُلٍ، بل من اللـهِ. والكلمةُ صارَ جسداً وحلَّ بيننا، ورأينا مَجدَهُ، كمجدِ ابنٍ وحيدٍ لأبيه، مملوءاً نعمةً وحقّاً. يوحنَّا شَهدَ له ونادى قائِلاً: \" هذا هو",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-1-133-s136-sh0-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 136,
+            "shapeIndex": 0,
+            "shapeId": 140290,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " الذي قُلتُ عنهُ: إن الذي يأتي بعدي صارَ قُدَّامي، لأنَّهُ كان قبلي \". لأنَّه من ملئِهِ نحن جميعاً أخذنَاُ ونعمةً فوقَ نعمةٍ. لأنَّ النَّاموس بموسى أُعطي، أمَّا النِّعمَةُ والحقُّ فَبيسوعَ المَسيح صارَا. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s136-sh1-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 136,
+            "shapeIndex": 1,
+            "shapeId": 140291,
+            "paragraphIndex": 0,
+            "leftEmu": 61913,
+            "topEmu": 2800350
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-1-133-s136-sh2-p0",
+          "source": {
+            "file": "00 القداس السنوى/أبيب مسرى و نسئ/قراءات أيام/02 قراءات باكر.pptx",
+            "slide": 136,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alslyb-ma-ykal-fa-hdwr-alaskf-bad-almzmwr-191",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "ما يقال فى حضور الأسقف بعد المزمور"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-ma-ykal-fa-hdwr-alaskf-bad-almzmwr-191-s191-sh0-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 191,
+            "shapeIndex": 0,
+            "shapeId": 193538,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 671513
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فليرفعوه في كنيسة شعبهِ ،و ليباركوه على منابر الشيوخ ، لأنه جعل أبوة مثل الخراف ، يبصر المستقيمون و يفرحون .أقسم الرب و لن يندم ، أنك أنت هو الكاهن إلى الأبد على طقس ملشي صادَق .الرب عن يمينك يا أبانا القديس البطريرك البابا أنبا ( ... ) و أبينا الأسقف أنبا ( ... ) الرب يحفظ حياتكما",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-ma-ykal-fa-hdwr-alaskf-bad-almzmwr-191-s191-sh2-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 191,
+            "shapeIndex": 2,
+            "shapeId": 193540,
+            "paragraphIndex": 0,
+            "leftEmu": 381000,
+            "topEmu": 5105400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرد الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-ma-ykal-fa-hdwr-alaskf-bad-almzmwr-191-s191-sh3-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 191,
+            "shapeIndex": 3,
+            "shapeId": 193541,
+            "paragraphIndex": 0,
+            "leftEmu": 690563,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(آمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-ma-ykal-fa-hdwr-alaskf-bad-almzmwr-191-s191-sh4-p0",
+          "source": {
+            "file": "02 عيد الصليب/02 باكر عيد الصليب.pptx",
+            "slide": 191,
+            "shapeIndex": 4,
+            "shapeId": 193542,
+            "paragraphIndex": 0,
+            "leftEmu": 5497513,
+            "topEmu": 6040438
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(أمين) هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

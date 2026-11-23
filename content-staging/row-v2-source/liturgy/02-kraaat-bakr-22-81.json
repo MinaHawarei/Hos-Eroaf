@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-22-81",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 0,
+            "shapeId": 83970,
+            "paragraphIndex": 0,
+            "leftEmu": -2057400,
+            "topEmu": 19050
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "22 كيهك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 1,
+            "shapeId": 83971,
+            "paragraphIndex": 0,
+            "leftEmu": 347663,
+            "topEmu": 1520825
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المزمور ( 96 : 8 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 2,
+            "shapeId": 83972,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh3-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 3,
+            "shapeId": 83973,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 2295525
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "اسجُدُوا لهُ يا جَمِيعَ ملائكته. سَمِعتْ صِهيَونُ فَفَرِحَتْ، وتهلَّلتْ بناتُ اليهوديَّةِ مِنْ أجْلِ أحكامِكَ ياربُّ."
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh4-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 4,
+            "shapeId": 83974,
+            "paragraphIndex": 0,
+            "leftEmu": 457200,
+            "topEmu": 4419600
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "هليللويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s81-sh5-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 81,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76197,
+            "topEmu": 6140450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-81-s82-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 82,
+            "shapeIndex": 0,
+            "shapeId": 86018,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2044700
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الإنجيل مِن بشارة مُعلمنا  متى البشير ( 18 : 10 ـ 20 )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s82-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 82,
+            "shapeIndex": 1,
+            "shapeId": 86019,
+            "paragraphIndex": 0,
+            "leftEmu": 152400,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم  إلى الأبد آمين"
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s82-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 82,
+            "shapeIndex": 2,
+            "shapeId": 86020,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3429000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اُنظروا، إذاً لا تحتقروا أحد هؤلاء الصِّغار، لأني أقول لكم أن ملائكتهم في السَّموات كلَّ حينٍ ينظرون وجه أبي الذي في السَّموات. لأن ابن الإنسان قد جاء ليُخلِّص ما قد ضلَّ. ماذا تظنون؟ إن كان لأحد مئة خروفٍ، وضلَّ واحدٌ منها، أفلا يترك",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-81-s83-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 83,
+            "shapeIndex": 0,
+            "shapeId": 87042,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " التِّسعة والتِّسعين على الجبال ويذهب ويطلب الضَّالَّ؟ وإذا حصل ووجده، فَّ أقول لكم أنه يفرح به أكثر من التِّسعة والتِّسعين التي لم تَضلَّ. هكذا ليست مشيئة أبي الذي في السَّموات أن يَهلِك أحد هؤلاء الصِّغار. وإذا أخطأ إليكَ أخوكَ فاذهب وعاتبه بينك وبينه وحدكما. إنْ سمع منكَ فقد ربحتَ أخاكَ. وإنْ لم يسمع منكَ، فخذ معك أيضاً واحداً أو اثنين لكي تقوم كلُّ كلمة على فم شاهدين أو ثلاثة. وإن لم يسمع منهم فقل للكنيسة. وإن لم يسمع من الكنيسة فليكن عندك كوثنيٍّ وعشار. َّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-22-81-s84-sh0-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 84,
+            "shapeIndex": 0,
+            "shapeId": 88066,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أقول لكم: كلُّ ما تربطونه على الأرض يكون مربوطاً في السَّموات، وكلُّ ما تَحلُّونَه على الأرض يكون محلولاً في السَّموات. وأقول لكم أيضاً: إن اتَّفق اثنان منكم على الأرض لأي شيءٍ يطلبانه فإنه يكون لهما مِن عند أبي الذي في السَّموات. لأنَّه حيثما اجتمع اثنان أو ثلاثةٌ بِاسمي فهُناك أكونُ في وسَطِهم.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s84-sh1-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 84,
+            "shapeIndex": 1,
+            "shapeId": 88067,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 4710113
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد للـه دائماً ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-kraaat-bakr-22-81-s84-sh2-p0",
+          "source": {
+            "file": "03  شهر كيهك/قراءات/02 قراءات باكر.pptx",
+            "slide": 84,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 109728,
+            "topEmu": 6126480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة لباكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

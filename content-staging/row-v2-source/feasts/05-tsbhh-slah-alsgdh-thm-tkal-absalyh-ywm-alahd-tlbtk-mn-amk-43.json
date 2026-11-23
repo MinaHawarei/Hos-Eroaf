@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-tsbhh-slah-alsgdh-thm-tkal-absalyh-ywm-alahd-tlbtk-mn-amk-43",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم تقال إبصالية يوم الأحد ( طلبتك من عمق قلبي )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-tsbhh-slah-alsgdh-thm-tkal-absalyh-ywm-alahd-tlbtk-mn-amk-43-s43-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/05 تسبحة صلاة السجدة .pptx",
+            "slide": 43,
+            "shapeIndex": 0,
+            "shapeId": 46082,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قدوس قدوس قدوس : أيها الملك السماوى : مع روحك القدوس : الروح ....",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-tsbhh-slah-alsgdh-thm-tkal-absalyh-ywm-alahd-tlbtk-mn-amk-43-s43-sh0-p1",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/05 تسبحة صلاة السجدة .pptx",
+            "slide": 43,
+            "shapeIndex": 0,
+            "shapeId": 46082,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا مُخلِّص العالم : و مُعطى الحياه : تعالَ و حِلّ فينا : الروح ... .",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "05-tsbhh-slah-alsgdh-thm-tkal-absalyh-ywm-alahd-tlbtk-mn-amk-43-s43-sh0-p2",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/05 تسبحة صلاة السجدة .pptx",
+            "slide": 43,
+            "shapeIndex": 0,
+            "shapeId": 46082,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تأن عليَّ : أيها الوحيد الجنس : لأنى أخطأت إليك : الروح المعزى ( بي بنيڤما إمباراكليتون )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

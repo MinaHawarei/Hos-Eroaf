@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tlbh-alsbah-11-kyrylyswn-lhn-altwyl-32",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "11- كيريليسون (لحن الطويل)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-alsbah-11-kyrylyswn-lhn-altwyl-32-s32-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 32,
+            "shapeIndex": 0,
+            "shapeId": 81,
+            "paragraphIndex": 0,
+            "leftEmu": 1450080,
+            "topEmu": 2672640
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "12- كيريليسون",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "tlbh-alsbah-11-kyrylyswn-lhn-altwyl-32-s32-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/طلبة الصباح.ppt",
+            "slide": 32,
+            "shapeIndex": 1,
+            "shapeId": 82,
+            "paragraphIndex": 0,
+            "leftEmu": 5040,
+            "topEmu": 667440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "11- كيريليسون (لحن الطويل)",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

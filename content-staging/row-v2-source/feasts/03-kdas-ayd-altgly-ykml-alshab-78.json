@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-altgly-ykml-alshab-78",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يُكمل الشعب"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 0,
+            "shapeId": 77826,
+            "paragraphIndex": 0,
+            "leftEmu": 228600,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يُكمل الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh1-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 1,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 3538538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ثم يسجد الكاهن الخديم قدام باب المذبح إلى الشرق و يدخل الهيكل، و يناوله الشماس المجمرة فيرفع بخور البولس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh2-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 2,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6165851
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فى حضور الأسقف ( إمبين يوت )",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh3-r0-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 865188,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲥⲱ;ⲓⲥ ̀ⲁⲙⲏⲛ: ⲕⲉ ⲧⲱ ̀ⲡⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ"
+        },
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh3-r1-c0-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 865188,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-altgly-ykml-alshab-78-s78-sh3-r1-c1-p0",
+          "source": {
+            "file": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+            "slide": 78,
+            "shapeIndex": 3,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 865188,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ســـوتيس آمين كيه طو إبنيڤما تي سوو",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

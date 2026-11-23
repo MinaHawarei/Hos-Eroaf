@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-tsbhh-nsf-allyl-kyhk-mdayh-alkdysyn-631",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح القديسين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-mdayh-alkdysyn-631-s631-sh3-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 631,
+            "shapeIndex": 3,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 685800,
+            "topEmu": 5791200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأنبا أنطونيوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-tsbhh-nsf-allyl-kyhk-mdayh-alkdysyn-631-s631-sh4-p0",
+          "source": {
+            "file": "26 تسبحة شهر كيهك/02 تسبحة نصف الليل كيهك.pptx",
+            "slide": 631,
+            "shapeIndex": 4,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 5105400,
+            "topEmu": 5791200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مكسيموس و دوماديوس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

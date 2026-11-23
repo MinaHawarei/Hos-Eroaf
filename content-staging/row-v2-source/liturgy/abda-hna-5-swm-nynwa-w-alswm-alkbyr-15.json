@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "5- صوم نينوى و الصوم الكبير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 1,
+            "shapeId": 15363,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 741647
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صوم نينوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 669749
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh2-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 1,
+            "leftEmu": 4283968,
+            "topEmu": 669749
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(يوم الإثنين)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 2195731,
+            "topEmu": 669749
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 4,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 101794,
+            "topEmu": 669749
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh5-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 5,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 4879814,
+            "topEmu": 2778435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh6-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 6,
+            "shapeId": 10,
+            "paragraphIndex": 0,
+            "leftEmu": 3294948,
+            "topEmu": 2778435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh7-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 7,
+            "shapeId": 11,
+            "paragraphIndex": 0,
+            "leftEmu": 1708143,
+            "topEmu": 2778435
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 8,
+            "shapeId": 15384,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 2663362
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أحد رفاع الصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh9-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 9,
+            "shapeId": 15385,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 3931819
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الاثنين الاول",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh10-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 10,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 3275856,
+            "topEmu": 3829143
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh11-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 11,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 3828926
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh12-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 12,
+            "shapeId": 15393,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 5762606
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبوت و أحاد الصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh13-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 13,
+            "shapeId": 20,
+            "paragraphIndex": 0,
+            "leftEmu": 4879816,
+            "topEmu": 5929910
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية الأحاد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh14-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 14,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 3294950,
+            "topEmu": 5929910
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh15-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 15,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 1710079,
+            "topEmu": 5929910
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh16-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 16,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 107508,
+            "topEmu": 5929910
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مساء الأحاد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh17-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 17,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 3275856,
+            "topEmu": 1719977
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh18-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 18,
+            "shapeId": 27,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 1720241
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh23-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 23,
+            "shapeId": 33,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 1791875
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فصح نينوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh24-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 24,
+            "shapeId": 31,
+            "paragraphIndex": 0,
+            "leftEmu": 101793,
+            "topEmu": 2770733
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صلاة المساء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh25-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 25,
+            "shapeId": 37,
+            "paragraphIndex": 0,
+            "leftEmu": 6307138,
+            "topEmu": 4927118
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيام الصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh26-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 26,
+            "shapeId": 38,
+            "paragraphIndex": 0,
+            "leftEmu": 3275856,
+            "topEmu": 4879418
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s15-sh27-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 15,
+            "shapeIndex": 27,
+            "shapeId": 39,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 4879418
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 3196538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "26 برمهات ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh1-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 3196538
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد البشارة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 2,
+            "shapeId": 15,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 3237608
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 3,
+            "shapeId": 16,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 3237608
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 4,
+            "shapeId": 17,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 3237608
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh6-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 6,
+            "shapeId": 16398,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 4437112
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "جمعة ختام الصوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh7-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 7,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 4478182
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 8,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 4478182
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قنديل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh9-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 9,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 4478182
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh12-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 12,
+            "shapeId": 16410,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 5861432
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "سبت لعازر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh13-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 13,
+            "shapeId": 27,
+            "paragraphIndex": 0,
+            "leftEmu": 3347863,
+            "topEmu": 5719462
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh14-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 14,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 101796,
+            "topEmu": 5719462
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh15-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 15,
+            "shapeId": 16420,
+            "paragraphIndex": 0,
+            "leftEmu": 6429375,
+            "topEmu": 1938979
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "10 برمهات ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh15-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 15,
+            "shapeId": 16420,
+            "paragraphIndex": 1,
+            "leftEmu": 6429375,
+            "topEmu": 1938979
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد الصليب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh16-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 16,
+            "shapeId": 37,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 1980049
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh17-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 17,
+            "shapeId": 38,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 1980049
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh18-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 18,
+            "shapeId": 39,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 1980049
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh19-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 19,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 4585243,
+            "topEmu": 805926
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة عشية الأحاد للصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-5-swm-nynwa-w-alswm-alkbyr-15-s16-sh20-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 16,
+            "shapeIndex": 20,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 101792,
+            "topEmu": 805926
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تسبحة نصف الليل للصوم الكبير",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

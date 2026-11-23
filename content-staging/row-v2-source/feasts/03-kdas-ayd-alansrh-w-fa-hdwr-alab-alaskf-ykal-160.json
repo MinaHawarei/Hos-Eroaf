@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-w-fa-hdwr-alab-alaskf-ykal-160",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و فى حضور الآب الأسقف يقال:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-w-fa-hdwr-alab-alaskf-ykal-160-s160-sh0-r0-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 160,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": " Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲙ̀ⲡⲉⲛⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲧ ⲁⲃⲃⲁ (...)."
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-w-fa-hdwr-alab-alaskf-ykal-160-s160-sh0-r1-c0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 160,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(بركة أسقفنا)٢، الآب المكرمأنبا (...).",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-w-fa-hdwr-alab-alaskf-ykal-160-s160-sh0-r1-c1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 160,
+            "shapeIndex": 0,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1219200,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(إيريه بي إسمو إمبين إيبيسكوبوس)2: إنيوت إتطايوت أڤا (...).",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

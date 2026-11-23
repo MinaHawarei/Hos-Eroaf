@@ -1,0 +1,546 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-9-abyb-msra-w-nsa-20",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "9- أبيب ، مسرى و نسى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh1-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 2997200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "13 مسرى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh1-p1",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 20483,
+            "paragraphIndex": 1,
+            "leftEmu": 6319838,
+            "topEmu": 2997200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عيد التجلى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh2-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 2,
+            "shapeId": 21,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 3068960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh3-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 3,
+            "shapeId": 22,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 3068960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh4-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 4,
+            "shapeId": 23,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 3068960
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh7-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 7,
+            "shapeId": 20495,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 2092325
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 أبيب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh8-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 8,
+            "shapeId": 38,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 2204864
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh10-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 10,
+            "shapeId": 20506,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 725488
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "من 6 أبيب إلى أخر السنة القبطية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh11-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 11,
+            "shapeId": 51,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh12-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 12,
+            "shapeId": 52,
+            "paragraphIndex": 0,
+            "leftEmu": 2195735,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh13-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 13,
+            "shapeId": 53,
+            "paragraphIndex": 0,
+            "leftEmu": 101798,
+            "topEmu": 764704
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh15-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 15,
+            "shapeId": 20517,
+            "paragraphIndex": 0,
+            "leftEmu": 6319838,
+            "topEmu": 4365625
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "29 مسرى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh16-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 16,
+            "shapeId": 58,
+            "paragraphIndex": 0,
+            "leftEmu": 101797,
+            "topEmu": 4462185
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "قداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh17-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 17,
+            "shapeId": 28,
+            "paragraphIndex": 0,
+            "leftEmu": 101796,
+            "topEmu": 5269136
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية و تمجيد السيدة العذراء خلال صوم العذراء",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh18-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 18,
+            "shapeId": 29,
+            "paragraphIndex": 0,
+            "leftEmu": 422275,
+            "topEmu": 6021388
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إلى هنا أعاننا الرب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh19-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 19,
+            "shapeId": 26,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 2206541
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh20-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 20,
+            "shapeId": 27,
+            "paragraphIndex": 0,
+            "leftEmu": 4283968,
+            "topEmu": 4462185
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عشية",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh21-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 21,
+            "shapeId": 30,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 2204864
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "abda-hna-9-abyb-msra-w-nsa-20-s20-sh22-p0",
+          "source": {
+            "file": "ابدا هنا/إبدأ هنا.pptx",
+            "slide": 20,
+            "shapeIndex": 22,
+            "shapeId": 31,
+            "paragraphIndex": 0,
+            "leftEmu": 2195734,
+            "topEmu": 4462185
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-mrd-alangyl-ayd-alrsl-249",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل عيد الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-mrd-alangyl-ayd-alrsl-249-s249-sh0-r0-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 249,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲧⲱⲃϩ ⲙ̀ⲡ̀(̅ⲟ̅ⲥ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ: ⲱ ⲛⲁ(̅ⲟ̅ⲥ ⲛ̀ⲓⲟ) ⲛ̀ⲁⲡⲟⲥⲧⲟⲗⲟⲥ: ⲡⲉⲛⲓⲱⲧ Ⲡⲉⲧⲣⲟⲥ ⲛⲉⲙ ⲡⲉⲛⲥⲁϧ Ⲡⲁⲩⲗⲟⲥ: ⲛ̀ⲧⲉϥ ,ⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉⲃⲟⲗ."
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mrd-alangyl-ayd-alrsl-249-s249-sh0-r1-c0-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 249,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "اطلبوا من الرب عنا، يا سيدى الأبوين الرسولين، أبينا بطرس و معلمنا بولس، ليغفر لنا خطايانا.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mrd-alangyl-ayd-alrsl-249-s249-sh0-r1-c1-p0",
+          "source": {
+            "file": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+            "slide": 249,
+            "shapeIndex": 0,
+            "shapeId": 9,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 609600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "طبه ام ابشويس ايه اهرى ايجون: ناشويس انيوتى ان أبوسطولوس: بين يوت بطرس نيم بين ساخ بافلوس:  إنتيف كانين نوڤي نان إيڤول.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

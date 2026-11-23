@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-ala-mntha-alaawam-211",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الى منتهى الأعوام"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-ala-mntha-alaawam-211-s211-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 211,
+            "shapeIndex": 1,
+            "shapeId": 206851,
+            "paragraphIndex": 0,
+            "leftEmu": 762000,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إلى مُنتهى الأعوام. يا لسانَ العطر."
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-ala-mntha-alaawam-211-s211-sh1-p1",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 211,
+            "shapeIndex": 1,
+            "shapeId": 206851,
+            "paragraphIndex": 1,
+            "leftEmu": 762000,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "إلى مُنتهى الأعوام. يا لسانَ الذهب."
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-ala-mntha-alaawam-211-s211-sh1-p2",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+            "slide": 211,
+            "shapeIndex": 1,
+            "shapeId": 206851,
+            "paragraphIndex": 2,
+            "leftEmu": 762000,
+            "topEmu": 1398588
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "يا خليفة َ القديس مَرقـُسَ الرسول بابا أنبا ( ... ) رئيسَ الكهنه"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-21-10-17-24",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من متى  ص 21 : 10 – 17"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-21-10-17-24-s24-sh1-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 24,
+            "shapeIndex": 1,
+            "shapeId": 16387,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 741363
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ولما دخل أورشليم أرتجت المدينة كلها قائلة من هذا . فقالت الجموع هذا هو يسوع النبي الذى من ناصرة الجليل . فدخل يسوع إلى الهيكل . و أخرج جميع الذين كانوا يبيعون و يشترون فى الهيكل و قلب موائد الصيارفة و كراسي باعة الحمام . و قال لهم مكتوب أن بيتي بيت الصلاة يدعى و أنتم جعلتموه مغارة للصوص . و تقدم إليه عمي و عرج فى الهيكل فشفاهم. فلما رأى رؤساء الكهنة و الكتبة العجائب التي صنعها. و الصبيان يصيحون"
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alangyl-mn-mta-s-21-10-17-24-s24-sh2-p0",
+          "source": {
+            "file": "14 البصخة/02 احد الشعانين/09 الساعة التاسعة و الحادية عشر.pptx",
+            "slide": 24,
+            "shapeIndex": 2,
+            "shapeId": 16388,
+            "paragraphIndex": 0,
+            "leftEmu": -1944688,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة التاسعة - الإنجيل عربى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

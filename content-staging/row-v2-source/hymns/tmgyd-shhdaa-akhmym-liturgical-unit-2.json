@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدون عنوان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s2-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فقالوا أنهم مسيحيون وللمسيح يسجدون وبالحق يعبدونالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s2-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأمر بإحضار أثنين من الأبرار وقتلهم باستهتارالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s3-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "لم يخشوا طغيانه ولعنوا أوثانه وجيوشه وفرسانهالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s3-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "فأمر جنوده برقابهم يعودوا وفى عذابهم يخوضواالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s4-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ورغم العذاب الشديد ظلوا برأي سديد لم يرهبوا التهديدالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s4-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 4,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كان الرب يقويهم يسندهم ويشفيهم وملاكه يعزيهمالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s5-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "وفى عيد ميلاد القدير كنائس بعيده كثير عن كنيسة أبصاديرالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s5-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 5,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شهداء كتير أبرار لما سمعوا الأخبار جاءوا بكل وقارالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s6-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "تقدموا للعذاب بسرور ضربوهم بكل غرور وهم ناظرين النورالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s6-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 6,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عظامهم كسروها أسنانهم خلعوها أجسادهم حرقوهاالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s7-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "والنساء عذبوهم وأطفالهم قتلوهم وفي أحضانهم ودعهمالسلام لشهداء أخميم"
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s7-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 7,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وعددهم يا أخوان ألوف محبو الديانأستشهدوا بالأيمانالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s8-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "ليكونوا مع مسيحهم الههم وحبيبهم من مات وقام عنهمالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s8-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 8,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "قد نالوا بالتهليل بالمجد أكاليل من عند عمانوئيلالسلام لشهداء أخميم"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s9-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كنتم أنجيل مفتوح الكل يراه بوضوح برجا عالى الصروحالسلام لشهداء أخميم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s9-sh0-p1",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 9,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 1,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "فى سماء المنتصرينفى وسط القديسين اشفعوا فينا كل حينالسلام لشهداء أخميم"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tmgyd-shhdaa-akhmym-liturgical-unit-2-s10-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/ألحان التمجيد/مدائح القديسين/تمجيد شهداء اخميم.pptx",
+            "slide": 10,
+            "shapeIndex": 0,
+            "shapeId": 12290,
+            "paragraphIndex": 0,
+            "leftEmu": 4572000,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تفسير أسماؤكم في أفواه كل المؤمنين الكل يقولونيا إله شهداء أخميم أعنا أجمعين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

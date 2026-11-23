@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القرار يونانى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-s19-sh0-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 19,
+            "shapeIndex": 0,
+            "shapeId": 21506,
+            "paragraphIndex": 0,
+            "leftEmu": 4648200,
+            "topEmu": 2609850
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-s19-sh1-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 21507,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 2609850
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "آنيلسون إيس أورانوس. أكسيتون بارا كليتون.  تو ابنيفما تيس اليثياس. آمين الليلويا."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-s19-sh3-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 19,
+            "shapeIndex": 3,
+            "shapeId": 21509,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1190625
+          },
+          "flags": [
+            "translation-alignment-unresolved"
+          ],
+          "co": "Ⲁ̀ⲛⲉⲗ;ⲱⲛ ⲓⲥ ⲟⲩⲣⲁⲛⲟⲥ: ⲁⲝⲓⲧⲟⲛ Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲧⲟ Ⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲥ ⲁ̀ⲗⲏ;ⲓⲁⲥ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ."
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-s19-sh5-p0",
+          "source": {
+            "file": "18 عيد العنصرة و صلاة السجدة/04 توزيع عيد العنصرة.pptx",
+            "slide": 19,
+            "shapeIndex": 5,
+            "shapeId": 7,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6172201
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الختام (أمين الليلويا)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

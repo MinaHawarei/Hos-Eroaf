@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "و من الممكن (لضيق الوقت) أن يُرتَّل المرد التالي ، فقط بعد الفضيلة الثانية عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128-s128-sh0-r0-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 533400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ϩⲟⲩⲓ̀) ⲧⲉ )̀ⲁⲅⲁⲡⲏ."
+        },
+        {
+          "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128-s128-sh0-r0-c0-p1",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 533400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ⲙⲁϩ ̀ⲥⲛⲟⲩ) ⲧⲉ)ϩⲉⲗⲡⲓⲥ."
+        },
+        {
+          "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128-s128-sh0-r0-c0-p2",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 533400,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "leading-punctuation-review",
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": ")ⲙⲁϩϣⲟⲙ) ⲧⲉ )ⲡⲓⲥⲧⲓⲥ."
+        },
+        {
+          "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128-s128-sh0-r1-c0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 533400,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الأولي المحبة.الثانية الرجاء.الثالثة الإيمان.",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-w-mn-almmkn-ldyk-alwkt-an-yrtl-almrd-alt-128-s128-sh0-r1-c1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 128,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 533400,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "تي هووِّيتي تيه تي آغابي:تي ماه إسنوتي تيه تي هيلبيس:تي ماه شومتي تيه تي بيستيس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alksm-7-ksmh-llab-fy-ahd-alshaanyn-wsnwa-ayha-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "7)   قسمة للآب في أحد الشعانين وسنوى. (أيها الرب ربنا لقد صار إسمك ...)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alksm-7-ksmh-llab-fy-ahd-alshaanyn-wsnwa-ayha-30-s30-sh0-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 30,
+            "shapeIndex": 0,
+            "shapeId": 41986,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الرب ربنا لقد صار إسمك عجيباً على الأرض كلها، لأنه قد إرتفع عظـيم بهائك فوق السموات، من أفواه الأطفال والرضعان هيأت سبحاً. فهيئ أيضاً يا رب نفوسنا لنسبحك ونرتل لك، ونباركك، ونخدمك، ونسجد لك ونمجدك، ونشكرك كل يوم وكل ساعة. لكى نعترف لك ونصرخ نحوك أيها الآب القدوس الذى فى السموات ونقول: آبانا الذى فى السموات .... ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-7-ksmh-llab-fy-ahd-alshaanyn-wsnwa-ayha-30-s30-sh1-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 30,
+            "shapeIndex": 1,
+            "shapeId": 41987,
+            "paragraphIndex": 0,
+            "leftEmu": 468313,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "unbalanced-brackets-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "7) قسمة للآب في أحد الشعانين وسنوى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-7-ksmh-llab-fy-ahd-alshaanyn-wsnwa-ayha-30-s30-sh2-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 30,
+            "shapeIndex": 2,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 107504,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للقداس",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "alksm-7-ksmh-llab-fy-ahd-alshaanyn-wsnwa-ayha-30-s30-sh3-p0",
+          "source": {
+            "file": "صلوات متكررة/القداس/القسم.pptx",
+            "slide": 30,
+            "shapeIndex": 3,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 6012160,
+            "topEmu": 6172200
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أبانا الذى قبطيا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

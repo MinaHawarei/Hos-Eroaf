@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدء قداس الكلمة (قداس الموعوظين)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p0",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يرتدي الكهنة ملابس الخدمة ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p1",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "(التونية – البُرنُس – الطيْلَسَانة)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p2",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و الشمامسة يرتدون (التونية – البَطراشيل)",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p3",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 3,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و لا تصلى صلوات السواعى ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn-18-s18-sh1-p4",
+          "source": {
+            "file": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+            "slide": 18,
+            "shapeIndex": 1,
+            "shapeId": 18435,
+            "paragraphIndex": 4,
+            "leftEmu": 0,
+            "topEmu": 1905000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنما يتم تقديم الحمل مباشرة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-25",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من متى ص 5: 3-13"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-25-s25-sh1-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 25,
+            "shapeIndex": 1,
+            "shapeId": 27651,
+            "paragraphIndex": 0,
+            "leftEmu": 5562600,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " طوبى للمساكين بالروح لان لهم ملكوت السماوات. طوبى للحزانى لانهم يتعزون. طوبى للودعاء لانهم يرثون الارض. طوبى للجياع و العطاش الى البر لانهم يشبعون. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-25-s25-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 25,
+            "shapeIndex": 2,
+            "shapeId": 27652,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أوونيا توو إن نيهيكى مبى إبنفما جى ثوؤو تى تى ميت إورو إنتى نيفيؤى. أوونيا توو إنى ايتيرهيفى تى نوو جى نثوؤو بى توونا تى هو ايروؤو. أوونيا توو إن نى ريم رافش جى نثوؤو بيثنا إيركليرونومين امبى كاهى. أوونياتيو إننى ايتهوكير نيم نى ايتوفى إن تى ميثمى جى نثوؤو بيثناسى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-25-s25-sh4-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 25,
+            "shapeIndex": 4,
+            "shapeId": 27654,
+            "paragraphIndex": 0,
+            "leftEmu": -304800,
+            "topEmu": 6248400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "بي أوأوفا بينوتي بي",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s-5-3-13-25-s25-sh5-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/02 الساعة الثالثة و السادسة من سبت النور.pptx",
+            "slide": 25,
+            "shapeIndex": 5,
+            "shapeId": 27655,
+            "paragraphIndex": 0,
+            "leftEmu": 4876800,
+            "topEmu": 6248400
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "المجد هو لله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

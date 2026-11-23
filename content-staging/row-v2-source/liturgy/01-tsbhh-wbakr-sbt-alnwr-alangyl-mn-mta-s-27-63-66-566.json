@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-alangyl-mn-mta-s-27-63-66-566",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من متى (ص 27: 63 – 66)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-alangyl-mn-mta-s-27-63-66-566-s566-sh0-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 566,
+            "shapeIndex": 0,
+            "shapeId": 580610,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 685800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "وفي الغد الذي بعد الجمعة اجتمع رؤساء الكهنة والفريسيون إلى بيلاطس قائلين: يا سيد قد تذكرنا أن ذلك المضل قال منذ كان حيًا إني بعد ثلاثة أيام أقوم، فمُر بضبط القبر إلى اليوم الثالث لئلا يأتي تلاميذه ليلاً ويسرقوه، ويقولوا للشعب إنه قد قام من الأموات، فتكون الضلالة الأخيرة أشر علينا من الأولى. فقال لهم بيلاطس: عندكم حراس، فإذهبوا واضبطوه كما تعرفون. فمضوا وضبطوا القبر وختموه مع الحراس. ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-alangyl-mn-mta-s-27-63-66-566-s566-sh2-p0",
+          "source": {
+            "file": "14 البصخة/05 سبت الفرح/01 تسبحة وباكر سبت النور.pptx",
+            "slide": 566,
+            "shapeIndex": 2,
+            "shapeId": 580612,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 6088063
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "والمجد لله دائماً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

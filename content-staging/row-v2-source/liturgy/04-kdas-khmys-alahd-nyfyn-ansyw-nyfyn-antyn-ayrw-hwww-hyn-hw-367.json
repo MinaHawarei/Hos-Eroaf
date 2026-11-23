@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367-s367-sh0-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 367,
+            "shapeIndex": 0,
+            "shapeId": 362498,
+            "paragraphIndex": 0,
+            "leftEmu": 34925,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367-s367-sh1-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 367,
+            "shapeIndex": 1,
+            "shapeId": 362499,
+            "paragraphIndex": 0,
+            "leftEmu": 5651500,
+            "topEmu": 44450
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "شيء كل حين نزداد في كل عمل صالح",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367-s367-sh3-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 367,
+            "shapeIndex": 3,
+            "shapeId": 362501,
+            "paragraphIndex": 0,
+            "leftEmu": 3563938,
+            "topEmu": 2276475
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يقول الشعب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367-s367-sh4-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 367,
+            "shapeIndex": 4,
+            "shapeId": 362502,
+            "paragraphIndex": 0,
+            "leftEmu": 1619250,
+            "topEmu": 2987675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "كيريى إليسون ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "04-kdas-khmys-alahd-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-367-s367-sh5-p0",
+          "source": {
+            "file": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+            "slide": 367,
+            "shapeIndex": 5,
+            "shapeId": 362503,
+            "paragraphIndex": 0,
+            "leftEmu": 6300788,
+            "topEmu": 2987675
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "يا رب إرحم ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-alnbwat-161",
+  "family": "readings_daily",
+  "type": "reading",
+  "titles": {
+    "ar": "النبوات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-bakr-ayam-alswm-a-alnbwat-161-s161-sh1-p0",
+          "source": {
+            "file": "11 الصوم الكبير و صوم نينوى/05 أيام الصوم الكبير/01 رفع بخور باكر أيام الصوم الكبير.pptx",
+            "slide": 161,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 1371600,
+            "topEmu": 2209800
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "نبوات باكر",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(12) المزمور المائة والثامن والعشرون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34-s34-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 34,
+            "shapeIndex": 1,
+            "shapeId": 151555,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 762000
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مرارا كثيرة حاربوني منذ صباي ـ ليقل إسرائيل ـ مرارا كثيرة قاتلوني منذ شبابي، وإنهم لم يقدروا علي. على ظهري جلدني الخطاة وأطالوا إثمهم. الرب صدّيق هو، يقطع أعناق الخطاة. فليخز وليرتد إلى الوراء كل الذين يبغضون صهيون، وليكونوا مثل عشب السطوح الذي ييبَس قبل أن يقطع، الذي لم يملأ الحاصد منه يده، ولا الذي يجمع الغمورَ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34-s35-sh0-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 35,
+            "shapeIndex": 0,
+            "shapeId": 152578,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " حضنه. ولم يقلْ المجتازون إن بركة الرب عليكم. باركناكم باسم الرب.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34-s35-sh1-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 35,
+            "shapeIndex": 1,
+            "shapeId": 152579,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1570038
+          },
+          "flags": [
+            "source-language-unresolved",
+            "single-word-review",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": " هلليلويا",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34-s35-sh2-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 35,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 76200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "إنجيل الغروب",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "06-ghrwb-wnwm-12-almzmwr-almayh-walthamn-walashrwn-34-s35-sh3-p0",
+          "source": {
+            "file": "صلوات الأجبية/06 غروب ونوم.pptx",
+            "slide": 35,
+            "shapeIndex": 3,
+            "shapeId": 5,
+            "paragraphIndex": 0,
+            "leftEmu": 5410200,
+            "topEmu": 6093976
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مزامير غروب و نوم",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

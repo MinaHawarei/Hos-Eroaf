@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-mn-zkrya-alnby-s-14-5-11-19",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من زكريا النبي ص 14 : 5 - 11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-mn-zkrya-alnby-s-14-5-11-19-s19-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 19,
+            "shapeIndex": 1,
+            "shapeId": 10243,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 692150
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "و سيأتي الرب إلهي و جميع ملائكته معه ، و في ذلك اليوم أنه لا يكون نور بل برد و صقيع يكون في يوم واحد ، و هو معروف للرب ، لا نهار و لا ليل ، بل يحدث أنه في وقت المساء يكون نور و يكون فى ذلك اليوم ان ماءا ً حياً يخرج من أورشليم ، نصفه الأول إلي البحر ( الشرقي ) و نصفه الآخر إلي البحر الأخير ( الغربي ) و يكون هكذا في الصيف و في الخريف ، و يكون الرب ملكاً علي الأرض كلها . و في ذلك اليوم يكون الرب"
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-mn-zkrya-alnby-s-14-5-11-19-s20-sh0-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 20,
+            "shapeIndex": 0,
+            "shapeId": 11266,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 0
+          },
+          "flags": [
+            "language-field-script-mismatch",
+            "translation-alignment-unresolved"
+          ],
+          "co": "واحداً و إسمه واحداً و يحيط بكافة الأرض و البرية من جابل إلي أرمون بجانب أورشليم الأيمن ، و تكون الرامة في مكانها من باب بنيامين إلي الباب الأول إلي باب الزاوية، و من برج حننئيل إلي معاصر الملك ، فيسكنون فيها و لا يكون بعد و يكونون بلا محرمة و تكون أورشليم مطمئنة ."
+        },
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-mn-zkrya-alnby-s-14-5-11-19-s20-sh1-p0",
+          "source": {
+            "file": "14 البصخة/04 الجمعة العظيمة/04 الساعة التاسعة من الجمعة العظيمة .pptx",
+            "slide": 20,
+            "shapeIndex": 1,
+            "shapeId": 11267,
+            "paragraphIndex": 0,
+            "leftEmu": 900113,
+            "topEmu": 4040188
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1",
+  "family": "hymns",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور قبطى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 0,
+            "shapeId": 2,
+            "paragraphIndex": 0,
+            "leftEmu": -2562120,
+            "topEmu": 136440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر -مزمور قبطى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 1,
+            "shapeId": 3,
+            "paragraphIndex": 0,
+            "leftEmu": 5292720,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الابن الوحيد الجنس و كلمة الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 2,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": -4680,
+            "topEmu": 7920
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أومونوجينيس إيّوس كيه لوغوس طو ثيئو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh4-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1324080
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ هذا اللحن هو ترنيمة منثورة كتبها القديس ساويرس الأنطاكى لمحاربة بدعة نسطور و أوطاخى ، و فى عصر الإمبراطور جوستنيان الأول فى القرن السادس الميلادى تم ترتيل هذا اللحن فى الكنائس على مستوى الكنائس المسيحية فى العالم.",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh4-p1",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 4,
+            "shapeId": 6,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1324080
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ هذا اللحن هو اعتراف إيمانى بكل ما فيه من عقائد عن السيد المسيح ، كما أنه صلاة أيضاً",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh6-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 6,
+            "shapeId": 8,
+            "paragraphIndex": 0,
+            "leftEmu": 6048360,
+            "topEmu": 6180120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صفحة 1 من 3 ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s1-sh54-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 1,
+            "shapeIndex": 54,
+            "shapeId": 57,
+            "paragraphIndex": 0,
+            "leftEmu": 142920,
+            "topEmu": 6243480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للبصخة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 0,
+            "shapeId": 58,
+            "paragraphIndex": 0,
+            "leftEmu": -2562120,
+            "topEmu": 136440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر -مزمور قبطى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 1,
+            "shapeId": 59,
+            "paragraphIndex": 0,
+            "leftEmu": 5292720,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الابن الوحيد الجنس و كلمة الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 2,
+            "shapeId": 60,
+            "paragraphIndex": 0,
+            "leftEmu": -4680,
+            "topEmu": 7920
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أومونوجينيس إيّوس كيه لوغوس طو ثيئو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh4-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 4,
+            "shapeId": 62,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1316160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ يرتل هذا اللحن فى الساعة السادسة من الجمعة العظيمة ، و فى تكريس زيت الميرون المقدس و رسامة الأساقفة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh4-p1",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 4,
+            "shapeId": 62,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 1316160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ كلمات اللحن ، كلمات يونانية ، و ترتل الكنيسة اليونانية هذا اللحن فى تقديم الحمل",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh4-p2",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 4,
+            "shapeId": 62,
+            "paragraphIndex": 2,
+            "leftEmu": 0,
+            "topEmu": 1316160
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ أومونوجينيس = الابن الوحيد الجنس ، أى أنه ابن فريد من نوعه و فريد",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh52-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 52,
+            "shapeId": 110,
+            "paragraphIndex": 0,
+            "leftEmu": 6048360,
+            "topEmu": 6180120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صفحة 2 من 3 ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s2-sh54-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 2,
+            "shapeIndex": 54,
+            "shapeId": 113,
+            "paragraphIndex": 0,
+            "leftEmu": 142920,
+            "topEmu": 6243480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للبصخة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh0-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 0,
+            "shapeId": 114,
+            "paragraphIndex": 0,
+            "leftEmu": -2562120,
+            "topEmu": 136440
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "الساعة الحادية عشر -مزمور قبطى",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh1-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 1,
+            "shapeId": 115,
+            "paragraphIndex": 0,
+            "leftEmu": 5292720,
+            "topEmu": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أيها الابن الوحيد الجنس و كلمة الله",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh2-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 2,
+            "shapeId": 116,
+            "paragraphIndex": 0,
+            "leftEmu": -4680,
+            "topEmu": 7920
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أومونوجينيس إيّوس كيه لوغوس طو ثيئو",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh4-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 4,
+            "shapeId": 118,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 1268280
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "+ فى نهاية اللحن يصلي الشعب كلمة (خلصنا) و هذا هو هدف كل الحقائق و الأحداث الواردة باللحن، الابن الذي لا يموت أخذ حياة جسدية لفدائنا (نزل إلى الجحيم من قبل الصليب)يصلّى هذا اللحن أثناء الساعة السادسة للتأكيد أن المُعلق على الصليب هو ابن الله الذي لا يموت، الإله المتجسد، القوي، الذي صلب لأجلنا، الذي لا يموت الأزليّ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh52-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 52,
+            "shapeId": 166,
+            "paragraphIndex": 0,
+            "leftEmu": 6048360,
+            "topEmu": 6180120
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "صفحة 3 من 3 ",
+            "candidates": [
+              "ar",
+              "arCo",
+              "co"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script",
+              "language-unresolved"
+            ]
+          }
+        },
+        {
+          "id": "awmwnwgynys-alsaah-alhadyh-ashr-mzmwr-kbta-1-s3-sh54-p0",
+          "source": {
+            "file": "14 البصخة/صلوات كل ساعة/شروحات و تأملات الألحان/أومونوجينيس.ppt",
+            "slide": 3,
+            "shapeIndex": 54,
+            "shapeId": 169,
+            "paragraphIndex": 0,
+            "leftEmu": 142920,
+            "topEmu": 6243480
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "عودة للبصخة",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

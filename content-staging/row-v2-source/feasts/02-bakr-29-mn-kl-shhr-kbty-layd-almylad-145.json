@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-29-mn-kl-shhr-kbty-layd-almylad-145",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "لعيد الميلاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-layd-almylad-145-s145-sh1-r0-c0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 145,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 990600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": "ⲟⲩⲟϩ ̅ⲁⲥⲙⲁⲥϥ ̀ⲛϫⲉ )ⲡⲁⲣ;ⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏ;ⲗⲉⲉⲙ"
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-layd-almylad-145-s145-sh1-r0-c0-p1",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 145,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 1,
+            "leftEmu": 0,
+            "topEmu": 990600,
+            "cellRow": 0,
+            "cellColumn": 0
+          },
+          "flags": [
+            "unbalanced-brackets-review",
+            "translation-alignment-unresolved"
+          ],
+          "co": " ̀ⲛⲧⲉ )Ⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ. "
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-layd-almylad-145-s145-sh1-r1-c0-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 145,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 990600,
+            "cellRow": 1,
+            "cellColumn": 0
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "و ولد من العذراء، في بيت لحم اليهودية كالأصوات النبوية، ",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-layd-almylad-145-s145-sh1-r1-c1-p0",
+          "source": {
+            "file": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/02 باكر 29 من كل شهر قبطي.pptx",
+            "slide": 145,
+            "shapeIndex": 1,
+            "shapeId": 4,
+            "paragraphIndex": 0,
+            "leftEmu": 0,
+            "topEmu": 990600,
+            "cellRow": 1,
+            "cellColumn": 1
+          },
+          "flags": [
+            "source-language-unresolved",
+            "language-needs-source-layout-review"
+          ],
+          "unresolved": {
+            "text": "أووه أسماسف إنجي تي بارثينوس: خين فيثليئيم إنتي تي يوذيئا كاتا ني إسمي إم إبروفيتيكون:",
+            "candidates": [
+              "ar",
+              "arCo"
+            ],
+            "evidence": [
+              "ar-vs-arCo-needs-layout-evidence",
+              "arabic-script"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
