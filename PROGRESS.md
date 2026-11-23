@@ -88,3 +88,4 @@ npx electron-builder --win nsis --x64
 - Required pre-commit `npm test`, `npm run lint`, and `npx tsc -b` passed before each commit. The full production build also passed; NSIS failed on missing Wine.
 - Existing untracked extraction inputs/intermediate folders under `content-staging/` were preserved and left out of these commits. `content-staging/pptx-evidence/` is reproducible and git-ignored.
 - Resume only with the blockers in `BLOCKERS.md`; do not promote until all data, presentation, coverage, order, and installer gates pass.
+- Runtime integration limit: the app staging loader remains on `content-staging/row-v2`. `row-v2-source` is deliberately not served because unresolved rows are not displayed by the current assembler; integrating it before resolving or visibly surfacing those rows would hide source text.

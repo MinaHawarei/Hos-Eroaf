@@ -106,3 +106,7 @@ npx electron-builder --win nsis --x64
 ```
 
 Review Divine Liturgy flow for each rite, Katameros for an ordinary day and a known feast (including leap-year/Nasie cases), Agpeya hours, and an old-install userData upgrade. Resolve the 60,472 source-layout/alignment flags and 12 provenance gaps, create explicit ignore reasons for any intentionally unused PPTX slides, then rerun every gate. Build the NSIS installer on Windows or a host with Wine before considering promotion.
+
+### Runtime integration limit
+
+The app staging loader currently reads `content-staging/row-v2`, the deterministic migration set. The source-derived `content-staging/row-v2-source` remains a review artifact: the current renderer does not display its unresolved row objects, so switching the loader would hide text. The source-derived set must not be promoted until language evidence is reviewed and unresolved rows are either resolved from PPTX layout or surfaced visibly as unclassified content, followed by real presentation smoke tests.
