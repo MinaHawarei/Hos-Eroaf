@@ -6,6 +6,18 @@ import path from 'node:path';
 
 // https://vite.dev/config/
 export default defineConfig({
+  server: {
+    watch: {
+      // These files are loaded by Electron at runtime, never imported by Vite.
+      // Watching them exhausts inotify limits with the extracted library and build output.
+      ignored: [
+        '**/content-staging/**',
+        '**/resources/content/**',
+        '**/release/**',
+        '**/tools/extract/**',
+      ],
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),

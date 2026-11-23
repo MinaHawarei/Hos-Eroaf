@@ -2,10 +2,13 @@ import { app } from 'electron';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
 import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
 import { LiturgyRequestData } from '../src/types/liturgy';
+
+const moduleDirname = path.dirname(fileURLToPath(import.meta.url));
 
 export type { SearchResultItem, LiturgyRequestData };
 
@@ -65,7 +68,7 @@ export class ContentManager {
       typeof process !== 'undefined' && process.resourcesPath ? path.join(process.resourcesPath, 'resources', 'content') : '',
       typeof process !== 'undefined' && process.resourcesPath ? path.join(process.resourcesPath, 'content') : '',
       path.join(appPath, 'content'),
-      path.join(__dirname, '../resources/content'),
+      path.join(moduleDirname, '../resources/content'),
     ].filter(Boolean);
 
     let found = potentialPaths[0];

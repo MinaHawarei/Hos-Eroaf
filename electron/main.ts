@@ -97,7 +97,7 @@ function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
   return win;
 }
 
-app.whenReady().then(() => {
+app.whenReady().then(async () => {
   contentManager.ensureContentSeeded();
 
   // IPC Handlers
@@ -223,6 +223,28 @@ app.whenReady().then(() => {
       chromaWindow.webContents.send('sync:state-update', data);
     }
   });
+
+  if (process.env.HOS_STARTUP_SMOKE === '1') {
+    try {
+      const preloadPath = path.join(__dirname, 'preload.mjs');
+      if (!fs.existsSync(preloadPath)) throw new Error(`Preload bundle missing: ${preloadPath}`);
+      if (!VITE_DEV_SERVER_URL) throw new Error('VITE_DEV_SERVER_URL was not injected by Vite');
+      const response = await fetch(VITE_DEV_SERVER_URL);
+      if (!response.ok) throw new Error(`Vite server returned HTTP ${response.status} at ${VITE_DEV_SERVER_URL}`);
+      const index = contentManager.getNavigationIndex();
+      if (!index || !index.families) throw new Error('Navigation index missing after content seeding');
+      const sequence = contentManager.getSequence('liturgy_st_basil') as { entries?: Array<{ unit_id?: string | null }> } | null;
+      const firstUnitId = sequence?.entries?.find((entry) => entry.unit_id)?.unit_id;
+      if (!firstUnitId || !contentManager.getUnitById(firstUnitId)) throw new Error('Bundled liturgy sequence unit could not be read');
+      console.info(`STARTUP_SMOKE_OK ${JSON.stringify({ devServer: VITE_DEV_SERVER_URL, preloadPath, families: Object.keys(index.families).length, sequence: 'liturgy_st_basil' })}`);
+      app.quit();
+      return;
+    } catch (error) {
+      console.error('STARTUP_SMOKE_FAILED', error);
+      app.exit(1);
+      return;
+    }
+  }
 
   createMainWindow();
 
