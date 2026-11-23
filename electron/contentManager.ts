@@ -38,10 +38,10 @@ export class ContentManager {
 
   private manifest: ContentManifest = { version: '1.0.0', files: {} };
 
-  constructor(customContentDir?: string) {
+  constructor(customContentDir?: string, customBundledDir?: string) {
     if (customContentDir) {
       this.contentDir = customContentDir;
-      this.bundledDir = customContentDir;
+      this.bundledDir = customBundledDir ?? customContentDir;
       this.loadManifest();
       return;
     }
@@ -136,6 +136,7 @@ export class ContentManager {
     if (!fs.existsSync(this.bundledDir)) return;
 
     this.loadManifest();
+    this.removeObsoleteUnmodifiedFiles();
     this.safeSyncFiles(this.bundledDir, this.contentDir, '');
     this.saveManifest();
 
@@ -145,6 +146,30 @@ export class ContentManager {
       try {
         fs.copyFileSync(bundledVersionFile, userVersionFile);
       } catch {}
+    }
+  }
+
+  private removeObsoleteUnmodifiedFiles(): void {
+    const bundledKeys = new Set<string>();
+    const collect = (dir: string, prefix = '') => {
+      if (!fs.existsSync(dir)) return;
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.name.startsWith('.') || entry.name === 'content-manifest.json' || entry.name === 'content-version.json') continue;
+        const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) collect(full, rel);
+        else if (entry.name.endsWith('.json')) bundledKeys.add(rel);
+      }
+    };
+    collect(this.bundledDir);
+    for (const [key, entry] of Object.entries(this.manifest.files)) {
+      if (bundledKeys.has(key)) continue;
+      const oldPath = path.resolve(this.contentDir, key);
+      const rel = path.relative(path.resolve(this.contentDir), oldPath);
+      if (rel.startsWith('..') || path.isAbsolute(rel)) continue;
+      if (!entry.userModified && this.computeHash(oldPath) === entry.bundledHash) {
+        try { fs.unlinkSync(oldPath); delete this.manifest.files[key]; } catch { /* best-effort cleanup */ }
+      }
     }
   }
 
@@ -279,6 +304,7 @@ export class ContentManager {
       'agpeya',
       'movable',
       'services',
+      'sequences',
     ];
     const result: Record<string, Array<{ name: string; userModified: boolean }>> = {};
 

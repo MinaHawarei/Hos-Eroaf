@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useLayoutEffect, useRef, useMemo } from 'react';
 import { useParams, useLocation } from 'react-router-dom';
-import { loadLectionaryPresentation, loadLiturgyPresentation, PresentationData } from '@/services/presentationDataLoader';
+import { loadLectionaryPresentation, loadLiturgyPresentation, loadSequencePresentation, loadUnitPresentation, PresentationData } from '@/services/presentationDataLoader';
 import { Head, router } from '@/lib/router';
 import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
@@ -127,11 +127,12 @@ function splitBySpeaker(slide: Slide): Slide[] {
 }
 
 export default function PresentationPage(props: Partial<PresentationPageProps>) {
-    const { dayKey: routeDayKey } = useParams<{ dayKey?: string }>();
+    const { dayKey: routeDayKey, sequenceId, unitId } = useParams<{ dayKey?: string; sequenceId?: string; unitId?: string }>();
     const location = useLocation();
     const searchParams = new URLSearchParams(location.search);
     const seasonQuery = searchParams.get('season') || undefined;
     const isLiturgyRoute = location.pathname.includes('/liturgy');
+    const [loadError, setLoadError] = useState('');
 
     const [loadedData, setLoadedData] = useState<PresentationData | null>(null);
     const [isLoadingData, setIsLoadingData] = useState(!props.slides);
@@ -144,11 +145,20 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
         let isMounted = true;
         setIsLoadingData(true);
+        setLoadError('');
 
         const fetchPresentation = async () => {
             try {
                 let res: PresentationData;
-                if (isLiturgyRoute) {
+                if (sequenceId) {
+                    const sequenceData = await loadSequencePresentation(sequenceId);
+                    if (!sequenceData) throw new Error(`تعذر تحميل ترتيب الخدمة: ${sequenceId}`);
+                    res = sequenceData;
+                } else if (unitId) {
+                    const unitData = await loadUnitPresentation(decodeURIComponent(unitId));
+                    if (!unitData) throw new Error(`لم يتم العثور على المحتوى: ${unitId}`);
+                    res = unitData;
+                } else if (isLiturgyRoute) {
                     const dayKey = searchParams.get('dayKey') || routeDayKey || '0';
                     const dayName = searchParams.get('dayName') || '';
                     const season = seasonQuery || 'annual';
@@ -159,9 +169,19 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 }
                 if (isMounted) {
                     setLoadedData(res);
+                    void window.electronAPI?.content?.diagnostic('presentation loaded', {
+                        path: location.pathname,
+                        slides: res.slides.length,
+                        firstSlideLines: res.slides[0]?.lines?.length ?? 0,
+                    }).catch(() => undefined);
                 }
             } catch (err) {
                 console.error('Failed to load presentation data', err);
+                void window.electronAPI?.content?.diagnostic('presentation load failed', {
+                    path: location.pathname,
+                    message: err instanceof Error ? err.message : String(err),
+                }).catch(() => undefined);
+                if (isMounted) setLoadError(err instanceof Error ? err.message : 'تعذر تحميل العرض');
             } finally {
                 if (isMounted) {
                     setIsLoadingData(false);
@@ -174,7 +194,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         return () => {
             isMounted = false;
         };
-    }, [props.slides, routeDayKey, isLiturgyRoute, seasonQuery, props.dayKey]);
+    }, [props.slides, routeDayKey, sequenceId, unitId, isLiturgyRoute, seasonQuery, props.dayKey]);
 
     const copticDate = props.copticDate ?? loadedData?.copticDate ?? '';
     const seasonLabel = props.seasonLabel ?? loadedData?.seasonLabel ?? '';
@@ -632,7 +652,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 <div className="text-center heritage-surface rounded-2xl p-12 max-w-md">
                     <BookOpen className="h-16 w-16 text-primary/30 mx-auto mb-6" />
                     <h1 className="text-2xl pres-arabic-text font-bold mb-4 text-foreground">لا توجد قراءات مسجلة لهذا اليوم</h1>
-                    <p className="text-muted-foreground mb-8">لم يتم العثور على شرائح عرض لهذا التاريخ</p>
+                    <p role={loadError ? 'alert' : undefined} className="text-muted-foreground mb-8">{loadError || 'لم يتم العثور على شرائح عرض لهذا التاريخ أو الخدمة'}</p>
                     <Button onClick={() => router.visit('/')} className="rounded-full px-8">
                         العودة للرئيسية
                     </Button>

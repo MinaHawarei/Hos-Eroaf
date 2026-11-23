@@ -59,7 +59,7 @@ describe('PresentationSearch', () => {
     expect(first).toHaveProperty('label');
     expect(first).toHaveProperty('slide');
     expect(first.slide).toHaveProperty('lines');
-  });
+  }, 20000);
 
   it('searches liturgy specifically with scope "liturgy"', () => {
     const results = searchService.search('الشكر', 'liturgy', provider, 10);

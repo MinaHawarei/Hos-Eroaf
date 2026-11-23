@@ -138,15 +138,28 @@ app.whenReady().then(() => {
   });
 
   ipcMain.handle('content:getNavigationIndex', () => {
-    return contentManager.getNavigationIndex();
+    const index = contentManager.getNavigationIndex();
+    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] navigation index', index ? 'loaded' : 'missing');
+    return index;
   });
 
   ipcMain.handle('content:getUnitById', (_event, unitId: string) => {
-    return contentManager.getUnitById(unitId);
+    const unit = contentManager.getUnitById(unitId);
+    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] unit', unitId, unit ? 'loaded' : 'missing');
+    return unit;
   });
 
   ipcMain.handle('content:getSequence', (_event, sequenceId: string) => {
-    return contentManager.getSequence(sequenceId);
+    const sequence = contentManager.getSequence(sequenceId);
+    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] sequence', sequenceId, sequence ? 'loaded' : 'missing');
+    return sequence;
+  });
+
+  ipcMain.handle('content:diagnostic', (_event, message: string, details?: unknown) => {
+    if (process.env.HOS_CONTENT_DIAGNOSTICS !== '1') return;
+    const record = JSON.stringify({ at: new Date().toISOString(), layer: 'renderer', message: String(message).slice(0, 1000), details });
+    const logPath = path.join(app.getPath('userData'), 'content-diagnostics.log');
+    fs.appendFileSync(logPath, `${record}\n`, 'utf-8');
   });
 
   ipcMain.handle('content:listSequences', () => {

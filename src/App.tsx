@@ -8,6 +8,7 @@ import Appearance from '@/pages/settings/Appearance';
 import Reader from '@/pages/Reader';
 import MirrorComponent from '@/pages/MirrorComponent';
 import ChromaMirror from '@/pages/ChromaMirror';
+import ContentFamilyPage from '@/pages/ContentFamilyPage';
 
 export default function App() {
   return (
@@ -16,6 +17,9 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/presentation/liturgy" element={<PresentationPage />} />
+          <Route path="/presentation/sequence/:sequenceId" element={<PresentationPage />} />
+          <Route path="/presentation/unit/:unitId" element={<PresentationPage />} />
+          <Route path="/content/:family" element={<ContentFamilyPage />} />
           <Route path="/presentation/lectionary/:dayKey" element={<PresentationPage />} />
           <Route path="/presentation/:dayKey" element={<PresentationPage />} />
           <Route path="/presentation/mirror" element={<MirrorComponent />} />

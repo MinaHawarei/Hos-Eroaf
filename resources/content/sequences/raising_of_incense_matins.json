@@ -25,7 +25,7 @@
       "unit_id": null,
       "label_ar": "أوشية المرضى (أيام الأسبوع)",
       "orderSource": "library",
-      "status": "available",
+      "status": "missing",
       "section": "litanies",
       "conditions": {
         "days": [
@@ -36,20 +36,22 @@
           "الجمعة",
           "السبت"
         ]
-      }
+      },
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
     },
     {
       "position": 4,
       "unit_id": null,
       "label_ar": "أوشية القرابين (أيام الآحاد والأعياد)",
       "orderSource": "library",
-      "status": "available",
+      "status": "missing",
       "section": "litanies",
       "conditions": {
         "days": [
           "الأحد"
         ]
-      }
+      },
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
     },
     {
       "position": 5,
@@ -94,8 +96,9 @@
       "unit_id": null,
       "label_ar": "ختام باكر والتحليل",
       "orderSource": "library",
-      "status": "available",
-      "section": "dismissal"
+      "status": "missing",
+      "section": "dismissal",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
     }
   ]
 }

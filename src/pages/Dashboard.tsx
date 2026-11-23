@@ -73,6 +73,18 @@ import { useLocation } from 'react-router-dom';
 import { getDashboardDataForDate } from '@/services/dashboardService';
 
 export default function Dashboard(props: Partial<Props>) {
+    const [contentFamilies, setContentFamilies] = useState<Array<{ id: string; title: string }>>([]);
+    const [services, setServices] = useState<Array<{ id: string; title: string }>>([]);
+    useEffect(() => {
+        window.electronAPI.content.getNavigationIndex().then((idx) => {
+            setContentFamilies(Object.entries(idx?.families || {}).map(([id, items]: [string, any]) => ({ id, title: items?.[0]?.title_ar || id })));
+        }).catch((error) => console.error('Failed to load content navigation index', error));
+        window.electronAPI.content.listSequences().then(async (ids) => {
+            const loaded = await Promise.all(ids.map(async (id) => ({ id, sequence: await window.electronAPI.content.getSequence(id) })));
+            setServices(loaded.filter(({ sequence }) => (sequence as { entries?: Array<{ unit_id?: string | null; status?: string }> } | null)?.entries?.some((entry) => entry.unit_id && entry.status === 'available'))
+                .map(({ id, sequence }) => ({ id, title: String((sequence as { title_ar?: string } | null)?.title_ar || id) })));
+        }).catch((error) => console.error('Failed to load liturgy sequences', error));
+    }, []);
     const location = useLocation();
     const searchParams = new URLSearchParams(location.search);
     const dayParam = searchParams.get('day');
@@ -200,17 +212,12 @@ export default function Dashboard(props: Partial<Props>) {
     }, [gregorianDateISO, copticDate.formatted, season, setDateContext]);
 
     const navigateToLectionary = useCallback(() => {
-        router.visit(`/presentation/lectionary/${dayKey}?season=${season}`);
-    }, [dayKey, season]);
+        router.visit('/content/readings_daily');
+    }, []);
 
     const navigateToLiturgy = useCallback(() => {
-        const params = new URLSearchParams({
-            season: season,
-            dayKey: dayKey,
-            dayName: dayName
-        });
-        router.visit(`/presentation/liturgy?${params.toString()}`);
-    }, [dayKey, season, dayName]);
+        router.visit('/presentation/sequence/liturgy_st_basil');
+    }, []);
 
     return (
         <HosLayout title="قراءات اليوم">
@@ -278,7 +285,7 @@ export default function Dashboard(props: Partial<Props>) {
                         {/* Quick Actions */}
                         <div className="flex flex-col gap-2 justify-center">
                             <Link
-                                href={'#'}
+                                href={'/presentation/sequence/liturgy_st_basil'}
                                 className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:opacity-90 hover:shadow-md active:scale-[0.98]"
                             >
                                 <BookOpen className="h-4 w-4" />
@@ -384,9 +391,9 @@ export default function Dashboard(props: Partial<Props>) {
                             </div>
                         </div>
 
-                        {/* Other sections */}
-                        <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=vespers`}
+                        {/* Indexed content families are the source of all library entry slots. */}
+                        {contentFamilies.map(({ id, title }) => <Link key={id}
+                            href={`/content/${encodeURIComponent(id)}`}
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >
                             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
@@ -394,56 +401,21 @@ export default function Dashboard(props: Partial<Props>) {
                             </div>
                             <div className="min-w-0 flex-1">
                                 <h3 className="truncate text-sm font-semibold text-foreground">
-                                    رفع بخور عشية
+                                    {title}
                                 </h3>
                             </div>
                             <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
-                        </Link>
-
-                        <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=agpeya`}
+                        </Link>)}
+                        {services.map(({ id, title }) => <Link key={id}
+                            href={`/presentation/sequence/${encodeURIComponent(id)}`}
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >
-                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-amber-500/10 text-amber-700">
                                 <BookOpen className="h-5 w-5" />
                             </div>
-                            <div className="min-w-0 flex-1">
-                                <h3 className="truncate text-sm font-semibold text-foreground">
-                                    الاجبية
-                                </h3>
-                            </div>
-                            <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
-                        </Link>
-
-                        <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=psalms`}
-                            className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
-                        >
-                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                                <BookOpen className="h-5 w-5" />
-                            </div>
-                            <div className="min-w-0 flex-1">
-                                <h3 className="truncate text-sm font-semibold text-foreground">
-                                    تسبحة
-                                </h3>
-                            </div>
-                            <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
-                        </Link>
-
-                        <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=hymns`}
-                            className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
-                        >
-                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                                <BookOpen className="h-5 w-5" />
-                            </div>
-                            <div className="min-w-0 flex-1">
-                                <h3 className="truncate text-sm font-semibold text-foreground">
-                                    ترانيم
-                                </h3>
-                            </div>
-                            <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
-                        </Link>
+                            <div className="min-w-0 flex-1"><h3 className="truncate text-sm font-semibold text-foreground">{title}</h3></div>
+                            <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50" />
+                        </Link>)}
                     </div>
                 </div>
             </div>

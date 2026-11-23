@@ -252,7 +252,9 @@ export class CopticDateService {
    * Coptic Day/Month/Year to JDN
    */
   public static copticToJDN(day: number, month: number, year: number): number {
-    return 1825029 + (year - 1) * 365 + Math.floor((year - 1) / 4) + (month - 1) * 30 + day;
+    // Coptic leap days are in years where year % 4 === 3; count completed
+    // leap years before this year using the standard Alexandrian epoch formula.
+    return 1825029 + (year - 1) * 365 + Math.floor(year / 4) + (month - 1) * 30 + day;
   }
 
   /**
@@ -262,38 +264,11 @@ export class CopticDateService {
     const copticEpochJDN = 1825030;
     const daysSinceEpoch = jdn - copticEpochJDN;
 
-    const cycles = Math.floor(daysSinceEpoch / 1461);
-    const remainingDays = daysSinceEpoch % 1461;
-
-    let yearInCycle: number;
-    let dayOfYear: number;
-
-    if (remainingDays < 365) {
-      yearInCycle = 0;
-      dayOfYear = remainingDays;
-    } else if (remainingDays < 730) {
-      yearInCycle = 1;
-      dayOfYear = remainingDays - 365;
-    } else if (remainingDays < 1095) {
-      yearInCycle = 2;
-      dayOfYear = remainingDays - 730;
-    } else {
-      yearInCycle = 3;
-      dayOfYear = remainingDays - 1095;
-    }
-
-    const year = cycles * 4 + yearInCycle + 1;
-    let month: number;
-    let day: number;
-
-    if (dayOfYear < 360) {
-      month = Math.floor(dayOfYear / 30) + 1;
-      day = (dayOfYear % 30) + 1;
-    } else {
-      month = 13;
-      day = dayOfYear - 360 + 1;
-    }
-
+    const year = Math.floor((4 * daysSinceEpoch + 1463) / 1461);
+    const yearStart = CopticDateService.copticToJDN(1, 1, year);
+    const dayOfYear = jdn - yearStart;
+    const month = Math.floor(dayOfYear / 30) + 1;
+    const day = (dayOfYear % 30) + 1;
     return { day, month, year };
   }
 

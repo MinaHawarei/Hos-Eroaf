@@ -34,7 +34,12 @@ describe('Coptic Calendar & Alexandrian Easter Advanced Computations', () => {
         const greg = CopticDateService.copticToGregorian(coptic.day, coptic.month, coptic.year);
         expect(greg.getFullYear()).toBe(d.getFullYear());
         expect(greg.getMonth()).toBe(d.getMonth());
-        expect(greg.getDate()).toBe(d.getDate());
+        expect(greg.getDate(), d.toISOString()).toBe(d.getDate());
+      }
+
+      for (const day of [1, 5, 6]) {
+        const nasie = CopticDateService.copticToGregorian(day, 13, 1739);
+        expect(CopticDateService.gregorianToCoptic(nasie)).toEqual({ day, month: 13, year: 1739 });
       }
     });
   });

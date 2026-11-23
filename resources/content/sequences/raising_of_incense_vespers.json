@@ -66,8 +66,9 @@
       "unit_id": null,
       "label_ar": "أواشي الختام الصغار",
       "orderSource": "library",
-      "status": "available",
-      "section": "closing_litanies"
+      "status": "missing",
+      "section": "closing_litanies",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
     },
     {
       "position": 8,
@@ -82,8 +83,9 @@
       "unit_id": null,
       "label_ar": "ختام العشية والتحليل",
       "orderSource": "library",
-      "status": "available",
-      "section": "dismissal"
+      "status": "missing",
+      "section": "dismissal",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
     }
   ]
 }

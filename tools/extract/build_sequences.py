@@ -587,6 +587,13 @@ sequences = [
 ]
 
 for seq in sequences:
+    # Null IDs with no runtime resolver contract are explicit missing slots.
+    # Entries with a typed condition are dynamic inputs (for example Katameros readings)
+    # and remain available for a future date-aware sequence assembler.
+    for entry in seq["entries"]:
+        if entry.get("unit_id") is None and entry.get("status") == "available" and not entry.get("conditions", {}).get("type"):
+            entry["status"] = "missing"
+            entry["missingReason"] = "No extracted unit ID was resolved by the sequence generator."
     out_file = os.path.join(OUTPUT_DIR, f"{seq['id']}.json")
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(seq, f, ensure_ascii=False, indent=2)

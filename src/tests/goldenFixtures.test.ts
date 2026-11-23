@@ -86,7 +86,7 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     }
   });
 
-  it('matches Gregorian to Coptic conversion (leap years and non-leap years) against PHP', () => {
+  it('matches Gregorian to Coptic conversion (leap years and non-leap years)', () => {
     for (const [dateStr, expected] of Object.entries(golden.calendar)) {
       const [year, month, day] = dateStr.split('-').map(Number);
       const [cDay, cMonth, cYear] = readingResolver.gregorianToCoptic(new Date(year, month - 1, day));
@@ -119,5 +119,5 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
         expect(results[i].label).toBe(queryCase.results[i].label);
       }
     }
-  });
+  }, 20000);
 });

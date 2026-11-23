@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-11-23 16:22:36",
-  "total_placeholders": 9,
+  "generated_at": "2026-11-23 23:18:34",
+  "total_placeholders": 14,
   "placeholders": [
+    {
+      "service_id": "raising_of_incense_vespers",
+      "service_title": "رفع بخور عشية",
+      "position": 7,
+      "label_ar": "أواشي الختام الصغار",
+      "reason": "No extracted unit ID was resolved by the sequence generator.",
+      "orderSource": "library"
+    },
+    {
+      "service_id": "raising_of_incense_vespers",
+      "service_title": "رفع بخور عشية",
+      "position": 9,
+      "label_ar": "ختام العشية والتحليل",
+      "reason": "No extracted unit ID was resolved by the sequence generator.",
+      "orderSource": "library"
+    },
+    {
+      "service_id": "raising_of_incense_matins",
+      "service_title": "رفع بخور باكر",
+      "position": 3,
+      "label_ar": "أوشية المرضى (أيام الأسبوع)",
+      "reason": "No extracted unit ID was resolved by the sequence generator.",
+      "orderSource": "library"
+    },
+    {
+      "service_id": "raising_of_incense_matins",
+      "service_title": "رفع بخور باكر",
+      "position": 4,
+      "label_ar": "أوشية القرابين (أيام الآحاد والأعياد)",
+      "reason": "No extracted unit ID was resolved by the sequence generator.",
+      "orderSource": "library"
+    },
+    {
+      "service_id": "raising_of_incense_matins",
+      "service_title": "رفع بخور باكر",
+      "position": 9,
+      "label_ar": "ختام باكر والتحليل",
+      "reason": "No extracted unit ID was resolved by the sequence generator.",
+      "orderSource": "library"
+    },
     {
       "service_id": "sacramental_services",
       "service_title": "الصلوات والخدمات الطقسية",

@@ -2,6 +2,7 @@ import { contextBridge, ipcRenderer } from 'electron';
 
 export interface ElectronAPI {
   content: {
+    diagnostic: (message: string, details?: unknown) => Promise<void>;
     listFiles: () => Promise<Record<string, Array<{ name: string; userModified: boolean }>>>;
     readFile: (category: string, filename: string) => Promise<unknown>;
     createFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
@@ -34,6 +35,7 @@ export interface ElectronAPI {
 
 const api: ElectronAPI = {
   content: {
+    diagnostic: (message, details) => ipcRenderer.invoke('content:diagnostic', message, details),
     listFiles: () => ipcRenderer.invoke('content:listFiles'),
     readFile: (category, filename) => ipcRenderer.invoke('content:readFile', category, filename),
     createFile: (category, filename, content) => ipcRenderer.invoke('content:createFile', category, filename, content),
