@@ -80,3 +80,11 @@ npx electron-builder --win nsis --x64
 1. Run the full tests/lint/tsc gates before each commit, then commit the schema/app/hierarchy/migration batch and source-derived evidence/data/report batch separately.
 2. Keep `content-staging/pptx-evidence/` local and reproducible (ignored by git); regenerate with `python3 tools/extract/source_evidence.py` on resume.
 3. No promotion or rollback tag until every content, order, coverage, manual smoke, and installer gate passes.
+
+## Commit record and handoff
+
+- `8c86f35c feat(content): migrate staged library to row schema` — row schema, deterministic legacy migration, app integration, hierarchy, and migrated staging dataset.
+- `3ce60ff2 feat(content): rebuild source rows and record cleanup gates` — PPTX evidence/build tools, source-derived staging, coverage/order reports, and final documentation.
+- Required pre-commit `npm test`, `npm run lint`, and `npx tsc -b` passed before each commit. The full production build also passed; NSIS failed on missing Wine.
+- Existing untracked extraction inputs/intermediate folders under `content-staging/` were preserved and left out of these commits. `content-staging/pptx-evidence/` is reproducible and git-ignored.
+- Resume only with the blockers in `BLOCKERS.md`; do not promote until all data, presentation, coverage, order, and installer gates pass.
