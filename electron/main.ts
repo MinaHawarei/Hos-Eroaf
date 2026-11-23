@@ -32,7 +32,7 @@ function createMainWindow() {
     title: 'هوس إيروف',
     icon: path.join(process.env.VITE_PUBLIC || path.join(__dirname, '../public'), 'icon.png'),
     webPreferences: {
-      preload: path.join(__dirname, 'preload.mjs'),
+      preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: false,
@@ -41,6 +41,9 @@ function createMainWindow() {
 
   mainWindow.webContents.setWindowOpenHandler(() => {
     return { action: 'deny' };
+  });
+  mainWindow.webContents.on('preload-error', (_event, preloadPath, error) => {
+    console.error(`Preload failed (${preloadPath})`, error);
   });
 
   if (VITE_DEV_SERVER_URL) {
@@ -78,7 +81,7 @@ function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
     title: isChroma ? 'Chroma Display — Hos Erof' : 'Mirror Display — Hos Erof',
     backgroundColor: isChroma ? '#00b140' : '#F5E6C8',
     webPreferences: {
-      preload: path.join(__dirname, 'preload.mjs'),
+      preload: path.join(__dirname, 'preload.cjs'),
       contextIsolation: true,
       nodeIntegration: false,
     },
@@ -86,6 +89,9 @@ function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
 
   win.webContents.setWindowOpenHandler(() => {
     return { action: 'deny' };
+  });
+  win.webContents.on('preload-error', (_event, preloadPath, error) => {
+    console.error(`Preload failed (${preloadPath})`, error);
   });
 
   if (VITE_DEV_SERVER_URL) {
@@ -226,7 +232,7 @@ app.whenReady().then(async () => {
 
   if (process.env.HOS_STARTUP_SMOKE === '1') {
     try {
-      const preloadPath = path.join(__dirname, 'preload.mjs');
+      const preloadPath = path.join(__dirname, 'preload.cjs');
       if (!fs.existsSync(preloadPath)) throw new Error(`Preload bundle missing: ${preloadPath}`);
       if (!VITE_DEV_SERVER_URL) throw new Error('VITE_DEV_SERVER_URL was not injected by Vite');
       const response = await fetch(VITE_DEV_SERVER_URL);
@@ -236,7 +242,29 @@ app.whenReady().then(async () => {
       const sequence = contentManager.getSequence('liturgy_st_basil') as { entries?: Array<{ unit_id?: string | null }> } | null;
       const firstUnitId = sequence?.entries?.find((entry) => entry.unit_id)?.unit_id;
       if (!firstUnitId || !contentManager.getUnitById(firstUnitId)) throw new Error('Bundled liturgy sequence unit could not be read');
-      console.info(`STARTUP_SMOKE_OK ${JSON.stringify({ devServer: VITE_DEV_SERVER_URL, preloadPath, families: Object.keys(index.families).length, sequence: 'liturgy_st_basil' })}`);
+      let preloadApi = false;
+      if (process.env.DISPLAY || process.env.WAYLAND_DISPLAY) {
+        const smokeWindow = new BrowserWindow({
+          show: false,
+          webPreferences: { preload: preloadPath, contextIsolation: true, nodeIntegration: false, sandbox: false },
+        });
+        smokeWindow.webContents.on('preload-error', (_event, failedPath, error) => {
+          console.error(`Preload failed (${failedPath})`, error);
+        });
+        await smokeWindow.loadURL(VITE_DEV_SERVER_URL);
+        const rendererResult = await smokeWindow.webContents.executeJavaScript(`(async () => {
+          if (!window.electronAPI?.content) throw new Error('preload did not expose electronAPI.content');
+          const navigation = await window.electronAPI.content.getNavigationIndex();
+          const loadedSequence = await window.electronAPI.content.getSequence('liturgy_st_basil');
+          return { families: Object.keys(navigation?.families || {}).length, sequence: loadedSequence?.id };
+        })()`);
+        smokeWindow.destroy();
+        if (rendererResult.families === 0 || rendererResult.sequence !== 'liturgy_st_basil') {
+          throw new Error(`Preload/IPC smoke returned invalid data: ${JSON.stringify(rendererResult)}`);
+        }
+        preloadApi = true;
+      }
+      console.info(`STARTUP_SMOKE_OK ${JSON.stringify({ devServer: VITE_DEV_SERVER_URL, preloadPath, families: Object.keys(index.families).length, sequence: 'liturgy_st_basil', preloadApi })}`);
       app.quit();
       return;
     } catch (error) {

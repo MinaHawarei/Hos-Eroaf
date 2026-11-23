@@ -27,6 +27,17 @@ export default defineConfig({
       },
       preload: {
         input: 'electron/preload.ts',
+        vite: {
+          build: {
+            rolldownOptions: {
+              output: {
+                format: 'cjs',
+                entryFileNames: '[name].cjs',
+                chunkFileNames: '[name].cjs',
+              },
+            },
+          },
+        },
       },
       renderer: {},
     }),
