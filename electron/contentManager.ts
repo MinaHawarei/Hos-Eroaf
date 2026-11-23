@@ -58,6 +58,7 @@ export class ContentManager {
     const appPath = typeof app !== 'undefined' && app?.getAppPath ? app.getAppPath() : process.cwd();
     const potentialPaths = [
       path.join(appPath, 'resources', 'content'),
+      typeof process !== 'undefined' && process.resourcesPath ? path.join(process.resourcesPath, 'resources', 'content') : '',
       typeof process !== 'undefined' && process.resourcesPath ? path.join(process.resourcesPath, 'content') : '',
       path.join(appPath, 'content'),
       path.join(__dirname, '../resources/content'),
