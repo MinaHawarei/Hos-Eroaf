@@ -137,6 +137,26 @@ app.whenReady().then(() => {
     return contentManager.search(query, type);
   });
 
+  ipcMain.handle('content:getNavigationIndex', () => {
+    return contentManager.getNavigationIndex();
+  });
+
+  ipcMain.handle('content:getUnitById', (_event, unitId: string) => {
+    return contentManager.getUnitById(unitId);
+  });
+
+  ipcMain.handle('content:getSequence', (_event, sequenceId: string) => {
+    return contentManager.getSequence(sequenceId);
+  });
+
+  ipcMain.handle('content:listSequences', () => {
+    return contentManager.listSequences();
+  });
+
+  ipcMain.handle('content:getPlaceholdersReport', () => {
+    return contentManager.getPlaceholdersReport();
+  });
+
   ipcMain.handle('window:openMirror', () => {
     if (mirrorWindow && !mirrorWindow.isDestroyed()) {
       mirrorWindow.focus();

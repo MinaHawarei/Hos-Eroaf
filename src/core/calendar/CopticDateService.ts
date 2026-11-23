@@ -179,6 +179,125 @@ export class CopticDateService {
   }
 
   /**
+   * Determine if a Coptic year is a leap year (Nasie has 6 days)
+   * In Coptic calendar, a year is leap if (copticYear % 4 === 3)
+   */
+  public static isCopticLeapYear(copticYear: number): boolean {
+    return copticYear % 4 === 3;
+  }
+
+  /**
+   * Return number of days in the 13th month (Nasie): 6 in leap year, 5 otherwise
+   */
+  public static getNasieDays(copticYear: number): number {
+    return CopticDateService.isCopticLeapYear(copticYear) ? 6 : 5;
+  }
+
+  /**
+   * Convert Gregorian Date to Coptic { day, month, year }
+   */
+  public static gregorianToCoptic(date: Date): { day: number; month: number; year: number } {
+    const jdn = CopticDateService.gregorianToJDN(
+      date.getFullYear(),
+      date.getMonth() + 1,
+      date.getDate()
+    );
+    return CopticDateService.jdnToCoptic(jdn);
+  }
+
+  /**
+   * Convert Coptic date to Gregorian Date
+   */
+  public static copticToGregorian(day: number, month: number, year: number): Date {
+    const jdn = CopticDateService.copticToJDN(day, month, year);
+    const { year: gYear, month: gMonth, day: gDay } = CopticDateService.jdnToGregorian(jdn);
+    return new Date(gYear, gMonth - 1, gDay);
+  }
+
+  /**
+   * Gregorian Y/M/D to Julian Day Number
+   */
+  public static gregorianToJDN(year: number, month: number, day: number): number {
+    const a = Math.floor((14 - month) / 12);
+    const y = year + 4800 - a;
+    const m = month + 12 * a - 3;
+    return (
+      day +
+      Math.floor((153 * m + 2) / 5) +
+      365 * y +
+      Math.floor(y / 4) -
+      Math.floor(y / 100) +
+      Math.floor(y / 400) -
+      32045
+    );
+  }
+
+  /**
+   * JDN to Gregorian Y/M/D
+   */
+  public static jdnToGregorian(jdn: number): { year: number; month: number; day: number } {
+    const a = jdn + 32044;
+    const b = Math.floor((4 * a + 3) / 146097);
+    const c = a - Math.floor((146097 * b) / 4);
+    const d = Math.floor((4 * c + 3) / 1461);
+    const e = c - Math.floor((1461 * d) / 4);
+    const m = Math.floor((5 * e + 2) / 153);
+    const day = e - Math.floor((153 * m + 2) / 5) + 1;
+    const month = m + 3 - 12 * Math.floor(m / 10);
+    const year = 100 * b + d - 4800 + Math.floor(m / 10);
+    return { year, month, day };
+  }
+
+  /**
+   * Coptic Day/Month/Year to JDN
+   */
+  public static copticToJDN(day: number, month: number, year: number): number {
+    return 1825029 + (year - 1) * 365 + Math.floor((year - 1) / 4) + (month - 1) * 30 + day;
+  }
+
+  /**
+   * JDN to Coptic Day/Month/Year
+   */
+  public static jdnToCoptic(jdn: number): { day: number; month: number; year: number } {
+    const copticEpochJDN = 1825030;
+    const daysSinceEpoch = jdn - copticEpochJDN;
+
+    const cycles = Math.floor(daysSinceEpoch / 1461);
+    const remainingDays = daysSinceEpoch % 1461;
+
+    let yearInCycle: number;
+    let dayOfYear: number;
+
+    if (remainingDays < 365) {
+      yearInCycle = 0;
+      dayOfYear = remainingDays;
+    } else if (remainingDays < 730) {
+      yearInCycle = 1;
+      dayOfYear = remainingDays - 365;
+    } else if (remainingDays < 1095) {
+      yearInCycle = 2;
+      dayOfYear = remainingDays - 730;
+    } else {
+      yearInCycle = 3;
+      dayOfYear = remainingDays - 1095;
+    }
+
+    const year = cycles * 4 + yearInCycle + 1;
+    let month: number;
+    let day: number;
+
+    if (dayOfYear < 360) {
+      month = Math.floor(dayOfYear / 30) + 1;
+      day = (dayOfYear % 30) + 1;
+    } else {
+      month = 13;
+      day = dayOfYear - 360 + 1;
+    }
+
+    return { day, month, year };
+  }
+
+  /**
    * Format a Coptic date label for search results
    */
   public formatSearchLabel(date: unknown, format: 'short' | 'verbal' = 'verbal'): string {

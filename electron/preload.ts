@@ -10,6 +10,11 @@ export interface ElectronAPI {
     restoreDefault: (category: string, filename: string) => Promise<boolean>;
     getLectionary: (dayKey: string | number, season?: string) => Promise<Record<string, unknown> | null>;
     getLiturgy: (data: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
+    getNavigationIndex: () => Promise<Record<string, unknown> | null>;
+    getUnitById: (unitId: string) => Promise<Record<string, unknown> | null>;
+    getSequence: (sequenceId: string) => Promise<Record<string, unknown> | null>;
+    listSequences: () => Promise<string[]>;
+    getPlaceholdersReport: () => Promise<Record<string, unknown> | null>;
     search: (query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => Promise<unknown[]>;
   };
   window: {
@@ -37,6 +42,11 @@ const api: ElectronAPI = {
     restoreDefault: (category, filename) => ipcRenderer.invoke('content:restoreDefault', category, filename),
     getLectionary: (dayKey, season) => ipcRenderer.invoke('content:getLectionary', dayKey, season),
     getLiturgy: (data) => ipcRenderer.invoke('content:getLiturgy', data),
+    getNavigationIndex: () => ipcRenderer.invoke('content:getNavigationIndex'),
+    getUnitById: (unitId) => ipcRenderer.invoke('content:getUnitById', unitId),
+    getSequence: (sequenceId) => ipcRenderer.invoke('content:getSequence', sequenceId),
+    listSequences: () => ipcRenderer.invoke('content:listSequences'),
+    getPlaceholdersReport: () => ipcRenderer.invoke('content:getPlaceholdersReport'),
     search: (query, type) => ipcRenderer.invoke('content:search', query, type),
   },
   window: {

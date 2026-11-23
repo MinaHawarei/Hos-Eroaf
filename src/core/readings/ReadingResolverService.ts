@@ -1,3 +1,6 @@
+import { CopticDateService } from '../calendar/CopticDateService';
+import { RiteSequenceEvaluator, EvaluatorContext } from '../liturgy/RiteSequenceEvaluator';
+
 export interface ReadingDayDTO {
   dateKey: string;
   copticDay: number;
@@ -8,17 +11,29 @@ export interface ReadingDayDTO {
   copticDayIndex: number;
   season: string;
   seasonLabel: string;
+  feastName?: string | null;
+  unitIds?: string[];
+  isDominicalFeast?: boolean;
   sections: Array<{
     id: number | string;
     code: string;
     name_ar: string;
     reading_count: number;
+    unit_id?: string;
   }>;
 }
 
+export interface MovableFeastInfo {
+  key: string;
+  name_ar: string;
+  date: Date;
+  offsetFromEaster: number;
+}
+
 /**
- * Resolves the liturgical reading day for a given Gregorian date.
- * TODO: Katameros date/feast logic to be replaced later with comprehensive church lectionary calendar system.
+ * Resolves liturgical reading days, feasts, and seasons driven by the
+ * comprehensive Alexandrian Easter computus and navigation index.
+ * Pure TypeScript (no React or Electron imports).
  */
 export class ReadingResolverService {
   public static readonly COPTIC_MONTHS: Record<number, string> = {
@@ -50,24 +65,56 @@ export class ReadingResolverService {
   };
 
   /**
-   * Resolves calendar data for a given date.
+   * Fixed Dominical and Major Feasts (Month, Day) -> Name
+   */
+  public static readonly FIXED_FEASTS: Record<string, string> = {
+    '01-01': 'عيد النيروز رأس السنة القبطية',
+    '01-17': 'عيد الصليب المجيد (اليوم الأول)',
+    '01-18': 'عيد الصليب المجيد (اليوم الثاني)',
+    '01-19': 'عيد الصليب المجيد (اليوم الثالث)',
+    '04-28': 'برمون عيد الميلاد المجيد',
+    '04-29': 'عيد الميلاد المجيد',
+    '05-06': 'عيد الختان المجيد',
+    '05-10': 'برمون عيد الغطاس المجيد',
+    '05-11': 'عيد الغطاس المجيد',
+    '05-13': 'عيد عرس قانا الجليل',
+    '06-08': 'عيد دخول السيد المسيح الهيكل',
+    '07-10': 'تذكار ظهور الصليب المقدس',
+    '07-29': 'عيد البشارة المجيد',
+    '09-24': 'عيد دخول السيد المسيح أرض مصر',
+    '12-13': 'عيد التجلي المجيد',
+  };
+
+  private static cache: Map<string, ReadingDayDTO> = new Map();
+
+  /**
+   * Resolves calendar data for a given Gregorian date.
    */
   public resolveForDate(date: Date): ReadingDayDTO {
-    // Clone date at start of day
     const targetDate = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-
-    const [copticDay, copticMonth, copticYear] = this.gregorianToCoptic(targetDate);
-    const copticDayIndex = this.getCopticDayIndex(copticDay, copticMonth);
-    const season = this.determineSeason(targetDate, copticDay, copticMonth);
-
     const yearStr = targetDate.getFullYear();
     const monthStr = String(targetDate.getMonth() + 1).padStart(2, '0');
     const dayStr = String(targetDate.getDate()).padStart(2, '0');
     const dateKey = `${yearStr}-${monthStr}-${dayStr}`;
 
+    if (ReadingResolverService.cache.has(dateKey)) {
+      return ReadingResolverService.cache.get(dateKey)!;
+    }
+
+    const [copticDay, copticMonth, copticYear] = this.gregorianToCoptic(targetDate);
+    const copticDayIndex = this.getCopticDayIndex(copticDay, copticMonth);
+    const season = this.determineSeason(targetDate, copticDay, copticMonth);
+
+    const monthKey = `${String(copticMonth).padStart(2, '0')}-${String(copticDay).padStart(2, '0')}`;
+    const fixedFeast = ReadingResolverService.FIXED_FEASTS[monthKey] ?? null;
+
+    const movableInfo = this.checkMovableFeast(targetDate);
+    const feastName = fixedFeast || (movableInfo ? movableInfo.name_ar : null);
+    const isDominicalFeast = Boolean(fixedFeast || movableInfo);
+
     const monthName = ReadingResolverService.COPTIC_MONTHS[copticMonth] ?? '';
 
-    return {
+    const dto: ReadingDayDTO = {
       dateKey,
       copticDay,
       copticMonth,
@@ -77,8 +124,13 @@ export class ReadingResolverService {
       copticDayIndex,
       season,
       seasonLabel: ReadingResolverService.SEASON_LABELS[season] ?? 'السنوي',
+      feastName,
+      isDominicalFeast,
       sections: [],
     };
+
+    ReadingResolverService.cache.set(dateKey, dto);
+    return dto;
   }
 
   public getCopticDayIndex(day: number, month: number): number {
@@ -90,63 +142,15 @@ export class ReadingResolverService {
   }
 
   public gregorianToCoptic(date: Date): [number, number, number] {
-    const jdn = this.gregorianToJDN(date.getFullYear(), date.getMonth() + 1, date.getDate());
-    const copticEpochJDN = 1825030;
-    const daysSinceEpoch = jdn - copticEpochJDN;
-
-    const cycles = Math.floor(daysSinceEpoch / 1461);
-    const remainingDays = daysSinceEpoch % 1461;
-
-    let yearInCycle: number;
-    let dayOfYear: number;
-
-    if (remainingDays < 365) {
-      yearInCycle = 0;
-      dayOfYear = remainingDays;
-    } else if (remainingDays < 730) {
-      yearInCycle = 1;
-      dayOfYear = remainingDays - 365;
-    } else if (remainingDays < 1095) {
-      yearInCycle = 2;
-      dayOfYear = remainingDays - 730;
-    } else {
-      yearInCycle = 3;
-      dayOfYear = remainingDays - 1095;
-    }
-
-    const copticYear = cycles * 4 + yearInCycle + 1;
-    let copticMonth: number;
-    let copticDay: number;
-
-    if (dayOfYear < 360) {
-      copticMonth = Math.floor(dayOfYear / 30) + 1;
-      copticDay = (dayOfYear % 30) + 1;
-    } else {
-      copticMonth = 13;
-      copticDay = dayOfYear - 360 + 1;
-    }
-
-    return [copticDay, copticMonth, copticYear];
+    const res = CopticDateService.gregorianToCoptic(date);
+    return [res.day, res.month, res.year];
   }
 
-  private gregorianToJDN(year: number, month: number, day: number): number {
-    const a = Math.floor((14 - month) / 12);
-    const y = year + 4800 - a;
-    const m = month + 12 * a - 3;
-
-    return (
-      day +
-      Math.floor((153 * m + 2) / 5) +
-      365 * y +
-      Math.floor(y / 4) -
-      Math.floor(y / 100) +
-      Math.floor(y / 400) -
-      32045
-    );
-  }
-
+  /**
+   * Calculates Orthodox Alexandrian Easter using the Julian Computus
+   * and converts to Gregorian (+13 days for 1900-2099).
+   */
   public calculateEaster(year: number): Date {
-    // Orthodox Easter calculation (Julian calendar converted to Gregorian)
     const a = year % 19;
     const b = year % 4;
     const c = year % 7;
@@ -172,6 +176,49 @@ export class ReadingResolverService {
     return easter;
   }
 
+  /**
+   * Computes all movable feasts for a given calendar year relative to Alexandrian Easter.
+   */
+  public getMovableFeasts(year: number): MovableFeastInfo[] {
+    const easter = this.calculateEaster(year);
+    const msPerDay = 86400000;
+
+    const makeOffsetDate = (offsetDays: number): Date => {
+      const d = new Date(easter.getTime() + offsetDays * msPerDay);
+      return new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    };
+
+    return [
+      { key: 'jonah_fast_start', name_ar: 'صوم يونان (اليوم الأول)', date: makeOffsetDate(-69), offsetFromEaster: -69 },
+      { key: 'jonah_passover', name_ar: 'فصح يونان', date: makeOffsetDate(-66), offsetFromEaster: -66 },
+      { key: 'lent_sunday_0', name_ar: 'أحد الرفاع', date: makeOffsetDate(-56), offsetFromEaster: -56 },
+      { key: 'lent_day_1', name_ar: 'أول أيام الصوم الكبير', date: makeOffsetDate(-55), offsetFromEaster: -55 },
+      { key: 'lazarus_saturday', name_ar: 'سبت لعازر', date: makeOffsetDate(-8), offsetFromEaster: -8 },
+      { key: 'palm_sunday', name_ar: 'أحد الشعانين', date: makeOffsetDate(-7), offsetFromEaster: -7 },
+      { key: 'covenant_thursday', name_ar: 'خميس العهد', date: makeOffsetDate(-3), offsetFromEaster: -3 },
+      { key: 'good_friday', name_ar: 'الجمعة العظيمة', date: makeOffsetDate(-2), offsetFromEaster: -2 },
+      { key: 'bright_saturday', name_ar: 'سبت الفرح (سبت النور)', date: makeOffsetDate(-1), offsetFromEaster: -1 },
+      { key: 'easter_resurrection', name_ar: 'عيد القيامة المجيد', date: makeOffsetDate(0), offsetFromEaster: 0 },
+      { key: 'thomas_sunday', name_ar: 'أحد توما', date: makeOffsetDate(7), offsetFromEaster: 7 },
+      { key: 'ascension', name_ar: 'عيد الصعود المجيد', date: makeOffsetDate(39), offsetFromEaster: 39 },
+      { key: 'pentecost', name_ar: 'عيد العنصرة (حلول الروح القدس)', date: makeOffsetDate(49), offsetFromEaster: 49 },
+    ];
+  }
+
+  private checkMovableFeast(targetDate: Date): MovableFeastInfo | null {
+    const feasts = this.getMovableFeasts(targetDate.getFullYear());
+    const tYear = targetDate.getFullYear();
+    const tMonth = targetDate.getMonth();
+    const tDay = targetDate.getDate();
+
+    for (const f of feasts) {
+      if (f.date.getFullYear() === tYear && f.date.getMonth() === tMonth && f.date.getDate() === tDay) {
+        return f;
+      }
+    }
+    return null;
+  }
+
   public determineSeason(date: Date, _copticDay: number, _copticMonth: number): string {
     const year = date.getFullYear();
     const easter = this.calculateEaster(year);
@@ -183,12 +230,10 @@ export class ReadingResolverService {
     const diffDays = Math.round((targetTime - easterTime) / msPerDay);
 
     if (diffDays >= 0) {
-      // Pentecost: 50 days starting Easter day (day 0 to day 49)
       if (diffDays >= 0 && diffDays <= 49) {
         return 'pentecost';
       }
 
-      // Apostles fast: from day 50 after Easter until July 12
       const apostlesFastEnd = new Date(year, 6, 12).getTime(); // July 12
       if (diffDays >= 50 && targetTime <= apostlesFastEnd) {
         return 'apostles_fast';
@@ -200,17 +245,14 @@ export class ReadingResolverService {
         return 'easter';
       }
 
-      // Holy week: last 6 days before Easter
       if (daysBeforeEaster >= 1 && daysBeforeEaster <= 6) {
         return 'holy_week';
       }
 
-      // Great lent: 55 days before Easter (including holy week, so 7 to 55)
       if (daysBeforeEaster >= 7 && daysBeforeEaster <= 55) {
         return 'great_lent';
       }
 
-      // Jonah's fast: 3 days, 2 weeks before Great Lent (67 to 69 days before Easter)
       if (daysBeforeEaster >= 67 && daysBeforeEaster <= 69) {
         return 'jonah_fast';
       }
@@ -219,7 +261,6 @@ export class ReadingResolverService {
     const month1Indexed = date.getMonth() + 1;
     const day = date.getDate();
 
-    // Nativity fast: Nov 25 to Jan 6
     if (month1Indexed === 11 && day >= 25) {
       return 'nativity_fast';
     }
@@ -230,11 +271,64 @@ export class ReadingResolverService {
       return 'nativity_fast';
     }
 
-    // Nativity feast / Advent: Jan 7
     if (month1Indexed === 1 && day === 7) {
       return 'advent';
     }
 
     return 'annual';
+  }
+
+  /**
+   * Manual browsing picker: resolves by Coptic date (month and day).
+   */
+  public resolveForCopticDate(copticMonth: number, copticDay: number, copticYear = 1742): ReadingDayDTO {
+    const gregDate = CopticDateService.copticToGregorian(copticDay, copticMonth, copticYear);
+    return this.resolveForDate(gregDate);
+  }
+
+  /**
+   * Manual browsing picker: resolves for a specific Sunday of a Coptic month (1 to 4/5).
+   */
+  public resolveForSunday(copticMonth: number, sundayIndex: number, copticYear = 1742): ReadingDayDTO {
+    // Find the Nth Sunday in that Coptic month
+    let foundSundays = 0;
+    const maxDays = (copticMonth === 13) ? (copticYear % 4 === 3 ? 6 : 5) : 30;
+
+    for (let day = 1; day <= maxDays; day++) {
+      const gDate = CopticDateService.copticToGregorian(day, copticMonth, copticYear);
+      if (gDate.getDay() === 0) {
+        foundSundays++;
+        if (foundSundays === sundayIndex) {
+          return this.resolveForDate(gDate);
+        }
+      }
+    }
+    // Fallback to first day
+    return this.resolveForCopticDate(copticMonth, 1, copticYear);
+  }
+
+  /**
+   * Resolves multi-candidate service choices for a given Gregorian date.
+   * Never silently picks one when conflicts exist.
+   */
+  public getCandidateServices(date: Date): Array<{ id: string; label_ar: string; isPrimary: boolean; reason: string }> {
+    const dto = this.resolveForDate(date);
+    const dayNames = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+    const dayName = dayNames[date.getDay()];
+    const isSunday = date.getDay() === 0;
+    const isFastingDay = (date.getDay() === 3 || date.getDay() === 5) || dto.season.includes('fast');
+
+    const evalContext: EvaluatorContext = {
+      date,
+      dayName,
+      copticDay: dto.copticDay,
+      copticMonth: dto.copticMonth,
+      season: dto.season,
+      feastName: dto.feastName,
+      isSunday,
+      isFastingDay,
+    };
+
+    return RiteSequenceEvaluator.resolveServiceCandidates(evalContext);
   }
 }

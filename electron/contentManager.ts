@@ -4,7 +4,6 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
-import { ReadingLineAssembler, ReadingItem } from '../src/core/presentation/ReadingLineAssembler';
 import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
 import { LiturgyRequestData } from '../src/types/liturgy';
 
@@ -15,7 +14,20 @@ export interface ContentManifest {
   files: Record<string, { bundledHash: string; userModified: boolean }>;
 }
 
-const ALLOWED_CATEGORIES = new Set(['liturgy', 'lectionary', 'synaxarium', 'hymns']);
+const ALLOWED_CATEGORIES = new Set([
+  'liturgy',
+  'lectionary',
+  'synaxarium',
+  'hymns',
+  'feasts',
+  'readings',
+  'readings_daily',
+  'readings_sundays',
+  'agpeya',
+  'movable',
+  'services',
+  'sequences',
+]);
 
 export class ContentManager {
   private contentDir: string;
@@ -30,6 +42,15 @@ export class ContentManager {
     if (customContentDir) {
       this.contentDir = customContentDir;
       this.bundledDir = customContentDir;
+      this.loadManifest();
+      return;
+    }
+
+    const useStaging = process.env.USE_CONTENT_STAGING === '1' || process.env.USE_CONTENT_STAGING === 'true';
+    if (useStaging) {
+      const stagingDir = path.join(process.cwd(), 'content-staging');
+      this.contentDir = stagingDir;
+      this.bundledDir = stagingDir;
       this.loadManifest();
       return;
     }
@@ -246,7 +267,19 @@ export class ContentManager {
 
   public listFiles(): Record<string, Array<{ name: string; userModified: boolean }>> {
     this.ensureContentSeeded();
-    const categories = ['liturgy', 'lectionary', 'synaxarium', 'hymns'];
+    const categories = [
+      'liturgy',
+      'lectionary',
+      'synaxarium',
+      'hymns',
+      'feasts',
+      'readings',
+      'readings_daily',
+      'readings_sundays',
+      'agpeya',
+      'movable',
+      'services',
+    ];
     const result: Record<string, Array<{ name: string; userModified: boolean }>> = {};
 
     for (const cat of categories) {
@@ -269,6 +302,110 @@ export class ContentManager {
     }
 
     return result;
+  }
+
+  public getNavigationIndex(): Record<string, unknown> | null {
+    const candidates = [
+      path.join(this.contentDir, 'navigation_index.json'),
+      path.join(this.bundledDir, 'navigation_index.json'),
+      path.join(process.cwd(), 'content-staging', 'navigation_index.json'),
+    ];
+    for (const p of candidates) {
+      if (fs.existsSync(p)) {
+        try {
+          return JSON.parse(fs.readFileSync(p, 'utf-8'));
+        } catch {}
+      }
+    }
+    return null;
+  }
+
+  public getUnitById(unitId: string): Record<string, unknown> | null {
+    if (!unitId || typeof unitId !== 'string' || unitId.includes('..') || unitId.includes('/') || unitId.includes('\\')) {
+      return null;
+    }
+    const filename = unitId.endsWith('.json') ? unitId : `${unitId}.json`;
+    const searchDirs = [
+      this.contentDir,
+      this.bundledDir,
+      path.join(process.cwd(), 'content-staging'),
+    ];
+    const subDirs = [
+      'liturgy',
+      'lectionary',
+      'synaxarium',
+      'hymns',
+      'feasts',
+      'readings',
+      'readings_daily',
+      'readings_sundays',
+      'agpeya',
+      'movable',
+      'services',
+      '',
+    ];
+    for (const base of searchDirs) {
+      for (const sub of subDirs) {
+        const full = path.join(base, sub, filename);
+        if (fs.existsSync(full)) {
+          try {
+            return JSON.parse(fs.readFileSync(full, 'utf-8'));
+          } catch {}
+        }
+      }
+    }
+    return null;
+  }
+
+  public getSequence(sequenceId: string): Record<string, unknown> | null {
+    if (!sequenceId || typeof sequenceId !== 'string' || sequenceId.includes('..') || sequenceId.includes('/') || sequenceId.includes('\\')) {
+      return null;
+    }
+    const fname = sequenceId.endsWith('.json') ? sequenceId : `${sequenceId}.json`;
+    const candidates = [
+      path.join(this.contentDir, 'sequences', fname),
+      path.join(this.bundledDir, 'sequences', fname),
+      path.join(process.cwd(), 'content-staging', 'sequences', fname),
+      path.join(this.contentDir, fname),
+    ];
+    for (const p of candidates) {
+      if (fs.existsSync(p)) {
+        try {
+          return JSON.parse(fs.readFileSync(p, 'utf-8'));
+        } catch {}
+      }
+    }
+    return null;
+  }
+
+  public listSequences(): string[] {
+    const dir = path.join(this.contentDir, 'sequences');
+    const stagingSeq = path.join(process.cwd(), 'content-staging', 'sequences');
+    const targetDir = fs.existsSync(dir) ? dir : (fs.existsSync(stagingSeq) ? stagingSeq : null);
+    if (!targetDir) return [];
+    try {
+      return fs.readdirSync(targetDir)
+        .filter((f) => f.endsWith('.json') && f !== 'placeholders.json' && !f.startsWith('.'))
+        .map((f) => f.replace(/\.json$/, ''));
+    } catch {
+      return [];
+    }
+  }
+
+  public getPlaceholdersReport(): Record<string, unknown> | null {
+    const candidates = [
+      path.join(this.contentDir, 'sequences', 'placeholders.json'),
+      path.join(this.bundledDir, 'sequences', 'placeholders.json'),
+      path.join(process.cwd(), 'content-staging', 'sequences', 'placeholders.json'),
+    ];
+    for (const p of candidates) {
+      if (fs.existsSync(p)) {
+        try {
+          return JSON.parse(fs.readFileSync(p, 'utf-8'));
+        } catch {}
+      }
+    }
+    return null;
   }
 
   public readFile(category: string, filename: string): unknown {
