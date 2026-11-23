@@ -44,18 +44,24 @@ export class ContentManager {
   private liturgyConfigService = new LiturgyConfigService();
   private copticDateService = new CopticDateService();
 
-  constructor() {
-    const userData = app.getPath('userData');
+  constructor(customContentDir?: string) {
+    if (customContentDir) {
+      this.contentDir = customContentDir;
+      this.bundledDir = customContentDir;
+      return;
+    }
+
+    const userData = typeof app !== 'undefined' && app?.getPath ? app.getPath('userData') : path.join(process.cwd(), 'resources');
     this.contentDir = path.join(userData, 'content');
 
     // Bundled fallback / seed directory
-    const appPath = app.getAppPath();
+    const appPath = typeof app !== 'undefined' && app?.getAppPath ? app.getAppPath() : process.cwd();
     const potentialPaths = [
       path.join(appPath, 'resources', 'content'),
-      path.join(process.resourcesPath, 'content'),
+      typeof process !== 'undefined' && process.resourcesPath ? path.join(process.resourcesPath, 'content') : '',
       path.join(appPath, 'content'),
       path.join(__dirname, '../resources/content'),
-    ];
+    ].filter(Boolean);
 
     let found = potentialPaths[0];
     for (const p of potentialPaths) {
@@ -412,6 +418,8 @@ export class ContentManager {
 
   public search(query: string, type: 'all' | 'liturgy' | 'lectionary' | 'synaxarium' = 'all', limit = 60): SearchResultItem[] {
     this.ensureContentSeeded();
+    if (!query || query.trim().length < 2) return [];
+
     const normalizedQuery = ArabicNormalizer.normalize(query);
     if (!normalizedQuery) return [];
 
@@ -450,11 +458,13 @@ export class ContentManager {
         const title = fileContent.title || filename;
         const slug = fileContent.code || path.basename(filename, '.json');
         const dayKey = path.basename(filename, '.json');
+        const titleMatches = ArabicNormalizer.normalize(title).includes(query);
 
         fileContent.content.forEach((part: ReadingItem, idx: number) => {
           if (results.length >= limit) return;
           const lines = ReadingLineAssembler.buildLines(part);
-          if (lines.length === 0 || !this.linesMatch(lines, query)) return;
+          if (lines.length === 0) return;
+          if (!titleMatches && !this.linesMatch(lines, query)) return;
 
           const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
           results.push({
@@ -500,9 +510,12 @@ export class ContentManager {
             if (results.length >= limit) return;
             const item = items[idx];
             const lines = ReadingLineAssembler.buildLines(item);
-            if (lines.length === 0 || !this.linesMatch(lines, query)) continue;
+            if (lines.length === 0) continue;
 
             const readingTitle = item.title_ar ?? sectionKey;
+            const titleMatches = ArabicNormalizer.normalize(readingTitle).includes(query);
+            if (!titleMatches && !this.linesMatch(lines, query)) continue;
+
             const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
 
             results.push({
