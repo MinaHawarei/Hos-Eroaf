@@ -52,7 +52,7 @@ export default function Settings(props: Partial<Props>) {
     const [checkingUpdates, setCheckingUpdates] = useState(false);
     const [updateResult, setUpdateResult] = useState<'none' | 'available' | 'error' | 'syncing' | 'completed' | null>(null);
     const [syncProgress, setSyncProgress] = useState<SyncProgress>({ total: 0, current: 0, currentFile: '', status: 'checking' });
-    const [localVersionInfo, setLocalVersionInfo] = useState<{version: string, last_updated: string} | null>(null);
+    const [localVersionInfo, setLocalVersionInfo] = useState<{ version: string, last_updated: string } | null>(null);
     const [savedSuccess, setSavedSuccess] = useState(false);
     const [appVersion, setAppVersion] = useState(props.appVersion || '0.1.0');
 

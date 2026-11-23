@@ -369,15 +369,15 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 ? Math.floor(slotEl.getBoundingClientRect().height)
                 : Math.floor(window.innerHeight * 0.75);
             let availableHeight = Math.max(300, measuredHeight);
-    if (presentationMode === 'chroma') {
-        // Ensure text block does not exceed 20% of the viewport height as per strict broadcast requirements
-        const chromaConstraint = typeof window !== 'undefined'
-            ? Math.max(120, window.innerHeight * 0.20)
-            : 120;
-        availableHeight = Math.min(availableHeight, chromaConstraint);
-    }
+            if (presentationMode === 'chroma') {
+                // Ensure text block does not exceed 20% of the viewport height as per strict broadcast requirements
+                const chromaConstraint = typeof window !== 'undefined'
+                    ? Math.max(120, window.innerHeight * 0.20)
+                    : 120;
+                availableHeight = Math.min(availableHeight, chromaConstraint);
+            }
 
-    console.log(`Chroma mode: using ${availableHeight}px (${Math.round(window.innerHeight * 0.20)}px = 20% of ${window.innerHeight}px viewport)`);
+            console.log(`Chroma mode: using ${availableHeight}px (${Math.round(window.innerHeight * 0.20)}px = 20% of ${window.innerHeight}px viewport)`);
 
 
             const result = await splitLargeSlides(
