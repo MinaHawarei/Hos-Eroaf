@@ -96,6 +96,36 @@ export class ContentSearchService {
     }
   }
 
+  private normalizeLectionarySectionItems(items: unknown[]): Array<Record<string, unknown>> {
+    if (items.length === 0) return [];
+
+    // Handle string-based sections (e.g., ["Title", "line1", "line2"])
+    if (typeof items[0] === 'string') {
+      const title = items[0] as string;
+      const body = items.slice(1) as string[];
+
+      return [
+        {
+          title_ar: title,
+          intonation: null,
+          conclusion: null,
+          text_ar: body,
+          text_co: [],
+          text_ar_co: [],
+        },
+      ];
+    }
+
+    // Handle array-based sections
+    const out: Array<Record<string, unknown>> = [];
+    for (const item of items) {
+      if (typeof item === 'object' && item !== null && 'text_ar' in item) {
+        out.push(item as Record<string, unknown>);
+      }
+    }
+    return out;
+  }
+
   private searchLectionary(
     query: string,
     provider: SearchDataProvider,
@@ -110,16 +140,17 @@ export class ContentSearchService {
       const copticDate = content.Day ?? '';
       const dayKey = filename.replace(/\.json$/, '');
 
-      for (const [sectionKey, items] of Object.entries(content)) {
-        if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(items)) continue;
+      for (const [sectionKey, rawItems] of Object.entries(content)) {
+        if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(rawItems)) continue;
 
+        const items = this.normalizeLectionarySectionItems(rawItems);
         for (let idx = 0; idx < items.length; idx++) {
           if (results.length >= limit) return;
-          const item = items[idx];
+          const item = items[idx] as ReadingItem;
           const lines = ReadingLineAssembler.buildLines(item);
           if (lines.length === 0) continue;
 
-          const readingTitle = item.title_ar ?? sectionKey;
+          const readingTitle = typeof item.title_ar === 'string' ? item.title_ar : String(sectionKey);
           const titleMatches = ArabicNormalizer.normalize(readingTitle).includes(query);
           if (!titleMatches && !this.linesMatch(lines, query)) continue;
 
@@ -130,7 +161,7 @@ export class ContentSearchService {
             file: filename,
             label: `قطمارس — ${copticDate} — ${readingTitle}`,
             slide: {
-              id: `lectionary-${dayKey}-${sectionKey}-${idx + 1}`,
+              id: `global-lectionary-${dayKey}-${sectionKey}-${idx + 1}`,
               day_key: dayKey,
               section_code: sectionKey,
               section_name: sectionKey,
@@ -185,7 +216,7 @@ export class ContentSearchService {
         file: filename,
         label: `السنكسار — ${formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
         slide: {
-          id: `synaxarium-${dayKey}`,
+          id: `global-synaxarium-${dayKey}`,
           day_key: dayKey,
           section_code: 'synaxarium',
           section_name: 'السنكسار',

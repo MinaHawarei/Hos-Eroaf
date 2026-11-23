@@ -121,6 +121,10 @@ app.whenReady().then(() => {
     return contentManager.deleteFile(category, filename);
   });
 
+  ipcMain.handle('content:restoreDefault', (_event, category: string, filename: string) => {
+    return contentManager.restoreDefault(category, filename);
+  });
+
   ipcMain.handle('content:getLectionary', (_event, dayKey: string | number, season?: string) => {
     return contentManager.getLectionary(dayKey, season);
   });

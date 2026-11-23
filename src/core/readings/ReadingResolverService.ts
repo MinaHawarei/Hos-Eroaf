@@ -97,8 +97,8 @@ export class ReadingResolverService {
     const cycles = Math.floor(daysSinceEpoch / 1461);
     const remainingDays = daysSinceEpoch % 1461;
 
-    let yearInCycle = 0;
-    let dayOfYear = 0;
+    let yearInCycle: number;
+    let dayOfYear: number;
 
     if (remainingDays < 365) {
       yearInCycle = 0;
@@ -115,8 +115,8 @@ export class ReadingResolverService {
     }
 
     const copticYear = cycles * 4 + yearInCycle + 1;
-    let copticMonth = 1;
-    let copticDay = 1;
+    let copticMonth: number;
+    let copticDay: number;
 
     if (dayOfYear < 360) {
       copticMonth = Math.floor(dayOfYear / 30) + 1;
@@ -155,8 +155,8 @@ export class ReadingResolverService {
 
     const days = ra + rb;
 
-    let month = 3;
-    let day = 0;
+    let month: number;
+    let day: number;
 
     if (days > 9) {
       month = 4; // April

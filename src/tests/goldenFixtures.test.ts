@@ -1,13 +1,47 @@
 import { describe, it, expect } from 'vitest';
+import path from 'node:path';
+import fs from 'node:fs';
 import golden from './fixtures/golden.json';
 import { ArabicNormalizer } from '../core/utils/ArabicNormalizer';
 import { ReadingLineAssembler } from '../core/presentation/ReadingLineAssembler';
 import { CopticDateService } from '../core/calendar/CopticDateService';
 import { ReadingResolverService } from '../core/readings/ReadingResolverService';
+import { LiturgyConfigService } from '../core/liturgy/LiturgyConfigService';
+import { ContentSearchService } from '../core/search/ContentSearchService';
 
 describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
   const copticDateService = new CopticDateService();
   const readingResolver = new ReadingResolverService();
+  const liturgyConfigService = new LiturgyConfigService();
+  const contentSearchService = new ContentSearchService(copticDateService);
+
+  const contentDir = path.join(process.cwd(), 'resources/content');
+  const fileProvider = {
+    getLiturgyFiles: () => {
+      const dir = path.join(contentDir, 'liturgy');
+      if (!fs.existsSync(dir)) return [];
+      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
+        filename,
+        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
+      }));
+    },
+    getLectionaryFiles: () => {
+      const dir = path.join(contentDir, 'lectionary');
+      if (!fs.existsSync(dir)) return [];
+      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
+        filename,
+        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
+      }));
+    },
+    getSynaxariumFiles: () => {
+      const dir = path.join(contentDir, 'lectionary', 'synaxarium');
+      if (!fs.existsSync(dir)) return [];
+      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
+        filename,
+        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
+      }));
+    }
+  };
 
   it('matches ArabicNormalizer output exactly against old PHP implementation', () => {
     for (const [key, testCase] of Object.entries(golden.normalizer)) {
@@ -56,6 +90,30 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
       expect(cDay, `Coptic day mismatch for ${dateStr}`).toBe(expected.copticDay);
       expect(cMonth, `Coptic month mismatch for ${dateStr}`).toBe(expected.copticMonth);
       expect(cYear, `Coptic year mismatch for ${dateStr}`).toBe(expected.copticYear);
+    }
+  });
+
+  it('matches LiturgyConfigService outputs exactly against old PHP implementation', () => {
+    for (const tc of golden.liturgy_configs) {
+      const tsConfig = liturgyConfigService.getConfig(tc.season, tc.dayName);
+      expect(tsConfig, `Mismatch for ${tc.season} on ${tc.dayName}`).toEqual(tc.config);
+    }
+  });
+
+  it('matches PresentationSearchService query results count and structure against PHP', () => {
+    for (const queryCase of golden.search_queries) {
+      const results = contentSearchService.search(
+        queryCase.query,
+        queryCase.type as any,
+        fileProvider,
+        queryCase.limit
+      );
+      expect(results.length, `Count mismatch for query "${queryCase.query}"`).toBe(queryCase.results.length);
+      for (let i = 0; i < results.length; i++) {
+        expect(results[i].source).toBe(queryCase.results[i].source);
+        expect(results[i].file).toBe(queryCase.results[i].file);
+        expect(results[i].label).toBe(queryCase.results[i].label);
+      }
     }
   });
 });

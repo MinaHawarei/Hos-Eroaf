@@ -21,7 +21,7 @@ import { useState, useEffect } from 'react';
 import { useForm } from '@/lib/router';
 import Cookies from 'js-cookie';
 import { GitHubSyncService, SyncProgress } from '@/services/GitHubSyncService';
-import { SettingsManager } from '@/core/settings/settingsManager';
+import { settingsManager } from '@/services/settingsService';
 import { DEFAULT_PATRONS_LIST } from '@/core/settings/defaultChurchConfig';
 
 /**
@@ -56,7 +56,7 @@ export default function Settings(props: Partial<Props>) {
     const [savedSuccess, setSavedSuccess] = useState(false);
     const [appVersion, setAppVersion] = useState(props.appVersion || '0.1.0');
 
-    const storedSettings = SettingsManager.getSettings();
+    const storedSettings = settingsManager.getSettings();
     const churchData = props.initialChurchData || storedSettings.church;
     const patrons = props.patronsList && props.patronsList.length > 0 ? props.patronsList : DEFAULT_PATRONS_LIST;
     const lastUpdated = props.lastUpdated || storedSettings.lastContentUpdate;
@@ -131,8 +131,8 @@ export default function Settings(props: Partial<Props>) {
             visiting_bishops: data.hasVisitingBishops ? data.visiting_bishops : [],
         };
 
-        SettingsManager.saveChurchSettings(dataToSave);
-        SettingsManager.saveSettings({ baseFontSize: data.baseFontSize });
+        settingsManager.saveChurchSettings(dataToSave);
+        settingsManager.saveSettings({ baseFontSize: data.baseFontSize });
         Cookies.set('church_settings', JSON.stringify(dataToSave), { expires: 365, path: '/' });
         Cookies.set('baseFontSize', data.baseFontSize.toString(), { expires: 365, path: '/' });
 

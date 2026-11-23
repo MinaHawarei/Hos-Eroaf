@@ -35,11 +35,19 @@ export interface SyncState {
     timestamp: number;
 }
 
+export interface SyncMessage<T = any> {
+    id: string;
+    seq: number;
+    type: 'SYNC_STATE' | 'CLOSE_MIRRORS' | 'MIRROR_READY' | 'MIRROR_CLOSED';
+    payload?: T;
+}
+
 /**
  * useSync Hook
  * 
  * Manages real-time synchronization between the Master control window and multiple 
- * Mirror/Chroma windows using the standard BroadcastChannel API.
+ * Mirror/Chroma windows using both BroadcastChannel and Electron IPC relay.
+ * Includes unique message IDs and monotonic sequence numbers to drop duplicates.
  * 
  * Supports:
  * - Source mode: The Master window that broadcasts state changes.
@@ -51,95 +59,134 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
     const [mirrorCount, setMirrorCount] = useState(0);
     const lastPayloadRef = useRef<Omit<SyncState, 'timestamp'> | null>(null);
 
+    // Sequence & deduplication tracking
+    const seqCounterRef = useRef<number>(0);
+    const lastAppliedSeqRef = useRef<number>(0);
+    const seenIdsRef = useRef<Set<string>>(new Set());
+
+    const shouldProcessMessage = useCallback((msg: any): boolean => {
+        if (!msg || typeof msg !== 'object') return false;
+
+        // Check unique message id
+        if (msg.id && typeof msg.id === 'string') {
+            if (seenIdsRef.current.has(msg.id)) {
+                return false; // Duplicate message already received (via channel or IPC)
+            }
+            seenIdsRef.current.add(msg.id);
+            // Keep seenIds bounded to last 200 IDs to avoid memory leaks
+            if (seenIdsRef.current.size > 200) {
+                const first = seenIdsRef.current.values().next().value;
+                if (first) seenIdsRef.current.delete(first);
+            }
+        }
+
+        // Monotonic sequence check for state updates
+        if (msg.type === 'SYNC_STATE' && typeof msg.seq === 'number') {
+            if (msg.seq <= lastAppliedSeqRef.current) {
+                return false; // Stale or out-of-order state update
+            }
+            lastAppliedSeqRef.current = msg.seq;
+        }
+
+        return true;
+    }, []);
+
+    const createMessage = useCallback((type: SyncMessage['type'], payload?: any): SyncMessage => {
+        seqCounterRef.current += 1;
+        const id = `${Date.now()}-${seqCounterRef.current}-${Math.random().toString(36).slice(2, 9)}`;
+        return {
+            id,
+            seq: seqCounterRef.current,
+            type,
+            payload,
+        };
+    }, []);
+
     useEffect(() => {
         const channel = new BroadcastChannel(CHANNEL_NAME);
         channelRef.current = channel;
 
+        const handleIncoming = (msg: any) => {
+            if (!shouldProcessMessage(msg)) return;
+
+            if (mode === 'receiver') {
+                if (msg.type === 'SYNC_STATE' && msg.payload) {
+                    setState(msg.payload);
+                } else if (msg.type === 'CLOSE_MIRRORS') {
+                    window.close();
+                }
+            } else {
+                // Source mode
+                if (msg.type === 'MIRROR_READY') {
+                    setMirrorCount(prev => prev + 1);
+                    if (lastPayloadRef.current) {
+                        const fullPayload = { ...lastPayloadRef.current, timestamp: Date.now() };
+                        const updateMsg = createMessage('SYNC_STATE', fullPayload);
+                        channelRef.current?.postMessage(updateMsg);
+                        if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
+                            window.electronAPI.sync.broadcast(updateMsg);
+                        }
+                    }
+                } else if (msg.type === 'MIRROR_CLOSED') {
+                    setMirrorCount(prev => Math.max(0, prev - 1));
+                }
+            }
+        };
+
         let unlistenIpc: (() => void) | undefined;
         if (typeof window !== 'undefined' && window.electronAPI?.sync?.onUpdate) {
             unlistenIpc = window.electronAPI.sync.onUpdate((msg: any) => {
-                if (msg?.type === 'SYNC_STATE') {
-                    setState(msg.payload);
-                } else if (msg?.type === 'CLOSE_MIRRORS') {
-                    window.close();
-                }
+                handleIncoming(msg);
             });
         }
 
+        channel.onmessage = (event) => {
+            handleIncoming(event.data);
+        };
+
         if (mode === 'receiver') {
-            channel.onmessage = (event) => {
-                if (event.data.type === 'SYNC_STATE') {
-                    setState(event.data.payload);
-                } else if (event.data.type === 'CLOSE_MIRRORS') {
-                    window.close();
-                }
-            };
             // Notify source that mirror is ready to receive state
-            channel.postMessage({ type: 'MIRROR_READY' });
-        } else {
-            // Source mode: listen for ready messages
-            channel.onmessage = (event) => {
-                if (event.data.type === 'MIRROR_READY') {
-                    setMirrorCount(prev => prev + 1);
-                    // Re-send last known state so the new mirror doesn't stay on the waiting screen
-                    if (lastPayloadRef.current) {
-                        const fullPayload = { ...lastPayloadRef.current, timestamp: Date.now() };
-                        if (channelRef.current) {
-                            channelRef.current.postMessage({
-                                type: 'SYNC_STATE',
-                                payload: fullPayload
-                            });
-                        }
-                        if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                            window.electronAPI.sync.broadcast({
-                                type: 'SYNC_STATE',
-                                payload: fullPayload
-                            });
-                        }
-                    }
-                } else if (event.data.type === 'MIRROR_CLOSED') {
-                    setMirrorCount(prev => Math.max(0, prev - 1));
-                }
-            };
+            const readyMsg = createMessage('MIRROR_READY');
+            channel.postMessage(readyMsg);
+            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
+                window.electronAPI.sync.broadcast(readyMsg);
+            }
         }
 
         return () => {
             channel.close();
             if (unlistenIpc) unlistenIpc();
         };
-    }, [mode]);
+    }, [mode, shouldProcessMessage, createMessage]);
 
     /** Broadcasts the current state to all connected mirrors/receivers */
     const broadcast = useCallback((payload: Omit<SyncState, 'timestamp'>) => {
         if (mode === 'source') {
             lastPayloadRef.current = payload;
             const fullPayload = { ...payload, timestamp: Date.now() };
+            const msg = createMessage('SYNC_STATE', fullPayload);
+
             if (channelRef.current) {
-                channelRef.current.postMessage({ 
-                    type: 'SYNC_STATE', 
-                    payload: fullPayload 
-                });
+                channelRef.current.postMessage(msg);
             }
             if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                window.electronAPI.sync.broadcast({
-                    type: 'SYNC_STATE',
-                    payload: fullPayload
-                });
+                window.electronAPI.sync.broadcast(msg);
             }
         }
-    }, [mode]);
+    }, [mode, createMessage]);
 
     /** Commands all open mirror windows to safely close themselves */
     const closeMirrors = useCallback(() => {
         if (mode === 'source') {
+            const msg = createMessage('CLOSE_MIRRORS');
             if (channelRef.current) {
-                channelRef.current.postMessage({ type: 'CLOSE_MIRRORS' });
+                channelRef.current.postMessage(msg);
             }
             if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                window.electronAPI.sync.broadcast({ type: 'CLOSE_MIRRORS' });
+                window.electronAPI.sync.broadcast(msg);
             }
         }
-    }, [mode]);
+    }, [mode, createMessage]);
 
     /** 
      * Opens a new Mirror window. 

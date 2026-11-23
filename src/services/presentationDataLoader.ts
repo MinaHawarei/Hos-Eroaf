@@ -1,5 +1,5 @@
 import { ReadingLineAssembler, ReadingItem } from '@/core/presentation/ReadingLineAssembler';
-import { SettingsManager } from '@/core/settings/settingsManager';
+import { settingsManager } from '@/services/settingsService';
 import { LiturgySection } from '@/types';
 
 export interface PresentationData {
@@ -100,7 +100,7 @@ export async function loadLiturgyPresentation(
   dayKey: string | number = 0,
   dayName = ''
 ): Promise<PresentationData> {
-  const churchSettings = SettingsManager.getChurchSettings();
+  const churchSettings = settingsManager.getChurchSettings();
   const popename = churchSettings.popename || 'تواضروس الثاني';
   const patron = churchSettings.patron || 'العذراء مريم';
   const diocesan_bishop = churchSettings.diocesan_bishop;

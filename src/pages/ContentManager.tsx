@@ -4,7 +4,7 @@ import { Head, useForm, router } from '@/lib/router';
 import {
     FileJson, ChevronRight, Save, Undo2, Plus, Trash2, Code,
     LayoutList, FileText, Music, ChevronDown, Search, X,
-    FilePlus, AlertTriangle, LayoutDashboard,
+    FilePlus, AlertTriangle, LayoutDashboard, RotateCcw,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -23,12 +23,17 @@ interface EditingState {
     content: any;
 }
 
+export interface FileEntry {
+    name: string;
+    userModified?: boolean;
+}
+
 /**
  * Props for the ContentManager component.
  */
 interface ManagerProps {
-    /** Map of categories to their respective lists of filenames */
-    files: Record<string, string[]>;
+    /** Map of categories to their respective lists of filenames or file objects */
+    files: Record<string, Array<string | FileEntry>>;
     /** Optional state if a file is already selected for editing */
     editing?: EditingState;
 }
@@ -584,15 +589,26 @@ function DeleteModal({ category, filename, onClose }: { category: string; filena
  * - Integrated Create/Delete workflows.
  * - Responsive layout with a sticky toolbar for saving/undoing changes.
  */
+function normalizeFileList(raw: Record<string, any>): Record<string, FileEntry[]> {
+    const res: Record<string, FileEntry[]> = {};
+    for (const [k, v] of Object.entries(raw || {})) {
+        if (Array.isArray(v)) {
+            res[k] = v.map((item) => (typeof item === 'string' ? { name: item, userModified: false } : item));
+        }
+    }
+    return res;
+}
+
 export default function ContentManager(props: Partial<ManagerProps>) {
     const { category: paramCat, filename: paramFile } = useParams<{ category?: string; filename?: string }>();
-    const [files, setFiles] = useState<Record<string, string[]>>(props.files || {});
+    const [files, setFiles] = useState<Record<string, FileEntry[]>>(normalizeFileList(props.files || {}));
     const [viewMode, setViewMode] = useState<'form' | 'raw'>('form');
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedCategory, setSelectedCategory] = useState<string | null>(paramCat || props.editing?.category || null);
     const [showNewModal, setShowNewModal] = useState(false);
     const [deleteTarget, setDeleteTarget] = useState<{ category: string; filename: string } | null>(null);
     const [isSaving, setIsSaving] = useState(false);
+    const [isRestoring, setIsRestoring] = useState(false);
     const [saveSuccess, setSaveSuccess] = useState(false);
 
     const { data, setData, reset } = useForm({
@@ -605,7 +621,7 @@ export default function ContentManager(props: Partial<ManagerProps>) {
 
     useEffect(() => {
         if (!props.files && typeof window !== 'undefined' && window.electronAPI?.content?.listFiles) {
-            window.electronAPI.content.listFiles().then((f) => setFiles(f || {}));
+            window.electronAPI.content.listFiles().then((f) => setFiles(normalizeFileList(f || {})));
         }
     }, [props.files]);
 
@@ -630,6 +646,8 @@ export default function ContentManager(props: Partial<ManagerProps>) {
                 await window.electronAPI.content.saveFile(data.category, data.filename, data.content);
                 setSaveSuccess(true);
                 setTimeout(() => setSaveSuccess(false), 2000);
+                const refreshed = await window.electronAPI.content.listFiles();
+                setFiles(normalizeFileList(refreshed));
             }
         } catch (err) {
             console.error('Save error', err);
@@ -637,6 +655,32 @@ export default function ContentManager(props: Partial<ManagerProps>) {
             setIsSaving(false);
         }
     };
+
+    const handleRestoreDefault = async () => {
+        if (!editing) return;
+        if (!window.confirm(`Restore "${editing.filename}" to the default bundled version? Any local modifications will be replaced.`)) {
+            return;
+        }
+        setIsRestoring(true);
+        try {
+            if (typeof window !== 'undefined' && window.electronAPI?.content?.restoreDefault) {
+                await window.electronAPI.content.restoreDefault(editing.category, editing.filename);
+                const reloaded = await window.electronAPI.content.readFile(editing.category, editing.filename);
+                setData('content', reloaded);
+                const refreshed = await window.electronAPI.content.listFiles();
+                setFiles(normalizeFileList(refreshed));
+            }
+        } catch (err: any) {
+            console.error('Restore default error', err);
+            alert(err.message || 'Failed to restore default');
+        } finally {
+            setIsRestoring(false);
+        }
+    };
+
+    const isCurrentFileModified = Boolean(
+        editing && files[editing.category]?.find((f) => f.name === editing.filename)?.userModified
+    );
 
     const loadFile = (category: string, filename: string) => {
         router.visit(route('content.show', { category, filename }));
@@ -701,7 +745,7 @@ export default function ContentManager(props: Partial<ManagerProps>) {
                             <div className="flex-1 overflow-y-auto space-y-1 pr-1 custom-scrollbar">
                                 {(['liturgy', 'lectionary', 'readings', 'hymns', 'lyrics'] as const).map(cat => {
                                     const catFiles = (files[cat] || []).filter(f =>
-                                        f.toLowerCase().includes(searchQuery.toLowerCase())
+                                        f.name.toLowerCase().includes(searchQuery.toLowerCase())
                                     );
                                     const isOpen = selectedCategory === cat || editing?.category === cat;
 
@@ -728,29 +772,38 @@ export default function ContentManager(props: Partial<ManagerProps>) {
                                                     {catFiles.length === 0 && (
                                                         <span className="text-[11px] text-muted-foreground/50 px-3 py-1 italic">No files found</span>
                                                     )}
-                                                    {catFiles.map(file => (
-                                                        <div key={file} className="flex items-center group/item">
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => loadFile(cat, file)}
-                                                                className={cn(
-                                                                    'flex-1 text-[12px] px-3 py-1.5 rounded-lg text-left transition-all truncate',
-                                                                    editing?.filename === file && editing?.category === cat
-                                                                        ? 'bg-primary/15 text-primary font-bold'
-                                                                        : 'hover:bg-muted text-muted-foreground hover:text-foreground'
-                                                                )}
-                                                            >
-                                                                {file}
-                                                            </button>
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => setDeleteTarget({ category: cat, filename: file })}
-                                                                className="h-6 w-6 flex items-center justify-center text-muted-foreground/30 hover:text-destructive opacity-0 group-hover/item:opacity-100 transition-all flex-shrink-0 mr-1"
-                                                            >
-                                                                <Trash2 className="h-3 w-3" />
-                                                            </button>
-                                                        </div>
-                                                    ))}
+                                                    {catFiles.map(fileObj => {
+                                                        const fileName = fileObj.name;
+                                                        const isModified = Boolean(fileObj.userModified);
+                                                        return (
+                                                            <div key={fileName} className="flex items-center group/item">
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => loadFile(cat, fileName)}
+                                                                    className={cn(
+                                                                        'flex-1 text-[12px] px-3 py-1.5 rounded-lg text-left transition-all truncate flex items-center justify-between',
+                                                                        editing?.filename === fileName && editing?.category === cat
+                                                                            ? 'bg-primary/15 text-primary font-bold'
+                                                                            : 'hover:bg-muted text-muted-foreground hover:text-foreground'
+                                                                    )}
+                                                                >
+                                                                    <span className="truncate">{fileName}</span>
+                                                                    {isModified && (
+                                                                        <span className="ml-1 text-[9px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300 font-semibold uppercase flex-shrink-0">
+                                                                            Modified
+                                                                        </span>
+                                                                    )}
+                                                                </button>
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => setDeleteTarget({ category: cat, filename: fileName })}
+                                                                    className="h-6 w-6 flex items-center justify-center text-muted-foreground/30 hover:text-destructive opacity-0 group-hover/item:opacity-100 transition-all flex-shrink-0 mr-1"
+                                                                >
+                                                                    <Trash2 className="h-3 w-3" />
+                                                                </button>
+                                                            </div>
+                                                        );
+                                                    })}
                                                 </div>
                                             )}
                                         </div>
@@ -809,6 +862,20 @@ export default function ContentManager(props: Partial<ManagerProps>) {
                                     </div>
 
                                     <div className="flex items-center gap-2 flex-shrink-0">
+                                        {isCurrentFileModified && (
+                                            <Button
+                                                type="button"
+                                                variant="outline"
+                                                size="sm"
+                                                onClick={handleRestoreDefault}
+                                                disabled={isRestoring || isSaving}
+                                                className="border-amber-500/40 text-amber-700 dark:text-amber-400 hover:bg-amber-500/10 text-xs"
+                                                title="Restore to default bundled version"
+                                            >
+                                                <RotateCcw className="h-3.5 w-3.5 mr-1.5" />
+                                                {isRestoring ? 'Restoring...' : 'Restore Default'}
+                                            </Button>
+                                        )}
                                         <Button type="button" variant="ghost" size="sm" onClick={() => reset()} disabled={!editing}>
                                             <Undo2 className="h-3.5 w-3.5 mr-1.5" />
                                             Reset

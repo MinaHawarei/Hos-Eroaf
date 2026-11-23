@@ -1,16 +1,21 @@
 import { app } from 'electron';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
 import { ReadingLineAssembler, ReadingItem } from '../src/core/presentation/ReadingLineAssembler';
-import { ArabicNormalizer } from '../src/core/utils/ArabicNormalizer';
 import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
 import { LiturgyRequestData } from '../src/types/liturgy';
 
 export type { SearchResultItem, LiturgyRequestData };
 
-const ALLOWED_CATEGORIES = new Set(['liturgy', 'lectionary', 'synaxarium', 'hymns', 'readings', 'lyrics']);
+export interface ContentManifest {
+  version: string;
+  files: Record<string, { bundledHash: string; userModified: boolean }>;
+}
+
+const ALLOWED_CATEGORIES = new Set(['liturgy', 'lectionary', 'synaxarium', 'hymns']);
 
 export class ContentManager {
   private contentDir: string;
@@ -19,10 +24,13 @@ export class ContentManager {
   private copticDateService = new CopticDateService();
   private searchService = new ContentSearchService(this.copticDateService);
 
+  private manifest: ContentManifest = { version: '1.0.0', files: {} };
+
   constructor(customContentDir?: string) {
     if (customContentDir) {
       this.contentDir = customContentDir;
       this.bundledDir = customContentDir;
+      this.loadManifest();
       return;
     }
 
@@ -47,6 +55,56 @@ export class ContentManager {
       }
     }
     this.bundledDir = found;
+    this.loadManifest();
+  }
+
+  private getManifestPath(): string {
+    return path.join(this.contentDir, 'content-manifest.json');
+  }
+
+  private loadManifest(): void {
+    const p = this.getManifestPath();
+    if (fs.existsSync(p)) {
+      try {
+        this.manifest = JSON.parse(fs.readFileSync(p, 'utf-8'));
+      } catch {
+        this.manifest = { version: '1.0.0', files: {} };
+      }
+    }
+  }
+
+  private saveManifest(): void {
+    try {
+      const p = this.getManifestPath();
+      const dir = path.dirname(p);
+      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+      const tempPath = path.join(dir, `.content-manifest.tmp.${Date.now()}`);
+      fs.writeFileSync(tempPath, JSON.stringify(this.manifest, null, 2), 'utf-8');
+      fs.renameSync(tempPath, p);
+    } catch {}
+  }
+
+  private computeHash(filePath: string): string {
+    try {
+      const buf = fs.readFileSync(filePath);
+      return crypto.createHash('sha256').update(buf).digest('hex');
+    } catch {
+      return '';
+    }
+  }
+
+  public getCategoryBaseDir(category: string): string {
+    if (category === 'synaxarium') {
+      return path.join(this.contentDir, 'lectionary', 'synaxarium');
+    }
+    return path.join(this.contentDir, category);
+  }
+
+  public getBundledCategoryBaseDir(category: string): string {
+    if (category === 'synaxarium') {
+      return path.join(this.bundledDir, 'lectionary', 'synaxarium');
+    }
+    return path.join(this.bundledDir, category);
   }
 
   public ensureContentSeeded(): void {
@@ -56,45 +114,63 @@ export class ContentManager {
 
     if (!fs.existsSync(this.bundledDir)) return;
 
-    // Content version check & safe sync
-    const userVersionFile = path.join(this.contentDir, 'content-version.json');
+    this.loadManifest();
+    this.safeSyncFiles(this.bundledDir, this.contentDir, '');
+    this.saveManifest();
+
     const bundledVersionFile = path.join(this.bundledDir, 'content-version.json');
-
-    this.safeSyncFiles(this.bundledDir, this.contentDir);
-
+    const userVersionFile = path.join(this.contentDir, 'content-version.json');
     if (fs.existsSync(bundledVersionFile)) {
-      fs.copyFileSync(bundledVersionFile, userVersionFile);
+      try {
+        fs.copyFileSync(bundledVersionFile, userVersionFile);
+      } catch {}
     }
   }
 
-  private safeSyncFiles(src: string, dest: string): void {
+  private safeSyncFiles(src: string, dest: string, relPrefix: string): void {
     if (!fs.existsSync(dest)) {
       fs.mkdirSync(dest, { recursive: true });
     }
     const entries = fs.readdirSync(src, { withFileTypes: true });
     for (const entry of entries) {
+      if (entry.name.startsWith('.') || entry.name === 'content-manifest.json' || entry.name === 'content-version.json') {
+        continue;
+      }
+
       const srcPath = path.join(src, entry.name);
       const destPath = path.join(dest, entry.name);
+      const relKey = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
 
       if (entry.isDirectory()) {
-        this.safeSyncFiles(srcPath, destPath);
-      } else {
+        this.safeSyncFiles(srcPath, destPath, relKey);
+      } else if (entry.name.endsWith('.json')) {
+        const bundledHash = this.computeHash(srcPath);
+
         if (!fs.existsSync(destPath)) {
-          // Seed new file
+          // File not present in userData: seed clean copy
           fs.copyFileSync(srcPath, destPath);
+          this.manifest.files[relKey] = { bundledHash, userModified: false };
         } else {
-          // Existing file: never overwrite user-modified content.
-          // Backup user version if content differs before applying any critical updates.
-          try {
-            const srcBuf = fs.readFileSync(srcPath);
-            const destBuf = fs.readFileSync(destPath);
-            if (!srcBuf.equals(destBuf)) {
-              const bakPath = `${destPath}.bak.${Date.now()}`;
-              if (!fs.existsSync(bakPath)) {
-                fs.copyFileSync(destPath, bakPath);
-              }
+          // File exists: check if user modified it
+          const userHash = this.computeHash(destPath);
+          const manifestEntry = this.manifest.files[relKey];
+
+          if (!manifestEntry || userHash === manifestEntry.bundledHash) {
+            // User did not modify it. If bundled changed, safely update it!
+            if (userHash !== bundledHash) {
+              const temp = path.join(path.dirname(destPath), `.${entry.name}.update.${Date.now()}`);
+              fs.copyFileSync(srcPath, temp);
+              fs.renameSync(temp, destPath);
             }
-          } catch {}
+            this.manifest.files[relKey] = { bundledHash, userModified: false };
+          } else {
+            // userHash !== previous bundledHash: user customized this file.
+            // Keep user version and flag it as user-modified!
+            this.manifest.files[relKey] = {
+              bundledHash: manifestEntry.bundledHash,
+              userModified: true,
+            };
+          }
         }
       }
     }
@@ -105,38 +181,88 @@ export class ContentManager {
       throw new Error(`Unauthorized content category: "${category}"`);
     }
 
-    if (!filename || typeof filename !== 'string') {
-      throw new Error('Invalid filename');
+    if (!filename || typeof filename !== 'string' || !filename.endsWith('.json')) {
+      throw new Error(`Invalid filename: must be a non-empty string ending with .json`);
     }
 
-    // Reject null bytes, directory traversal sequences, and path delimiters
-    if (filename.includes('\0') || filename.includes('..') || filename.includes('/') || filename.includes('\\')) {
+    // Reject null bytes, path traversal sequences ('..'), and path separators
+    if (
+      filename.includes('\0') ||
+      filename.includes('..') ||
+      filename.includes('/') ||
+      filename.includes('\\')
+    ) {
       throw new Error(`Path traversal or invalid characters detected in filename: "${filename}"`);
     }
 
-    const resolvedDir = path.resolve(this.contentDir, category);
-    const resolvedPath = path.resolve(resolvedDir, filename);
+    const baseDir = this.getCategoryBaseDir(category);
+    if (!fs.existsSync(baseDir)) {
+      fs.mkdirSync(baseDir, { recursive: true });
+    }
 
-    // Verify resolved path stays strictly within the category folder inside userData
-    if (!resolvedPath.startsWith(resolvedDir + path.sep)) {
+    const canonicalBase = fs.realpathSync(baseDir);
+    const resolvedPath = path.resolve(canonicalBase, filename);
+
+    // Verify resolved path stays strictly within the category folder using path.relative
+    const rel = path.relative(canonicalBase, resolvedPath);
+    if (rel.startsWith('..') || path.isAbsolute(rel) || rel.includes(path.sep)) {
       throw new Error('Access denied: path escaped content directory boundary');
+    }
+
+    // If target exists, verify canonical path to block symlink attacks
+    if (fs.existsSync(resolvedPath)) {
+      const canonicalTarget = fs.realpathSync(resolvedPath);
+      const targetRel = path.relative(canonicalBase, canonicalTarget);
+      if (targetRel.startsWith('..') || path.isAbsolute(targetRel)) {
+        throw new Error(`Symlink traversal blocked for: "${filename}"`);
+      }
     }
 
     return resolvedPath;
   }
 
-  public listFiles(): Record<string, string[]> {
+  public restoreDefault(category: string, filename: string): boolean {
     this.ensureContentSeeded();
-    const categories = ['liturgy', 'readings', 'lectionary', 'lyrics', 'hymns'];
-    const result: Record<string, string[]> = {};
+    const userPath = this.resolveSecureFilePath(category, filename);
+    const bundledBase = this.getBundledCategoryBaseDir(category);
+    const bundledPath = path.resolve(bundledBase, filename);
+
+    if (!fs.existsSync(bundledPath)) {
+      throw new Error(`No default bundled version found for ${category}/${filename}`);
+    }
+
+    const dir = path.dirname(userPath);
+    const tempPath = path.join(dir, `.${filename}.restore.${Date.now()}`);
+    fs.copyFileSync(bundledPath, tempPath);
+    fs.renameSync(tempPath, userPath);
+
+    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+    const bundledHash = this.computeHash(bundledPath);
+    this.manifest.files[relKey] = { bundledHash, userModified: false };
+    this.saveManifest();
+
+    return true;
+  }
+
+  public listFiles(): Record<string, Array<{ name: string; userModified: boolean }>> {
+    this.ensureContentSeeded();
+    const categories = ['liturgy', 'lectionary', 'synaxarium', 'hymns'];
+    const result: Record<string, Array<{ name: string; userModified: boolean }>> = {};
 
     for (const cat of categories) {
-      const dir = path.join(this.contentDir, cat);
+      const dir = this.getCategoryBaseDir(cat);
       if (fs.existsSync(dir)) {
         result[cat] = fs
           .readdirSync(dir)
-          .filter((f) => f.endsWith('.json'))
-          .sort();
+          .filter((f) => f.endsWith('.json') && !f.startsWith('.'))
+          .sort()
+          .map((name) => {
+            const relKey = cat === 'synaxarium' ? `lectionary/synaxarium/${name}` : `${cat}/${name}`;
+            return {
+              name,
+              userModified: this.manifest.files[relKey]?.userModified ?? false,
+            };
+          });
       } else {
         result[cat] = [];
       }
@@ -165,22 +291,52 @@ export class ContentManager {
     if (fs.existsSync(filePath)) {
       throw new Error('A file with this name already exists.');
     }
-    const dir = path.dirname(filePath);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
+
+    // Validate JSON before saving
+    let jsonString: string;
+    if (typeof content === 'string') {
+      JSON.parse(content);
+      jsonString = content;
+    } else {
+      jsonString = JSON.stringify(content, null, 2);
     }
-    fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
+
+    const dir = path.dirname(filePath);
+    const tempPath = path.join(dir, `.${safeName}.tmp.${process.pid}.${Date.now()}`);
+    fs.writeFileSync(tempPath, jsonString, 'utf-8');
+    fs.renameSync(tempPath, filePath);
+
+    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${safeName}` : `${category}/${safeName}`;
+    this.manifest.files[relKey] = { bundledHash: '', userModified: true };
+    this.saveManifest();
+
     return true;
   }
 
   public saveFile(category: string, filename: string, content: unknown): boolean {
     this.ensureContentSeeded();
     const filePath = this.resolveSecureFilePath(category, filename);
-    const dir = path.dirname(filePath);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
+
+    // Validate JSON before saving
+    let jsonString: string;
+    if (typeof content === 'string') {
+      JSON.parse(content);
+      jsonString = content;
+    } else {
+      jsonString = JSON.stringify(content, null, 2);
     }
-    fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
+
+    // Atomic write via temp file + rename
+    const dir = path.dirname(filePath);
+    const tempPath = path.join(dir, `.${filename}.tmp.${process.pid}.${Date.now()}`);
+    fs.writeFileSync(tempPath, jsonString, 'utf-8');
+    fs.renameSync(tempPath, filePath);
+
+    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+    const prev = this.manifest.files[relKey] || { bundledHash: '', userModified: true };
+    this.manifest.files[relKey] = { ...prev, userModified: true };
+    this.saveManifest();
+
     return true;
   }
 
@@ -189,6 +345,9 @@ export class ContentManager {
     const filePath = this.resolveSecureFilePath(category, filename);
     if (fs.existsSync(filePath)) {
       fs.unlinkSync(filePath);
+      const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+      delete this.manifest.files[relKey];
+      this.saveManifest();
       return true;
     }
     return false;
@@ -441,6 +600,7 @@ export class ContentManager {
 
   public search(query: string, type: 'all' | 'liturgy' | 'lectionary' | 'synaxarium' = 'all', limit = 60): SearchResultItem[] {
     this.ensureContentSeeded();
+    if (!query || query.trim().length < 2) return [];
     return this.searchService.search(
       query,
       type,

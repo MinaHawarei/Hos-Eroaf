@@ -23,10 +23,16 @@ export interface AppSettings {
   readingsVersion: string | null;
 }
 
+export interface StorageAdapter {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
+}
+
 const SETTINGS_KEY = 'hos_erof_settings';
 const CURRENT_SETTINGS_VERSION = 1;
 
-const DEFAULT_SETTINGS: AppSettings = {
+export const DEFAULT_SETTINGS: AppSettings = {
   version: CURRENT_SETTINGS_VERSION,
   church: DEFAULT_CHURCH_SETTINGS,
   appearance: 'system',
@@ -36,9 +42,15 @@ const DEFAULT_SETTINGS: AppSettings = {
 };
 
 export class SettingsManager {
-  public static getSettings(): AppSettings {
+  private storage: StorageAdapter;
+
+  constructor(storage: StorageAdapter) {
+    this.storage = storage;
+  }
+
+  public getSettings(): AppSettings {
     try {
-      const raw = localStorage.getItem(SETTINGS_KEY);
+      const raw = this.storage.getItem(SETTINGS_KEY);
       if (!raw) {
         return DEFAULT_SETTINGS;
       }
@@ -56,7 +68,7 @@ export class SettingsManager {
     }
   }
 
-  public static saveSettings(settings: Partial<AppSettings>): AppSettings {
+  public saveSettings(settings: Partial<AppSettings>): AppSettings {
     const current = this.getSettings();
     const updated: AppSettings = {
       ...current,
@@ -68,26 +80,18 @@ export class SettingsManager {
       version: CURRENT_SETTINGS_VERSION,
     };
     try {
-      localStorage.setItem(SETTINGS_KEY, JSON.stringify(updated));
-    } catch (err) {
-      console.error('Failed to save settings to localStorage', err);
+      this.storage.setItem(SETTINGS_KEY, JSON.stringify(updated));
+    } catch {
+      // In-memory or storage failure handled gracefully
     }
     return updated;
   }
 
-  public static getChurchSettings(): ChurchSettings {
+  public getChurchSettings(): ChurchSettings {
     return this.getSettings().church;
   }
 
-  public static saveChurchSettings(church: ChurchSettings): void {
-    this.saveSettings({ church });
-  }
-
-  public static getAppearance(): 'light' | 'dark' | 'system' {
-    return this.getSettings().appearance;
-  }
-
-  public static saveAppearance(appearance: 'light' | 'dark' | 'system'): void {
-    this.saveSettings({ appearance });
+  public saveChurchSettings(church: Partial<ChurchSettings>): AppSettings {
+    return this.saveSettings({ church: { ...this.getChurchSettings(), ...church } });
   }
 }

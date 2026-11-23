@@ -2,11 +2,12 @@ import { contextBridge, ipcRenderer } from 'electron';
 
 export interface ElectronAPI {
   content: {
-    listFiles: () => Promise<Record<string, string[]>>;
+    listFiles: () => Promise<Record<string, Array<{ name: string; userModified: boolean }>>>;
     readFile: (category: string, filename: string) => Promise<unknown>;
     createFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
     saveFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
     deleteFile: (category: string, filename: string) => Promise<boolean>;
+    restoreDefault: (category: string, filename: string) => Promise<boolean>;
     getLectionary: (dayKey: string | number, season?: string) => Promise<Record<string, unknown> | null>;
     getLiturgy: (data: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
     search: (query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => Promise<unknown[]>;
@@ -33,6 +34,7 @@ const api: ElectronAPI = {
     createFile: (category, filename, content) => ipcRenderer.invoke('content:createFile', category, filename, content),
     saveFile: (category, filename, content) => ipcRenderer.invoke('content:saveFile', category, filename, content),
     deleteFile: (category, filename) => ipcRenderer.invoke('content:deleteFile', category, filename),
+    restoreDefault: (category, filename) => ipcRenderer.invoke('content:restoreDefault', category, filename),
     getLectionary: (dayKey, season) => ipcRenderer.invoke('content:getLectionary', dayKey, season),
     getLiturgy: (data) => ipcRenderer.invoke('content:getLiturgy', data),
     search: (query, type) => ipcRenderer.invoke('content:search', query, type),

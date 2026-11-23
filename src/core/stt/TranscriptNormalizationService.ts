@@ -18,7 +18,7 @@ export class TranscriptNormalizationService {
     res = res.replace(/ى/g, 'ي');
 
     // 5. Remove punctuation and special characters
-    res = res.replace(/[،؛؟\.,:;!?\-\(\)\[\]«»"']/g, '');
+    res = res.replace(/[،؛؟.,:;!?\-()[\]«»"']/g, '');
 
     // 6. Collapse multiple spaces into one
     res = res.replace(/\s+/g, ' ');
