@@ -1,0 +1,38 @@
+import { annualConfig, LiturgyConfigFile } from './configs/annual';
+import { pentecostConfig } from './configs/pentecost';
+
+export class LiturgyConfigService {
+  private static readonly FASTING_DAYS = ['الأربعاء', 'الجمعة'];
+  private static readonly FASTING_SEASONS = [
+    'apostles_fast',
+    'nativity_fast',
+    'jonah_fast',
+    'great_lent',
+  ];
+
+  public getConfig(season: string, dayName: string): LiturgyConfigFile {
+    let fileConfigs: LiturgyConfigFile;
+
+    if (season === 'pentecost') {
+      fileConfigs = { ...pentecostConfig };
+    } else {
+      fileConfigs = { ...annualConfig };
+    }
+
+    const isGreatLentSunday = season === 'great_lent' && dayName === 'الأحد';
+    const isRegularFastingDay =
+      LiturgyConfigService.FASTING_SEASONS.includes(season) &&
+      LiturgyConfigService.FASTING_DAYS.includes(dayName) &&
+      season !== 'pentecost';
+
+    if ('aliloia_fay_be' in fileConfigs) {
+      if (isGreatLentSunday || isRegularFastingDay) {
+        fileConfigs.aliloia_fay_be = 'الليلويا جي افمفئي';
+      } else if (LiturgyConfigService.FASTING_SEASONS.includes(season)) {
+        fileConfigs.aliloia_fay_be = 'الليلويا إي إ';
+      }
+    }
+
+    return fileConfigs;
+  }
+}

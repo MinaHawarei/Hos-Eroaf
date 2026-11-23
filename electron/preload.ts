@@ -1,0 +1,47 @@
+import { contextBridge, ipcRenderer } from 'electron';
+
+export interface ElectronAPI {
+  content: {
+    listFiles: () => Promise<Record<string, string[]>>;
+    readFile: (category: string, filename: string) => Promise<unknown>;
+    createFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
+    saveFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
+    deleteFile: (category: string, filename: string) => Promise<boolean>;
+    getLectionary: (dayKey: string | number, season?: string) => Promise<Record<string, unknown> | null>;
+    getLiturgy: (data: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
+    search: (query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => Promise<unknown[]>;
+  };
+  window: {
+    openMirror: () => Promise<void>;
+    openChroma: () => Promise<void>;
+    setFullscreen: (flag: boolean) => Promise<void>;
+  };
+  app: {
+    getVersion: () => Promise<string>;
+    getPath: (name: string) => Promise<string>;
+  };
+}
+
+const api: ElectronAPI = {
+  content: {
+    listFiles: () => ipcRenderer.invoke('content:listFiles'),
+    readFile: (category, filename) => ipcRenderer.invoke('content:readFile', category, filename),
+    createFile: (category, filename, content) => ipcRenderer.invoke('content:createFile', category, filename, content),
+    saveFile: (category, filename, content) => ipcRenderer.invoke('content:saveFile', category, filename, content),
+    deleteFile: (category, filename) => ipcRenderer.invoke('content:deleteFile', category, filename),
+    getLectionary: (dayKey, season) => ipcRenderer.invoke('content:getLectionary', dayKey, season),
+    getLiturgy: (data) => ipcRenderer.invoke('content:getLiturgy', data),
+    search: (query, type) => ipcRenderer.invoke('content:search', query, type),
+  },
+  window: {
+    openMirror: () => ipcRenderer.invoke('window:openMirror'),
+    openChroma: () => ipcRenderer.invoke('window:openChroma'),
+    setFullscreen: (flag) => ipcRenderer.invoke('window:setFullscreen', flag),
+  },
+  app: {
+    getVersion: () => ipcRenderer.invoke('app:getVersion'),
+    getPath: (name) => ipcRenderer.invoke('app:getPath', name),
+  },
+};
+
+contextBridge.exposeInMainWorld('electronAPI', api);

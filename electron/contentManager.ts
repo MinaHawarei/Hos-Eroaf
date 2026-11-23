@@ -1,0 +1,589 @@
+import { app } from 'electron';
+import fs from 'node:fs';
+import path from 'node:path';
+import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
+import { CopticDateService } from '../src/core/calendar/CopticDateService';
+import { ReadingLineAssembler, ReadingItem } from '../src/core/presentation/ReadingLineAssembler';
+import { ArabicNormalizer } from '../src/core/utils/ArabicNormalizer';
+
+export interface LiturgyRequestData {
+  dayKey: number | string;
+  dayName: string;
+  season: string;
+  popename?: string;
+  patron?: string;
+  diocesan_bishop?: {
+    name?: string;
+    role?: string;
+    coRole?: string;
+    DefNoun?: string;
+  } | null;
+  visiting_bishops?: Array<{
+    name?: string;
+    role?: string;
+    coRole?: string;
+    DefNoun?: string;
+  }>;
+  bishoprole?: string;
+  bishopCoRole?: string;
+  DefNoun?: string;
+  bishopname?: string;
+  [key: string]: unknown;
+}
+
+export interface SearchResultItem {
+  source: string;
+  file: string;
+  label: string;
+  slide: Record<string, unknown>;
+}
+
+export class ContentManager {
+  private contentDir: string;
+  private bundledDir: string;
+  private liturgyConfigService = new LiturgyConfigService();
+  private copticDateService = new CopticDateService();
+
+  constructor() {
+    const userData = app.getPath('userData');
+    this.contentDir = path.join(userData, 'content');
+
+    // Bundled fallback / seed directory
+    const appPath = app.getAppPath();
+    const potentialPaths = [
+      path.join(appPath, 'resources', 'content'),
+      path.join(process.resourcesPath, 'content'),
+      path.join(appPath, 'content'),
+      path.join(__dirname, '../resources/content'),
+    ];
+
+    let found = potentialPaths[0];
+    for (const p of potentialPaths) {
+      if (fs.existsSync(p)) {
+        found = p;
+        break;
+      }
+    }
+    this.bundledDir = found;
+  }
+
+  public ensureContentSeeded(): void {
+    if (!fs.existsSync(this.contentDir)) {
+      fs.mkdirSync(this.contentDir, { recursive: true });
+      if (fs.existsSync(this.bundledDir)) {
+        this.copyRecursiveSync(this.bundledDir, this.contentDir);
+      }
+    }
+  }
+
+  private copyRecursiveSync(src: string, dest: string): void {
+    if (!fs.existsSync(dest)) {
+      fs.mkdirSync(dest, { recursive: true });
+    }
+    const entries = fs.readdirSync(src, { withFileTypes: true });
+    for (const entry of entries) {
+      const srcPath = path.join(src, entry.name);
+      const destPath = path.join(dest, entry.name);
+      if (entry.isDirectory()) {
+        this.copyRecursiveSync(srcPath, destPath);
+      } else {
+        fs.copyFileSync(srcPath, destPath);
+      }
+    }
+  }
+
+  private getFilePath(category: string, filename: string): string {
+    return path.join(this.contentDir, category, filename);
+  }
+
+  public listFiles(): Record<string, string[]> {
+    this.ensureContentSeeded();
+    const categories = ['liturgy', 'readings', 'lectionary', 'lyrics', 'hymns'];
+    const result: Record<string, string[]> = {};
+
+    for (const cat of categories) {
+      const dir = path.join(this.contentDir, cat);
+      if (fs.existsSync(dir)) {
+        result[cat] = fs
+          .readdirSync(dir)
+          .filter((f) => f.endsWith('.json'))
+          .sort();
+      } else {
+        result[cat] = [];
+      }
+    }
+
+    return result;
+  }
+
+  public readFile(category: string, filename: string): unknown {
+    this.ensureContentSeeded();
+    const filePath = this.getFilePath(category, filename);
+    if (!fs.existsSync(filePath)) {
+      throw new Error(`File not found: ${category}/${filename}`);
+    }
+    const content = fs.readFileSync(filePath, 'utf-8');
+    return JSON.parse(content);
+  }
+
+  public createFile(category: string, filename: string, content: unknown): boolean {
+    this.ensureContentSeeded();
+    let safeName = filename;
+    if (!safeName.endsWith('.json')) {
+      safeName += '.json';
+    }
+    const dir = path.join(this.contentDir, category);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    const filePath = path.join(dir, safeName);
+    if (fs.existsSync(filePath)) {
+      throw new Error('A file with this name already exists.');
+    }
+    fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
+    return true;
+  }
+
+  public saveFile(category: string, filename: string, content: unknown): boolean {
+    this.ensureContentSeeded();
+    const dir = path.join(this.contentDir, category);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    const filePath = path.join(dir, filename);
+    fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
+    return true;
+  }
+
+  public deleteFile(category: string, filename: string): boolean {
+    this.ensureContentSeeded();
+    const filePath = this.getFilePath(category, filename);
+    if (fs.existsSync(filePath)) {
+      fs.unlinkSync(filePath);
+      return true;
+    }
+    return false;
+  }
+
+  public getLectionary(day: string | number, season?: string): Record<string, unknown> | null {
+    this.ensureContentSeeded();
+    const dayKey = String(day).padStart(3, '0');
+    let data: Record<string, unknown> | null = null;
+
+    if (season === 'holy_week') {
+      const holyWeekFile = path.join(this.contentDir, 'lectionary', 'holy_week.json');
+      const holyWeekDirFile = path.join(this.contentDir, 'lectionary', 'holy_week', `${dayKey}.json`);
+
+      if (fs.existsSync(holyWeekFile)) {
+        try {
+          const allHolyWeek = JSON.parse(fs.readFileSync(holyWeekFile, 'utf-8'));
+          if (allHolyWeek[day]) data = allHolyWeek[day];
+          else if (allHolyWeek[dayKey]) data = allHolyWeek[dayKey];
+        } catch {}
+      } else if (fs.existsSync(holyWeekDirFile)) {
+        try {
+          data = JSON.parse(fs.readFileSync(holyWeekDirFile, 'utf-8'));
+        } catch {}
+      }
+    }
+
+    if (!data) {
+      const p = path.join(this.contentDir, 'lectionary', `${dayKey}.json`);
+      if (fs.existsSync(p)) {
+        try {
+          data = JSON.parse(fs.readFileSync(p, 'utf-8'));
+        } catch {}
+      }
+    }
+
+    if (!data) {
+      // Check synaxarium fallback
+      const synPath = path.join(this.contentDir, 'lectionary', 'synaxarium', `${dayKey}.json`);
+      if (fs.existsSync(synPath)) {
+        data = {
+          Day: '',
+          style: 1,
+        };
+      }
+    }
+
+    if (!data) return null;
+
+    delete data.synaxarium;
+
+    // Load separate Synaxarium file if not in pentecost or holy_week
+    if (season !== 'pentecost' && season !== 'holy_week') {
+      const synPath = path.join(this.contentDir, 'lectionary', 'synaxarium', `${dayKey}.json`);
+      if (fs.existsSync(synPath)) {
+        try {
+          const synData = JSON.parse(fs.readFileSync(synPath, 'utf-8'));
+          if (synData) {
+            const textContent = synData.content ?? '';
+            const textAr = textContent
+              .split('\n')
+              .map((s: string) => s.trim())
+              .filter((s: string) => s.length > 0);
+            const copticDate = synData.coptic_date ?? '';
+            const formattedDate = this.copticDateService.formatSearchLabel(copticDate, 'verbal');
+
+            data.synaxarium = [
+              {
+                title_ar: 'السنكسار',
+                intonation: formattedDate,
+                conclusion: null,
+                text_ar: textAr,
+                text_co: [],
+                text_ar_co: [],
+              },
+            ];
+          }
+        } catch {}
+      }
+    }
+
+    return data;
+  }
+
+  private getLectionarySections(
+    day: string | number,
+    requiredSections: string[],
+    variables: Record<string, unknown>
+  ): Array<Record<string, unknown>> {
+    const season = typeof variables.season === 'string' ? variables.season : undefined;
+    const data = this.getLectionary(day, season);
+    if (!data) return [];
+
+    const result: Array<Record<string, unknown>> = [];
+
+    for (const sectionKey of requiredSections) {
+      const items = data[sectionKey];
+      if (!Array.isArray(items)) continue;
+
+      for (const item of items) {
+        const content = [
+          {
+            speaker: '',
+            text_ar: item.text_ar ?? [],
+            text_ar_co: item.text_ar_co ?? [],
+            text_co: item.text_co ?? [],
+          },
+        ];
+
+        result.push({
+          title: item.title_ar ?? sectionKey,
+          style: data.style ?? 1,
+          has_alternatives: false,
+          intonation: item.intonation ?? null,
+          conclusion: item.conclusion ?? null,
+          content,
+        });
+      }
+    }
+
+    return result;
+  }
+
+  public getLiturgy(data: LiturgyRequestData): Record<string, unknown> | null {
+    this.ensureContentSeeded();
+    const day = data.dayKey;
+    const dayName = data.dayName;
+    const season = data.season;
+
+    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName);
+
+    const variables: Record<string, unknown> = { ...data };
+    delete variables.dayKey;
+    delete variables.dayName;
+    delete variables.season;
+
+    const combinedData: Record<string, unknown> = {};
+    let counter = 1;
+
+    for (const [configKey, entry] of Object.entries(fileConfigs)) {
+      // 1. Lectionary section
+      if (typeof entry === 'object' && entry !== null && !Array.isArray(entry) && (entry as Record<string, unknown>).type === 'lectionary') {
+        const sections = this.getLectionarySections(day, [configKey], variables);
+        for (const section of sections) {
+          const newKey = `${counter}_${configKey}`;
+          combinedData[newKey] = section;
+          counter++;
+        }
+        continue;
+      }
+
+      // 2. Alternatives
+      if (Array.isArray(entry)) {
+        const alternativesArr: Array<Record<string, unknown>> = [];
+        let mainTitle = '';
+        let mainStyle = 1;
+
+        for (const altConfig of entry) {
+          const fileName = altConfig.file;
+          const label = altConfig.label;
+          const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
+
+          if (fs.existsSync(p)) {
+            try {
+              const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
+              if (fileContent) {
+                const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
+                const altData = {
+                  label,
+                  title: fileContent.title ?? '',
+                  style: fileContent.style ?? 1,
+                  content: processedContent ?? [],
+                };
+                alternativesArr.push(altData);
+
+                if (!mainTitle) {
+                  mainTitle = altData.title;
+                  mainStyle = altData.style;
+                }
+              }
+            } catch {}
+          }
+        }
+
+        if (alternativesArr.length > 0) {
+          const newKey = `${counter}_${configKey}`;
+          combinedData[newKey] = {
+            title: mainTitle,
+            style: mainStyle,
+            has_alternatives: true,
+            active_index: 0,
+            alternatives: alternativesArr,
+          };
+          counter++;
+        }
+        continue;
+      }
+
+      // 3. Single file
+      if (typeof entry === 'string') {
+        const fileName = entry;
+        const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
+
+        if (fs.existsSync(p)) {
+          try {
+            const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
+            if (fileContent) {
+              const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
+              const slug = fileContent.code ?? configKey;
+              const newKey = `${counter}_${slug}`;
+
+              combinedData[newKey] = {
+                title: fileContent.title ?? '',
+                style: fileContent.style ?? 1,
+                has_alternatives: false,
+                content: processedContent ?? [],
+              };
+              counter++;
+            }
+          } catch {}
+        }
+      }
+    }
+
+    return Object.keys(combinedData).length > 0 ? combinedData : null;
+  }
+
+  private replaceVariables(content: unknown, variables: Record<string, unknown>): unknown {
+    if (Array.isArray(content)) {
+      return content.map((item) => this.replaceVariables(item, variables));
+    }
+    if (typeof content === 'object' && content !== null) {
+      const obj: Record<string, unknown> = {};
+      for (const [k, v] of Object.entries(content)) {
+        obj[k] = this.replaceVariables(v, variables);
+      }
+      return obj;
+    }
+    if (typeof content === 'string') {
+      let str = content;
+      for (const [key, value] of Object.entries(variables)) {
+        if (value !== undefined && value !== null && typeof value !== 'object') {
+          str = str.replaceAll(`$${key}`, String(value));
+        }
+      }
+      return str;
+    }
+    return content;
+  }
+
+  public search(query: string, type: 'all' | 'liturgy' | 'lectionary' | 'synaxarium' = 'all', limit = 60): SearchResultItem[] {
+    this.ensureContentSeeded();
+    const normalizedQuery = ArabicNormalizer.normalize(query);
+    if (!normalizedQuery) return [];
+
+    const results: SearchResultItem[] = [];
+
+    if (type === 'all' || type === 'liturgy') {
+      this.searchLiturgy(normalizedQuery, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    if (type === 'all' || type === 'lectionary') {
+      this.searchLectionary(normalizedQuery, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    if (type === 'all' || type === 'synaxarium') {
+      this.searchSynaxarium(normalizedQuery, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    return results;
+  }
+
+  private searchLiturgy(query: string, results: SearchResultItem[], limit: number): void {
+    const dir = path.join(this.contentDir, 'liturgy');
+    if (!fs.existsSync(dir)) return;
+
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
+    for (const filename of files) {
+      if (results.length >= limit) return;
+      try {
+        const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
+        const fileContent = JSON.parse(raw);
+        if (!fileContent || !Array.isArray(fileContent.content)) continue;
+
+        const title = fileContent.title || filename;
+        const slug = fileContent.code || path.basename(filename, '.json');
+        const dayKey = path.basename(filename, '.json');
+
+        fileContent.content.forEach((part: ReadingItem, idx: number) => {
+          if (results.length >= limit) return;
+          const lines = ReadingLineAssembler.buildLines(part);
+          if (lines.length === 0 || !this.linesMatch(lines, query)) return;
+
+          const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
+          results.push({
+            source: 'liturgy',
+            file: filename,
+            label: `قداس — ${title}`,
+            slide: {
+              id: `global-liturgy-${slug}-part-${idx + 1}`,
+              day_key: dayKey,
+              section_code: slug,
+              section_name: title,
+              title,
+              intonation: null,
+              conclusion: null,
+              lines,
+              has_coptic: hasCoptic,
+            },
+          });
+        });
+      } catch {}
+    }
+  }
+
+  private searchLectionary(query: string, results: SearchResultItem[], limit: number): void {
+    const dir = path.join(this.contentDir, 'lectionary');
+    if (!fs.existsSync(dir)) return;
+
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
+    for (const filename of files) {
+      if (results.length >= limit) return;
+      try {
+        const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
+        const fileContent = JSON.parse(raw);
+        if (!fileContent) continue;
+
+        const copticDate = fileContent.Day ?? '';
+        const dayKey = path.basename(filename, '.json');
+
+        for (const [sectionKey, items] of Object.entries(fileContent)) {
+          if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(items)) continue;
+
+          for (let idx = 0; idx < items.length; idx++) {
+            if (results.length >= limit) return;
+            const item = items[idx];
+            const lines = ReadingLineAssembler.buildLines(item);
+            if (lines.length === 0 || !this.linesMatch(lines, query)) continue;
+
+            const readingTitle = item.title_ar ?? sectionKey;
+            const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
+
+            results.push({
+              source: 'lectionary',
+              file: filename,
+              label: `قطمارس — ${copticDate} — ${readingTitle}`,
+              slide: {
+                id: `lectionary-${dayKey}-${sectionKey}-${idx + 1}`,
+                day_key: dayKey,
+                section_code: sectionKey,
+                section_name: sectionKey,
+                title: readingTitle,
+                intonation: item.intonation ?? null,
+                conclusion: item.conclusion ?? null,
+                lines,
+                has_coptic: hasCoptic,
+              },
+            });
+          }
+        }
+      } catch {}
+    }
+  }
+
+  private searchSynaxarium(query: string, results: SearchResultItem[], limit: number): void {
+    const dir = path.join(this.contentDir, 'lectionary', 'synaxarium');
+    if (!fs.existsSync(dir)) return;
+
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
+    for (const filename of files) {
+      if (results.length >= limit) return;
+      try {
+        const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
+        const data = JSON.parse(raw);
+        if (!data || !data.content) continue;
+
+        const content = data.content as string;
+        const normalizedContent = ArabicNormalizer.normalize(content);
+
+        if (!normalizedContent.includes(query)) continue;
+
+        const dayKey = path.basename(filename, '.json');
+        const copticDate = data.coptic_date ?? '';
+        const formattedDate = this.copticDateService.formatSearchLabel(copticDate, 'verbal');
+
+        const textLines = content
+          .split('\n')
+          .map((s) => s.trim())
+          .filter((s) => s.length > 0);
+
+        const firstLine = textLines[0] ?? '';
+        const cleanTitle = firstLine.replace(/^[\d\s.\-–—]+/, '').replace(/^السنكسار[\s\-–—]*/, '').trim();
+
+        const lines = textLines.map((text, i) => ({
+          id: i,
+          lang_type: 'arabic' as const,
+          text,
+          speaker: null,
+        }));
+
+        results.push({
+          source: 'synaxarium',
+          file: filename,
+          label: `السنكسار — ${formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
+          slide: {
+            id: `synaxarium-${dayKey}`,
+            day_key: dayKey,
+            section_code: 'synaxarium',
+            section_name: 'السنكسار',
+            title: 'السنكسار',
+            intonation: formattedDate,
+            conclusion: null,
+            lines,
+            has_coptic: false,
+          },
+        });
+      } catch {}
+    }
+  }
+
+  private linesMatch(lines: Array<{ text: string }>, query: string): boolean {
+    return lines.some((l) => ArabicNormalizer.normalize(l.text).includes(query));
+  }
+}
