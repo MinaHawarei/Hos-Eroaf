@@ -1,3 +1,5 @@
+import { ArabicNormalizer } from '@/core/utils/ArabicNormalizer';
+
 /**
  * SearchService
  * 
@@ -9,45 +11,15 @@
 
 export class SearchService {
     /**
-     * Normalizes an Arabic string for search comparison by stripping diacritics 
-     * and unifying similar-looking characters.
-     * 
-     * Normalization rules:
-     * 1. Strip Tashkeel (Range \u064B to \u065F) and Kashida (\u0640).
-     * 2. Unify all Alef forms (أ, إ, آ, ا) to a bare Alef (ا).
-     * 3. Unify Hamza-on-Waw (ؤ) to Waw (و).
-     * 4. Unify Hamza-on-Ya (ئ) to Ya (ي).
-     * 5. Unify Teh Marbuta (ة) to Heh (ه).
-     * 6. Unify Alef Maksura (ى) to Yeh (ي).
+     * Normalizes an Arabic string for search comparison by delegating to
+     * ArabicNormalizer in core/utils.
      * 
      * @param str - The raw Arabic string.
      * @returns The normalized, simplified string for comparison.
      */
     public static normalizeArabic(str: string): string {
         if (!str) return '';
-
-        let normalized = str;
-        
-        // Strip Tashkeel (diacritics) and Kashida (tatweel)
-        // \u0640 is Kashida, range \u064B to \u065F is diacritics
-        normalized = normalized.replace(/[\u0640\u064B-\u065F\u0670]/g, '');
-
-        // Unify Alefs
-        normalized = normalized.replace(/[أإآ]/g, 'ا');
-
-        // Unify Hamza-on-Waw to Waw
-        normalized = normalized.replace(/ؤ/g, 'و');
-
-        // Unify Hamza-on-Ya to Ya
-        normalized = normalized.replace(/ئ/g, 'ي');
-
-        // Unify Teh Marbuta to Heh
-        normalized = normalized.replace(/ة/g, 'ه');
-
-        // Unify Alef Maksura to Yeh
-        normalized = normalized.replace(/ى/g, 'ي');
-
-        return normalized.toLowerCase();
+        return ArabicNormalizer.normalize(str).toLowerCase();
     }
 
     /**

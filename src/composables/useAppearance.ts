@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
+import { settingsManager } from '@/services/settingsService';
 
 export type Appearance = 'light' | 'dark' | 'system';
 export type ResolvedAppearance = 'light' | 'dark';
@@ -18,23 +19,17 @@ export function updateTheme(value: Appearance): void {
     }
 }
 
-const setCookie = (name: string, value: string, days = 365) => {
-    if (typeof document === 'undefined') return;
-    const maxAge = days * 24 * 60 * 60;
-    document.cookie = `${name}=${value};path=/;max-age=${maxAge};SameSite=Lax`;
-};
-
 /**
  * Bootstraps the theme on initial app load.
  * Sets the initial <html> class and listens for OS-level theme changes.
  */
 export function initializeTheme(): void {
     if (typeof window === 'undefined') return;
-    const savedAppearance = localStorage.getItem('appearance') as Appearance | null;
+    const savedAppearance = settingsManager.getSettings().appearance;
     updateTheme(savedAppearance || 'system');
 
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
-        const current = localStorage.getItem('appearance') as Appearance | null;
+        const current = settingsManager.getSettings().appearance;
         updateTheme(current || 'system');
     });
 }
@@ -43,26 +38,25 @@ export function initializeTheme(): void {
  * useAppearance Hook
  * 
  * Manages the application's visual theme (Light, Dark, or System Sync).
- * Persists settings in both LocalStorage and HTTP cookies for SSR consistency.
+ * Persists settings via the storage-agnostic SettingsManager.
  */
 export function useAppearance() {
     const [appearance, setAppearance] = useState<Appearance>(() => {
         if (typeof window !== 'undefined') {
-            return (localStorage.getItem('appearance') as Appearance) || 'system';
+            return settingsManager.getSettings().appearance || 'system';
         }
         return 'system';
     });
 
     const updateAppearance = (value: Appearance) => {
         setAppearance(value);
-        localStorage.setItem('appearance', value);
-        setCookie('appearance', value);
+        settingsManager.saveSettings({ appearance: value });
         updateTheme(value);
     };
 
     const resolvedAppearance: ResolvedAppearance =
         appearance === 'system'
-            ? window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches
                 ? 'dark'
                 : 'light'
             : (appearance as ResolvedAppearance);

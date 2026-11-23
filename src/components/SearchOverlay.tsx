@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
 import { Search, X, Loader2, BookOpen, Library } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
@@ -187,10 +186,7 @@ export function SearchOverlay({
                     const results = await window.electronAPI.content.search(query, searchScope);
                     setGlobalResults((results as GlobalSearchResult[]) || []);
                 } else {
-                    const res = await axios.get<{ results: GlobalSearchResult[] }>('/presentation/search', {
-                        params: { q: query, type: searchScope },
-                    });
-                    setGlobalResults(res.data.results ?? []);
+                    setGlobalResults([]);
                 }
             } catch {
                 setGlobalResults([]);

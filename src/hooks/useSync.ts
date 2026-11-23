@@ -221,7 +221,7 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         }
 
         const features = `width=${width},height=${height},top=${top},left=${left},menubar=no,toolbar=no,location=no,status=no,scrollbars=no,resizable=yes`;
-        const mirrorUrl = (window as any).route ? (window as any).route('mirror') : '/presentation/mirror';
+        const mirrorUrl = '/presentation/mirror';
         return window.open(mirrorUrl, `hos-erof-mirror-${Date.now()}`, features);
     }, []);
 
@@ -257,7 +257,7 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         }
 
         const features = `width=${width},height=${height},top=${top},left=${left},menubar=no,toolbar=no,location=no,status=no,scrollbars=no,resizable=yes`;
-        const chromaUrl = (window as any).route ? (window as any).route('croma') : '/presentation/croma';
+        const chromaUrl = '/presentation/croma';
         return window.open(chromaUrl, `hos-erof-chroma-${Date.now()}`, features);
     }, []);
 

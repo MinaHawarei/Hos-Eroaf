@@ -25,10 +25,6 @@ declare module '@inertiajs/core' {
 }
 
 declare global {
-    interface Window {
-        axios: typeof import('axios').default;
-    }
-
     var route: typeof import('ziggy-js').default;
 }
 

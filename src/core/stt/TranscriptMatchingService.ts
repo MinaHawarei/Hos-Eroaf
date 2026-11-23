@@ -1,7 +1,7 @@
 export interface MatchableLine {
   id: number;
   text: string;
-  normalized_text: string;
+  normalized_text?: string;
   lang_type: 'arabic' | 'coptic_arabized' | 'coptic';
 }
 
@@ -22,7 +22,8 @@ export class TranscriptMatchingService {
     let detectedMode = 'arabic';
 
     for (const line of lines) {
-      const score = this.calculateSimilarity(transcript, line.normalized_text);
+      const targetText = line.normalized_text ?? line.text;
+      const score = this.calculateSimilarity(transcript, targetText);
 
       if (score > highestScore) {
         highestScore = score;

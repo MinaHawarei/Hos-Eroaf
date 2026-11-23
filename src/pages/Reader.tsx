@@ -42,35 +42,44 @@ type Props = {
 
 import { useListening } from '@/composables/useListening';
 
+const EMPTY_SECTIONS: Section[] = [];
+
 export default function Reader(props: Partial<Props>) {
     const dayKey = props.dayKey || '1';
     const copticDate = props.copticDate || '';
     const season = props.season || 'annual';
     const seasonLabel = props.seasonLabel || 'السنوي';
-    const sections = props.sections || [];
+    const sections = props.sections || EMPTY_SECTIONS;
     const activeSection = props.activeSection || '';
     const [currentSectionCode, setCurrentSectionCode] = useState(activeSection || sections[0]?.code || '');
     const [searchQuery, setSearchQuery] = useState('');
     const [searchOpen, setSearchOpen] = useState(false);
     const readerContainerRef = useRef<HTMLDivElement>(null);
 
-    const { isListening, startListening, stopListening, result } = useListening(dayKey);
-    const activeLineId = result.lineId;
-    const listeningMode = result.mode;
-    const confidence = result.confidence;
-
     // Current section data
     const currentSection = useMemo(() => {
         return sections.find((s) => s.code === currentSectionCode) || sections[0];
     }, [sections, currentSectionCode]);
 
-    // All lines from current section for search
+    // All lines from current section for search and STT matching
     const allLinesInSection = useMemo(() => {
         if (!currentSection) return [];
         return currentSection.readings.flatMap((r) =>
-            r.lines.map((l) => ({ ...l, readingTitle: r.title_ar }))
+            r.lines.map((l) => ({
+                id: l.id,
+                text: l.text,
+                normalized_text: l.text,
+                lang_type: l.lang_type,
+                line_order: l.line_order,
+                readingTitle: r.title_ar,
+            }))
         );
     }, [currentSection]);
+
+    const { isListening, startListening, stopListening, result } = useListening(dayKey, allLinesInSection);
+    const activeLineId = result.lineId;
+    const listeningMode = result.mode;
+    const confidence = result.confidence;
 
     // Search results
     const filteredLines = useMemo(() => {

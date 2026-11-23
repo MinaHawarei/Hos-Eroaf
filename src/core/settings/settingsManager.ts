@@ -19,6 +19,7 @@ export interface AppSettings {
   church: ChurchSettings;
   appearance: 'light' | 'dark' | 'system';
   baseFontSize: number;
+  zoomScale: number;
   lastContentUpdate: string | null;
   readingsVersion: string | null;
 }
@@ -37,6 +38,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   church: DEFAULT_CHURCH_SETTINGS,
   appearance: 'system',
   baseFontSize: 28,
+  zoomScale: 1.0,
   lastContentUpdate: null,
   readingsVersion: '1.0.0',
 };

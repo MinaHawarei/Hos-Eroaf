@@ -28,7 +28,7 @@ import {
     Tv,
     TvMinimalPlay
 } from 'lucide-react';
-import Cookies from 'js-cookie';
+import { settingsManager } from '@/services/settingsService';
 
 import { LiturgySection, SlideAlternativeItem, SlideAlternativeSection } from '@/types';
 import { AlternativeSwitcher } from '@/components/Liturgy/AlternativeSwitcher';
@@ -82,24 +82,12 @@ interface PresentationPageProps {
     defaultBaseFontSize?: number;
 }
 
-const ZOOM_STORAGE_KEY = 'pres_zoom_scale';
 const ZOOM_STEP = 0.1;
 const ZOOM_MIN = 0.5;
 const ZOOM_MAX = 2;
 
-// (Padding/nav constants removed — readerSlotRef already measures the content-only area)
-
-function readStoredZoom(): number {
-    if (typeof window === 'undefined') {
-        return 1;
-    }
-    const raw = sessionStorage.getItem(ZOOM_STORAGE_KEY);
-    const n = raw ? Number.parseFloat(raw) : 1;
-    if (!Number.isFinite(n)) {
-        return 1;
-    }
-    return Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, n));
-}
+const EMPTY_SECTIONS: LiturgySection[] = [];
+const EMPTY_SLIDES: Slide[] = [];
 
 /**
  * Splits a slide into multiple slides if it contains lines from more than one speaker.
@@ -190,9 +178,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
     const copticDate = props.copticDate ?? loadedData?.copticDate ?? '';
     const seasonLabel = props.seasonLabel ?? loadedData?.seasonLabel ?? '';
-    const sections = props.sections ?? loadedData?.sections ?? [];
-    const slidesProp = props.slides ?? loadedData?.slides ?? [];
-    const defaultBaseFontSize = props.defaultBaseFontSize ?? loadedData?.defaultBaseFontSize ?? 28;
+    const sections = props.sections ?? loadedData?.sections ?? EMPTY_SECTIONS;
+    const slidesProp = props.slides ?? loadedData?.slides ?? EMPTY_SLIDES;
+    const defaultBaseFontSize = props.defaultBaseFontSize ?? loadedData?.defaultBaseFontSize ?? settingsManager.getSettings().baseFontSize;
 
     const [deck, setDeck] = useState<Slide[]>([]);
     const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
@@ -207,14 +195,12 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const [currentSections, setCurrentSections] = useState<LiturgySection[]>(sections);
 
     const [baseFontSize] = useState(() => {
-        const fromCookie = Number(Cookies.get('baseFontSize'));
-        if (Number.isFinite(fromCookie) && fromCookie > 0) {
-            return fromCookie;
-        }
-        return defaultBaseFontSize;
+        return defaultBaseFontSize ?? settingsManager.getSettings().baseFontSize;
     });
 
-    const [zoomScale, setZoomScale] = useState(readStoredZoom);
+    const [zoomScale, setZoomScale] = useState(() => {
+        return settingsManager.getSettings().zoomScale ?? 1.0;
+    });
 
     // Presentation mode (affects slide segmentation height)
     const [presentationMode, setPresentationMode] = useState<'normal' | 'chroma'>('normal');
@@ -459,7 +445,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     }, [deck]);
 
     useEffect(() => {
-        sessionStorage.setItem(ZOOM_STORAGE_KEY, String(zoomScale));
+        settingsManager.saveSettings({ zoomScale });
     }, [zoomScale]);
 
     useLayoutEffect(() => {

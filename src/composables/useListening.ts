@@ -1,13 +1,10 @@
 import { useState, useRef, useEffect } from 'react';
-import axios from 'axios';
+import { listeningCoordinator } from '@/services/listeningService';
+import type { MatchResult, MatchableLine } from '@/core/stt/TranscriptMatchingService';
 
-type ListeningResult = {
-    lineId: number | null;
-    mode: 'arabic' | 'coptic_arabized';
-    confidence: number;
-};
+export type ListeningResult = MatchResult;
 
-export function useListening(dayKey: string) {
+export function useListening(dayKey: string, lines: MatchableLine[] = []) {
     const [isListening, setIsListening] = useState(false);
     const [sessionId, setSessionId] = useState<string | null>(null);
     const [result, setResult] = useState<ListeningResult>({
@@ -18,58 +15,46 @@ export function useListening(dayKey: string) {
     const [error, setError] = useState<string | null>(null);
 
     const mediaRecorderRef = useRef<MediaRecorder | null>(null);
-    const audioChunksRef = useRef<Blob[]>([]);
-    const intervalRef = useRef<any>(null);
+    const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
+    const linesRef = useRef<MatchableLine[]>(lines);
+
+    useEffect(() => {
+        linesRef.current = lines;
+    }, [lines]);
 
     const startListening = async () => {
         try {
-            // 1. Get session from backend
-            const { data } = await axios.post('/api/listen/start', { dayKey });
-            setSessionId(data.sessionId);
+            const sid = listeningCoordinator.startSession(dayKey);
+            setSessionId(sid);
 
-            // 2. Request microphone access
             const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
             const mediaRecorder = new MediaRecorder(stream);
             mediaRecorderRef.current = mediaRecorder;
-
-            mediaRecorder.ondataavailable = (event) => {
-                if (event.data.size > 0) {
-                    audioChunksRef.current.push(event.data);
-                }
-            };
 
             mediaRecorder.onstop = () => {
                 stream.getTracks().forEach(track => track.stop());
             };
 
-            // 3. Start recording in chunks
-            const processChunk = async () => {
-                if (audioChunksRef.current.length === 0) return;
-
-                const blob = new Blob(audioChunksRef.current, { type: 'audio/webm' });
-                audioChunksRef.current = [];
-
-                // In a real implementation, we send the blob.
-                // For MVP/Mock, we might send a trigger or just simulate.
-                try {
-                    const { data: chunkData } = await axios.post('/api/listen/chunk', {
-                        sessionId,
-                        audio: 'CHUNK_DATA', // Real: base64 or blob
-                    });
-                    setResult(chunkData);
-                } catch (e) {
-                    console.error('Failed to send chunk', e);
-                }
+            const processChunk = () => {
+                if (!sid) return;
+                // STT in-process matching against liturgical lines
+                const chunkResult = listeningCoordinator.processAudioChunk(
+                    sid,
+                    'CHUNK_DATA',
+                    linesRef.current
+                );
+                setResult(chunkResult);
             };
 
-            // Start recorder and interval
             mediaRecorder.start();
             setIsListening(true);
             setError(null);
 
-            // Record and send every 4 seconds as per requirements
+            // Record and process every 4 seconds as per requirements
             intervalRef.current = setInterval(() => {
-                mediaRecorder.requestData();
+                if (mediaRecorder.state === 'recording') {
+                    mediaRecorder.requestData();
+                }
                 processChunk();
             }, 4000);
 
@@ -80,16 +65,20 @@ export function useListening(dayKey: string) {
     };
 
     const stopListening = async () => {
-        if (intervalRef.current) clearInterval(intervalRef.current);
-        if (mediaRecorderRef.current) mediaRecorderRef.current.stop();
+        if (intervalRef.current) {
+            clearInterval(intervalRef.current);
+            intervalRef.current = null;
+        }
+        if (mediaRecorderRef.current && mediaRecorderRef.current.state !== 'inactive') {
+            mediaRecorderRef.current.stop();
+        }
 
         setIsListening(false);
+        if (sessionId) {
+            listeningCoordinator.stopSession(sessionId);
+        }
         setSessionId(null);
         setResult({ lineId: null, mode: 'arabic', confidence: 0 });
-
-        if (sessionId) {
-            await axios.post('/api/listen/stop', { sessionId });
-        }
     };
 
     return { isListening, startListening, stopListening, result, error };
