@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "awshyh-alslam-alsghyrh-ykwl-alkahn-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ثاى إتشوب يسجين أفريجس إنتى إيكومينى شا أفريجس"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "هذه الكائنة من أقاصي المسكونة إلى أقصاها"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ثاى إتشوب يسجين أفريجس إنتى إيكومينى شا أفريجس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "هذه الكائنة من أقاصي المسكونة إلى أقصاها",
+      "speaker": null
+    }
+  ]
+}

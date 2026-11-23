@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-khmys-alahd-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-241",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن الماء بالصليب 3 رشومات ويقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "إفلوجيطوس كيريروس إيسوس إخرستوس إيوس ثيئو آجياسموس إبنيفما آجيون آمين."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "مبارك الرب يسوع المسيح  إبن الله وقدوس الروح القدس آمين."
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "إيس أوبان آجيوس باتير إيس أوبان آجيـــــــوس غيوس إنطوبـــــانجيون إبنيفما آمـــــــــــــين."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "واحد هو الآب القدوس واحد هو الابن القدوس واحد هو الروح القدس"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين"
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "مزمور 150"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إفلوجيطوس كيريروس إيسوس إخرستوس إيوس ثيئو آجياسموس إبنيفما آجيون آمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "مبارك الرب يسوع المسيح  إبن الله وقدوس الروح القدس آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إيس أوبان آجيوس باتير إيس أوبان آجيـــــــوس غيوس إنطوبـــــانجيون إبنيفما آمـــــــــــــين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "واحد هو الآب القدوس واحد هو الابن القدوس واحد هو الروح القدس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "مزمور 150",
+      "speaker": "الكاهن"
+    }
+  ]
+}

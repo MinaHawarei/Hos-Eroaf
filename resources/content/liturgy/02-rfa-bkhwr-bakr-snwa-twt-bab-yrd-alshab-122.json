@@ -1,0 +1,370 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-yrd-alshab-122",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ثم يقول ال قارئ :"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ذوكصاسي كيري ه"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "المجد لك َ يا رب"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ق ِ ف ُ وا بخوف ِ الله و انص ِ ت ُ وا لسماع ِ ا لإ نجيل ِ المقد َّ س . فصل ٌ من بشارةِ الانجيل ِ ل ِ م ُ عل ِّ م ِ نا ( ... ) البشير ، التلميذ الطاهر بركاته على جميعنا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "مقدمة الإنجيل فى حضور الأسقف"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ثم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يقول ال",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "قارئ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ذوكصاسي كيري",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "المجد لك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "يا رب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ق",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "وا بخوف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "الله و انص",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "وا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "لسماع",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "لإ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "نجيل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "المقد",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "َّ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "فصل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "ٌ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "من",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "بشارةِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "الانجيل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "ل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "م",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "عل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "ِّ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "م",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "نا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "...",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": ") البشير",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "التلميذ الطاهر بركاته",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "على جميعنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "مقدمة الإنجيل فى حضور الأسقف",
+      "speaker": "الشعب"
+    }
+  ]
+}

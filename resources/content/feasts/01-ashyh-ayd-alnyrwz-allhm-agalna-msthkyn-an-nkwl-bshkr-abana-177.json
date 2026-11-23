@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-177",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "اللهم اجعلنا مستحقين أن نقول بشكر : أبانا الذى فى السموات ..."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ أبانا الذى فى السموات ..."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "عودة للصلاة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "عند دخول الأب الأسقف البيعة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات ...",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "عودة للصلاة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عند دخول الأب الأسقف البيعة",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-slah-ashyh-w-msaa-ahad-alsw-44-214",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "44"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "اصطبر للرَّبّ تقوَّ وليتشدَّد قَلبُك وانتظر الرَّبَّ. وأنا أُؤمن أنِّي أُعاينُ خيرات الرَّبِّ في أرضِ الأحياء."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اصطبر للرَّبّ تقوَّ وليتشدَّد قَلبُك وانتظر الرَّبَّ. وأنا أُؤمن أنِّي أُعاينُ خيرات الرَّبِّ في أرضِ الأحياء.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

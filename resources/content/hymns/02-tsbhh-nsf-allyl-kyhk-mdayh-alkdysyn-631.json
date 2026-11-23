@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-tsbhh-nsf-allyl-kyhk-mdayh-alkdysyn-631",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح القديسين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأنبا أنطونيوس"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "مكسيموس و دوماديوس"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الأنبا أنطونيوس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مكسيموس و دوماديوس",
+      "speaker": null
+    }
+  ]
+}

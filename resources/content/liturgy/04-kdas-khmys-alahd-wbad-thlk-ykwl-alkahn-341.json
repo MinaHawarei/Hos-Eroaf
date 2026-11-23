@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-341",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وبعد ذلك يقول الكاهن:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "آري إهموت إمبيك لاؤس إنتي ميتهيت إن أوأوت موى إن أوسيمني إمبي كوزموس أوثوت إينانيف إمبي آإير."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "انعم على شعبك بوحدانية القلب أعط طمأنينة للعالم وإعتدالاً حسناً للهواء"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آري إهموت إمبيك لاؤس إنتي ميتهيت إن أوأوت موى إن أوسيمني إمبي كوزموس أوثوت إينانيف إمبي آإير.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "انعم على شعبك",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بوحدانية القلب",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أعط طمأنينة للعالم وإعتدالاً حسناً للهواء",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tlbh-alsbah-tlbh-alsbah-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طلبة الصباح"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "آناستومين إكلينومين طاغوناطا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "ناى نان افنوتى إفيوت بى باندوكراطور"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲕⲗⲓⲛⲱⲙⲉⲛ ⲧⲁⲅⲟⲛⲁⲧⲁ"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نحنى ركبنا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "إكلينومين طاغوناطا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲛⲁⲓ ⲛⲁⲛ Ⲫ̀ⲛⲟⲩϯ ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲱⲣ"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "إرحمنا يا الله ضابط الكل"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲁⲛⲁⲥⲧⲱⲙⲉⲛ ⲕ̀ⲗⲓⲛⲱⲙⲉ ⲧⲁⲅⲟⲛⲁⲧⲁ"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نقف نحنى ركبنا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آناستومين إكلينومين طاغوناطا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "ناى نان افنوتى إفيوت بى باندوكراطور",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕⲗⲓⲛⲱⲙⲉⲛ ⲧⲁⲅⲟⲛⲁⲧⲁ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نحنى ركبنا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إكلينومين طاغوناطا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲛⲁⲓ ⲛⲁⲛ Ⲫ̀ⲛⲟⲩϯ ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲱⲣ",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إرحمنا يا الله ضابط الكل",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "Ⲁⲛⲁⲥⲧⲱⲙⲉⲛ ⲕ̀ⲗⲓⲛⲱⲙⲉ ⲧⲁⲅⲟⲛⲁⲧⲁ",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "نقف نحنى ركبنا",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تذكار قيامة السيد المسيح من الأموات."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "وفيه أيضاً من سنة 34م أكمل الرب تدبير الخلاص والفداء بقيامته المقدسة من بين الأموات، وصار بكر الراقدين. نسأل إلهنا الصالح أن يقيمنا من موت الخطية ويغفر لنا آثامنا"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "وينعم لنا بالحياة الأبدية. له المجد دائماً أبدياً آمين."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الألحان التى تُرَتَّل بعد السنكسار للتمجيد"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً من سنة 34م أكمل الرب تدبير الخلاص والفداء بقيامته المقدسة من بين الأموات، وصار بكر الراقدين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نسأل إلهنا الصالح أن يقيمنا من موت الخطية ويغفر لنا آثامنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "وينعم لنا بالحياة الأبدية. له المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+      "speaker": null
+    }
+  ]
+}

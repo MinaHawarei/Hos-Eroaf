@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-lafy-nthwry-ywma-fywma-17",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "لأفِي نُذوري يومًا فيومًا."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ذوكصاسي أوثيئوس إيمون"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "الليلويا"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "هلليلويا المجد لك يا رب"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ذوكصاسي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أوثيئوس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إيمون",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "المجد لك يا رب",
+      "speaker": null
+    }
+  ]
+}

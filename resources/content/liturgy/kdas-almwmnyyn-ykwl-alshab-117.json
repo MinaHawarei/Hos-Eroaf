@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-117",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ف لوغومين سي إفخاريستومين كيريي كي ذي او ميطاسو أوثيئوس إيمون."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين آمين آمين طون ثاناطون سو كيريي كاطا آنجيلومين كي تين آجيان سو آناسطاسين كي تين أناليم إبسين سوا إنتيس اورانيس. سي أومولوغومين سي إنومين. سي إ"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "آ مين بموتك يا رب نبشر وبقيامتك المقدسة وصعود ِ ك إلى السموات نعترف نسبحك نباركك نشكرك يا رب ونتضرع  إليك يا إله َ نا"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين آمين"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "لوغومين سي إفخاريستومين كيريي كي ذي او ميطاسو أوثيئوس إيمون.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "آمين آمين آمين طون ثاناطون سو كيريي كاطا آنجيلومين كي تين آجيان سو آناسطاسين كي تين أناليم إبسين سوا إنتيس اورانيس. سي أومولوغومين سي إنومين. سي إ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "آ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "مين بموتك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يا رب نبشر وبقيامتك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "المقدسة وصعود",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إلى السموات نعترف نسبحك نباركك نشكرك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "يا رب ونتضرع  إليك يا إله",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "نا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic_arabized",
+      "text": "آمين آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

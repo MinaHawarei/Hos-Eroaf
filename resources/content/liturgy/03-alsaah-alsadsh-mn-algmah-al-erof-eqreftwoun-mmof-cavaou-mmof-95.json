@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-erof-eqreftwoun-mmof-cavaou-mmof-95",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "`erof eqreftwoun `mmof cava\\ou `mmof >"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ليحمله خلف يسوع."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ايروف اثرفتوؤن اموف سافاهو امووف"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+        "أسجدوا للإنجيل المقدس",
+        "أوؤشت إم پى إڤ أنجيليون إثؤواب"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ليحمله خلف يسوع.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ايروف اثرفتوؤن اموف سافاهو امووف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أسجدوا للإنجيل المقدس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+      "speaker": null
+    }
+  ]
+}

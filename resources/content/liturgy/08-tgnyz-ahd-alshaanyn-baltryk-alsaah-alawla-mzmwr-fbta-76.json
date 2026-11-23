@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-مزمور فبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "مزمــور لداود",
+        "إبصالموس تو داڤيد"
+      ],
+      "text_co": [
+        "\" ⲁⲗⲙⲟⲥ ⲧⲱ Ⲇⲁⲫⲩⲇ"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲱⲟⲩⲛⲓⲁⲧϥ ̀ ⲙⲫⲏⲉ̀ⲧⲁⲕⲥⲟⲧⲡϥ ⲟⲩⲟϩ ⲁⲕϣⲟⲡϥ ̀ ⲉⲣⲟⲕ : ⲉϥⲉϣⲱⲡⲓ ϧⲉⲛ ⲛⲉⲕⲁⲩⲗⲏⲟⲩ ϣⲁ ̀ ⲉⲛⲉϩ :",
+        "طوبي لمن اخترته و قبلته ليسكن في ديارك إلي الأبد ،",
+        "أوأونياتف إمفى إيطاك سوتبف أووه أكشوبف إيروك Ⲑ إف إيشوبي خين نيك أفليّو شا إينيهⲐ"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مزمــور لداود",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إبصالموس تو داڤيد",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "\" ⲁⲗⲙⲟⲥ ⲧⲱ Ⲇⲁⲫⲩⲇ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲱⲟⲩⲛⲓⲁⲧϥ ̀ ⲙⲫⲏⲉ̀ⲧⲁⲕⲥⲟⲧⲡϥ ⲟⲩⲟϩ ⲁⲕϣⲟⲡϥ ̀ ⲉⲣⲟⲕ : ⲉϥⲉϣⲱⲡⲓ ϧⲉⲛ ⲛⲉⲕⲁⲩⲗⲏⲟⲩ ϣⲁ ̀ ⲉⲛⲉϩ :",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "طوبي لمن اخترته و قبلته ليسكن في ديارك إلي الأبد ،",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أوأونياتف إمفى إيطاك سوتبف أووه أكشوبف إيروك Ⲑ إف إيشوبي خين نيك أفليّو شا إينيهⲐ",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مديح لصوم نينوى (الصوم الصوم للنفس ثبات)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "قطعة بى ماى رومى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "لحن يونا بى ابروفيتيس"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الختام (صوماتوس)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ألحان التمجيد"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قطعة بى ماى رومى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "لحن يونا بى ابروفيتيس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(صوماتوس)",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ألحان التمجيد",
+      "speaker": null
+    }
+  ]
+}

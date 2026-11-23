@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slah-tbryk-almnazl-ykwl-alshmas-118",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "إن صوفيا ثيئو بروس خومين كيريه ليسون كيريه ليسون . خين أ وميثمي."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "انصتوا بحكمة الله يا ربُّ ارحَمْ  يا ربُّ ارحَمْ. بالحقيقة ِ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إن صوفيا ثيئو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بروس خومين كيريه ليسون كيريه ليسون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "خين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وميثمي.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "انصتوا بحكمة الله يا ربُّ ارحَمْ  يا ربُّ ارحَمْ. بالحقيقة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ِ.",
+      "speaker": "الشماس"
+    }
+  ]
+}

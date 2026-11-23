@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "abda-hna-arshadat-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إرشادات"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "Fonts Folder"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "Fonts Folder",
+      "speaker": "الكاهن"
+    }
+  ]
+}

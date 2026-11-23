@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-wfy-saaat-alnhar-568",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وفي ساعات النهار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁ ⲫ̀ⲙⲏⲓ: ⲫⲏ ⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ: ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ: ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+        "أ يها النور الحقيقى ، الذى ينير ، لكل انسان ، آ ت الى العالم.",
+        "بى أؤوينى إنتا افمىⲐ ڨى ايت اير اؤوينىⲐ ايرومى نيڨينⲐ اثنيو إ يبى كوزموس."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁ ⲫ̀ⲙⲏⲓ: ⲫⲏ ⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ: ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ: ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أ يها النور الحقيقى ، الذى ينير ، لكل انسان ، آ ت الى العالم.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "بى أؤوينى إنتا افمىⲐ ڨى ايت اير اؤوينىⲐ ايرومى نيڨينⲐ اثنيو إ يبى كوزموس.",
+      "speaker": null
+    }
+  ]
+}

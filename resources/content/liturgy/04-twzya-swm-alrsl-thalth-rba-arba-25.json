@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-twzya-swm-alrsl-thalth-rba-arba-25",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثالث ربع عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "تعالوا يا جميع الشعوب، لنسجد ليسوع المسيح."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الختام"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "(أمين الليلويا)"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "تعالوا يا جميع الشعوب، لنسجد ليسوع المسيح.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

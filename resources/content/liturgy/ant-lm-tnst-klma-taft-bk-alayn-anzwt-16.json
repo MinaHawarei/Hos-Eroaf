@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ant-lm-tnst-klma-taft-bk-alayn-anzwt-16",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "كلما طافت بك العين انزوت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "نفسي الخجلى يغطيها بكاها"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نفسي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "الخجلى يغطيها بكاها",
+      "speaker": null
+    }
+  ]
+}

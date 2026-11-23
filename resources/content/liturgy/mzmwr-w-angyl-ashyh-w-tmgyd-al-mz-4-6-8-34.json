@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-4-6-8-34",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 4 : 6 ، 8"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "12 مسرى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "قد ارتسم علينا نور وجهك يارب، أعطيت سروراً لقلبي، لأنك أنت وحدك يارب، أسكنتني على الرجاء."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "فى حضور الأسقف (فليرفعوه)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "12",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مسرى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "قد ارتسم علينا نور وجهك يارب، أعطيت سروراً لقلبي، لأنك أنت وحدك يارب، أسكنتني على الرجاء.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

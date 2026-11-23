@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-brmwn-ayd-almylad-rba-lryysa-almlaykh-25",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "رُبع لرئيسى الملائكة"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "بركة رئيسي الملائكة المقدسين، ميخائيل وغبريال."
+      ],
+      "text_co": [
+        "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁⲣϧⲏⲁⲅⲅⲉⲗⲟⲥ ̅ⲉ̅ⲑ̅ⲩ: Ⲙⲓϧⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ ."
+      ],
+      "text_ar_co": [
+        "إيريه بي إسمو إنتيه ني آرشي آنجيلوس إثوؤاب : ميخائيل نيم غابرييل."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة رئيسي الملائكة المقدسين، ميخائيل وغبريال.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إيريه بي إسمو إنتيه ني آرشي آنجيلوس إثوؤاب : ميخائيل نيم غابرييل.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁⲣϧⲏⲁⲅⲅⲉⲗⲟⲥ ̅ⲉ̅ⲑ̅ⲩ: Ⲙⲓϧⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ .",
+      "speaker": null
+    }
+  ]
+}

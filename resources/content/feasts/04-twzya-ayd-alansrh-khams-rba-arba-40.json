@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-twzya-ayd-alansrh-khams-rba-arba-40",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "خامس ربع عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "ثالوث في واحد وواحد في ثالوث ، الآب والأبن والروح القدس. روح الحق المعزي. آمين الليلويا. ثالوث كامل مثلث وموحد الآب والابن والروح القدس، روح الحق المعزي. أمين هلليلويا."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الختام"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "(أمين الليلويا)"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ثالوث في واحد وواحد في ثالوث ، الآب والأبن والروح القدس. روح الحق المعزي. آمين الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ثالوث كامل مثلث وموحد الآب والابن والروح القدس، روح الحق المعزي. أمين هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

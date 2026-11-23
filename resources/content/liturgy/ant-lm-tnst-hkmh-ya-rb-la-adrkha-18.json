@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ant-lm-tnst-hkmh-ya-rb-la-adrkha-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "حكمة يا رب لا أدركها"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "وحنان قد تسامى وتناهى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وحنان",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "قد",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تسامى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وتناهى",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-khmys-alahd-ykwl-alshmas-236",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "إفلوجيتوس كيريوس إيسوس بخرستوس إيوثيؤو."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "أجياسموس إبنفما أجيون. آمين"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "مبارك الرب يسوع المسيح إبن الله وقدوس الروح القدس آمين."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "يرشم رئيس الكهنة ماء اللقان ثلاث رشوم و يقول:"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "سوتيس آمين : كيطو ابنيفما تى سو ميتا فوفو ثيؤ بروس خومين."
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "حقاً خلصت حقاً ومع روحك ننصت بخوف الله."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إفلوجيتوس كيريوس إيسوس بخرستوس إيوثيؤو.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "أجياسموس إبنفما أجيون. آمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "مبارك الرب يسوع المسيح إبن الله وقدوس الروح القدس آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يرشم رئيس الكهنة ماء اللقان",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ثلاث رشوم و يقول:",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "سوتيس آمين : كيطو ابنيفما تى سو ميتا فوفو ثيؤ بروس خومين.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "حقاً خلصت حقاً ومع روحك ننصت بخوف الله.",
+      "speaker": "الشماس"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-alsawd-ykwl-alkahn-49",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "إف إسماروؤ و ت إنچ يه بيف مونوجينيس إنشير ي إيسوس ب ي"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إخرستوس بين تشويس آمين."
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "مبارك إبنه الوحيد يسوع"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "المسيح ربنا آمين"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "آميــــــــــن"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "أمين"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إف إسماروؤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ت إنچ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بيف مونوجينيس إنشير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إيسوس ب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "إخرستوس بين تشويس آمين.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "مبارك إبنه الوحيد يسوع",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "المسيح ربنا آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "آميــــــــــن",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "أمين",
+      "speaker": "الشماس"
+    }
+  ]
+}

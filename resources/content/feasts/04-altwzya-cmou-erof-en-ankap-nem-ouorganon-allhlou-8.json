@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-altwzya-cmou-erof-en-ankap-nem-ouorganon-allhlou-8",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "~Cmou `erof 'en \\ankap  nem ouorganon> Allhloui`a."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲁⲡ ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "سبحوه بالأوتار والأرغن. هلليلويا."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "اسمو ايروف خين هان كاب نيم او اورغانون. الليلويا."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "يسوع المسيح ابن الله، ولد في بيت لحم.",
+        "إيسوس بخرستوس إبشيرى إمفنوتى فى ايه طاف ماسف خين فيثليئيم ."
+      ],
+      "text_co": [
+        "Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏⲉⲧⲁ ⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الختام"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "(أمين الليلويا)"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲁⲡ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "سبحوه بالأوتار والأرغن. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "اسمو ايروف خين هان كاب نيم او اورغانون. الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يسوع المسيح ابن الله، ولد في بيت لحم.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إيسوس بخرستوس إبشيرى إمفنوتى فى ايه طاف ماسف خين فيثليئيم .",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏⲉⲧⲁ ⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

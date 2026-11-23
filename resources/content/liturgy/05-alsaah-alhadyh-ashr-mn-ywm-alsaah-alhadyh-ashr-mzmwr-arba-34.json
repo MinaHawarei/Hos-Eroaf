@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-arba-34",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "وأنت قد أبغضت أدبى. وألقيت كلامى إلى خلفك . إذا رأيت سارقاً سعيت معه مع الفسقة جعلت نصيبك."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (...) البشير بركته علينا آمين."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من مزامير أبينا داود النبى، بركته على جميعنا"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وأنت قد أبغضت أدبى. وألقيت كلامى إلى خلفك . إذا رأيت سارقاً سعيت معه مع الفسقة جعلت نصيبك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (...) البشير بركته علينا آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "من مزامير أبينا داود النبى، بركته على جميعنا",
+      "speaker": null
+    }
+  ]
+}

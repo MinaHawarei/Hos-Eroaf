@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alkahn-156",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "نيم ني إتشوب إنخيتو خين بي ناهتي إنتي إفنوتي"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "والساكنين فيها بإيمان الله"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "بيك لاؤس غار (شعبك) / جى ناى نان"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أوشية المياه من 12 بؤونه إلى 9 بابه:"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أوشيه الزروع من 10 بابه إلى 10 طوبه:"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "او تقال الثلاث اواشى معا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "نيم ني إتشوب إنخيتو خين بي ناهتي إنتي إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "والساكنين فيها بإيمان الله",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بيك لاؤس غار (شعبك) / جى ناى نان",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "او تقال الثلاث اواشى معا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

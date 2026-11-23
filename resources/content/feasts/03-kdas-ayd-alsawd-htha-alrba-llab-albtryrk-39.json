@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-alsawd-htha-alrba-llab-albtryrk-39",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للأب البطريرك"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس.",
+        "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
+      ],
+      "text_co": [
+        "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ: ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ⲉ̀ⲣⲉⲩⲥ."
+      ],
+      "text_ar_co": [
+        "إيريه بي إسمو إنتيه بينيوت إثوؤاب"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ: ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ⲉ̀ⲣⲉⲩⲥ.",
+      "speaker": null
+    }
+  ]
+}

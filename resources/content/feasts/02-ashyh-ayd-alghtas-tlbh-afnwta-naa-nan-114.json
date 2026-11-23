@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-ashyh-ayd-alghtas-tlbh-afnwta-naa-nan-114",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "طلبة افنوتى ناى نان"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "اللهم ارحمنا، قرر لنا رحمة، ترأف علينا،",
+        "إفنوتى ناى نان: ثيه شو ناى إيرون: شينهيت خارون:"
+      ],
+      "text_co": [
+        "̀ Ϥ ϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣ ⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "اللهم ارحمنا، قرر لنا رحمة، ترأف علينا،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إفنوتى ناى نان: ثيه شو ناى إيرون: شينهيت خارون:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "̀ Ϥ ϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣ ⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ.",
+      "speaker": null
+    }
+  ]
+}

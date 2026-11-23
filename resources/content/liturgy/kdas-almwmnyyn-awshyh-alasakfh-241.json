@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-awshyh-alasakfh-241",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الأساقفة:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "عليها من قبلك كإراداتك المقدسة الطوباوية ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "عليها من قبلك كإراداتك المقدسة الطوباوية",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    }
+  ]
+}

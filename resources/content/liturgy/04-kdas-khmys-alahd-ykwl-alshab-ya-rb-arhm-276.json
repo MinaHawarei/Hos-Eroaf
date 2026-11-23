@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshab-ya-rb-arhm-276",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب: يا رب ارحم"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "آكئي إى إبخوخيل إفريتي إن أو إيسو أو شا إى إخري إى أو إستافروس آكئوأونه إيفول"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "بالكلمة ، أظهرت لي تدبير تعطفك أحتملت ظلم الأشرار، بذلت ظهرك للسياط وخديك أهملتهما للطم، لأجلي يا سيدي لم ترد وجهك عن خزي البصاق"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أتيت إلى الذبح مثل حمل حتى إلى الصليب أظهرت"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "(كرحمتك يا رب)"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "القداس الباسيلى"
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "إنتيك نيشتي إمميت فاي روؤوش خاروي آكخوتيب إمبا نوفي خين بيك إمهاف.آك أولى إنتا أبارشي إى إبشوى إى إتفي أب أوأونه ني إي ف ول إن إتباروسيا إنتي بيك جينئي.ثاى إيت أكينو إنخيتس إيتهياب إى أني إيتئونخ نيم نيئثموؤوت.أووه إيتي إمبي أواى بي أواطي كاطا نيف إهفيئوي ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "عظم إهتمامك بي قتلت خطيئتي بقبرك.أصعدت باكورتي إلى السماء.أظهرت لي إعلان مجيئك هذا الذي تأتي فيه لتدين الأحياء والأموات.وتعطي كل واحد كأعماله."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آكئي إى إبخوخيل إفريتي إن أو إيسو أو شا إى إخري إى أو إستافروس آكئوأونه إيفول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بالكلمة ، أظهرت لي تدبير تعطفك أحتملت ظلم الأشرار، بذلت ظهرك للسياط وخديك أهملتهما للطم، لأجلي يا سيدي لم ترد وجهك عن خزي البصاق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أتيت إلى الذبح مثل حمل حتى إلى الصليب أظهرت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(كرحمتك يا رب)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "القداس الباسيلى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إنتيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "نيشتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إمميت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "فاي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "روؤوش",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "خاروي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "آكخوتيب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إمبا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "نوفي خين بيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إمهاف.آك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "أولى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "إنتا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "أبارشي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إبشوى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إتفي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "أب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "أوأونه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "ني إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "ول إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إتباروسيا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "بيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "جينئي.ثاى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "إيت أكينو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "إنخيتس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "إيتهياب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "أني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "إيتئونخ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "نيئثموؤوت.أووه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "إيتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "إمبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "أواى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "بي أواطي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "كاطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "نيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "إهفيئوي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "عظم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "إهتمامك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "بي قتلت خطيئتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "بقبرك.أصعدت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "باكورتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "إلى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "السماء.أظهرت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "لي إعلان مجيئك هذا الذي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "تأتي فيه لتدين الأحياء",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "والأموات.وتعطي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "كل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "واحد كأعماله.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-alsaah-alsadsh-altkdys-ya-rb-twl-alayam-39",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "التقديس يا رب طول الأيام."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "هلليلويا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "إنجيل السادسة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "مزامير السادسة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إنجيل السادسة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير السادسة",
+      "speaker": null
+    }
+  ]
+}

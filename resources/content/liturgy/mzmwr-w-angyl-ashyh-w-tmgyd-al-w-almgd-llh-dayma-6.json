@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-6",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "بنى بيته على الصخر. فنزل المطر و جاءت الانهار و هبت الرياح و صدمت ذلك البيت فلم يسقط لان أساسه كان ثابتاً على الصخر ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "عودة لعشية"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "بنى بيته على الصخر. فنزل المطر و جاءت الانهار و هبت الرياح و",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "صدمت",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ذلك البيت فلم يسقط لان",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أساسه كان ثابتاً",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "على الصخر",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "عودة لعشية",
+      "speaker": null
+    }
+  ]
+}

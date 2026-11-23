@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-alkhmasyn-almkdsh-hta-thm-tkhtm-alhytynyat-107",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم تُختم الهيتينيات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "نسجد لك أيها المسيح ، مع أبيك الصالح والروح القدس ، لأنك قمت وخلصتنا ارحَمْنا .",
+        "إخرستوس : : چي آك تونك أكصوتي إممون ناي نان."
+      ],
+      "text_co": [
+        "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅ϧ̅ⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲡⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕⲧⲟⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ."
+      ],
+      "text_ar_co": [
+        "تين أوأوشت إمموك أوبي نيم بيك يوت إن آغاثوس نيم بي إبنيڤما إثؤواب"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "البولس قبطياً"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "بي إهموت غار الصغير"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ألحان حضور الأسقف"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نسجد لك أيها المسيح ، مع أبيك الصالح والروح القدس ، لأنك قمت وخلصتنا ارحَمْنا .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إخرستوس : : چي آك تونك أكصوتي إممون ناي نان.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تين أوأوشت إمموك أوبي نيم بيك يوت إن آغاثوس نيم بي إبنيڤما إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅ϧ̅ⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲡⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕⲧⲟⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "البولس قبطياً",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "بي إهموت غار الصغير",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ألحان حضور الأسقف",
+      "speaker": null
+    }
+  ]
+}

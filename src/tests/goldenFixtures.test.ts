@@ -20,10 +20,14 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     getLiturgyFiles: () => {
       const dir = path.join(contentDir, 'liturgy');
       if (!fs.existsSync(dir)) return [];
-      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
-        filename,
-        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
-      }));
+      return fs.readdirSync(dir)
+        .filter(f => f.endsWith('.json'))
+        .sort()
+        .map(filename => ({
+          filename,
+          content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
+        }))
+        .filter(item => !item.content.schemaVersion); // Test against legacy PHP fixture dataset
     },
     getLectionaryFiles: () => {
       const dir = path.join(contentDir, 'lectionary');

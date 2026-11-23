@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-kdas-ahd-alshaanyn-htha-alrba-llabaa-alrsl-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للآباء الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "بركة سادتي الآباء الرسل، وبقية التلاميذ .",
+        "إيريه بي إسمو إننا تشويس إنيوتي إن آبوسطولوس : نيم إبسيبي إنتيه ني ماثيتيس."
+      ],
+      "text_co": [
+        "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲛⲁ̅ⲟ̅ⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة سادتي الآباء الرسل، وبقية التلاميذ .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إننا تشويس إنيوتي إن آبوسطولوس : نيم إبسيبي إنتيه ني ماثيتيس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲛⲁ̅ⲟ̅ⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ.",
+      "speaker": null
+    }
+  ]
+}

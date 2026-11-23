@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-29-mn-kl-shhr-kbty-layd-llkyamh-173",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "لعيد للقيامة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "و قام من الأموات في اليوم الثالث. هلليلويا هلليلويا.",
+        "أووه أفطونف إي ڤ"
+      ],
+      "text_co": [
+        "Ⲟⲩⲟϩ ⲁϥⲧⲱⲛϥ ⲉⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ̀ ⲙⲙⲁϩϣⲟⲙⲧ . ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ."
+      ],
+      "text_ar_co": [
+        "ول خين نى إثموؤت: خين بى إيهو أوو إمماه شومت. الليلويا الليلويا."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و قام من الأموات في اليوم الثالث. هلليلويا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أووه أفطونف إي ڤ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "ول خين نى إثموؤت: خين بى إيهو أوو إمماه شومت. الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟϩ ⲁϥⲧⲱⲛϥ ⲉⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ̀ ⲙⲙⲁϩϣⲟⲙⲧ . ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "05-tsbhh-slah-alsgdh-thm-tkal-absalyh-ywm-alahd-tlbtk-mn-amk-43",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم تقال إبصالية يوم الأحد ( طلبتك من عمق قلبي )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "قدوس قدوس قدوس : أيها الملك السماوى : مع روحك القدوس : الروح .... يا مُخلِّص العالم : و مُعطى الحياه : تعالَ و حِلّ فينا : الروح ... ."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "تأن عليَّ : أيها الوحيد الجنس : لأنى أخطأت إليك : الروح المعزى ( بي بنيڤما إمباراكليتون )"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قدوس قدوس قدوس : أيها الملك السماوى : مع روحك القدوس : الروح ....",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا مُخلِّص العالم : و مُعطى الحياه : تعالَ و حِلّ فينا : الروح ... .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تأن عليَّ : أيها الوحيد الجنس : لأنى أخطأت إليك : الروح المعزى ( بي بنيڤما إمباراكليتون )",
+      "speaker": null
+    }
+  ]
+}

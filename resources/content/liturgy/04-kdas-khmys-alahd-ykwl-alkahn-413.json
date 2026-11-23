@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-413",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "إيريني باسى"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "السلام للكل"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كيطو إبنيفما تى سو"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ولروحك أيضاً"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "سوما آجيون كي إيما تيميون آليثينون إيسو خرستو طوإيو"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "طوثيئو إيمون آمين"
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "جسد مقدس ودم كريم حقيقي ليسوع المسيح"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إبن إلهنا آمين"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باسى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو إبنيفما تى سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ولروحك أيضاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "سوما آجيون كي إيما تيميون آليثينون إيسو خرستو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "طوإيو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "طوثيئو إيمون آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "جسد مقدس ودم كريم حقيقي ليسوع المسيح",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "إبن إلهنا آمين",
+      "speaker": "الكاهن"
+    }
+  ]
+}

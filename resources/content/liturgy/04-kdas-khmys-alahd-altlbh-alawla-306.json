@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-altlbh-alawla-306",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الطلبة الأولى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "نعم نسألك أيها المسيح إلهنا ثبت أساس الكنيسة وحدانية القلب التي للمحبة ف ل تتأصل فينا لينم بر الإيمان سهل لنا طريق التقوي الرعاة أضبطهم والذين يرعونهم ثبتهم أعط بهاءاً للإكليروس نسكاً للرهبان والراهبات طهارة للذين في البتولية حياة صالحة للمتزوجين رحمة للتائبين صلاحاً للأغنياء"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "وداعة للفضلاء معونة للمساكين الشيوخ ق وّ هم الذين في الحداثة أدبهم نجاحاً للطلبة عملاً للمحتاجين غير المؤمنين ردهم لتنقض إنقسامات الكنيسة ح ل تعاظم أهل البدع ونحن كلنا احسبنا في وحدانية التقوي"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "تكملة القداس الغريغورى ( أذكر يا رب سلام كنيستك )"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نعم نسألك أيها المسيح إلهنا ثبت أساس الكنيسة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وحدانية القلب التي للمحبة ف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ل",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "تتأصل فينا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "لينم بر الإيمان سهل لنا طريق التقوي",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "الرعاة أضبطهم والذين يرعونهم ثبتهم",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "أعط بهاءاً للإكليروس نسكاً للرهبان والراهبات",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "طهارة للذين في البتولية حياة صالحة للمتزوجين",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "رحمة للتائبين صلاحاً للأغنياء",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "وداعة للفضلاء معونة للمساكين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "الشيوخ ق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "وّ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "هم الذين في الحداثة أدبهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "نجاحاً للطلبة عملاً للمحتاجين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "غير المؤمنين ردهم لتنقض إنقسامات الكنيسة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ح",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "ل تعاظم أهل البدع ونحن كلنا احسبنا في وحدانية التقوي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "تكملة القداس الغريغورى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب سلام كنيستك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    }
+  ]
+}

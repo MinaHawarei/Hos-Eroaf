@@ -1,0 +1,534 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "astkbal-alkhnh-twbh-hyna-alkbyrh-16",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طوبه هينا الكبيرة"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "فى حضور"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "الأسقف ( طوبه هينا الكبير )"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "إنتيه ناى نان: إنتيف شينهيت خارون : إنتيف سوتيم إيرون إنتيف إيرڤويثين إيرون : إنتيف جيربي رازموس نيڤين إيڤول هارون: إنتيف كانين ناهتي إفمين إيڤول. خين ني تيهو نيم ني بروس إڤشي إنتيه بين"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "طوبه هينا إفنوتي"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ا طلبوا لكي يرحمنا الله، ويتراءف علينا و يستجيب لنا ، ويعيننا، ويبدد عنا كل التجارب ويديم إيماننا. بسؤالات وصلوات أبينا المُكرَّم المثلث"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "ن يوت إتطايوت طو تريس ماكاريو: باطروس إيمون باطروس باتيرون: بي مينوس بي مينون: أرشي إيريئوس إيريئون: بي ما إن إيسوؤو إن آليثينون: كاطا إفريتي إنتي ميت أوويب إم ميلشي سيديك نيم آ آرون: بي ذيّاذوخوس إم ماركوس بي آبوسطولوس بابا كيه باطريّارخو تيس ميغالو"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "الغبطة، أبينا أبى الآباء، راعى الرعاة، رئيس رؤساء كهنتنا. الراعي الحقيقي، كمثل كهنوت ملشي صادَق وهارون، خليفة مرقس الرسول، بابا وبطريرك"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "بوليئوس أليكساندريّاس: نيم ني إيتيه نوس إمبوليس بي مينريت إنتيه بخرستوس (بينيوت إثؤواب)3 إم باطريارشيس بابا أڤا (...) إيسوس بخرستوس بي هي هيِّيب إن آليثينون أووه  بي ما إن إيسوؤو إن آغاثوس إف إيه طاجروف هيچين بيف إثرونوس إن هان ميش"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "المدينة العظمى الإِسْكَنْدَرِيَّة وما لها من البلاد حبيب المسيح، (أبينا القديس) 3 البطريرك البابا الأنبا (...) يسوع المسيح الحمل الحقيقي الراعي الصالح، يثبته على"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "إنرومبي نيم هان سيو إن هيريني كون. إنتيف ثيڤيو إننيف جاچي تيرو صابيسيت إننيف تشالاڤج إن كوليم. أووه إنتيف تي ناف إن أوسيّو إن جامي إننو تيم. إنتيف تشي إن نى تيهو نيم ني طوبه إيبي آغاثون إنسيّو نيڤين:"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إنتيه ني إثؤواب إنتاف: إنطوطو إيه إهري إيجون"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "كرسيه سنين عديدة وأزمنة سلامية. ويُخضِع أعداءه جميعاً تحت قدميه سريعاً. ويعطيه زماناً هادئاً بهيجاً. ويقبل سؤالات وطلبات قديسيه منهم بالصلاح عنا في"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "حضور",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الأسقف ( طوبه هينا الكبير )",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ناى",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "نان:",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "شينهيت",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "خارون",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "سوتيم",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إيرڤويثين",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "جيربي",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "رازموس",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "نيڤين",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إيڤول",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "هارون:",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "كانين",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ناهتي",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "إفمين",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إيڤول. خين",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "ني",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "تيهو",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "نيم ني بروس",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "إڤشي",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "بين",
+      "speaker": null
+    },
+    {
+      "id": 34,
+      "lang_type": "coptic_arabized",
+      "text": "طوبه هينا",
+      "speaker": null
+    },
+    {
+      "id": 35,
+      "lang_type": "coptic_arabized",
+      "text": "إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "طلبوا لكي يرحمنا الله،",
+      "speaker": null
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "ويتراءف",
+      "speaker": null
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "علينا و",
+      "speaker": null
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "يستجيب لنا",
+      "speaker": null
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "، ويعيننا، ويبدد عنا كل التجارب",
+      "speaker": null
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "ويديم إيماننا.",
+      "speaker": null
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "بسؤالات",
+      "speaker": null
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "وصلوات أبينا المُكرَّم المثلث",
+      "speaker": null
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "ن يوت إتطايوت طو تريس ماكاريو: باطروس إيمون باطروس باتيرون: بي مينوس بي مينون: أرشي إيريئوس إيريئون: بي ما إن إيسوؤو إن آليثينون: كاطا إفريتي إنتي ميت أوويب إم ميلشي سيديك نيم آ آرون: بي ذيّاذوخوس إم ماركوس بي آبوسطولوس بابا كيه باطريّارخو تيس ميغالو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "الغبطة، أبينا أبى الآباء، راعى الرعاة، رئيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "رؤساء كهنتنا. الراعي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "الحقيقي، كمثل كهنوت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "ملشي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "صادَق وهارون، خليفة مرقس الرسول، بابا وبطريرك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 51,
+      "lang_type": "coptic_arabized",
+      "text": "بوليئوس أليكساندريّاس: نيم ني إيتيه نوس إمبوليس بي مينريت إنتيه بخرستوس (بينيوت إثؤواب)3 إم باطريارشيس بابا أڤا (...) إيسوس بخرستوس بي هي هيِّيب إن آليثينون أووه  بي ما إن إيسوؤو إن آغاثوس إف إيه طاجروف هيچين بيف إثرونوس إن هان ميش",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "المدينة العظمى الإِسْكَنْدَرِيَّة وما لها من البلاد حبيب المسيح، (أبينا القديس) 3 البطريرك البابا الأنبا (...) يسوع المسيح الحمل الحقيقي الراعي الصالح، يثبته على",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "إنرومبي نيم هان سيو إن",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "هيريني كون. إنتيف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "ثيڤيو إننيف جاچي تيرو صابيسيت إننيف تشالاڤج",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "إن كوليم. أووه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "إنتيف تي ناف إن أوسيّو إن جامي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "إننو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "تيم. إنتيف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": "تشي إن نى تيهو نيم ني طوبه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "إيبي آغاثون إنسيّو نيڤين:",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 62,
+      "lang_type": "coptic_arabized",
+      "text": "إنتيه ني إثؤواب إنتاف: إنطوطو إيه إهري إيجون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": "كرسيه سنين عديدة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 64,
+      "lang_type": "arabic",
+      "text": "وأزمنة سلامية. ويُخضِع",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 65,
+      "lang_type": "arabic",
+      "text": "أعداءه جميعاً تحت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 66,
+      "lang_type": "arabic",
+      "text": "قدميه سريعاً. ويعطيه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 67,
+      "lang_type": "arabic",
+      "text": "زماناً",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 68,
+      "lang_type": "arabic",
+      "text": "هادئاً بهيجاً. ويقبل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 69,
+      "lang_type": "arabic",
+      "text": "سؤالات",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 70,
+      "lang_type": "arabic",
+      "text": "وطلبات",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 71,
+      "lang_type": "arabic",
+      "text": "قديسيه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 72,
+      "lang_type": "arabic",
+      "text": "منهم بالصلاح عنا في",
+      "speaker": "الشماس"
+    }
+  ]
+}

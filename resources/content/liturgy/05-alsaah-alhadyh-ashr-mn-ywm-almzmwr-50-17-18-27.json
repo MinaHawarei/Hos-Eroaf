@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-ywm-almzmwr-50-17-18-27",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 50 : 17 , 18"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "ⲁⲕϯⲁⲛⲛⲁϥ ⲉ̀ⲟⲩⲣⲉϥⲥⲓⲟⲩⲓ ⲛⲁⲕⲥⲟϫⲓ ⲛⲉⲙⲁϥ  ⲁⲕⲝⲱ ⲛ̀ⲧⲉⲕⲧⲟⲓ  ⲛⲉⲙ ⲛⲓⲛⲱⲓⲕ .  ⲁ/ⲗ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "إذا رأيت سارقاً سعيت معه مع الفسقة جعلت نصيبك. هلليلويا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "أك شان ناف اى"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "أوريف تشى أوى ناك تشوچى نيماف: أك كو إنتيك توى نيم نى نويك . الليلويا"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ⲁⲕϯⲁⲛⲛⲁϥ ⲉ̀ⲟⲩⲣⲉϥⲥⲓⲟⲩⲓ ⲛⲁⲕⲥⲟϫⲓ ⲛⲉⲙⲁϥ  ⲁⲕⲝⲱ ⲛ̀ⲧⲉⲕⲧⲟⲓ  ⲛⲉⲙ ⲛⲓⲛⲱⲓⲕ .  ⲁ/ⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إذا رأيت سارقاً سعيت معه مع الفسقة جعلت نصيبك. هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أك شان ناف اى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "أوريف تشى أوى ناك تشوچى نيماف: أك كو إنتيك توى نيم نى نويك . الليلويا",
+      "speaker": null
+    }
+  ]
+}

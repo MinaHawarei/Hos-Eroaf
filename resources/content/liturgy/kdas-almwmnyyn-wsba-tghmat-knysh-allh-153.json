@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-wsba-tghmat-knysh-allh-153",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وسبع طغمات كنيسة الله"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كيريى إليسون"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "يا ربُّ ارحَمْ"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نيم ريف شمشي ني ف ين نيم ني تيروإتخين تي بارثي نيا نيم أؤطو ف و إمبيك لاؤس تيرف إمبستوس آري إفمي ف تي إبشويس إنتيك ناي نان تيرو إ ف سوب."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "وكل الخدام وكل الذين في البتولية وطهارة كل شعبك المؤمن أذكر يا رب أن ترحمنا كلنا معاً"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "طغماتون توثيئوتيس إككليسياس."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نيم ريف شمشي ني",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ين نيم ني تيروإتخين تي بارثي نيا نيم أؤطو",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "و إمبيك لاؤس تيرف إمبستوس آري إفمي",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "تي إبشويس إنتيك ناي نان تيرو إ",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "سوب.",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "وكل الخدام وكل الذين في البتولية وطهارة كل شعبك المؤمن أذكر يا رب أن ترحمنا كلنا معاً",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "طغماتون توثيئوتيس إككليسياس.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

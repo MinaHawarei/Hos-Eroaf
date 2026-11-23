@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mkdmh-alnbwat-kbtya-28",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة النبوات قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "وأيضاً من أيوب الصديق",
+        "نيم إيڤول خين يوب بي إثمي: إيريه بيف إسمو"
+      ],
+      "text_co": [
+        "Ⲛⲉⲙ ̀ Ⲉⲃⲟⲗ ϧⲉⲛ Ⲓⲱⲃ ⲡⲓⲑ̀ ⲙⲏⲓ : ̀ ⲉⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ: ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ̀ ⲁⲙⲏⲛ ⲉϥϫⲱ ̀ ⲙⲙⲟⲥ ."
+      ],
+      "text_ar_co": [
+        "، بركته المقدسة تكون معنا آمين، صارخاً قائلاً:",
+        "إثؤواب : شوبي نيمان آمين إفجو إمموس."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وأيضاً من أيوب الصديق",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نيم إيڤول خين يوب بي إثمي: إيريه بيف إسمو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "، بركته المقدسة تكون معنا آمين، صارخاً قائلاً:",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب : شوبي نيمان آمين إفجو إمموس.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲛⲉⲙ ̀ Ⲉⲃⲟⲗ ϧⲉⲛ Ⲓⲱⲃ ⲡⲓⲑ̀ ⲙⲏⲓ : ̀ ⲉⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ: ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ̀ ⲁⲙⲏⲛ ⲉϥϫⲱ ̀ ⲙⲙⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

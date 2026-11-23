@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-240",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يجاوبه الشعب قائلين"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        ")"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين كيريي إليسون (3"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين يا رب ارحم (3)"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "سوتيس إبنيفماتي سو ميتا فو ف و ثيؤ بروس خومين"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين كيطو"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "خلص ت حقاً ومع روحك أيضا ننصت بخوف الله"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "آري إفميفئي إبشويس إن نين جينثؤوتي إزمو إيرؤو"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "أذكر يا رب اجتماعاتنا باركها"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كيطو إبنيفما تى سو"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ولروحك أيضاً"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آمين كيريي إليسون (3",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "آمين يا رب ارحم (3)",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "سوتيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إبنيفماتي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "سو ميتا فو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ثيؤ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "بروس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "خومين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "خلص",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "حقاً ومع روحك أيضا ننصت بخوف الله",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "آري",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إفميفئي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إبشويس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إن نين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "جينثؤوتي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إزمو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "إيرؤو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب اجتماعاتنا باركها",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو إبنيفما تى سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ولروحك أيضاً",
+      "speaker": "الشعب"
+    }
+  ]
+}

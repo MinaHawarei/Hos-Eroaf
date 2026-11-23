@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-bakr-ayd-dkhwl-almsyh-alhyk-rba-ayd-dkhwl-almsyh-alhykl-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد دخول المسيح الهيكل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "بعد أربعين يوماً، لميلاده، العجيب، دخل الهيكل.",
+        "ميه نينصا إهميه إن إيه هؤو: إنتيه بيف جين ميسى: إم باراذكصون: أفشيه إيخون إيه خون بى إرفيى."
+      ],
+      "text_co": [
+        "Ⲙⲉⲛⲉⲛⲥⲁ ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ: ⲙ̀ⲡⲁⲣⲁⲇⲟⲍⲟⲛ: ⲁϥϣⲉ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲉⲣⲫⲉⲓ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بعد أربعين يوماً، لميلاده، العجيب، دخل الهيكل.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ميه نينصا إهميه إن إيه هؤو: إنتيه بيف جين ميسى: إم باراذكصون: أفشيه إيخون إيه خون بى إرفيى.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲙⲉⲛⲉⲛⲥⲁ ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ: ⲙ̀ⲡⲁⲣⲁⲇⲟⲍⲟⲛ: ⲁϥϣⲉ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲉⲣⲫⲉⲓ.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "alagtmaaat-alsghyrh-ykwl-alshmas-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "إبروس إفئكساستي إيبرتيس آجياس إككلسياس طاف تيس"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "كيطون سين إيليفسيون إيمون."
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "صلوا من أجل هذه الكنيسة المقدسة و اجتماعاتنا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كيريى إليسون"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يا رب إرحم"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إبروس إفئكساستي إيبرتيس آجياس إككلسياس طاف تيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "كيطون سين إيليفسيون إيمون.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "هذه الكنيسة المقدسة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "اجتماعاتنا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    }
+  ]
+}

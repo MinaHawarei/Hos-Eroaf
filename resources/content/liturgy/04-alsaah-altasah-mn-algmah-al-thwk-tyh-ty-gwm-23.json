@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-thwk-tyh-ty-gwm-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثوك تيه تي جوم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "خين افران إمفيوت نيم إبشيرى نيم بى ذوكسابترى كيه إيو كيه أجيو تى: كيه نيه كيه آإى كيه إسطوس إيه أوناس طون إيه أونون أمين. تسبحة الساعة التاسعة من يوم الجمعة العظيمة من البصخة المقدسة بركتها المقدسة تكون معنا أمين"
+      ],
+      "text_co": [
+        "ابنڤما ابنڤما اللهم اجعلنا مستحقين أن نقول بشكرⲐ أبانا.."
+      ],
+      "text_ar_co": [
+        "بتشويس ناى نان الليلويا. إثؤواب أونوتى إن أوؤوت أمين."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "خين افران إمفيوت نيم إبشيرى نيم بى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ذوكسابترى كيه إيو كيه أجيو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تى: كيه نيه كيه آإى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "تسبحة الساعة التاسعة من يوم الجمعة العظيمة من البصخة المقدسة بركتها المقدسة تكون معنا أمين",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "بتشويس ناى نان الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب أونوتى إن أوؤوت أمين.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "ابنڤما",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "ابنڤما",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكرⲐ",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "أبانا..",
+      "speaker": null
+    }
+  ]
+}

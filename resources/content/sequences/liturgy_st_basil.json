@@ -1,0 +1,86 @@
+{
+  "id": "liturgy_st_basil",
+  "title_ar": "القداس الإلهي للقديس باسيليوس الكبير",
+  "service_type": "liturgy",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": "01-alsaah-althalthh-slah-alshkr-3",
+      "label_ar": "صلاة الشكر وتقديم الحمل",
+      "orderSource": "library",
+      "status": "available",
+      "section": "offertory"
+    },
+    {
+      "position": 2,
+      "unit_id": "kdas-almwmnyyn-slah-alslh-36",
+      "label_ar": "صلاة الصلح (أيها الإله العظيم الأبدي)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "reconciliation"
+    },
+    {
+      "position": 3,
+      "unit_id": "01-alsaah-althalthh-allhm-agalna-msthkyn-an-nkwl-bshkr-55",
+      "label_ar": "مستحق وعادل (الأنافورا)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "anaphora"
+    },
+    {
+      "position": 4,
+      "unit_id": "01-alsaah-althalthh-kdws-kdws-kdws-49",
+      "label_ar": "أنت قدوس قدوس قدوس رب الصباؤوت",
+      "orderSource": "library",
+      "status": "available",
+      "section": "sanctus"
+    },
+    {
+      "position": 5,
+      "unit_id": "01-alsaah-althalthh-basm-alab-walabn-walrwh-alkds-alalh-alwa-2",
+      "label_ar": "سر حلول الروح القدس (الاستدعاء)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "epiclesis"
+    },
+    {
+      "position": 6,
+      "unit_id": "01-tsbhh-nsf-allyl-ayd-alkyamh-absalyh-ala-almgma-332",
+      "label_ar": "مجمع القديسين الأطهار",
+      "orderSource": "library",
+      "status": "available",
+      "section": "commemoration"
+    },
+    {
+      "position": 7,
+      "unit_id": "04-kdas-khmys-alahd-ksmh-llab-ala-thbh-ashktkal-fy-alkhmys-a-406",
+      "label_ar": "القسمة السنوية المقدسة",
+      "orderSource": "library",
+      "status": "available",
+      "section": "fraction",
+      "alternatives": [
+        {
+          "unit_id": "04-kdas-khmys-alahd-ksmh-llab-ala-thbh-ashktkal-fy-alkhmys-a-406",
+          "label_ar": "قسمة ذبح إسحق"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "unit_id": "01-ashyh-ayd-alnyrwz-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-177",
+      "label_ar": "الصلاة الربانية (أبانا الذي في السموات)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "lords_prayer"
+    },
+    {
+      "position": 9,
+      "unit_id": "01-alsaah-althalthh-1-almzmwr-altasa-ashr-12",
+      "label_ar": "مزمور التوزيع (المزمور المئة والخمسون)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "communion"
+    }
+  ]
+}

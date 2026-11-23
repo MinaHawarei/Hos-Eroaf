@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-alwhyd-algns-althy-fy-hdn-abyh-yarb-bark-402",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الوحيد الجنس الذي في حضن أبيه يارب بارك"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "مونوجينيس أن نوتي فيئتكي خين كينف إم بيفيوت كيريي أفلوجيصون."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "فيئيط ا ف إزمو إمبي سييو تينو أون إزمو."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "يا من بارك في ذلك الزمان الآن أيضاً بارك"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مونوجينيس أن نوتي فيئتكي خين كينف إم بيفيوت كيريي أفلوجيصون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "فيئيط",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف إزمو إمبي سييو تينو أون إزمو.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يا من بارك في ذلك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "الزمان الآن أيضاً بارك",
+      "speaker": "الكاهن"
+    }
+  ]
+}

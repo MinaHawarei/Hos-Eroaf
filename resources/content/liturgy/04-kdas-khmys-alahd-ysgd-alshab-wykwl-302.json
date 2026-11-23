@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-ysgd-alshab-wykwl-302",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يسجد الشعب ويقول"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أوو باي أفوت ذي أون أنئسنوف إتتايوت إنتي تى ذياثيكي إميفري إيتاف"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "وهذه الكأس ايضا دما كريما للعهد الجديد الذى له"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "تي ناهتي آمين"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "نؤمن"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كي بالين تي ناهتي آمين"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "وأيضاً نؤمن"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أوو باي أفوت ذي أون أنئسنوف إتتايوت إنتي تى ذياثيكي إميفري إيتاف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وهذه الكأس ايضا دما كريما للعهد الجديد الذى له",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تي ناهتي آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نؤمن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "كي بالين تي ناهتي آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وأيضاً نؤمن",
+      "speaker": "الشعب"
+    }
+  ]
+}

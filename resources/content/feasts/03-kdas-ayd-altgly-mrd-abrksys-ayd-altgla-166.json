@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-altgly-mrd-abrksys-ayd-altgla-166",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إبركسيس عيد التجلى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "نظر إيليا وموسى القوي، ثيابه فوق تابور، وعبر التلاميذ، سحابة نيرة.",
+        "إيلياس نيم مويسيس بيت جور : أڤناڤ إينيف إهڤوس هي طابور : ني ماثيتيس إڤ إيرچينيور : إن تي تشيبي إسئير اواويني."
+      ],
+      "text_co": [
+        "Ⲏⲗⲓⲁⲥ ⲛⲉⲙ Ⲙⲱⲩ̀ⲥⲏⲥ ⲡⲉⲧϫⲱⲣ: ⲁⲩⲛⲁⲩ ⲉ̀ⲛⲉϥϩ̀ⲃⲱⲥ ϩⲓ Ⲑⲁⲃⲱⲣ: ⲛⲓⲙⲁⲑⲏⲧⲏⲥ ⲉⲩⲉⲣϫⲓⲛⲓⲟⲣ: ⲛ̀ϯϭⲏⲡⲓ ⲉⲥⲉⲣⲟⲩⲱⲓⲛⲓ"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "توتيه آليثوس"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "مرد الإبركسيس للبطريرك (شيرى بى نشتى)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نظر إيليا وموسى القوي، ثيابه فوق تابور، وعبر التلاميذ، سحابة نيرة.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيلياس نيم مويسيس بيت جور : أڤناڤ إينيف إهڤوس هي طابور : ني ماثيتيس إڤ إيرچينيور : إن تي تشيبي إسئير اواويني.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲏⲗⲓⲁⲥ ⲛⲉⲙ Ⲙⲱⲩ̀ⲥⲏⲥ ⲡⲉⲧϫⲱⲣ: ⲁⲩⲛⲁⲩ ⲉ̀ⲛⲉϥϩ̀ⲃⲱⲥ ϩⲓ Ⲑⲁⲃⲱⲣ: ⲛⲓⲙⲁⲑⲏⲧⲏⲥ ⲉⲩⲉⲣϫⲓⲛⲓⲟⲣ: ⲛ̀ϯϭⲏⲡⲓ ⲉⲥⲉⲣⲟⲩⲱⲓⲛⲓ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "توتيه آليثوس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "مرد الإبركسيس للبطريرك",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(شيرى بى نشتى)",
+      "speaker": null
+    }
+  ]
+}
