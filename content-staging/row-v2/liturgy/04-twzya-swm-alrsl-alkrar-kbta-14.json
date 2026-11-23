@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-alkrar-kbta-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "القرار قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-b1-co-1",
+          "co": "صعد إلى أعلى السموات، وأرسل لنا البارقليط ، روح الحق المعزي. آمين هلليلويا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-b2-co-1",
+          "co": "آفشيناف إيه إبشوي إنيفيؤوي Ⲑ أف أوو أورب نان إمبي باراكليتون Ⲑ بي إبنيڤما إنتيه تي ميثمي . آمين الليلويا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-b3-co-1",
+          "co": "Ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ̀: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏⲓ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-b4-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-swm-alrsl-alkrar-kbta-14-b4-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "صعد إلى أعلى السموات، وأرسل لنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "البارقليط",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "، روح الحق المعزي. آمين",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "آفشيناف",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "إيه",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "إبشوي",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "إنيفيؤوي",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "Ⲑ أف أوو أورب نان",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "إمبي",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "باراكليتون",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "Ⲑ بي",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic",
+      "text": "إبنيڤما",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "coptic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic",
+      "text": "تي",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "coptic",
+      "text": "ميثمي",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic",
+      "text": ". آمين",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "coptic",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "coptic",
+      "text": "Ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ̀: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "coptic",
+      "text": "ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏⲓ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

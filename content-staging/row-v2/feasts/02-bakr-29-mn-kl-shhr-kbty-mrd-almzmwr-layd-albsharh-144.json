@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-29-mn-kl-shhr-kbty-mrd-almzmwr-layd-albsharh-144",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد المزمور لعيد البشارة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-mrd-almzmwr-layd-albsharh-144-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ̀ Ⲡϣⲏⲣⲓ ̀ ⲙⲪ̀ⲛⲟⲩ ϯ: ⲁϥ ϭ ⲓⲥⲁⲣⲝ ̀ ⲉⲃⲟⲗ ϧⲉⲛ Ϯ ⲡⲁⲣⲑⲉⲛⲟⲥ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-mrd-almzmwr-layd-albsharh-144-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: إيسوس بخرستوس  إبشيري إم إفنوتي: أفتشي صاركس إيڤول خين تي بارثينوس:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-29-mn-kl-shhr-kbty-mrd-almzmwr-layd-albsharh-144-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، يسوع المسيح إبن الله، تجسد من العذراء،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، يسوع المسيح إبن الله، تجسد من العذراء،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: إيسوس بخرستوس  إبشيري إم إفنوتي: أفتشي صاركس إيڤول خين تي بارثينوس:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ̀ Ⲡϣⲏⲣⲓ ̀ ⲙⲪ̀ⲛⲟⲩ ϯ: ⲁϥ ϭ ⲓⲥⲁⲣⲝ ̀ ⲉⲃⲟⲗ ϧⲉⲛ Ϯ ⲡⲁⲣⲑⲉⲛⲟⲥ :",
+      "speaker": null
+    }
+  ]
+}

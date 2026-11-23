@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshab-265",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-265-b1-ar-1",
+          "ar": "ني شيروفيم سي أو أوشت إمموك نيم ني سيرافيم سي تيؤواو ناك إيف أوش إيفول إ ف جوإمموس جي آجيوس آجيوس آجيوس كيريوس سا ف اؤوت إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-265-b2-ar-1",
+          "ar": "الشاروبيم يسجدون لك، والسيرافيم يمجدونك صارخين قائلين: قدوس قدوس، قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-265-b3-ar-1",
+          "ar": "الأسبسمس الواطس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ني",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شيروفيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "سي أو أوشت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إمموك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نيم ني",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "سيرافيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "سي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "تيؤواو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ناك إيف أوش",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "جوإمموس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "جي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "آجيوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "آجيوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "آجيوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "كيريوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "سا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "اؤوت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إبلي ريس أو أورانوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "كي إيجي تيس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "آجياس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "سوذوكسيس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "الشاروبيم يسجدون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "لك، والسيرافيم يمجدونك صارخين قائلين: قدوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "قدوس،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "قدوس رب الصباؤوت، السماء",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "والأرض مملوءتان من مجدك الأقدس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "الأسبسمس الواطس",
+      "speaker": "الشعب"
+    }
+  ]
+}

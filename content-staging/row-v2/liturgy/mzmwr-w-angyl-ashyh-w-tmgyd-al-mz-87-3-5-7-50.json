@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 87 : 3 ، 5 ، 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-b1-ar-1",
+          "ar": "16 مسرى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-b2-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-b3-co-1",
+          "co": "أعمال مجيدة قد قيلت لأجلك، يا مدينة الله، وهو العلى الذي أسسها إلى الأبد، لأن سكنى الفريحين جميعهم فيك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-87-3-5-7-50-b4-ar-1",
+          "ar": "فى حضور الأسقف (فليرفعوه)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "16",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مسرى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أعمال مجيدة قد قيلت لأجلك، يا مدينة الله، وهو العلى الذي أسسها إلى الأبد، لأن سكنى الفريحين جميعهم فيك.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

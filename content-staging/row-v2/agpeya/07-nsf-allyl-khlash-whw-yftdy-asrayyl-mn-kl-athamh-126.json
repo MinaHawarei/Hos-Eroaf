@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-khlash-whw-yftdy-asrayyl-mn-kl-athamh-126",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "خلاصه وهو يفتدي إسرائيل من كل آثامه."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-khlash-whw-yftdy-asrayyl-mn-kl-athamh-126-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-khlash-whw-yftdy-asrayyl-mn-kl-athamh-126-b2-ar-1",
+          "ar": "مزامير الخدمة الثالثة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-khlash-whw-yftdy-asrayyl-mn-kl-athamh-126-b3-ar-1",
+          "ar": "انجيل الخدمة الثالثة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مزامير الخدمة الثالثة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "انجيل الخدمة الثالثة",
+      "speaker": null
+    }
+  ]
+}

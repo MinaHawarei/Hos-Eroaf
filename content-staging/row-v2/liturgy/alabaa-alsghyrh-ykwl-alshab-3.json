@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alsghyrh-ykwl-alshab-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-b1-ar-1",
+          "ar": "خين أو آريه إيروف نان إن هان ميش إنرومبى نيم هانسيو إنهرينى كون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-b2-ar-1",
+          "ar": "حفظاً إحفظه لنا سنين كثيرة وأزمنة سالمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-b3-arCo-1",
+          "arCo": "كيريى إليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alabaa-alsghyrh-ykwl-alshab-3-b4-ar-1",
+          "ar": "يا رب إرحم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "خين أو آريه إيروف نان إن هان ميش إنرومبى نيم هانسيو إنهرينى كون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "حفظاً إحفظه لنا سنين كثيرة وأزمنة سالمة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-130",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يشير الكاهن إلى الخبز و ثمرة الكرمة بيده  و يقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-130-b1-ar-1",
+          "ar": "قرابينك هذه المكرمة التي بدأنا بوضعها أمامك، هذا الخبز وهذه الكأس. لأن ابنك الوحيد ربنا والهنا ومخلصنا وملكنا كلنا يسوع المسيح،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yshyr-alkahn-ala-alkhbz-w-thmrh-alkrmh-b-130-b2-ar-1",
+          "ar": "في الليلة التي اسلم ذاته فيها ليتألم عن خطايانا والموت الذي قبله بذاته بإرادته وحده عنا كلنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قرابينك هذه المكرمة التي بدأنا بوضعها أمامك، هذا الخبز وهذه الكأس. لأن ابنك الوحيد ربنا والهنا ومخلصنا وملكنا كلنا يسوع المسيح،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "في الليلة التي اسلم ذاته فيها ليتألم عن خطايانا والموت الذي قبله بذاته بإرادته وحده عنا كلنا.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

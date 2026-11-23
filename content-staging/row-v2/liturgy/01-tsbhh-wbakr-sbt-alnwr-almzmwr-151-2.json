@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 151"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2-b1-co-1",
+          "co": "Ⲇⲟⲝⲁ ⲥⲓ ⲟ̀ Ⲑⲉⲟⲥ ⲩ̀ⲙⲱⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ. Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ ⲡⲉⲛⲚⲟⲩϯ ⲡⲉ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2-b1-arCo-1",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2-b1-ar-1",
+          "ar": "المجد لله دائماً هلليلويا المجد لالهنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2-b1-ar-2",
+          "ar": "ذوكصاسي أوثيئوس إيمون بي أوأوفا بين نوتي بيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-151-2-b2-ar-1",
+          "ar": "شروحات و تأملات فى اللحن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المجد لله دائماً هلليلويا المجد لالهنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ذوكصاسي أوثيئوس إيمون بي أوأوفا بين نوتي بيه",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲇⲟⲝⲁ ⲥⲓ ⲟ̀ Ⲑⲉⲟⲥ ⲩ̀ⲙⲱⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ. Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ ⲡⲉⲛⲚⲟⲩϯ ⲡⲉ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "شروحات و تأملات فى اللحن",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-lwka-13-23-30-69",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من لوقا 13: 23 – 30"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-lwka-13-23-30-69-b1-co-1",
+          "co": "فصلً من بشارةِ معلمنا لوقا البشير التلميذ الطاهر بركاته على جميعنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-lwka-13-23-30-69-b2-ar-1",
+          "ar": "وكان يسير في المدن والقرى يعلم ويسافر نحو أورشليم فقال له واحد يا سيد أقليل هم الذين يخلصون فقال لهم اجتهدوا أن تدخلوا من الباب الضيق فإني أقول لكم أن كثيرين سيطلبون أن يدخلوا ولا يقدرون.  من بعد ما يكون رب البيت قد قام وأغلق الباب وابتدأتم تقفون خارجاً وتقرعون الباب قائلين يا رب يا رب افتح لنا. يجيب ويقول",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فصلً من بشارةِ معلمنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "لوقا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "البشير التلميذ الطاهر بركاته على جميعنا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وكان يسير في المدن والقرى يعلم ويسافر نحو أورشليم فقال له واحد يا سيد أقليل هم الذين يخلصون فقال لهم اجتهدوا أن تدخلوا من الباب الضيق فإني أقول لكم أن كثيرين سيطلبون أن يدخلوا ولا يقدرون.  من بعد ما يكون رب البيت قد قام وأغلق الباب وابتدأتم تقفون خارجاً وتقرعون الباب قائلين يا رب يا رب افتح لنا. يجيب ويقول",
+      "speaker": null
+    }
+  ]
+}

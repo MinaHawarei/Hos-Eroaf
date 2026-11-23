@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-39",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-39-b1-ar-1",
+          "ar": "عاقراً. لأنه ليس شيء غير ممكن لدى الله. فقالت مريم للملاك هوذا أنا أمة الرب ليكن لي كقولك. فمضى من عندها الملاك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "عاقراً. لأنه ليس شيء غير ممكن لدى الله. فقالت مريم للملاك هوذا أنا أمة الرب ليكن لي كقولك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "فمضى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "من عندها الملاك",
+      "speaker": null
+    }
+  ]
+}

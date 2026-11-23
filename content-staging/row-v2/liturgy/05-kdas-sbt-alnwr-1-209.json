@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-sbt-alnwr-1-209",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-1-209-b1-co-1",
+          "co": "من مزامير ِ أبينا داود النبى بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-1-209-b2-co-1",
+          "co": "أنا اضطجعت و نمت ثم استيقظت لأن الرب ناصري. أنت يا رب أنت هو ناصري، مجدي و رافع رأسي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-1-209-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-1-209-b4-co-1",
+          "co": "قم يا الله ودن الأرض ، لأنك أنت ترث في جميع الأمم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من مزامير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ِ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبينا داود النبى بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أنا اضطجعت و نمت ثم استيقظت لأن الرب ناصري. أنت يا رب أنت هو ناصري، مجدي و رافع رأسي.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "قم يا الله ودن الأرض ، لأنك أنت ترث في جميع الأمم.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "يقال لحن كيريليسون بدلاً من أرباع الناقوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b1-co-1",
+          "co": "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b1-arCo-1",
+          "arCo": "كيريى ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b1-ar-1",
+          "ar": "ياربُ إرحَم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b2-co-1",
+          "co": "Ⲉⲑⲣⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b2-arCo-1",
+          "arCo": "إثرين هوس إيروك: نيم بيك يوت إن أغاثوس: نيم بي إبنڤيما إثؤواب: چى أك إي أكسوتي إممون ناى نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-swm-nynwa-ykal-lhn-kyrylyswn-bdla-mn-arbaa-alnakws-23-b2-ar-1",
+          "ar": "لكى نسبحك، مع أبيك الصالح، والروح القدس، لأنك أتيت وخلصتنا أرحمنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ياربُ إرحَم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى ليسون",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لكى نسبحك، مع أبيك الصالح، والروح القدس، لأنك أتيت وخلصتنا أرحمنا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "إثرين هوس إيروك: نيم بيك يوت إن أغاثوس: نيم بي إبنڤيما إثؤواب: چى أك إي أكسوتي إممون ناى نان.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲉⲑⲣⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+      "speaker": null
+    }
+  ]
+}

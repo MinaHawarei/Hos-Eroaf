@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب :"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48-b1-co-1",
+          "co": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅ϧ̅ⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲡⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲩⲁϣⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48-b1-co-2",
+          "co": "آ آشك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48-b1-arCo-1",
+          "arCo": "تين أوأوشت إمموك أوبي نيم بيك يوت إن آغاثوس نيم بي إبنيڤما إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48-b1-ar-1",
+          "ar": "نسجد لك أيها المسيح ، مع أبيك الصالح والروح القدس ، لأنك صلبت وخلصتنا ارحَمْنا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-48-b1-ar-2",
+          "ar": "إخرستوس : : چي ڤ أكصوتي إممون ناي نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نسجد لك أيها المسيح ، مع أبيك الصالح والروح القدس ، لأنك صلبت وخلصتنا ارحَمْنا .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إخرستوس : : چي ڤ أكصوتي إممون ناي نان.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تين أوأوشت إمموك أوبي نيم بيك يوت إن آغاثوس نيم بي إبنيڤما إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡ̅ϧ̅ⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲡⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲩⲁϣⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "آ آشك",
+      "speaker": null
+    }
+  ]
+}

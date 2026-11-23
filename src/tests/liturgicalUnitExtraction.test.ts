@@ -16,6 +16,18 @@ describe('Liturgical Unit Schema & Application Integration', () => {
     expect(Object.keys(nav.families)).toEqual(
       expect.arrayContaining(['agpeya', 'feasts', 'hymns', 'liturgy', 'readings_daily', 'readings_sundays'])
     );
+    expect(nav.groups.filter((group: any) => group.showOnHome).map((group: any) => group.id)).toEqual([
+      'divine-liturgy', 'katameros', 'tasbeha', 'agpeya', 'liturgical-services',
+    ]);
+    expect(nav.families.liturgy.every((item: any) => item.parent === 'divine-liturgy' && item.showOnHome === false)).toBe(true);
+  });
+
+  it('loads row-v2 units with same-row languages into the presentation adapter', () => {
+    const rowUnitPath = path.join(stagingDir, 'row-v2', 'feasts', fs.readdirSync(path.join(stagingDir, 'row-v2', 'feasts')).find((f) => f.endsWith('.json'))!);
+    const unit: LiturgicalUnitJSON = JSON.parse(fs.readFileSync(rowUnitPath, 'utf-8'));
+    expect(unit.schemaVersion).toBe('2.0.0');
+    expect((unit.content[0] as any).rows).toBeInstanceOf(Array);
+    expect(loadPresentationFromUnit(unit).slides.length).toBeGreaterThanOrEqual(1);
   });
 
   it('converts a liturgical unit into presentation slides seamlessly', () => {

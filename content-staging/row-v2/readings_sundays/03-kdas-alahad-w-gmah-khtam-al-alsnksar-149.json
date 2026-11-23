@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alahad-w-gmah-khtam-al-alsnksar-149",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-alsnksar-149-b1-ar-1",
+          "ar": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-alsnksar-149-b2-ar-1",
+          "ar": "ميغالو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-alsnksar-149-b3-ar-1",
+          "ar": "أبنشويس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ميغالو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أبنشويس",
+      "speaker": null
+    }
+  ]
+}

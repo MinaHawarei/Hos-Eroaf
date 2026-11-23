@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-mn-ayd-almylad-layd-a-mrd-mzmwr-ayd-almylad-139",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد الميلاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-mrd-mzmwr-ayd-almylad-139-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ ⲡϢⲏⲣⲓ ⲙ̀Ⲫϯ ⲁⲥⲙⲁⲥϥ ̀ ⲛϫⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ̀ ⲛⲧⲉ ϯ Ⲓⲟⲩⲇⲉⲁ̀ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-mrd-mzmwr-ayd-almylad-139-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: إيسوس بخرستوس إبشيري إم إفنوتي: أسماسف إنچى تي بارثينوس: خين بيت ليئيم إنتى تي يوذي آه: كاطاني إسمي إم إبروفيتيكون: الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-mn-ayd-almylad-layd-a-mrd-mzmwr-ayd-almylad-139-b1-ar-1",
+          "ar": "هلليلويا هلليلويا ، يسوع المسيح ابن الله ، ولدته العذراء ، في بيت لحم اليهودية ، كالأصوات النبوي ة، هلليلويا هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا ، يسوع المسيح ابن الله ، ولدته العذراء ، في بيت لحم اليهودية ، كالأصوات النبوي ة، هلليلويا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: إيسوس بخرستوس إبشيري إم إفنوتي: أسماسف إنچى تي بارثينوس: خين بيت ليئيم إنتى تي يوذي آه: كاطاني إسمي إم إبروفيتيكون: الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ ⲡϢⲏⲣⲓ ⲙ̀Ⲫϯ ⲁⲥⲙⲁⲥϥ ̀ ⲛϫⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ̀ ⲛⲧⲉ ϯ Ⲓⲟⲩⲇⲉⲁ̀ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

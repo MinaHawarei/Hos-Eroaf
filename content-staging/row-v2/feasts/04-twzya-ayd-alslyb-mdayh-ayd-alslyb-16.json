@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح عيد الصليب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16-b1-ar-1",
+          "ar": "1- أبدي باسم الثالوث ( شيريه ناك أوبي استافروس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16-b2-ar-1",
+          "ar": "2- أبدأ باسم الله الديان",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16-b3-ar-1",
+          "ar": "ألحان التمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16-b4-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-ayd-alslyb-mdayh-ayd-alslyb-16-b4-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "1- أبدي باسم الثالوث",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "شيريه ناك أوبي استافروس)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "2- أبدأ باسم الله الديان",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ألحان التمجيد",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-athkr-ya-rb-alkmamsh-walksws-alawrthwthw-152",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أذكر يا رب القمامصة والقسوس الأورثوذوكسيين و الشمامسة"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-athkr-ya-rb-alkmamsh-walksws-alawrthwthw-152-b1-ar-1",
+          "ar": "أري إفمي ف ئي إبشويس إن ني هيغومينوس نيم ني إبريس ف يتيروس إن اورثوذكسوس نيم ني ذياكون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-athkr-ya-rb-alkmamsh-walksws-alawrthwthw-152-b2-ar-1",
+          "ar": "أذكر يا رب القمامصة والقسوس الأورثوذوكسيين و الشمامسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-athkr-ya-rb-alkmamsh-walksws-alawrthwthw-152-b3-ar-1",
+          "ar": "إبروس إي ف ئكساستي إيبرتون إيغومينون كي إبريس ف يتيرون كي ذياكونون كي إيبوذياكنون إبتا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-athkr-ya-rb-alkmamsh-walksws-alawrthwthw-152-b4-ar-1",
+          "ar": "صلوا من أجل القمامصة والقسوس والشمامسة والإيبوذياكونيين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أري إفمي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ئي إبشويس إن ني هيغومينوس نيم ني إبريس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يتيروس إن اورثوذكسوس نيم ني ذياكون.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب القمامصة والقسوس الأورثوذوكسيين و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الشمامسة",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إبروس إي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ئكساستي إيبرتون إيغومينون كي إبريس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "يتيرون كي ذياكونون كي إيبوذياكنون إبتا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل القمامصة والقسوس والشمامسة والإيبوذياكونيين",
+      "speaker": "الشماس"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-24-162",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "24"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-24-162-b1-ar-1",
+          "ar": "في مثل هذا اليوم من سنة 52 للشهداء (336م)، تنيَّح القديس أغابيطوس أسقف سينادا في فريجيَّة. وُلِدَ أغابيطوس في بلاد الكبادوك من والدين مسيحيين فربيَّاه على البِرّ والتقوى، ولما كبر كان يخدم النساك ويتعلم منهم العبادة والتقشف، كان ذلك في أيام دقلديانوس الكافر، فلما سمع الوالي بالقديس أغابيطوس استحضره كُرهاً وعيَّنه جندياً في الجيش، فلم يمنعه هذا من استمراره في النسك والعبادة بل ازداد في الفضيلة، ولما مات",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-snksar-24-162-b2-arCo-1",
+          "arCo": "بركة صلواتهما فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-24-162-b2-ar-1",
+          "ar": "وفيه أيضاً استشهد القديسان تيموثاوس من غزة ومتياس من قوص.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-snksar-24-162-b3-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "في مثل هذا اليوم من سنة 52 للشهداء",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(336م)،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تنيَّح القديس أغابيطوس أسقف سينادا في",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "فريجيَّة. وُلِدَ",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أغابيطوس في بلاد الكبادوك من والدين مسيحيين فربيَّاه على البِرّ والتقوى، ولما كبر كان يخدم النساك ويتعلم منهم العبادة والتقشف، كان ذلك في أيام دقلديانوس الكافر، فلما سمع الوالي بالقديس أغابيطوس استحضره كُرهاً وعيَّنه جندياً في الجيش، فلم يمنعه هذا من استمراره في",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "النسك",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "والعبادة بل ازداد في الفضيلة، ولما",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "مات",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً استشهد القديسان تيموثاوس من غزة ومتياس من قوص.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواتهما فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الشعب"
+    }
+  ]
+}

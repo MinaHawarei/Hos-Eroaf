@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح عيد الرسل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b1-ar-1",
+          "ar": "ابدأ باسم الإله",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b2-ar-1",
+          "ar": "المجد لإلهنا رب القوات",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b3-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b3-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b4-ar-1",
+          "ar": "فلنسبح الهنا القدوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-twzya-ayd-alrsl-mdayh-ayd-alrsl-9-b5-ar-1",
+          "ar": "ألحان التمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ابدأ باسم الإله",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "المجد لإلهنا رب القوات",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فلنسبح الهنا القدوس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ألحان التمجيد",
+      "speaker": null
+    }
+  ]
+}

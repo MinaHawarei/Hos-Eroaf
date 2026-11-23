@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-285",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يضع الكاهن يده على حافة الكأس ويمر بإصبعه على حافتها ويقول"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-285-b1-ar-1",
+          "ar": "باى ريتي أون بي كي أفوت مينينسا بيذيب ن ون أفئوطف إيفول خين أو إرب نيم أو موؤو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-285-b2-ar-1",
+          "ar": "وهكذا أيضاً الكأس بعد العشاء مزجها من خمر وماء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "باى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ريتي أون بي كي أفوت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مينينسا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بيذيب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "أفئوطف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "خين أو إرب نيم أو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "موؤو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "وهكذا أيضاً الكأس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "بعد العشاء مزجها",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "من خمر وماء",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b1-co-1",
+          "co": "أ بتشويس أو أورب ان غبرييل)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b1-ar-1",
+          "ar": "الأحد الأول (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b2-co-1",
+          "co": "تين تي ني إمبي شيري تيسموس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b2-ar-1",
+          "ar": "الأحد الثانى (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b3-co-1",
+          "co": "تين إتشيسي إمموخين أو إم إبشا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b3-ar-1",
+          "ar": "الأحد الثالث (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b4-co-1",
+          "co": "إيليصافيت إسميسي إن أوشيري)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179-b4-ar-1",
+          "ar": "الأحد الرابع (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الأحد الأول",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أ بتشويس أو أورب ان غبرييل)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الأحد الثانى",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "تين تي ني إمبي شيري تيسموس)",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الأحد الثالث",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "تين إتشيسي إمموخين أو إم إبشا)",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "الأحد الرابع",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "إيليصافيت إسميسي إن أوشيري)",
+      "speaker": null
+    }
+  ]
+}

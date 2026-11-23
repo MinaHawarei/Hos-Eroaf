@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-alktah-althamnh-ashr-99",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "القطعة الثامنة عشر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b1-co-1",
+          "co": "Ⲕⲁⲗⲱⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ: ⲁⲥϣⲱⲡⲓ ϧⲉⲛ ⲟⲩϥⲓⲣⲱⲟⲩϣ: ⲛ̀ϫⲉ ⲑⲏⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: Ϯⲙⲁⲅⲇⲁⲗⲓⲛⲏ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b1-ar-1",
+          "ar": "كان بالحقيقة، إهتمام القديسة، مريم المجدلية، حسناً.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b1-ar-2",
+          "ar": "كالوس خين أو ميثمى: أسثوبى خين أوفيروؤش: إنجى ثى إثؤاب ماريا: تى ماجدالينى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b2-co-1",
+          "co": "Ⲁⲥⲓ̀ ̀ ⲉⲡⲓⲙ̀ϩⲁⲩ : ϧⲉⲛ ⲫ̀ⲟⲩⲁⲓ ̀ ⲛⲧⲉ ⲛⲓⲥⲁⲃⲃⲁⲧⲟⲛ : ⲁⲥⲕⲱ ϯ ϧⲉⲛ ⲟⲩⲥ̀ⲡⲟⲩⲇⲏ : ̀ ⲛⲥⲁ Ⲧ̀̀ ⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲙ̀Ⲡ̀ϭ ⲟⲓⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b2-ar-1",
+          "ar": "في أحد السبوت، أتت إلى القبر، طالبة باجتهاد، قيامة الرب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-alktah-althamnh-ashr-99-b2-ar-2",
+          "ar": "أستى إيسبى إمهاف: خين إفؤاى إنتى نى ساف فاتون: أسكوتى خين أو إسبوذى: إنسا إت آناسطاسيس إم إبشويس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كان بالحقيقة، إهتمام القديسة، مريم المجدلية، حسناً.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "كالوس خين أو ميثمى: أسثوبى خين أوفيروؤش: إنجى ثى إثؤاب ماريا: تى ماجدالينى.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕⲁⲗⲱⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ: ⲁⲥϣⲱⲡⲓ ϧⲉⲛ ⲟⲩϥⲓⲣⲱⲟⲩϣ: ⲛ̀ϫⲉ ⲑⲏⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: Ϯⲙⲁⲅⲇⲁⲗⲓⲛⲏ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "في أحد السبوت، أتت إلى القبر، طالبة باجتهاد، قيامة الرب.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أستى إيسبى إمهاف: خين إفؤاى إنتى نى ساف فاتون: أسكوتى خين أو إسبوذى: إنسا إت آناسطاسيس إم إبشويس.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲁⲥⲓ̀ ̀ ⲉⲡⲓⲙ̀ϩⲁⲩ : ϧⲉⲛ ⲫ̀ⲟⲩⲁⲓ ̀ ⲛⲧⲉ ⲛⲓⲥⲁⲃⲃⲁⲧⲟⲛ : ⲁⲥⲕⲱ ϯ ϧⲉⲛ ⲟⲩⲥ̀ⲡⲟⲩⲇⲏ : ̀ ⲛⲥⲁ Ⲧ̀̀ ⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲙ̀Ⲡ̀ϭ ⲟⲓⲥ .",
+      "speaker": null
+    }
+  ]
+}

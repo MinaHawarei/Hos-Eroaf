@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alslyb-trtyb-khdmh-rfa-bkhwr-bakr-2",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ترتيب خدمة رفع بَخُور باكر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alslyb-trtyb-khdmh-rfa-bkhwr-bakr-2-b1-co-1",
+          "co": "، و ما يلائم من الذكصولوجيات الآدام الخاصة بالملائكة و القديسين، و مديح باكر آدام، ثم يصلون ختام الثيؤتوكيات الآدام (مراحمك يا إلهي)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alslyb-trtyb-khdmh-rfa-bkhwr-bakr-2-b1-ar-1",
+          "ar": "+ يصلي الشعب صلاة باكر (من الأجبية) + ثم يصلّون ذكصولوجية باكر آدام ثم يفتح الكاهن سِتر الهيكل و يكشف رأسه و يسجد أمام باب الهيكل المقدس و يضرب ميطانية نحو الكهنة الشركاء و الشمامسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "+ يصلي الشعب صلاة باكر (من الأجبية) + ثم يصلّون ذكصولوجية باكر آدام ثم يفتح الكاهن سِتر الهيكل و يكشف رأسه و يسجد أمام باب الهيكل المقدس و يضرب ميطانية نحو الكهنة الشركاء و الشمامسة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "، و ما يلائم من الذكصولوجيات الآدام الخاصة بالملائكة و القديسين، و مديح باكر آدام، ثم يصلون ختام الثيؤتوكيات الآدام (مراحمك يا إلهي)",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "القطعة الرومى الثالثة - لحن تين آناسطاسين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-b1-co-1",
+          "co": "Ⲧⲏⲛ ̀ Ⲁⲛⲁⲥⲧⲁⲥⲓⲛ ⲥⲟⲩ Ⲭ̀ ⲣⲓⲥⲧⲉ Ⲥⲱⲧⲏⲣ : ⲁⲅⲅⲉⲗⲓ ⲩⲙⲛⲟⲩⲥⲓⲛ ⲉⲛ ⲟⲩⲣⲁⲛⲓⲥ : ⲕⲉ ̀ ⲏⲙⲁⲥ ⲧⲟⲩⲥ ̀ ⲉⲡⲓ ⲅⲩⲥ ⲕⲁⲧⲁⲝⲓⲱⲥⲟⲛ : ⲉⲛ ⲕⲁⲑⲁⲣⲁ ⲕⲁⲣⲇⲓⲁ ⲥⲉ ⲇⲟⲝⲁⲍⲓⲛ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-b1-ar-1",
+          "ar": "أيها المسيح مخلصنا، أن الملائكة لا يزالون في السماء يسبحون قيامتك، ولذلك نضرع إليك فأهلنا، نحن الذين على الأرض، أن نكون ممجدين إياك بقلوب نقية أبداً.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-alktah-alrwma-althalthh-lhn-tyn-anastasy-205-b1-ar-2",
+          "ar": "تين أناسطاسين سو خريستي: سوتير انجيلي ايمنوسين ان اورانيس: كى ايماس توس ايبي جيس كاطا اكسيو سون: ان كاثارا كارذيا سى ذوكسازين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أيها المسيح مخلصنا، أن الملائكة لا يزالون في السماء يسبحون قيامتك، ولذلك نضرع إليك فأهلنا، نحن الذين على الأرض، أن نكون ممجدين إياك بقلوب نقية أبداً.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تين أناسطاسين سو خريستي: سوتير انجيلي ايمنوسين ان اورانيس: كى ايماس توس ايبي جيس كاطا اكسيو سون: ان كاثارا كارذيا سى ذوكسازين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲧⲏⲛ ̀ Ⲁⲛⲁⲥⲧⲁⲥⲓⲛ ⲥⲟⲩ Ⲭ̀ ⲣⲓⲥⲧⲉ Ⲥⲱⲧⲏⲣ : ⲁⲅⲅⲉⲗⲓ ⲩⲙⲛⲟⲩⲥⲓⲛ ⲉⲛ ⲟⲩⲣⲁⲛⲓⲥ : ⲕⲉ ̀ ⲏⲙⲁⲥ ⲧⲟⲩⲥ ̀ ⲉⲡⲓ ⲅⲩⲥ ⲕⲁⲧⲁⲝⲓⲱⲥⲟⲛ : ⲉⲛ ⲕⲁⲑⲁⲣⲁ ⲕⲁⲣⲇⲓⲁ ⲥⲉ ⲇⲟⲝⲁⲍⲓⲛ .",
+      "speaker": null
+    }
+  ]
+}

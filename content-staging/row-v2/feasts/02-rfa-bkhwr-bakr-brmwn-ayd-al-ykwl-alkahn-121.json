@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b1-ar-1",
+          "ar": "آرى إڤمڤيئ ي ذى اون بين نيب ان أؤون نيڤين إيتاڤ هو نهين نان إى إ ر بوميڤئى خين نين تيهو نيم نين ط و به إيتين إيرى إمموؤو إى إبشوى ها ر وك إبتشويس بيننوتى. نيئتاڤ إير شورب إن إنكوت ما إمطون نؤونى إتشونى ما طا لتشوؤ. چى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b2-ar-1",
+          "ar": "اذكر أيضاً يا سيدنا كل الذين أمرونا أن نذكرهم في تضرعاتنا وطلباتنا التي نرفعها إليك أيها الرب إلهنا . الذين سبقوا فرقدوا نيحهم المرضي إشفهم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b3-ar-1",
+          "ar": "إنثوك غار بي بين ا ونخ تيرو نيم بين ا وجاى تيرو نيم تين هلبيس تيرو نيم بين طالتشو تيرو نيم تين أناس ط اسيس تيرين ...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b4-ar-1",
+          "ar": "لأنك أنت حياتنا كلنا و خلاصنا كلنا و رجاؤنا كلنا و شفاؤنا كلنا وقيامتنا كلنا ...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b5-arCo-1",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b6-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b7-ar-1",
+          "ar": "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية وبعدها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b8-co-1",
+          "co": "ماروتشاسف)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-ykwl-alkahn-121-b8-ar-1",
+          "ar": "فى حضور الأسقف (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آرى إڤمڤيئ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ذى اون بين نيب ان أؤون نيڤين إيتاڤ هو نهين نان",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إى إ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ر بوميڤئى خين نين تيهو نيم نين ط",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "به إيتين إيرى إمموؤو إى إبشوى ها",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وك إبتشويس بيننوتى. نيئتاڤ إير شورب إن إنكوت ما إمطون نؤونى إتشونى ما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "طا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "لتشوؤ. چى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "اذكر أيضاً يا سيدنا كل الذين أمرونا أن نذكرهم في",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "تضرعاتنا وطلباتنا التي نرفعها إليك أيها الرب إلهنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "الذين سبقوا فرقدوا نيحهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "المرضي إشفهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "إنثوك غار بي بين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "ونخ تيرو نيم بين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "وجاى تيرو نيم تين هلبيس تيرو نيم بين طالتشو تيرو نيم تين أناس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "ط",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "اسيس تيرين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "...",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "لأنك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "أنت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "حياتنا كلنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "خلاصنا كلنا و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "رجاؤنا كلنا و شفاؤنا كلنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "وقيامتنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "كلنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "...",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية وبعدها",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 38,
+      "lang_type": "coptic",
+      "text": "ماروتشاسف)",
+      "speaker": "الشعب"
+    }
+  ]
+}

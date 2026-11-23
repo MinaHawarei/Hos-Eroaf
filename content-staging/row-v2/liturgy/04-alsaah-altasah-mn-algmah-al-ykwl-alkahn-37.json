@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-37",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-37-b1-co-1",
+          "co": "Ⲱ̀ ⲫⲍⲉ̀ⲧⲁϥϫⲉⲙ ;ⲡⲓ̀ⲙⲫ̀ⲙⲟⲩ 'ⲉⲛ ⲧ̀ϣⲁⲣϭ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ ϧ/ ; ⲉϧⲃⲍⲧⲉⲛ : 'ⲱⲧⲉⲃ ⲛ̀ⲛⲉⲛⲗⲟⲅⲓϣⲙⲟϣ ⲛ̀ϣⲱⲙⲁⲧⲓⲕⲟⲛ : ⲱ̀ⲡⲝϣ? ⲡⲉⲛⲛⲟⲩ’; ⲟ’’’ⲩⲟϧ ⲛⲁϧⲙⲉⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-37-b2-co-1",
+          "co": "أو في إيتاف جيم تيبي إم افمو خين إتساركس. إم إفناف إن أجب إبسيتي إثفيتين. خوتيب إننين لو جيسموس إنسوما تيكون. أوبي إخرستوس بين نوتي اووه ناهمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-37-b3-co-1",
+          "co": "يا من ذاق الموت بالجسد فـــي وقت الساعة التاسعة من أجلنا. آمت حواسنا الجسمانية أيها المسيح إلهنا ونجنا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲱ̀ ⲫⲍⲉ̀ⲧⲁϥϫⲉⲙ ;ⲡⲓ̀ⲙⲫ̀ⲙⲟⲩ 'ⲉⲛ ⲧ̀ϣⲁⲣϭ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ϧ/ ; ⲉϧⲃⲍⲧⲉⲛ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": ":",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "'ⲱⲧⲉⲃ ⲛ̀ⲛⲉⲛⲗⲟⲅⲓϣⲙⲟϣ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ⲛ̀ϣⲱⲙⲁⲧⲓⲕⲟⲛ : ⲱ̀ⲡⲝϣ? ⲡⲉⲛⲛⲟⲩ’; ⲟ’’’ⲩⲟϧ ⲛⲁϧⲙⲉⲛ.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أو في إيتاف جيم تيبي إم افمو خين إتساركس. إم إفناف إن أجب إبسيتي إثفيتين. خوتيب إننين لو جيسموس إنسوما تيكون. أوبي إخرستوس بين نوتي اووه ناهمين.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "يا من ذاق الموت بالجسد فـــي وقت الساعة التاسعة من أجلنا. آمت حواسنا الجسمانية أيها المسيح إلهنا ونجنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": "الكاهن"
+    }
+  ]
+}

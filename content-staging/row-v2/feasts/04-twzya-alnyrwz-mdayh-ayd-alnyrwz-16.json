@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مدائح عيد النيروز"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b1-ar-1",
+          "ar": "1- المجد لله في علاه ( يا رب ارفع غضبك عنا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b2-ar-1",
+          "ar": "2- المجد للمحسن لعبيده",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b3-ar-1",
+          "ar": "3-المجد للآب آب الرحمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b4-ar-1",
+          "ar": "ألحان التمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b5-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-alnyrwz-mdayh-ayd-alnyrwz-16-b5-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "1- المجد لله في علاه",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "يا رب ارفع غضبك عنا)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "2- المجد للمحسن لعبيده",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "3-المجد للآب آب الرحمة",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ألحان التمجيد",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

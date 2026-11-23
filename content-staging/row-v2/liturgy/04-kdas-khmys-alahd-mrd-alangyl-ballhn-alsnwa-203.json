@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل باللحن السنوى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b1-co-1",
+          "co": "Ⲡⲓⲥⲱⲙⲁ ⲛⲉⲙ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲁⲕ: ⲡⲉ ⲡ̀ϧⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ: ⲛⲉⲙ ϯⲇⲓⲁⲑⲓⲕⲏ ⲙ̀ⲃⲉⲣⲓ: ⲉ̀ⲧⲁⲕⲧⲏⲓⲥ ⲛ̀ⲛⲉⲕⲙⲁⲑⲏⲧⲏⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b1-ar-1",
+          "ar": "جسدك ودمك، هما لغفران خطايانا، و للعهد الجديد، الذى أعطيته لتلاميذك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b1-ar-2",
+          "ar": "بى سوما نيم بى إسنوف إنطاك: بى إبكو إيفول إنتى نين نوفى: نيم تى ذياثيكى إمفيرى: إيتيك تيس إن نيك ماثيتيس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b2-ar-1",
+          "ar": "إن صوفيا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b3-co-1",
+          "co": "Ⲁⲛⲉⲣ ⲡ̀ⲉⲙⲡ̀ϣⲁ ⲙ̀ⲡⲓϣ̀ϣⲏⲛ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ: ⲉⲑⲣⲉⲛⲟⲩⲱⲙ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ ⲡ̀ⲥⲱⲙⲁ ⲙ̀Ⲫϯ: ⲛⲉⲙ ⲡⲉϥⲥ̀ⲛⲟϥ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲟⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b3-ar-1",
+          "ar": "فإستحققنا شجرة الحياة، لنأكل منها، الذى هو جسد الله، و دمه الحقيقى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mrd-alangyl-ballhn-alsnwa-203-b3-ar-2",
+          "ar": "آن إير إب إبشا إم بى إششين إنتى إبؤنخ: إثرين أوؤم إيفول إنخيتف: إيتى فاى بى إبسوما إم إفنوتى: نيم بيف إسنوف إن آليثينوس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "جسدك ودمك، هما لغفران خطايانا، و للعهد الجديد، الذى أعطيته لتلاميذك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بى سوما نيم بى إسنوف إنطاك: بى إبكو إيفول إنتى نين نوفى: نيم تى ذياثيكى إمفيرى: إيتيك تيس إن نيك ماثيتيس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓⲥⲱⲙⲁ ⲛⲉⲙ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲁⲕ: ⲡⲉ ⲡ̀ϧⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ: ⲛⲉⲙ ϯⲇⲓⲁⲑⲓⲕⲏ ⲙ̀ⲃⲉⲣⲓ: ⲉ̀ⲧⲁⲕⲧⲏⲓⲥ ⲛ̀ⲛⲉⲕⲙⲁⲑⲏⲧⲏⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إن صوفيا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فإستحققنا شجرة الحياة، لنأكل منها، الذى هو جسد الله، و دمه الحقيقى.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "آن إير إب إبشا إم بى إششين إنتى إبؤنخ: إثرين أوؤم إيفول إنخيتف: إيتى فاى بى إبسوما إم إفنوتى: نيم بيف إسنوف إن آليثينوس .",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲁⲛⲉⲣ ⲡ̀ⲉⲙⲡ̀ϣⲁ ⲙ̀ⲡⲓϣ̀ϣⲏⲛ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ: ⲉⲑⲣⲉⲛⲟⲩⲱⲙ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ ⲡ̀ⲥⲱⲙⲁ ⲙ̀Ⲫϯ: ⲛⲉⲙ ⲡⲉϥⲥ̀ⲛⲟϥ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲟⲥ",
+      "speaker": null
+    }
+  ]
+}

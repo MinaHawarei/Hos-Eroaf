@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-wlmatha-ant-mslwb-hna-11",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ولماذا أنت مصلوب هنا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-wlmatha-ant-mslwb-hna-11-b1-ar-1",
+          "ar": "وأنا الخاطي            حّر اتباهى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وأنا الخاطي            حّر اتباهى",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-22-280",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-280-b1-arCo-1",
+          "arCo": "بركة صلواتهم فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-22-280-b1-ar-1",
+          "ar": "في هذا اليوم تُعيِّد الكنيسة بتذكار تكريس كنيسة الشهيدين قزمان ودميان وإخوتهما أنتيموس ولاونديوس وأبرابيوس وأمهم ثاؤدوتى الذين استشهدوا في عهد دقلديانوس وحفظ المؤمنين أجسادهم الطاهرة وبعد انقضاء زمان الاضطهاد تم تكريسها في مثل هذا اليوم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-280-b2-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "في هذا اليوم تُعيِّد الكنيسة بتذكار تكريس كنيسة الشهيدين قزمان ودميان وإخوتهما أنتيموس ولاونديوس وأبرابيوس وأمهم ثاؤدوتى الذين استشهدوا في عهد دقلديانوس وحفظ المؤمنين أجسادهم الطاهرة وبعد انقضاء زمان الاضطهاد تم تكريسها في مثل هذا اليوم.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواتهم فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

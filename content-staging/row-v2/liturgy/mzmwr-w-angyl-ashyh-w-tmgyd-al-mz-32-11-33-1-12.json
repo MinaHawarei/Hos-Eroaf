@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-32-11-33-1-12",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 32 : 11 ، 33 : 1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-32-11-33-1-12-b1-ar-1",
+          "ar": "5 مسرى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-32-11-33-1-12-b2-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-32-11-33-1-12-b3-co-1",
+          "co": "افرحوا أيها الصديقون بالرب وتهللوا، للمستقيمين ينبغي التسبيح، من أجل هذا ي بتهل إليك، كل ال قديسين فى أوان مستقيم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-32-11-33-1-12-b4-ar-1",
+          "ar": "فى حضور الأسقف (فليرفعوه)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "5",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مسرى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "افرحوا أيها الصديقون بالرب وتهللوا، للمستقيمين ينبغي التسبيح، من أجل هذا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "بتهل إليك، كل ال",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "قديسين",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "فى أوان مستقيم.",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

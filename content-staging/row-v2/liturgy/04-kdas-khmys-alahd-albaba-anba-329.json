@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-albaba-anba-329",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "البابا أنبا (…)"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-albaba-anba-329-b1-ar-1",
+          "ar": "صلوا من أجل رئيس كهنتنا البابا أنبا (…)بابا وبطريرك ورئيس أساقفة المدينة العظمي الإسكندرية وسائر أساقفتنا الأرثوذكسيين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-albaba-anba-329-b2-ar-1",
+          "ar": "بطريارشيس بابا آ ف ا (…)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-albaba-anba-329-b3-ar-1",
+          "ar": "إبروس إي ف ئكساستي إيبرتو أرشي إيريئوس إيمون بابا آ ف ا (…) بابا كي باطريارخو يك أرشي إبيسكوبوتيس ميغالو بوليئوس آليكساندرياس كي طون أورثوذوكسون إيمون إبيسكوبون .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل رئيس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "كهنتنا البابا أنبا (…)بابا وبطريرك ورئيس أساقفة المدينة العظمي الإسكندرية وسائر أساقفتنا الأرثوذكسيين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بطريارشيس بابا آ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ا (…)",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إبروس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ئكساستي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إيبرتو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "أرشي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إيريئوس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إيمون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "بابا آ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ا (…) بابا كي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "باطريارخو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "يك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "أرشي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إبيسكوبوتيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "ميغالو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "بوليئوس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "آليكساندرياس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "كي طون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "أورثوذوكسون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "إيمون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "إبيسكوبون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشماس"
+    }
+  ]
+}

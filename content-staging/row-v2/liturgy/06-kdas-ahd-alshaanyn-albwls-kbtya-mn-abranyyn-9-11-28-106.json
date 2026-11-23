@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-albwls-kbtya-mn-abranyyn-9-11-28-106",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس قبطياً من عبرانيين 9 : 11 - 28"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-albwls-kbtya-mn-abranyyn-9-11-28-106-b1-co-1",
+          "co": "Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲇⲉ ⲉ̀ⲧⲁϥⲓ̀ Ⲡⲓⲁⲣϧⲏⲉ̀ⲣⲉⲩⲥ ⲛ̀ⲧⲉ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ⲉⲑⲛⲁϣⲱⲡⲓ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ϯⲛⲓϣϯ ⲛ̀ⲥ̀ⲕⲏⲛⲏ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-albwls-kbtya-mn-abranyyn-9-11-28-106-b1-ar-1",
+          "ar": "وَأَمَّا الْمَسِيحُ، وَهُوَ قَدْ جَاءَ رَئِيسَ كَهَنَةٍ لِلْخَيْرَاتِ الْعَتِيدَةِ، فَبِالْمَسْكَنِ الأَعْظَمِ وَالأَكْمَلِ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-albwls-kbtya-mn-abranyyn-9-11-28-106-b1-ar-2",
+          "ar": "بيخرستوس ذيه إيت اف إى بى أرشى إيريفس انتيه نى أغاثون ايثناشوبى ايفول هيتين تى نيشتى إن إسكينى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وَأَمَّا الْمَسِيحُ، وَهُوَ قَدْ جَاءَ رَئِيسَ كَهَنَةٍ لِلْخَيْرَاتِ الْعَتِيدَةِ، فَبِالْمَسْكَنِ الأَعْظَمِ وَالأَكْمَلِ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بيخرستوس ذيه إيت اف إى بى أرشى إيريفس انتيه نى أغاثون ايثناشوبى ايفول هيتين تى نيشتى إن إسكينى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲇⲉ ⲉ̀ⲧⲁϥⲓ̀ Ⲡⲓⲁⲣϧⲏⲉ̀ⲣⲉⲩⲥ ⲛ̀ⲧⲉ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ⲉⲑⲛⲁϣⲱⲡⲓ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ϯⲛⲓϣϯ ⲛ̀ⲥ̀ⲕⲏⲛⲏ",
+      "speaker": null
+    }
+  ]
+}

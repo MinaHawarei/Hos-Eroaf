@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "العظة\u000bيقول الكاهن الجديد العظة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225-b1-ar-1",
+          "ar": "الخمس أواشي الصغار",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-alazhykwl-alkahn-algdyd-alazh-225-b2-co-1",
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكرⲐ أبانا الذى فى السموات...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الخمس أواشي الصغار",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكرⲐ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبانا الذى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "فى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "السموات...",
+      "speaker": "الكاهن"
+    }
+  ]
+}

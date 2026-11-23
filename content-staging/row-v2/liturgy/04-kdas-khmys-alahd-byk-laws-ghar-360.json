@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-byk-laws-ghar-360",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بيك لاؤس غار"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-byk-laws-ghar-360-b1-arCo-1",
+          "arCo": "ك إى إفيوت نيماك إڤجو إمموس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-byk-laws-ghar-360-b1-ar-1",
+          "ar": "بي ـ ك لاؤس غار نيم تيك إككليسيا سي تيهو إيروك أووه إيڤول هي ت و ت :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-byk-laws-ghar-360-b2-ar-1",
+          "ar": "شعب ُ ك َ وكنيستك َ يطلبون َ إليك َ وبك َ إلى الآب معك َ قائلين :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ـ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ك لاؤس غار",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نيم تيك إككليسيا سي تيهو إيروك أووه إيڤول هي",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "ك إى إفيوت نيماك إڤجو إمموس",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "شعب",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ك",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "وكنيستك",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "يطلبون",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إليك",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "وبك",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إلى الآب معك",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "قائلين",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    }
+  ]
+}

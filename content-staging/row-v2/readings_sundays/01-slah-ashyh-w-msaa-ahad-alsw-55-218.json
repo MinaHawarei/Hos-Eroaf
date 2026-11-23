@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-slah-ashyh-w-msaa-ahad-alsw-55-218",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "55"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-55-218-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-55-218-b2-co-1",
+          "co": "اسْتَمِعْ صَلاتي وتضرعي وأنصت إلى دُمُوعي ولا تسكُت عني. لأنِّي أنا غريبٌ على الأرض ومجتازٌ مِثلُ جَميع آبائي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-55-218-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اسْتَمِعْ صَلاتي وتضرعي وأنصت إلى دُمُوعي ولا تسكُت عني. لأنِّي أنا غريبٌ على الأرض ومجتازٌ مِثلُ جَميع آبائي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

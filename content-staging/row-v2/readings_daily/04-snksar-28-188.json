@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-28-188",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "28"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-28-188-b1-ar-1",
+          "ar": "في مثل هذا اليوم تم نقل أعضاء القديس تاوضروس ( تادرس ) المشرقي الشهيد. وذلك أنه بعد أن استشهد القديس بالموت حرقاً، في مدينة أماسيا عاصمة إقليم البنطس بآسيا الصغرى سنة 306 م. وبعد أن استقرَّت الأحوال وصدر منشور الإمبراطور قسطنطين الذي بموجبه أُعطيت الحرية الدينية للمسيحيين، شاءت العناية الإلهية أن يُنقَل جسد هذا الشهيد العظيم إلى مدينة نيصص، حيث",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-28-188-b2-arCo-1",
+          "arCo": "بركة صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-28-188-b2-ar-1",
+          "ar": "بُنيت له كنيسة باسمه، وظهرت من جسده عجائب وآيات كثيرة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-28-188-b3-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "في",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مثل هذا اليوم تم نقل أعضاء القديس تاوضروس ( تادرس ) المشرقي الشهيد. وذلك أنه بعد أن استشهد القديس بالموت حرقاً، في مدينة أماسيا عاصمة إقليم البنطس بآسيا الصغرى سنة 306 م. وبعد أن استقرَّت الأحوال وصدر منشور الإمبراطور قسطنطين الذي بموجبه أُعطيت الحرية الدينية للمسيحيين، شاءت العناية الإلهية أن يُنقَل جسد هذا الشهيد العظيم إلى مدينة نيصص،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "حيث",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بُنيت له كنيسة باسمه، وظهرت من جسده عجائب وآيات كثيرة.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

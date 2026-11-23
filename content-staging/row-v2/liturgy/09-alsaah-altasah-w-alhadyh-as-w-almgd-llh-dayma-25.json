@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-w-almgd-llh-dayma-25",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-w-almgd-llh-dayma-25-b1-co-1",
+          "co": "فى الهيكل و يقولون أوصنا لابن داود تقمقموا . و قالوا له أما تسمع ما يقول هؤلاء . فقال لهم يسوع نعم . أما قرأتم قط فى الكتب أن من أفواه الأطفال و الرضعان هيأت سبحاً. ثم تركهم و خرج خارج المدينة إلى بيت عنيا و بات هناك .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فى الهيكل و يقولون أوصنا لابن داود تقمقموا . و قالوا له أما تسمع ما يقول هؤلاء . فقال لهم يسوع نعم . أما قرأتم قط فى الكتب أن من أفواه الأطفال و الرضعان هيأت سبحاً. ثم تركهم و خرج خارج المدينة إلى بيت عنيا و بات هناك",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    }
+  ]
+}

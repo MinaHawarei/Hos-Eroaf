@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه السلام الصغيرة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-b1-arCo-1",
+          "arCo": "إفميفئي إبشويس إنتي هيريني إنتي  تيك أوى إم مافتس إثؤواب إن كاثوليكي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-b1-ar-1",
+          "ar": "آري إن آبوسطوليكي إن إككليسيا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "awshyh-alslam-alsghyrh-awshyh-alslam-alsghyrh-1-b2-ar-1",
+          "ar": "أذكر يا رب سلام كنيستك الواحدة الوحيدة المقدسة الجامعة الرسولية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آري",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "آبوسطوليكي إن إككليسيا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "إفميفئي إبشويس إنتي هيريني إنتي  تيك أوى إم مافتس إثؤواب إن كاثوليكي",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أذكر",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يا رب سلام كنيستك",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الواحدة الوحيدة المقدسة الجامعة الرسولية",
+      "speaker": null
+    }
+  ]
+}

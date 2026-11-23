@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-fa-wgwd-alaskf-393",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "فى وجود الأسقف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-fa-wgwd-alaskf-393-b1-ar-1",
+          "ar": "و شريكه فى الخدمة (الرَّسوليَّة) أبانا الأسقف أنبا (...)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-fa-wgwd-alaskf-393-b1-ar-2",
+          "ar": "نيم بيف كيه إشفير إن ليطورغوس بين يوت إن إيبيسكوبوس أڤا (...)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و شريكه فى الخدمة (الرَّسوليَّة) أبانا الأسقف أنبا (...)",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نيم بيف كيه إشفير إن ليطورغوس بين يوت إن إيبيسكوبوس أڤا (...)",
+      "speaker": null
+    }
+  ]
+}

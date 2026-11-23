@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-56",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-56-b1-co-1",
+          "co": "حيثما دخل الى قرى او مدن او المزارع كانوا ي ضعو ن المرضى في الاسواق و كانوا ي طلبو ن اليه ان يلمسوا و لو هدب ثوبه فكان كل الذين يلمسونه يشفون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-56-b2-ar-1",
+          "ar": "عودة لعشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "حيثما دخل الى قرى او مدن او",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "المزارع",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "كانوا ي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ضعو",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ن",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "المرضى في الاسواق و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "كانوا ي",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "طلبو",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "ن",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "اليه ان يلمسوا و لو هدب ثوبه",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "فكان كل الذين يلمسونه يشفون.",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "عودة لعشية",
+      "speaker": null
+    }
+  ]
+}

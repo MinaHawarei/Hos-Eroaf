@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة النبوات قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3-b1-co-1",
+          "co": "̀ Ⲉⲃⲟⲗ ϧⲉⲛ ⲑ̀ ⲣⲓⲛⲟⲓ ̀ ⲛⲧⲉ Ⲓⲉⲣⲉⲙⲓⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ̀ ⲉⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ: ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ̀ ⲁⲙⲏⲛ ⲉϥϫⲱ ̀ ⲙⲙⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3-b1-arCo-1",
+          "arCo": "النبي، بركته المقدسة تكون معنا آمين، صارخاً قائلاً:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3-b1-arCo-2",
+          "arCo": "إثؤواب : شوبي نيمان آمين إفجو إمموس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3-b1-ar-1",
+          "ar": "من مراثي أرميا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-mkdmh-alnbwat-kbtya-3-b1-ar-2",
+          "ar": "إيڤول خين إثريني إنتيه يريمياس بي إبروفيتيس : إيريه بيف إسمو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "من مراثي أرميا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيڤول خين إثريني إنتيه يريمياس بي إبروفيتيس : إيريه بيف إسمو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "النبي، بركته المقدسة تكون معنا آمين، صارخاً قائلاً:",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب : شوبي نيمان آمين إفجو إمموس.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "̀ Ⲉⲃⲟⲗ ϧⲉⲛ ⲑ̀ ⲣⲓⲛⲟⲓ ̀ ⲛⲧⲉ Ⲓⲉⲣⲉⲙⲓⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ̀ ⲉⲣⲉⲡⲉϥⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ: ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ̀ ⲁⲙⲏⲛ ⲉϥϫⲱ ̀ ⲙⲙⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

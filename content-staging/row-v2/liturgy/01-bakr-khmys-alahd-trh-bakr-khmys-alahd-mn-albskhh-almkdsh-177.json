@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-trh-bakr-khmys-alahd-mn-albskhh-almkdsh-177",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طرح باكر خميس العهد من البصخة المقدسة"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-trh-bakr-khmys-alahd-mn-albskhh-almkdsh-177-b1-co-1",
+          "co": "يوم الفصح قد اقترب يا سيدنا عرفنا المكان الذى نعده لك. قال التلاميذ للمعلم أنت هو فصحنا يا يسوع المسيح، فأرسل اثنين من تلاميذه الصفا ويوحنا وقال لهماⲐ قوما وامضيا إلى هذه المدينة فتجدان رجلا حاملا جرة ماء. اذا مشى سيرا أنتما خلفه إلى الموضع الذى يدخل اليه. فقولا لصاحب البيت يقول المعلم أين المكان الذى أكمل فيه الفصح فذاك يريكما علية فوقانية خالية مفروشة. اعدا الفصح فى ذلك الموضع وهكذا صنعا كما قال الرب. ϧ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-trh-bakr-khmys-alahd-mn-albskhh-almkdsh-177-b2-co-1",
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا (مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "يوم الفصح قد اقترب يا سيدنا عرفنا المكان الذى نعده لك. قال التلاميذ للمعلم أنت هو فصحنا يا يسوع المسيح، فأرسل اثنين من تلاميذه الصفا ويوحنا وقال لهماⲐ قوما وامضيا إلى هذه المدينة فتجدان رجلا حاملا جرة ماء. اذا مشى سيرا أنتما خلفه إلى الموضع الذى يدخل اليه. فقولا لصاحب البيت يقول المعلم أين المكان الذى أكمل فيه الفصح فذاك يريكما علية فوقانية خالية مفروشة. اعدا الفصح فى ذلك الموضع وهكذا صنعا كما قال الرب.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ϧ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "(مرد بحرى) المسيح مخلصنا جاء وتألم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "عنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "لكى بآلامه يخلصنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "رحمته",
+      "speaker": "الشعب"
+    }
+  ]
+}

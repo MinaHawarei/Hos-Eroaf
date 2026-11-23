@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يا قاتلة الانبياء. هذا ليس نبي لكنه إله ودمه يمحى الاثام ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ya-katlh-alanbyaa-htha-lys-nby-lknh-alh-106-b1-co-1",
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا (مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "(مرد بحرى) المسيح مخلصنا جاء وتألم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "عنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "لكى بآلامه يخلصنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "رحمته",
+      "speaker": null
+    }
+  ]
+}

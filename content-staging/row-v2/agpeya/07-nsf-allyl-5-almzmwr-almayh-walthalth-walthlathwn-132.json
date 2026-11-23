@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-5-almzmwr-almayh-walthalth-walthlathwn-132",
+  "family": "agpeya",
+  "type": "reading",
+  "titles": {
+    "ar": "(5) المزمور المائة والثالث والثلاثون"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-5-almzmwr-almayh-walthalth-walthlathwn-132-b1-ar-1",
+          "ar": "ها باركوا الربَّ يا عبيدَ الرب، القائمين في بيت الرب في ديار إلهنا. في الليالي ارفعوا أيديكم إلى القدس وباركوا الرب. يبارككم الرب من صهيون الذي خلق السماء والأرض .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-5-almzmwr-almayh-walthalth-walthlathwn-132-b2-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-5-almzmwr-almayh-walthalth-walthlathwn-132-b3-ar-1",
+          "ar": "مزامير الخدمة الثالثة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-5-almzmwr-almayh-walthalth-walthlathwn-132-b4-ar-1",
+          "ar": "انجيل الخدمة الثالثة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ها باركوا الربَّ يا عبيدَ الرب، القائمين في بيت الرب في ديار إلهنا. في الليالي ارفعوا أيديكم إلى القدس وباركوا الرب. يبارككم الرب من صهيون الذي خلق السماء والأرض",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "مزامير الخدمة الثالثة",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "انجيل الخدمة الثالثة",
+      "speaker": null
+    }
+  ]
+}

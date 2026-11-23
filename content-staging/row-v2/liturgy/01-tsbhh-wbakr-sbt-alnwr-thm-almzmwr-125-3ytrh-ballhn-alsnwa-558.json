@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم المزمور 125: 3\u000bيطرح باللحن السنوى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-b1-ar-1",
+          "ar": "حينئذ امتلأ فمنا فرحاً ولساننا تهليلاً، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-b2-ar-1",
+          "ar": "توتى رون أفموه إن راشى أووه بين لاس خين أوثيليل: توتى إﭪ إيجوس خين نى إثنوس: ﭼـى آ إبشويس تاشى إيرى نيموؤ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-thm-almzmwr-125-3ytrh-ballhn-alsnwa-558-b3-co-1",
+          "co": "Ⲧⲟⲧⲉ ⲣⲱⲛ ⲁϥⲙⲟϩ ⲛ̀ⲣⲁϣⲓ ⲟⲩⲟϩ ⲡⲉⲛⲗⲁⲥ ϧⲉⲛ ⲟⲩⲑⲉⲗⲏⲗ: ⲧⲟⲧⲉ ⲉⲩⲉ̀ϫⲟⲥ ϧⲉⲛ ⲛⲓⲉⲑⲛⲟⲥ: ϫⲉ ⲁ Ⲡ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲱⲟⲩ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "حينئذ امتلأ فمنا فرحاً ولساننا تهليلاً، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "توتى رون أفموه إن راشى أووه بين لاس خين أوثيليل: توتى إﭪ إيجوس خين نى إثنوس: ﭼـى آ إبشويس تاشى إيرى نيموؤ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲧⲟⲧⲉ ⲣⲱⲛ ⲁϥⲙⲟϩ ⲛ̀ⲣⲁϣⲓ ⲟⲩⲟϩ ⲡⲉⲛⲗⲁⲥ ϧⲉⲛ ⲟⲩⲑⲉⲗⲏⲗ: ⲧⲟⲧⲉ ⲉⲩⲉ̀ϫⲟⲥ ϧⲉⲛ ⲛⲓⲉⲑⲛⲟⲥ: ϫⲉ ⲁ Ⲡ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲱⲟⲩ",
+      "speaker": null
+    }
+  ]
+}

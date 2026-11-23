@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-ywm-alathny-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-58",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-58-b1-arCo-1",
+          "arCo": "إكليروس نيم نى إثؤواب تيرو إنتاك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-58-b1-ar-1",
+          "ar": "موى نؤو نيمان إن أو ميروس نيم أو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-58-b2-arCo-1",
+          "arCo": "كيريى ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-ywm-alathny-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-58-b3-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "موى نؤو نيمان",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إن أو ميروس نيم أو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "إكليروس نيم نى إثؤواب تيرو إنتاك.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    }
+  ]
+}

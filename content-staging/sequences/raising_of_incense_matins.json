@@ -1,0 +1,104 @@
+{
+  "id": "raising_of_incense_matins",
+  "title_ar": "رفع بخور باكر",
+  "service_type": "incense",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": "01-alsaah-althalthh-slah-alshkr-3",
+      "label_ar": "صلاة الشكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "opening"
+    },
+    {
+      "position": 2,
+      "unit_id": "01-ashyh-29-mn-kl-shhr-kbty-arbaa-alnakws-23",
+      "label_ar": "أرباع الناقوس لباكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "hymns"
+    },
+    {
+      "position": 3,
+      "unit_id": null,
+      "label_ar": "أوشية المرضى (أيام الأسبوع)",
+      "orderSource": "library",
+      "status": "missing",
+      "section": "litanies",
+      "conditions": {
+        "days": [
+          "الاثنين",
+          "الثلاثاء",
+          "الأربعاء",
+          "الخميس",
+          "الجمعة",
+          "السبت"
+        ]
+      },
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
+    },
+    {
+      "position": 4,
+      "unit_id": null,
+      "label_ar": "أوشية القرابين (أيام الآحاد والأعياد)",
+      "orderSource": "library",
+      "status": "missing",
+      "section": "litanies",
+      "conditions": {
+        "days": [
+          "الأحد"
+        ]
+      },
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
+    },
+    {
+      "position": 5,
+      "unit_id": "01-ashyh-29-mn-kl-shhr-kbty-khtam-althkswlwgyat-113",
+      "label_ar": "الذكصولوجيات لباكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "doxologies"
+    },
+    {
+      "position": 6,
+      "unit_id": null,
+      "label_ar": "أوشية الإنجيل لباكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "gospel",
+      "conditions": {
+        "type": "litany_gospel"
+      }
+    },
+    {
+      "position": 7,
+      "unit_id": null,
+      "label_ar": "مزمور وإنجيل باكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "lectionary",
+      "conditions": {
+        "type": "lectionary_matins"
+      }
+    },
+    {
+      "position": 8,
+      "unit_id": "05-alnwm-bda-kanwn-alayman-48",
+      "label_ar": "قانون الإيمان",
+      "orderSource": "library",
+      "status": "available",
+      "section": "creed"
+    },
+    {
+      "position": 9,
+      "unit_id": null,
+      "label_ar": "ختام باكر والتحليل",
+      "orderSource": "library",
+      "status": "missing",
+      "section": "dismissal",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
+    }
+  ]
+}

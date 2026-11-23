@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-ashyh-akhr-rba-mn-althywtwkyh-358",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "آخر رُبع من الثيؤطوكية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-ashyh-akhr-rba-mn-althywtwkyh-358-b1-co-1",
+          "co": "Ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: ϧⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥϫⲉⲙ ϩ̀ⲙⲟⲧ: ϧⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥⲙⲉⲥ Ⲡ̅ϧ̅ⲥ: ⲟⲩⲟϩ Ⲡ̅ⲟ̅ⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-ashyh-akhr-rba-mn-althywtwkyh-358-b1-ar-1",
+          "ar": "السلام لكِ يا ممتلئة نعمة ، السلام لكِ يا من وجدتِ نعمة ، السلام لكِ يا من ولدتِ المسيح ، الرب معكِ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alsbt-ashyh-akhr-rba-mn-althywtwkyh-358-b1-ar-2",
+          "ar": "شيريه ثي إثميه إن إهموت: شيريه ثي إيطاس چيم إهموت: شيريه ثي إيطاس ميس بخرستوس: أووه إبشويس شوب نيه ميه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "السلام لكِ يا ممتلئة نعمة ، السلام لكِ يا من وجدتِ نعمة ، السلام لكِ يا من ولدتِ المسيح ، الرب معكِ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شيريه ثي إثميه إن إهموت: شيريه ثي إيطاس چيم إهموت: شيريه ثي إيطاس ميس بخرستوس: أووه إبشويس شوب نيه ميه.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: ϧⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥϫⲉⲙ ϩ̀ⲙⲟⲧ: ϧⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥⲙⲉⲥ Ⲡ̅ϧ̅ⲥ: ⲟⲩⲟϩ Ⲡ̅ⲟ̅ⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-1-136",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-1-136-b1-co-1",
+          "co": "من مزامير ِ أبينا داود النبى بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-1-136-b2-co-1",
+          "co": "اللهُ ظَاهِرٌ في اليهوُديَةِ، وعَظِيمٌ هو اسمُهُ في إسْرَائيلَ. صَارَ مُوضِعَهُ بسلام ومَسكَنُهُ في صِهْيَوْنَ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-brmwn-ayd-al-1-136-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد المزمور ( فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من مزامير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ِ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبينا داود النبى بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "اللهُ ظَاهِرٌ في اليهوُديَةِ، وعَظِيمٌ هو اسمُهُ في إسْرَائيلَ. صَارَ مُوضِعَهُ بسلام ومَسكَنُهُ في صِهْيَوْنَ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

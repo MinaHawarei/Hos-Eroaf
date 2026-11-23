@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-dkhwl-almsyh-ard-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-116",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد دخول المسيح أرض مصر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-116-b1-co-1",
+          "co": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ : Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ̀ ⲉϧⲟⲩⲛ ̀ ⲉⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭ ⲏⲙⲓ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-116-b1-arCo-1",
+          "arCo": "الليلويا الليلويا، يسوع المسيح ابن الله، دخل إلي أرض مصر، الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-mrd-mzmwr-ayd-dkhwl-almsyh-ard-msr-116-b1-arCo-2",
+          "arCo": "الليلويا الليلويا: إيسوس بخرستوس  إبشيري إم إفنوتي: أفئي إيخون إى إبكاهي إن كيمي: الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا، يسوع المسيح ابن الله، دخل إلي أرض مصر، الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: إيسوس بخرستوس  إبشيري إم إفنوتي: أفئي إيخون إى إبكاهي إن كيمي: الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ : Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ̀ ⲉϧⲟⲩⲛ ̀ ⲉⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭ ⲏⲙⲓ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ",
+      "speaker": null
+    }
+  ]
+}

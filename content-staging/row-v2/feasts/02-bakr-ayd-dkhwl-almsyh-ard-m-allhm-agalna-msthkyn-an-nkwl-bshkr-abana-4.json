@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "اللهم اجعلنا مستحقين أن نقول بشكر: أبانا الذى فى السموات..."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-b1-co-1",
+          "co": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-b1-ar-1",
+          "ar": "بالمسيح يسوع ربنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-dkhwl-almsyh-ard-m-allhm-agalna-msthkyn-an-nkwl-bshkr-abana-4-b1-ar-2",
+          "ar": "خين بخرستوس إيسوس بين تشويس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بالمسيح يسوع ربنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "خين بخرستوس إيسوس بين تشويس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+      "speaker": null
+    }
+  ]
+}

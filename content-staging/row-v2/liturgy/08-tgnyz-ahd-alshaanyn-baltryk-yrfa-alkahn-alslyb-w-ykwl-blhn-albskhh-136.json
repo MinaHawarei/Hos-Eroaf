@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "يرفع الكاهن الصليب و يقول بلحن البصخة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-b1-co-1",
+          "co": "Ⲫ̀ⲛⲟⲩϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-b2-co-1",
+          "co": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-b3-co-1",
+          "co": "إفنوتى ناى نان ثى شو ناى إيرون أري ه أو ناى نيمان خين تيك ميت أورو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-yrfa-alkahn-alslyb-w-ykwl-blhn-albskhh-136-b4-ar-1",
+          "ar": "كيريليسون 12 مرة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲫ̀ⲛⲟⲩϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إفنوتى ناى نان ثى شو ناى إيرون أري",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "أو ناى نيمان خين تيك ميت أورو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "كيريليسون 12 مرة",
+      "speaker": "الكاهن"
+    }
+  ]
+}

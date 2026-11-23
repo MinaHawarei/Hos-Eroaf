@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshmas-344",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-344-b1-ar-1",
+          "ar": "ط ب ه إيجين ني آإيرإنتي إتفي نيم ني كاربوس إنتي إبكاهي نيم فاي إششين نيم فاني ما إن ألولي نيم إششين نيقين إنريفتي كاربوس إيتخين تي أى كومبني تيرس هينا إنتي بي إخرستوس بين نوتي إزمو إيروؤو إنتيف جوك إيقول خين أو هيريني أتشني إمكاه إنتيف كانين نوفي نان إي ف ول",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-344-b2-ar-1",
+          "ar": "أطلبوا عن أهوية السماء وثمرات الأرض وال ش جر والكروم وكل شجرة مثمرة في كل المسكونة لكي يباركها المسيح إلهنا و يكملها سالمة بغير آفة ويغفر لنا خطايانا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ط",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ب",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ه إيجين ني آإيرإنتي إتفي نيم ني كاربوس إنتي إبكاهي نيم فاي إششين نيم فاني ما إن ألولي نيم إششين نيقين إنريفتي كاربوس إيتخين تي أى كومبني تيرس هينا إنتي بي إخرستوس بين نوتي إزمو إيروؤو إنتيف جوك إيقول خين أو هيريني أتشني إمكاه إنتيف كانين نوفي نان إي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ول",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أطلبوا عن أهوية",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "السماء وثمرات الأرض",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "وال",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ش",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "جر والكروم وكل شجرة مثمرة في كل المسكونة لكي يباركها المسيح إلهنا و",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "يكملها سالمة بغير آفة ويغفر لنا خطايانا",
+      "speaker": null
+    }
+  ]
+}

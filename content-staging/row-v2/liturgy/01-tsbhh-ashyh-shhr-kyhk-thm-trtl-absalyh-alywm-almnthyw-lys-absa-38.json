@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم تُرتل إبصالية اليوم المنتهي\u000bو ليس إبصالية اليوم التالي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ̅ⲁ̅ⲗ. Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩϯ ⲡⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: بي أو أُووفا بيَن نوتي بىَ: الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-ashyh-shhr-kyhk-thm-trtl-absalyh-alywm-almnthyw-lys-absa-38-b1-ar-1",
+          "ar": "هلليلويا، هلليلويا. المجد لإلهنا هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا، هلليلويا. المجد لإلهنا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: بي أو أُووفا بيَن نوتي بىَ: الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ̅ⲁ̅ⲗ. Ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩϯ ⲡⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+      "speaker": null
+    }
+  ]
+}

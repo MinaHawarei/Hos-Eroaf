@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b1-arCo-1",
+          "arCo": "إشليل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b2-ar-1",
+          "ar": "صــــــل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b3-ar-1",
+          "ar": "إبي بروس إڤشي إسطاثيتي ه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b4-ar-1",
+          "ar": "للصلاة قفوا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b5-arCo-1",
+          "arCo": "إيريني باس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b5-ar-1",
+          "ar": "ي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b6-ar-1",
+          "ar": "السلام للكل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b7-arCo-1",
+          "arCo": "كيطو إبنيڤما ت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b7-ar-1",
+          "ar": "ي سو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-ykwl-alkahn-199-b8-ar-1",
+          "ar": "ولروحِك ( أيضاً )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إشليل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "صــــــل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إبي بروس إڤشي إسطاثيتي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "للصلاة قفوا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو إبنيڤما ت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ولروحِك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "أيضاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    }
+  ]
+}

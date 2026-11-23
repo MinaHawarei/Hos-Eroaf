@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثالثة-مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-b1-co-1",
+          "co": "يتصيدون على نفس الصديق ويلقون إلى الحكم دم زكي. وسيكافئهم بإثمهم وشرهم ويبيدهم الرب إلهي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-b2-co-1",
+          "co": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (متي) البشير بركته علينا آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-arba-35-b3-co-1",
+          "co": "من مزامير أبينا داود النبى، بركته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "يتصيدون على نفس الصديق ويلقون إلى الحكم دم زكي. وسيكافئهم بإثمهم وشرهم ويبيدهم الرب إلهي.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ليتراءف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (متي) البشير بركته علينا آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "من مزامير أبينا داود النبى، بركته على جميعنا",
+      "speaker": null
+    }
+  ]
+}

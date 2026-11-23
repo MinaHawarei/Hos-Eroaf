@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-26",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 130: 1 ومزمور 142 : 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-26-b1-ar-1",
+          "ar": "من الاعماق صرخت اليك يا رب. يا رب استمع صوتي... أخرج من الحبس نفسى، لكى أشكر اسمك يا رب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "من الاعماق صرخت اليك يا رب. يا رب استمع صوتي...",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أخرج من الحبس نفسى، لكى أشكر اسمك يا رب.",
+      "speaker": null
+    }
+  ]
+}

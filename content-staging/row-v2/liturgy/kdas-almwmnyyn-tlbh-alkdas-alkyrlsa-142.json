@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-tlbh-alkdas-alkyrlsa-142",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طلبة القداس الكيرلسى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-tlbh-alkdas-alkyrlsa-142-b1-ar-1",
+          "ar": "لكي يكونا لنا نحن جميعاً المتناولين منهما ، ايماناً بغير فحص ، ومحبة بغير رياء. وصبراً كاملاً ورجاء ثابتاً. وإيماناً وسهراً ، وعافية وفرحاً. وتجديدً للنفس والجسد والروح ، ومجداً لأسمك القدوس. وشركة في الحياة الأبدية ، وعدم الفساد ، وغفراناً للخطايا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-tlbh-alkdas-alkyrlsa-142-b2-ar-1",
+          "ar": "حل المربوطين ، خلص الذين في الشدائد الجياع اشبعهم، صغيري القلوب عزهم. الساقطين أقمهم ، القيام ثبتهم الضالين ردهم ، ادخلهم جميعاً إلي طريق خلاصك. عدهم مع شعبك ونحن ايضاً انقذنا من خطايانا، صائراً حارساً وساتراً علينا في كل شيء.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-tlbh-alkdas-alkyrlsa-142-b3-ar-1",
+          "ar": "تكملة القداس الكيرلسى ( نسأل ونطلب من صلاحك )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لكي يكونا لنا نحن جميعاً المتناولين منهما",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ايماناً بغير فحص",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ومحبة بغير رياء.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وصبراً كاملاً ورجاء ثابتاً.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "وإيماناً وسهراً",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وعافية وفرحاً.",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "وتجديدً للنفس والجسد والروح",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ومجداً لأسمك القدوس.",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "وشركة في الحياة الأبدية",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "وعدم الفساد",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "وغفراناً للخطايا",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "حل المربوطين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "خلص الذين في الشدائد",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "الجياع اشبعهم، صغيري القلوب عزهم.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "الساقطين أقمهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "القيام ثبتهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "الضالين ردهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "ادخلهم جميعاً إلي طريق خلاصك.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "عدهم مع شعبك ونحن ايضاً انقذنا من خطايانا، صائراً حارساً وساتراً علينا في كل شيء.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "تكملة القداس الكيرلسى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "نسأل ونطلب من صلاحك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    }
+  ]
+}

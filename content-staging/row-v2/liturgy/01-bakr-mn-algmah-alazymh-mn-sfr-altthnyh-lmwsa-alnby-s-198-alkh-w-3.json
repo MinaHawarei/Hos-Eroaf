@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-sfr-altthnyh-lmwsa-alnby-s-198-alkh-w-3",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر التثنية لموسى النبي ص 19:8 إلخ وص 9 : 1 ـ 24"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-sfr-altthnyh-lmwsa-alnby-s-198-alkh-w-3-b1-co-1",
+          "co": "Ⲡⲉϫⲉ ⲙⲱⲩ̀ⲥⲏⲥ ̀ ⲛⲛⲉⲛϣⲏⲣⲓ ̀ ⲙⲡⲒⲥⲣⲁⲏⲗ : ϫⲉ ϯ ⲉⲣⲙⲉⲑⲣⲉ ⲛⲱⲧⲉⲛ ̀ ⲙⲫⲟⲟⲩ ̀ ⲛⲧ̀ⲫⲉ ⲛⲉⲙ ̀ ⲡⲕⲁϩⲓ : ϫⲉ ϧⲉⲛ ⲟⲩⲧⲁⲕⲟ ̀ ⲉⲣⲉⲧⲉⲛⲉ̀ⲧⲁⲕⲟ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-sfr-altthnyh-lmwsa-alnby-s-198-alkh-w-3-b1-co-2",
+          "co": "قال موسى لبن ي إسرائيل ، إن ي أشهد عليكم اليوم السماء والأرض أنكم تهلكون لا محالة ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-sfr-altthnyh-lmwsa-alnby-s-198-alkh-w-3-b1-co-3",
+          "co": "بي چيه مويسييس إنين شيري إمبيسرائيل Ⲑ چيه تي ايرميثريه نوتين إمفؤو إن إتفيه نيم إبكاهي Ⲑ چيه خين اوطاكو إيريتين إيطاكو Ⲑ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲡⲉϫⲉ ⲙⲱⲩ̀ⲥⲏⲥ ̀ ⲛⲛⲉⲛϣⲏⲣⲓ ̀ ⲙⲡⲒⲥⲣⲁⲏⲗ : ϫⲉ ϯ ⲉⲣⲙⲉⲑⲣⲉ ⲛⲱⲧⲉⲛ ̀ ⲙⲫⲟⲟⲩ ̀ ⲛⲧ̀ⲫⲉ ⲛⲉⲙ ̀ ⲡⲕⲁϩⲓ : ϫⲉ ϧⲉⲛ ⲟⲩⲧⲁⲕⲟ ̀ ⲉⲣⲉⲧⲉⲛⲉ̀ⲧⲁⲕⲟ :",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "قال موسى لبن ي إسرائيل ، إن ي أشهد عليكم اليوم السماء والأرض أنكم تهلكون لا محالة ،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "بي چيه مويسييس إنين شيري إمبيسرائيل Ⲑ چيه تي ايرميثريه نوتين إمفؤو إن إتفيه نيم إبكاهي Ⲑ چيه خين اوطاكو إيريتين إيطاكو Ⲑ",
+      "speaker": null
+    }
+  ]
+}

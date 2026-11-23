@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 130: 1 ومزمور 142 : 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-b1-ar-1",
+          "ar": "من الاعماق صرخت اليك يا رب. يا رب اس ت مع صوتي ...أخرج من الحبس نفسى، لكى أشكر اسمك يا رب. هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-b2-co-1",
+          "co": "إيـﭭول خين نى إتشيك آى أوش أوﭬيك إبشويس إبشويس  سوتيم إيطا إ س مى .... آنى أوى إنطا إبسيشى إيـﭭول خين أو إشتيكوⲐ إى إيـﭼـين أو أونه إيـﭭول إمبيك ران إ بشويسⲐ الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-b3-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-b4-ar-1",
+          "ar": "ابصالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-130-1-wmzmwr-142-7-21-b5-ar-1",
+          "ar": "مزمور لداوود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "من الاعماق صرخت اليك يا رب. يا رب اس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مع صوتي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "...أخرج من الحبس نفسى، لكى أشكر اسمك يا رب. هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "إيـﭭول خين نى إتشيك آى أوش أوﭬيك إبشويس إبشويس  سوتيم إيطا إ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "س",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "مى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "....",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "آنى أوى إنطا إبسيشى إيـﭭول خين أو إشتيكوⲐ إى إيـﭼـين أو أونه إيـﭭول إمبيك ران",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "بشويسⲐ الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ابصالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "مزمور لداوود",
+      "speaker": null
+    }
+  ]
+}

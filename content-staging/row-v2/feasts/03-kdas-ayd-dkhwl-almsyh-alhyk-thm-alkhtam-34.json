@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam-34",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم الختام"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam-34-b1-co-1",
+          "co": "Ⲉⲩⲓ̀ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ : ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ ⲟⲥ : ϫⲉ ̀ ⲁⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam-34-b1-arCo-1",
+          "arCo": "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam-34-b1-ar-1",
+          "ar": "تحل على هذا الشعب كله ، معافين من الرب ، أمين يكون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam-34-b2-ar-1",
+          "ar": "ربع الأب البطريرك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تحل على هذا الشعب كله ، معافين من الرب ، أمين يكون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲩⲓ̀ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ : ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ ⲟⲥ : ϫⲉ ̀ ⲁⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ربع الأب البطريرك",
+      "speaker": null
+    }
+  ]
+}

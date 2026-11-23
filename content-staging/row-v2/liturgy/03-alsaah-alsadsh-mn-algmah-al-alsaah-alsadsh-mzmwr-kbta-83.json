@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة -مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-b1-co-1",
+          "co": "Ⲁⲩⲃⲉⲣⲃⲱⲣⲧ ⲉ̀ⲃⲟⲗ ⲁ̀ⲛⲟⲕ ⲡⲓⲙⲉⲛⲣⲓⲧ : ⲙ̀ⲫⲣⲍ; ⲛ̀ⲟⲩⲣⲉϥⲙⲱⲟⲩⲧ ⲉϥⲟⲣⲉⲃ : ⲟⲩⲟϧ ⲁⲩ;ⲓϥⲧ ⲉⲧⲁϣⲁⲣϭ : ⲙ̀ⲡⲉⲣⲝⲁⲧⲛ̀ϣⲱⲕ Ⲡ̀̀ ⲡⲁⲛⲟⲩ; : ⲁⲗ?",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-b2-co-1",
+          "co": "رفضوني أنا الحبيب ، مثل ميت مرذول وجعلوا مساميراً في جسدي. فلا ت هملني ياربي و إ لهي. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-alsaah-alsadsh-mzmwr-kbta-83-b3-co-1",
+          "co": "افرفورت ايفول أنوك بي منريت Ⲑ امفريتي انوريف موؤوت ايفوريب Ⲑ أووه أفتيفت إتاساركس Ⲑ امبرخات انسوك ابشويس بانوتي Ⲑ الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲁⲩⲃⲉⲣⲃⲱⲣⲧ ⲉ̀ⲃⲟⲗ ⲁ̀ⲛⲟⲕ ⲡⲓⲙⲉⲛⲣⲓⲧ : ⲙ̀ⲫⲣⲍ; ⲛ̀ⲟⲩⲣⲉϥⲙⲱⲟⲩⲧ ⲉϥⲟⲣⲉⲃ : ⲟⲩⲟϧ ⲁⲩ;ⲓϥⲧ ⲉⲧⲁϣⲁⲣϭ : ⲙ̀ⲡⲉⲣⲝⲁⲧⲛ̀ϣⲱⲕ Ⲡ̀̀ ⲡⲁⲛⲟⲩ; : ⲁⲗ?",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "رفضوني أنا الحبيب",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "مثل ميت مرذول وجعلوا مساميراً في جسدي. فلا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "هملني ياربي و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "لهي. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "افرفورت ايفول أنوك بي منريت Ⲑ امفريتي انوريف موؤوت ايفوريب Ⲑ أووه أفتيفت إتاساركس Ⲑ امبرخات انسوك ابشويس بانوتي Ⲑ الليلويا",
+      "speaker": null
+    }
+  ]
+}

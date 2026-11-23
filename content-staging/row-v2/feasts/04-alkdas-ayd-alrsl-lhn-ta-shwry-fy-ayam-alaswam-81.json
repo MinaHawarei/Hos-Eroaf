@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن تى شوري (في أيام الأصوام )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81-b1-co-1",
+          "co": "Ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ⲧⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲡⲉⲥⲁ̀ⲣⲱⲙⲁⲧⲁ ⲡⲉ ⲡⲉⲛ̅ⲥ̅ⲱ̅ⲣ: ⲁⲥⲙⲓⲥⲓ ̀ ⲙⲙⲟϥ ⲁϥⲥⲱ ϯ ̀ ⲙⲙⲟⲛ : ⲟⲩⲟϩ ⲁϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ ⲉⲃⲟⲗ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81-b1-arCo-1",
+          "arCo": "تي شوري إن نوب تيه تي بارثينوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81-b1-ar-1",
+          "ar": "المجمرة الذهب هي العذراء ، وعنبرها هو مخلصنا ، ولدته وخلصنا ، وغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81-b1-ar-2",
+          "ar": ": بيس آروماطا بيه بينسوتير : أسميسي إمموف أفصوتي إممون : أووه أف كانين نوڤي نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81-b2-ar-1",
+          "ar": "تين اواوشت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المجمرة الذهب هي العذراء ، وعنبرها هو مخلصنا ، ولدته وخلصنا ، وغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ": بيس آروماطا بيه بينسوتير : أسميسي إمموف أفصوتي إممون : أووه أف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تي شوري إن نوب تيه تي بارثينوس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ⲧⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲡⲉⲥⲁ̀ⲣⲱⲙⲁⲧⲁ ⲡⲉ ⲡⲉⲛ̅ⲥ̅ⲱ̅ⲣ: ⲁⲥⲙⲓⲥⲓ ̀ ⲙⲙⲟϥ ⲁϥⲥⲱ ϯ ̀ ⲙⲙⲟⲛ : ⲟⲩⲟϩ ⲁϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ ⲉⲃⲟⲗ .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "تين اواوشت",
+      "speaker": null
+    }
+  ]
+}

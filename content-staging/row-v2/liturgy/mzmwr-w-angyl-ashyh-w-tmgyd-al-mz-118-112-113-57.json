@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 118 : 112، 113"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57-b1-ar-1",
+          "ar": "الأحد الثانى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57-b2-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57-b3-co-1",
+          "co": "صرخت من كل قلبي، فارحمني واستجب لي، صرخت إليك فخلصني، واحفظ شهاداتك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57-b4-ar-1",
+          "ar": "فى حضور الأسقف (فليرفعوه)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الأحد الثانى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "صرخت من كل قلبي، فارحمني واستجب لي، صرخت إليك فخلصني، واحفظ شهاداتك.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

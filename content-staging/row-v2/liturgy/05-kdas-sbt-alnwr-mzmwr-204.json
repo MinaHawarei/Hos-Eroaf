@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-sbt-alnwr-mzmwr-204",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b1-co-1",
+          "co": "أنوك ذى اى اينكوت اووه اى هورب. أووه اى طونت جيه ابشويس بىثينا شمت ايروف. انثوك ذيه ابتشويس انثوك بيه باريف شوبت ايروك. با أوؤو اووه ناب تشيسى انتيه تا افيه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b2-co-1",
+          "co": "أنا اضطجعت و نمت ثم استيقظت لأن الرب ناصري. أنت يا رب أنت هو ناصري، مجدي و رافع رأسي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b3-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b4-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b5-co-1",
+          "co": "ابسالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b6-co-1",
+          "co": "قم يا الله ودن الأرض ، لأنك أنت ترث في جميع الأمم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-mzmwr-204-b7-co-1",
+          "co": "تونك افنوتى ماهاب ابه ابكاهى. جيه انثوك ايث نا اير لكليرونومين ان إخرى خين نى اثنوس تيرو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "أنوك ذى اى اينكوت اووه اى هورب. أووه اى طونت جيه ابشويس بىثينا شمت ايروف. انثوك ذيه ابتشويس انثوك بيه باريف شوبت ايروك. با أوؤو اووه ناب تشيسى انتيه تا افيه.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أنا اضطجعت و نمت ثم استيقظت لأن الرب ناصري. أنت يا رب أنت هو ناصري، مجدي و رافع رأسي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ابسالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "قم يا الله ودن الأرض ، لأنك أنت ترث في جميع الأمم.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "تونك افنوتى ماهاب ابه ابكاهى. جيه انثوك ايث نا اير لكليرونومين ان إخرى خين نى اثنوس تيرو.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأيضًا من إشعياء النبي ص 2 : 10 ـ 21"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b1-co-1",
+          "co": "Ⲛⲁⲓ ⲛⲉ ⲉⲧⲉⲣⲉ Ⲡ̀ϭ ⲟⲓⲥ ⲱ ̀ ⲙⲙⲱⲟⲩ ϫⲉ ⲃⲱⲕ ̀ ⲉϧⲟⲩⲛ ϩⲁ ⲡⲉⲧⲣⲁ ̀ ⲛⲧⲉⲧⲉⲛϩⲏⲡ ⲧⲏⲩⲧⲉⲛ ϧⲉⲛ ̀ ⲡⲕⲁϩⲓ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b1-co-2",
+          "co": "هذا ما يقوله الرب ، أدخلوا في الصخور واختفوا في الأرض",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b1-co-3",
+          "co": "ناى نيه ايتيرى إبتشويس او أموؤو جى فوك إيخون ها بيترا انتيه تين هيب تيفتين خين ابكاهى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b2-co-1",
+          "co": "̀ ⲙⲡⲉⲙ̀ⲑⲟ ̀ ⲉⲃⲟⲗ ̀ ⲙⲡⲱⲟⲩ ̀ ⲛⲧⲉϥϫⲟⲙ ϩⲟⲧⲁⲛ ⲉϥⲱⲁⲛ ⲧⲱⲟⲩⲛ ̀ ⲉⲟⲩⲱϣϥ ̀ ⲙⲡ̀ⲕⲁϩⲓ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b2-co-2",
+          "co": "من أمام خوف الرب ومن أمام مجد قوته إذا قام ليهشم الأرض ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-wayda-mn-ashayaa-alnby-s-2-10-21-9-b2-co-3",
+          "co": "إمبيه إمثو ايڤول إمبوؤو إنتيف جوم هوتان إيف أو أن طوؤون إيه أووؤشف إم إبكاهي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲛⲁⲓ ⲛⲉ ⲉⲧⲉⲣⲉ Ⲡ̀ϭ ⲟⲓⲥ ⲱ ̀ ⲙⲙⲱⲟⲩ ϫⲉ ⲃⲱⲕ ̀ ⲉϧⲟⲩⲛ ϩⲁ ⲡⲉⲧⲣⲁ ̀ ⲛⲧⲉⲧⲉⲛϩⲏⲡ ⲧⲏⲩⲧⲉⲛ ϧⲉⲛ ̀ ⲡⲕⲁϩⲓ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "هذا ما يقوله الرب ، أدخلوا في الصخور واختفوا في الأرض",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ناى نيه ايتيرى إبتشويس او أموؤو جى فوك إيخون ها بيترا انتيه تين هيب تيفتين خين ابكاهى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "̀ ⲙⲡⲉⲙ̀ⲑⲟ ̀ ⲉⲃⲟⲗ ̀ ⲙⲡⲱⲟⲩ ̀ ⲛⲧⲉϥϫⲟⲙ ϩⲟⲧⲁⲛ ⲉϥⲱⲁⲛ ⲧⲱⲟⲩⲛ ̀ ⲉⲟⲩⲱϣϥ ̀ ⲙⲡ̀ⲕⲁϩⲓ .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "من أمام خوف الرب ومن أمام مجد قوته إذا قام ليهشم الأرض ،",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "إمبيه إمثو ايڤول إمبوؤو إنتيف جوم هوتان إيف أو أن طوؤون إيه أووؤشف إم إبكاهي",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-ykwl-alshmas-206",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshmas-206-b1-ar-1",
+          "ar": "إن صوفيا ثيئو بروس خومين كيريه ليسون كيريه ليسون . خين أ وميثمي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-ykwl-alshmas-206-b2-ar-1",
+          "ar": "انصتوا بحكمة الله يا ربُّ ارحَمْ  يا ربُّ ارحَمْ . بالحقيقة ِ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إن صوفيا ثيئو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بروس خومين كيريه ليسون كيريه ليسون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "خين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وميثمي.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "انصتوا بحكمة الله يا ربُّ ارحَمْ  يا ربُّ ارحَمْ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "بالحقيقة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ِ.",
+      "speaker": "الشماس"
+    }
+  ]
+}

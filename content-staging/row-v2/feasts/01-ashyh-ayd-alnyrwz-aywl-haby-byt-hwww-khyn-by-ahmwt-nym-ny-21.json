@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-aywl-haby-byt-hwww-khyn-by-ahmwt-nym-ny-21",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إيڤول هابي بيت هوؤو خين بي إهموت نيم ني ميت شنهيت نيم تى ميت ماى رومى إنتيه بيك مونو جينيس إنشيريه بين تشويس اووه بيننوتى اووه بنسوتير إيسوس بي إخرستوس فاى إيتى إيڤول هيطوطف إيرى بى أوؤو نيم بى طايو نيم بى آماهى نيم تى إبروس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-aywl-haby-byt-hwww-khyn-by-ahmwt-nym-ny-21-b1-ar-1",
+          "ar": "إيڤول هابي بيت هوؤو خين بي إهموت نيم ني ميت شنهيت نيم تى ميت ماى رومى إنتيه بيك مونو جينيس إنشيريه بين تشويس اووه بيننوتى اووه بنسوتير إيسوس بي إخرستوس فاى إيتى إيڤول هيطوطف إيرى بى أوؤو نيم بى طايو نيم بى آماهى نيم تى إبروس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-aywl-haby-byt-hwww-khyn-by-ahmwt-nym-ny-21-b2-ar-1",
+          "ar": "نجنا من الشرير بالنعمة والرأفات ومحبة البشر اللواتي لإبنك الوحيد الجنس ربنا وإلهنا ومخلصنا يسوع المسيح هذا الذي من قبلة المجد والكرامة والعزة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إيڤول هابي بيت هوؤو خين بي إهموت نيم ني ميت شنهيت نيم تى ميت ماى رومى إنتيه بيك مونو جينيس إنشيريه بين تشويس اووه بيننوتى اووه بنسوتير إيسوس بي إخرستوس فاى إيتى إيڤول هيطوطف إيرى بى أوؤو نيم بى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "طايو نيم بى آماهى نيم تى إبروس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نجنا من الشرير",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بالنعمة والرأفات ومحبة البشر اللواتي لإبنك الوحيد الجنس ربنا وإلهنا ومخلصنا يسوع المسيح هذا الذي من قبلة المجد والكرامة والعزة",
+      "speaker": null
+    }
+  ]
+}

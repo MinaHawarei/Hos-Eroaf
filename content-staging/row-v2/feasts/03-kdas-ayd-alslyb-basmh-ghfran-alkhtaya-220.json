@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-basmh-ghfran-alkhtaya-220",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "باسمِهِ غفرانَ الخطايا ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-basmh-ghfran-alkhtaya-220-b1-arCo-1",
+          "arCo": "لم تزل كلمة الرب تنمو وتكثر وتعتز وتثبت، في بيعة الله المقدسة آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "لم تزل كلمة الرب تنمو وتكثر وتعتز وتثبت، في بيعة الله المقدسة آمين",
+      "speaker": null
+    }
+  ]
+}

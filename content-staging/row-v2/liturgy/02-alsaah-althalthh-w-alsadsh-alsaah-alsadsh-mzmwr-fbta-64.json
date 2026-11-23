@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة-مزمور فبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b1-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b2-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b3-co-1",
+          "co": "ابسالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b4-co-1",
+          "co": "Ⲙⲁⲣⲟⲩ ⲉⲣⲁⲧϣⲁϫⲓ ⲛ̀ϫⲉ ⲛⲓϣ̀ⲫⲟⲧⲟⲩ ⲛ̀ⲟ̀ϫⲓ: ⲛⲍⲉⲧϣⲁⲝⲓ ⲛ̀ⲟⲩⲁ̀ⲛⲟⲙⲓⲁ̀  'ⲁⲡⲓϧⲙ̀ⲍⲓ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b5-ar-1",
+          "ar": "و لتصر خر س اء الشفاه الغاشة المتكلمة على الصديق بالاثم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-alsadsh-mzmwr-fbta-64-b6-co-1",
+          "co": "مارو ايرآط ساجى انجى نى اسفوتو ان اوجىⲐ نى ايت ساجى ان أو انوميا خابى اثمى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ابسالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲙⲁⲣⲟⲩ ⲉⲣⲁⲧϣⲁϫⲓ ⲛ̀ϫⲉ ⲛⲓϣ̀ⲫⲟⲧⲟⲩ ⲛ̀ⲟ̀ϫⲓ: ⲛⲍⲉⲧϣⲁⲝⲓ ⲛ̀ⲟⲩⲁ̀ⲛⲟⲙⲓⲁ̀  'ⲁⲡⲓϧⲙ̀ⲍⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "و لتصر خر",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "اء الشفاه الغاشة المتكلمة على الصديق بالاثم.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "مارو ايرآط ساجى انجى نى اسفوتو ان اوجىⲐ نى ايت ساجى ان أو انوميا خابى اثمى",
+      "speaker": null
+    }
+  ]
+}

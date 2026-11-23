@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة التاسعة-الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-b1-co-1",
+          "co": "Ⲟⲩⲟϧ ⲉⲧⲁϥⲓ̀ ⲉ̀ⲟⲩⲛ ⲉ̀Ⲓⲗⲍ?ⲙ? ⲁϣⲙⲟⲛⲙⲉⲛ ⲛ̀ϫⲉ ;ⲁⲃⲕⲓ ⲧⲍⲣϣ ⲉⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ. Ⲛⲓⲙⲍϯ ⲇⲉ ⲛⲁⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲓⲡ̀ⲣⲟⲫⲍⲧⲍϣ Ⲓⲍϣ?",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-b2-co-1",
+          "co": "ولما دخل أورشليم أرتجت المدينة كلها قائلة من هذا . فقالت الجموع هذا هو يسوع النبي الذى من ناصرة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-alangyl-kbta-21-b3-co-1",
+          "co": "أووه ايتاف إى إيه اوون إيروساليم أسمون مين إنجيه تى أفكى تيرس إفجو إمموس جى نيم بى فاى. نى ميش ذى نافجو إمموس جى فاى بيه بى إبروفيتيس ايسوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟϧ ⲉⲧⲁϥⲓ̀ ⲉ̀ⲟⲩⲛ ⲉ̀Ⲓⲗⲍ?ⲙ? ⲁϣⲙⲟⲛⲙⲉⲛ ⲛ̀ϫⲉ ;ⲁⲃⲕⲓ ⲧⲍⲣϣ ⲉⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ. Ⲛⲓⲙⲍϯ ⲇⲉ ⲛⲁⲩϫⲱ ⲙ̀ⲙⲟϣ ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲓⲡ̀ⲣⲟⲫⲍⲧⲍϣ Ⲓⲍϣ?",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ولما دخل أورشليم أرتجت المدينة كلها قائلة من هذا . فقالت الجموع هذا هو يسوع النبي الذى من ناصرة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أووه ايتاف إى إيه اوون إيروساليم أسمون مين إنجيه تى أفكى تيرس إفجو إمموس جى نيم بى فاى. نى ميش ذى نافجو إمموس جى فاى بيه بى إبروفيتيس ايسوس",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-mzmwr-arba-53",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة التاسعة-مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-mzmwr-arba-53-b1-co-1",
+          "co": "من أفواه الاطفال والرضعان هيأت سبحاً. أيها الرب ربنا ، مثل عجب صار أسمك على الأرض ك لها .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-mzmwr-arba-53-b2-co-1",
+          "co": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (...) البشير بركته علينا آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-altasah-mzmwr-arba-53-b3-co-1",
+          "co": "من مزامير أبينا داود النبى، بركته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من أفواه الاطفال والرضعان هيأت سبحاً. أيها الرب ربنا ، مثل",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "عجب صار أسمك",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "على الأرض",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ك",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "لها .",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ليتراءف اللـه علينا و يرحمنا و يجعلنا مستحقين لسماع الإنجيل المقدس، فصل من إنجيل معلمنا (...) البشير بركته علينا آمين.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "من مزامير أبينا داود النبى، بركته على جميعنا",
+      "speaker": null
+    }
+  ]
+}

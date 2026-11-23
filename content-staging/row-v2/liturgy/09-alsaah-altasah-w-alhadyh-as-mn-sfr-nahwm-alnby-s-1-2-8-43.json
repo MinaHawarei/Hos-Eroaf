@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-mn-sfr-nahwm-alnby-s-1-2-8-43",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر ناحوم النبي (ص 1: 2-8)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-mn-sfr-nahwm-alnby-s-1-2-8-43-b1-co-1",
+          "co": "الرب إله غيور ومنتقم. ينتقم الرب بغضب من المقاومين له. وهو يبيد أعداءه. الرب هو طويل الروح وعظيمة هي قوته. ولكنه لا يبرر الخاطئ. الرب فى الزوبعة وفى العاصف طريقه. والسحاب طريق أقدامه. يغضب على البحر فييبسه وجميع الانهار يجففها. قد ذوى بيسان والكرمل. وذبل زهر لبنان. تزلزلت منه الجبال وتحركت الآكام وانطوت الارض من أمام وجهه. الدنيا وكل الساكنين فيها. من يقدر أن يقف أمام سخط وجهه. ومن هو الذى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-mn-sfr-nahwm-alnby-s-1-2-8-43-b2-co-1",
+          "co": "يقاومه عند حنق رجزه. لان غضبه يبيد الاراخنة ومنه تزلزلت الصخور. صالح هو الرب لمنتظريه فى يوم ضيقهم. وهو عارف لخائفيه. وبطوفان عابر يصنع هلاكاً تاما بالقائمين عليه. وأعداؤه يطاردهم الظلام .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-mn-sfr-nahwm-alnby-s-1-2-8-43-b3-arCo-1",
+          "arCo": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "الرب إله غيور ومنتقم. ينتقم الرب بغضب من المقاومين له. وهو يبيد أعداءه. الرب هو طويل الروح وعظيمة هي قوته. ولكنه لا يبرر الخاطئ. الرب فى الزوبعة وفى العاصف طريقه. والسحاب طريق أقدامه. يغضب على",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "البحر فييبسه وجميع الانهار يجففها. قد ذوى بيسان والكرمل. وذبل زهر لبنان. تزلزلت منه الجبال وتحركت الآكام وانطوت الارض من أمام وجهه. الدنيا وكل الساكنين فيها. من يقدر أن يقف أمام سخط وجهه. ومن هو الذى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "يقاومه عند حنق رجزه. لان غضبه يبيد الاراخنة ومنه تزلزلت الصخور. صالح هو الرب لمنتظريه فى يوم ضيقهم. وهو عارف لخائفيه. وبطوفان عابر يصنع هلاكاً تاما بالقائمين عليه. وأعداؤه يطاردهم الظلام .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+      "speaker": null
+    }
+  ]
+}

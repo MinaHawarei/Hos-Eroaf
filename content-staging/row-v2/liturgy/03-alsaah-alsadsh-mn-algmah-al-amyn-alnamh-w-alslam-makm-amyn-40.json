@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-amyn-alnamh-w-alslam-makm-amyn-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أمين. النعمة و السلام معكم أمين."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-amyn-alnamh-w-alslam-makm-amyn-40-b1-arCo-1",
+          "arCo": "نعمة الله الآب فلتحل على جميعنا آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "نعمة الله الآب فلتحل على جميعنا آمين",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-almzmwr-8-2-1-47",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 8 : 2 , 1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-almzmwr-8-2-1-47-b1-co-1",
+          "co": "✝Ⲡⲟ?ϣ? ⲡⲉⲛⲟ?ϣ? ⲙ̀ⲫ̀ⲣⲍ; ⲛ̀ⲟⲩϯ̀ⲫⲍⲣⲓ : ⲁϥϯⲱⲡⲓ ⲛ̀ϫⲉⲡⲉⲕⲣⲁⲛ ϧⲓϫⲉⲛ ⲡ̀ⲕⲁϧⲓ ⲧⲍⲣϥ . ⲁⲗ?",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-almzmwr-8-2-1-47-b2-co-1",
+          "co": "أيها الرب ربنا ، مثل عجب صار أسمك على الأرض كلها .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-almzmwr-8-2-1-47-b3-co-1",
+          "co": "إبشويس بينشويس ام افريتى إن أو إشفيرى افشوبى انجى بيكران هيجين ابكاهى تيرف.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "✝Ⲡⲟ?ϣ? ⲡⲉⲛⲟ?ϣ? ⲙ̀ⲫ̀ⲣⲍ; ⲛ̀ⲟⲩϯ̀ⲫⲍⲣⲓ : ⲁϥϯⲱⲡⲓ ⲛ̀ϫⲉⲡⲉⲕⲣⲁⲛ ϧⲓϫⲉⲛ ⲡ̀ⲕⲁϧⲓ ⲧⲍⲣϥ . ⲁⲗ?",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أيها الرب ربنا ، مثل عجب صار أسمك على الأرض كلها .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إبشويس بينشويس ام افريتى إن أو إشفيرى افشوبى انجى بيكران هيجين ابكاهى تيرف.",
+      "speaker": null
+    }
+  ]
+}

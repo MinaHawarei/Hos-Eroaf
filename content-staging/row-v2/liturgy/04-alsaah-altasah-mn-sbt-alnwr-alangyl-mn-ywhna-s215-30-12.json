@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-12",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من يوحنا (ص21:5-30)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-12-b1-ar-1",
+          "ar": "أنه كما أن الأب يقيم الأموات و يحييهم، كذلك الابن أيضا يحيي من يشاء.و ليس الاب يدين احدا، بل قد اعطى الحكم كله للابن،لكي يكرم كل أحد كما يكرمون الاب .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-12-b2-ar-1",
+          "ar": "أم افريتى غار ايشاى افيوت تونوس ان نى ريفموؤت اوو افتنخو اموؤ : باى ريتى اون بى كى شيرى نى ات إفؤ آشو افتانخو اموؤ : او غار افيوت افناتى ااهلى ان : أللا بى هاب تيرف اف تييف امبى شيرى : هينا أنتى أوؤن نيفين إرتيمان أمبى شيرى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-alangyl-mn-ywhna-s215-30-12-b3-ar-1",
+          "ar": "بي أوأوفا بينوتي بي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أنه كما أن الأب يقيم الأموات و يحييهم، كذلك الابن أيضا يحيي من يشاء.و ليس الاب يدين احدا، بل قد اعطى الحكم كله للابن،لكي يكرم كل أحد كما يكرمون الاب",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أم افريتى غار ايشاى افيوت تونوس ان نى ريفموؤت اوو افتنخو اموؤ : باى ريتى اون بى كى شيرى نى ات إفؤ آشو افتانخو اموؤ : او غار افيوت افناتى ااهلى ان : أللا بى هاب تيرف اف تييف امبى شيرى : هينا أنتى أوؤن نيفين إرتيمان أمبى شيرى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بي أوأوفا بينوتي بي",
+      "speaker": null
+    }
+  ]
+}

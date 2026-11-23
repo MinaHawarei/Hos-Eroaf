@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llmlaykh-26",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للملائكة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llmlaykh-26-b1-co-1",
+          "co": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛ̀ⲁ̀ⲅⲅⲉⲗⲓⲕⲟⲛ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llmlaykh-26-b1-ar-1",
+          "ar": "بركة العساكر الملائكية، والطغمات السمائية.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llmlaykh-26-b1-ar-2",
+          "ar": "إيريه بي إسمو إنتيه ني ستراتيا إن آنجيليكون : نيم ني طاغما إن إيه بورانيون .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة العساكر الملائكية، والطغمات السمائية.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إنتيه ني ستراتيا إن آنجيليكون : نيم ني طاغما إن إيه بورانيون .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛ̀ⲁ̀ⲅⲅⲉⲗⲓⲕⲟⲛ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ",
+      "speaker": null
+    }
+  ]
+}

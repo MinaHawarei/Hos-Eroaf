@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أسبسمس آدام لعيد الصليب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-b1-co-1",
+          "co": "Ⲁⲩⲉⲛ ⲡⲓϣ̀ⲃⲱⲧ ⲛ̀ⲧⲉ Ⲁⲁ̀ⲣⲱⲛ: ϩⲓϫⲉⲛ ⲡ̀ϣⲉ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉ̀ⲧⲁⲩⲉϣ ⲡⲁ̅ⲟ̅ⲥ ⲉ̀ⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥ ⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-b1-co-2",
+          "co": "جابوا عصا هارون، علي خشبة الصليب، التي صُلب ربي، عليها حتي خلصنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-b1-co-3",
+          "co": "افين بى إشفوت إنتى أأرونⲐ هيجين بى شى إنتى بى إستافروسⲐ إيتافيش باشويس إيروفⲐ شا إنتيف سوتى إممون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-aladam-asbsms-adam-layd-alslyb-13-b2-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲁⲩⲉⲛ ⲡⲓϣ̀ⲃⲱⲧ ⲛ̀ⲧⲉ Ⲁⲁ̀ⲣⲱⲛ: ϩⲓϫⲉⲛ ⲡ̀ϣⲉ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉ̀ⲧⲁⲩⲉϣ ⲡⲁ̅ⲟ̅ⲥ ⲉ̀ⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥ ⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "جابوا عصا هارون، علي خشبة الصليب، التي صُلب ربي، عليها حتي خلصنا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "افين بى إشفوت إنتى أأرونⲐ هيجين بى شى إنتى بى إستافروسⲐ إيتافيش باشويس إيروفⲐ شا إنتيف سوتى إممون.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

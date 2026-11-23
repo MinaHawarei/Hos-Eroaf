@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alhan-altmgyd-ak-asmarwwt-47",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "إك إسماروؤت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b1-co-1",
+          "co": "✝ ✝ Ⲕ ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ (ⲁⲕⲓ̀) ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b1-co-2",
+          "co": "إك إسمارؤوت آليثوس نيم ب ي كيوت إن آغاثوسⲐ نيم بي إبن ي ڨما إثؤوابⲐ چى أك ( إى ) أك س وتي إممون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b1-ar-1",
+          "ar": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك ( أتيت ) و خلصتنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b2-ar-1",
+          "ar": "إبؤرو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b3-ar-1",
+          "ar": "القائمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alhan-altmgyd-ak-asmarwwt-47-b4-ar-1",
+          "ar": "لحن شيريه ثيؤطوكيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مبارك بالحقيقة مع أبيك الصالح والروح القدس، لأنك ( أتيت ) و خلصتنا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "✝ ✝ Ⲕ ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ (ⲁⲕⲓ̀) ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إك إسمارؤوت آليثوس نيم ب ي كيوت إن آغاثوسⲐ نيم بي إبن ي ڨما إثؤوابⲐ چى أك ( إى ) أك س وتي إممون.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إبؤرو",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "القائمة",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "لحن شيريه ثيؤطوكيه",
+      "speaker": null
+    }
+  ]
+}

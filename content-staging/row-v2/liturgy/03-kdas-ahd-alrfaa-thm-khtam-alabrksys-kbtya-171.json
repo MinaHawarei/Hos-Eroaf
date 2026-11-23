@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ahd-alrfaa-thm-khtam-alabrksys-kbtya-171",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام الإبركسيس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ahd-alrfaa-thm-khtam-alabrksys-kbtya-171-b1-co-1",
+          "co": "Ⲡⲓⲥⲁϫⲓ ⲇⲉ ⲛ̀ⲧⲉ Ⲡ̀̅ⲟ̅ⲥ ⲉϥⲉ̀ⲁ̀ⲓⲁ̀ⲓ ⲟⲩⲟϩ ⲉϥⲉ̀ⲁ̀ϣⲁⲓ: ⲉϥⲉ̀ⲁ̀ⲙⲁϩⲓ ⲟⲩⲟϩ ⲉϥⲉⲧ̀ⲁϫⲣⲟ: ϧⲉⲛ ϯⲁ̀ⲅⲓⲁ ⲛ̀Ⲉ̀ⲕⲕⲗⲏⲥⲓⲁ ⲛ̀ⲧⲉ Ⲫ̀ϯ. Ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ahd-alrfaa-thm-khtam-alabrksys-kbtya-171-b1-arCo-1",
+          "arCo": "و كلمة الرب تنمو وتعتز وتثبت في بِيَعَة الله المقدسة. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ahd-alrfaa-thm-khtam-alabrksys-kbtya-171-b1-arCo-2",
+          "arCo": "بي صاچي ذيه إنتيه إبتشويس إف إيه آى آى اووه إف إيه آشاي : إف إى آماهي اووه إف إي طاجرو : خين تي آجيا إن إى  إكليسيا إنتيه إفنوتي : آمين  .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "و كلمة الرب تنمو وتعتز وتثبت في بِيَعَة الله المقدسة. آمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بي صاچي ذيه إنتيه إبتشويس إف إيه آى آى اووه إف إيه آشاي : إف إى آماهي اووه إف إي طاجرو : خين تي آجيا إن إى  إكليسيا إنتيه إفنوتي : آمين  .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓⲥⲁϫⲓ ⲇⲉ ⲛ̀ⲧⲉ Ⲡ̀̅ⲟ̅ⲥ ⲉϥⲉ̀ⲁ̀ⲓⲁ̀ⲓ ⲟⲩⲟϩ ⲉϥⲉ̀ⲁ̀ϣⲁⲓ: ⲉϥⲉ̀ⲁ̀ⲙⲁϩⲓ ⲟⲩⲟϩ ⲉϥⲉⲧ̀ⲁϫⲣⲟ: ϧⲉⲛ ϯⲁ̀ⲅⲓⲁ ⲛ̀Ⲉ̀ⲕⲕⲗⲏⲥⲓⲁ ⲛ̀ⲧⲉ Ⲫ̀ϯ. Ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام البولس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102-b1-co-1",
+          "co": "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲛⲉⲙⲱⲧⲉⲛ ⲛⲉⲙ ⲧ̀ϩⲓⲣⲏⲛⲏ ⲉⲩⲥⲟⲡ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102-b1-arCo-1",
+          "arCo": "النعمة معكم و السلام معاً، آمين يكون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102-b1-arCo-2",
+          "arCo": "بي إهموت غار نيَموتين نيم إت هيريني إڤسوب : چيه آمين إس إى شوبي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102-b2-ar-1",
+          "ar": "لحن بى إهموت غار الصغير (بي إهموت غار إمبين تشويس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102-b3-ar-1",
+          "ar": "ألحان حضور الأسقف",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "النعمة معكم و السلام معاً، آمين يكون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بي إهموت غار نيَموتين نيم إت هيريني إڤسوب : چيه آمين إس إى شوبي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲛⲉⲙⲱⲧⲉⲛ ⲛⲉⲙ ⲧ̀ϩⲓⲣⲏⲛⲏ ⲉⲩⲥⲟⲡ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لحن بى إهموت غار الصغير",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(بي إهموت غار إمبين تشويس)",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ألحان حضور الأسقف",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alangyl-bakr-alahad-125",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل باكر الأحاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alangyl-bakr-alahad-125-b1-ar-1",
+          "ar": "الإنجيل باكر الأيام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الإنجيل",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "باكر الأيام",
+      "speaker": null
+    }
+  ]
+}

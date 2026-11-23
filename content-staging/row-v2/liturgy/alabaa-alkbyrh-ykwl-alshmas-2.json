@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alabaa-alkbyrh-ykwl-alshmas-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "alabaa-alkbyrh-ykwl-alshmas-2-b1-ar-1",
+          "ar": "بروس إفئكساستي إيبرتو أرشي إيريئوس إيمون باب آفا ( ... ) باباكي باطريارخوكي أرشي إبيسكوبوتيس ميغالو بوليئوس أليكسان إدرياس كي طون أورثوذكسون إيمون إبيسكوبون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "alabaa-alkbyrh-ykwl-alshmas-2-b2-ar-1",
+          "ar": "صلوا من أجل رئيس كهنتنا البابا أنبا ( ... ) بابا وبطريرك ورئيس أساقفة المدينة العظمي الأسكندرية وسائر أساقفتنا الأرثوذكسيين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بروس إفئكساستي إيبرتو أرشي إيريئوس إيمون باب آفا (",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "...",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": ") باباكي باطريارخوكي أرشي إبيسكوبوتيس ميغالو بوليئوس أليكسان إدرياس كي طون أورثوذكسون إيمون إبيسكوبون.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل رئيس كهنتنا البابا أنبا (",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "...",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": ") بابا وبطريرك ورئيس أساقفة المدينة العظمي الأسكندرية وسائر أساقفتنا الأرثوذكسيين",
+      "speaker": "الشماس"
+    }
+  ]
+}

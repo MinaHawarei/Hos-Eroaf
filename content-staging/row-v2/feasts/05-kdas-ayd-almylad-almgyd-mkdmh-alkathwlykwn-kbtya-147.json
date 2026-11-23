@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alkathwlykwn-kbtya-147",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الكاثوليكون قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alkathwlykwn-kbtya-147-b1-co-1",
+          "co": "Ⲕ ⲁⲑⲟⲗⲓⲕⲟⲛ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯ̀ ⲉⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ (...) ⲛⲁⲙⲉⲛⲣⲁϯ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alkathwlykwn-kbtya-147-b1-ar-1",
+          "ar": "الكاثوليكون من رسالة أبينا ( ... ) يا أحبائى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alkathwlykwn-kbtya-147-b1-ar-2",
+          "ar": "كاثوليكون : إيڤول خين تي إيبستولي إنتيه بين يوت (...) نامين راتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الكاثوليكون من رسالة أبينا ( ... ) يا أحبائى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "كاثوليكون : إيڤول خين تي إيبستولي إنتيه بين يوت (...) نامين راتي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕ ⲁⲑⲟⲗⲓⲕⲟⲛ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯ̀ ⲉⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ (...) ⲛⲁⲙⲉⲛⲣⲁϯ.",
+      "speaker": null
+    }
+  ]
+}

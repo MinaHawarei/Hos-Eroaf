@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-tsbhh-slah-almsaa-agalna-msthkyn-an-nkwl-lk-bshkr-183",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "اجعلنا مستحقين أن نقول لك بشكر:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-tsbhh-slah-almsaa-agalna-msthkyn-an-nkwl-lk-bshkr-183-b1-co-1",
+          "co": "Ⲥⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-agalna-msthkyn-an-nkwl-lk-bshkr-183-b1-ar-1",
+          "ar": "خلصت حقا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-agalna-msthkyn-an-nkwl-lk-bshkr-183-b1-ar-2",
+          "ar": "سوتيس أمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-tsbhh-slah-almsaa-agalna-msthkyn-an-nkwl-lk-bshkr-183-b2-co-1",
+          "co": "أبانا الذى فى السموات ، ليتقدس أسمك، ليأت ملكوتك، لتكن مشيئتك، كما فى السماء كذلك على الأرض، خبزنا كفافنا اعطنا اليوم، وأغفر لنا ذنوبنا كما نغفر نحن أيضاً للمذنبين إلينا ولا تدخلنا فى تجربة لكن نجنا من الشرير بالمسيح يسوع ربنا، لأن لك الملك والقوة والمجد إلى الأبد أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "خلصت حقا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "سوتيس أمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲥⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "، ليتقدس أسمك، ليأت ملكوتك، لتكن مشيئتك، كما فى السماء كذلك على الأرض،",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "خبزنا كفافنا اعطنا اليوم، وأغفر لنا ذنوبنا كما نغفر نحن أيضاً للمذنبين إلينا ولا تدخلنا فى تجربة لكن نجنا من الشرير بالمسيح يسوع ربنا، لأن لك الملك والقوة والمجد إلى الأبد أمين.",
+      "speaker": null
+    }
+  ]
+}

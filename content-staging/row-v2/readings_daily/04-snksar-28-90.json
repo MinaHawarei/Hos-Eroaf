@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-28-90",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "28"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-snksar-28-90-b1-arCo-1",
+          "arCo": "ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-28-90-b1-ar-1",
+          "ar": "الكنيسة. وقد ظهرت منه آيات كثيرة. بركة صلواته فلتكن معنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-snksar-28-90-b2-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الكنيسة. وقد ظهرت منه آيات كثيرة.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بركة صلواته فلتكن معنا.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الشماس"
+    }
+  ]
+}

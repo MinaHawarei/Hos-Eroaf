@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "رابع ربع يونانى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26-b1-co-1",
+          "co": "هذا هو الله مخلصنا، ورب كل جسد.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26-b2-co-1",
+          "co": "أو طوس إستين أوثيؤس أو سوتير إيمون Ⲑ كيه كيريوس باسيس ساركوس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26-b3-co-1",
+          "co": "Ⲟⲩⲧⲟⲥ ⲉⲥⲧⲓⲛ ⲟ̀ Ⲑⲉⲟⲥ ⲟ̀ Ⲥⲱⲧⲏⲣ ⲏ̀ⲙⲱⲛ: ⲕⲉ Ⲕⲩⲣⲓⲟⲥ ⲡⲁⲥⲓⲥ ⲥⲁⲣⲕⲟⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26-b4-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-swm-alrsl-raba-rba-ywnana-26-b4-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "هذا هو الله مخلصنا، ورب كل جسد.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أو طوس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إستين",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أوثيؤس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "أو سوتير",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "إيمون",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲑ كيه",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "كيريوس",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "باسيس",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "ساركوس",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲧⲟⲥ ⲉⲥⲧⲓⲛ ⲟ̀ Ⲑⲉⲟⲥ ⲟ̀ Ⲥⲱⲧⲏⲣ ⲏ̀ⲙⲱⲛ: ⲕⲉ Ⲕⲩⲣⲓⲟⲥ ⲡⲁⲥⲓⲥ ⲥⲁⲣⲕⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

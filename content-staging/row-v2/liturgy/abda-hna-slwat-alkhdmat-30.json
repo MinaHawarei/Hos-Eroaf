@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-slwat-alkhdmat-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلوات الخدمات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b1-ar-1",
+          "ar": "المعمودية والميرون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b2-ar-1",
+          "ar": "الاكليل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b3-ar-1",
+          "ar": "الخطوبة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b4-ar-1",
+          "ar": "مسحة المرضى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b5-ar-1",
+          "ar": "تبريك منازل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b6-ar-1",
+          "ar": "الجناز",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b7-ar-1",
+          "ar": "عودة للقائمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-slwat-alkhdmat-30-b8-ar-1",
+          "ar": "استبقال الكهنة الجدد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المعمودية والميرون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "الاكليل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الخطوبة",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "مسحة المرضى",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "تبريك منازل",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "الجناز",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "عودة للقائمة",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "استبقال الكهنة الجدد",
+      "speaker": null
+    }
+  ]
+}

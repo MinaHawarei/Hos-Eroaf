@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "pejaf je > `alhqwc pai rwmi ne p]hri mV; pe ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37-b1-ar-1",
+          "ar": "قال : حقاً إن هذا الإنسان كان إبن الله .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37-b2-ar-1",
+          "ar": "بيجاف جى : أليثوس باى رومى بى ابشيرى ام افنوتى بى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37-b3-co-1",
+          "co": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37-b3-co-2",
+          "co": "أسجدوا للإنجيل المقدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-pejaf-je-alhqwc-pai-rwmi-ne-phri-mv-pe-37-b3-co-3",
+          "co": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قال : حقاً إن هذا الإنسان كان إبن الله .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بيجاف جى : أليثوس باى رومى بى ابشيرى ام افنوتى بى.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أسجدوا للإنجيل المقدس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+      "speaker": null
+    }
+  ]
+}

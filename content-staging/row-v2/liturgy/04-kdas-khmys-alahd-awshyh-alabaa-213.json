@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-awshyh-alabaa-213",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الآباء"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b1-arCo-1",
+          "arCo": "بالين أون مارين تيهو إي إفنوتي بي باندوكراطور إفيوت إم بين تشويس اووه بننوتي اووه بينسوتير إيسوس بي إخرستوس تين هو اووه تين طوبه إنتيك ميت آغاثوس بي ماي رومي:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b1-ar-1",
+          "ar": "آري إفميڤئي إبتشويس إمبين بطريارشيس إنيوت إتطايوت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b2-ar-1",
+          "ar": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر، أذكر يا رب بطريركنا الآب المكرم رئيس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b3-ar-1",
+          "ar": "فى حالة سفر الآب البطريرك (لكى يحيطه)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b4-ar-1",
+          "ar": "فى حضور الأسقف (وشريكه)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b5-ar-1",
+          "ar": "إن آرشي إرفس بابا أڤا (..) نيم نيف إسنيو إم إبنيڤماتيكون بي باطريارشيس إن أت أنطيوكيا مار إغناطيوس (...) نيم بي باطريارشيس إن إيريتريا آبونا (...)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alabaa-213-b6-ar-1",
+          "ar": "الكهنة أنبا (. . .) و أخويه الروحيين مار إغناطيوس (...) بطريرك أنطاكيه ، و أبونا (...) بطريرك إريتريا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آري إفميڤئي إبتشويس إمبين بطريارشيس إنيوت إتطايوت",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بالين أون مارين تيهو إي إفنوتي بي باندوكراطور إفيوت إم بين تشويس اووه بننوتي اووه بينسوتير إيسوس بي إخرستوس تين هو اووه تين طوبه إنتيك ميت آغاثوس بي ماي رومي:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر،",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب بطريركنا الآب المكرم رئيس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فى حالة سفر الآب البطريرك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(لكى يحيطه)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "(وشريكه)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إن آرشي إرفس بابا أڤا (..) نيم نيف إسنيو إم إبنيڤماتيكون بي باطريارشيس إن أت أنطيوكيا مار إغناطيوس (...) نيم بي باطريارشيس إن إيريتريا آبونا (...)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "الكهنة أنبا (.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": ".) و أخويه الروحيين مار إغناطيوس (...) بطريرك أنطاكيه ، و أبونا (...) بطريرك إريتريا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-wyrshm-alkhbz-thlathh-rshwm-wfy-kl-mrh-y-112",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ويرشم الخبز ثلاثة رشوم وفي كل مرة يقول: وشكرت"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-wyrshm-alkhbz-thlathh-rshwm-wfy-kl-mrh-y-112-b1-ar-1",
+          "ar": "وباركته",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-wyrshm-alkhbz-thlathh-rshwm-wfy-kl-mrh-y-112-b2-ar-1",
+          "ar": "وقدسته",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-wyrshm-alkhbz-thlathh-rshwm-wfy-kl-mrh-y-112-b3-ar-1",
+          "ar": "وقسمته وأعطيته لتلاميذك المكرمين القديسين ورسلك الأطهار قائلاً: خذوا كلوا منه كلكم لأن هذا هو جسدي (وعندئذ يفرق رأس القربانة أسفلها بدون فصل ويقول ) الذي يقسم عنكم وعن كثيرين يعطي لمغفرة الخطايا هذا إصنعوه لذكري.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وباركته",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وقدسته",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "وقسمته وأعطيته لتلاميذك المكرمين القديسين ورسلك الأطهار قائلاً: خذوا كلوا منه كلكم لأن هذا هو جسدي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(وعندئذ يفرق رأس القربانة أسفلها بدون فصل ويقول )",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "الذي يقسم عنكم وعن كثيرين يعطي لمغفرة الخطايا هذا إصنعوه لذكري.",
+      "speaker": "الشعب"
+    }
+  ]
+}

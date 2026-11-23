@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-10-1-8-54",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى 10: 1 – 8"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-10-1-8-54-b1-co-1",
+          "co": "فصلً من بشارةِ معلمنا متى البشير التلميذ الطاهر بركاته على جميعنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-mta-10-1-8-54-b2-ar-1",
+          "ar": "ثم دعا تلاميذه الاثنى عشر وأعطاها سلطاناً على ارواح نجسة حتى يخرجوها ويشفوا كل مرض وكل ضعف , وأما أسماء الاثنى عشر رسولاً فهي هذه الأول سمعان الذي يقال له بطرس واندراوس اخوه. ويعقوب بن زبدي ويوحنا أخوه. فيلبس وبرثولماوس توما ومتى العشار. يعقوب ابن حلفا وتداوس سمعان القانوى ويهوذا الاسخريوطى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فصلً من بشارةِ معلمنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "متى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "البشير التلميذ الطاهر بركاته على جميعنا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ثم دعا تلاميذه الاثنى عشر وأعطاها سلطاناً على ارواح نجسة حتى يخرجوها ويشفوا كل مرض وكل ضعف , وأما أسماء الاثنى عشر رسولاً فهي هذه الأول سمعان الذي يقال له بطرس واندراوس اخوه. ويعقوب بن زبدي ويوحنا أخوه. فيلبس وبرثولماوس توما ومتى العشار. يعقوب ابن حلفا وتداوس سمعان القانوى ويهوذا الاسخريوطى",
+      "speaker": null
+    }
+  ]
+}

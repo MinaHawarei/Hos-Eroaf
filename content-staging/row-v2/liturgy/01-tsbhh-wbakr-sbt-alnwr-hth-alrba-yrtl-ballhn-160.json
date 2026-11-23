@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "هذ الربع يُرتل باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b1-co-1",
+          "co": "̀ Ⲥⲙⲟⲩ ̀ ⲉⲠ̀ ϭ ⲟⲓⲥ ̀ Ⲁⲛⲁⲛⲓⲁⲥ ̀ Ⲁⲍⲁⲣⲓⲁⲥ Ⲙⲓⲥⲁⲏⲗ ⲕⲉ Ⲇⲁⲛⲓⲏⲗ : ϩⲱⲥ ̀ ⲉⲣⲟϥ ̀ ⲁⲣⲓϩⲟⲩⲟ̀ ϭ ⲁⲥϥ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b1-ar-1",
+          "ar": "باركوا الرب يا حنانيا وعزاريا وميصائيل ودانيال، سبحوه وزيدوه علوًا إلى الآباد.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b1-ar-2",
+          "ar": "اسمو إيه إبتشويس آنانياس آزارياس ميصائيل كيه دانييل: هوس إيروف آري هوؤو تشاسف شا ني إينيه .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b2-co-1",
+          "co": "̀ Ⲥⲙⲟⲩ ̀ ⲉⲠ̀ ϭ ⲟⲓⲥ ⲛⲏⲉⲧⲉⲣⲥⲉⲃⲉⲥⲑⲉ ̀ ⲙⲠ̀ ϭ ⲟⲓⲥ ̀ Ⲫⲛⲟⲩ ϯ ̀ ⲛⲧⲉ ⲛⲉⲛⲓⲟ ϯ: ϩⲱⲥ ̀ ⲉⲣⲟϥ ̀ ⲁⲣⲓϩⲟⲩⲟ̀ ϭ ⲁⲥϥ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b2-arCo-1",
+          "arCo": "إفنوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b2-ar-1",
+          "ar": "باركوا الرب يا عابدي الرب إله أبائنا، سبحوه وزيدوه علوًا إلى الآباد.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-hth-alrba-yrtl-ballhn-160-b2-ar-2",
+          "ar": "إسمو إيه إبتشويس ني إت إيرسيه ڤيستيه إم إبتشويس إنتيه نين يوتي: هوس إيروف آري هوؤو تشاسف شا ني إينيه .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "باركوا الرب يا حنانيا وعزاريا وميصائيل ودانيال، سبحوه وزيدوه علوًا إلى الآباد.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "اسمو إيه إبتشويس آنانياس آزارياس ميصائيل كيه دانييل: هوس إيروف آري هوؤو تشاسف شا ني إينيه .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "̀ Ⲥⲙⲟⲩ ̀ ⲉⲠ̀ ϭ ⲟⲓⲥ ̀ Ⲁⲛⲁⲛⲓⲁⲥ ̀ Ⲁⲍⲁⲣⲓⲁⲥ Ⲙⲓⲥⲁⲏⲗ ⲕⲉ Ⲇⲁⲛⲓⲏⲗ : ϩⲱⲥ ̀ ⲉⲣⲟϥ ̀ ⲁⲣⲓϩⲟⲩⲟ̀ ϭ ⲁⲥϥ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "باركوا الرب يا عابدي الرب إله أبائنا، سبحوه وزيدوه علوًا إلى الآباد.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إسمو إيه إبتشويس ني إت إيرسيه ڤيستيه إم إبتشويس إنتيه نين يوتي: هوس إيروف آري هوؤو تشاسف شا ني إينيه .",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "̀ Ⲥⲙⲟⲩ ̀ ⲉⲠ̀ ϭ ⲟⲓⲥ ⲛⲏⲉⲧⲉⲣⲥⲉⲃⲉⲥⲑⲉ ̀ ⲙⲠ̀ ϭ ⲟⲓⲥ ̀ Ⲫⲛⲟⲩ ϯ ̀ ⲛⲧⲉ ⲛⲉⲛⲓⲟ ϯ: ϩⲱⲥ ̀ ⲉⲣⲟϥ ̀ ⲁⲣⲓϩⲟⲩⲟ̀ ϭ ⲁⲥϥ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ .",
+      "speaker": null
+    }
+  ]
+}

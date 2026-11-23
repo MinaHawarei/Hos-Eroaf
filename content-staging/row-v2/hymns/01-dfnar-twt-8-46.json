@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-dfnar-twt-8-46",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "8"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": "طرح بلحن آدام. تعال إلينا اليوم يا فم الذهب. واصرخ نحونا في وسط الجمع. لكي تعلنا بكرامة هذا الرجل المتكلم مع الله. على جبل سناء. الله الآب تكلم مع موسى. وقال إنك قد وجدت نعمة أمامى. فأبصر العليقة مضطرمة بالنار في البرية. ولم تحترق. طوبى لك أنت يا موسى النبي. لأنك استحققت هذا السر العظيم؟",
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-dfnar-twt-8-46-b1-ar-1",
+          "ar": "يمجدون الله. قائلين إنه بالمجد تمجد. بصلوات موسى النبي. يا رب أنعم لنا بغفران خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-dfnar-twt-8-46-b2-ar-1",
+          "ar": "عودة للتسبحة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يمجدون الله. قائلين إنه بالمجد تمجد. بصلوات موسى النبي. يا رب أنعم لنا بغفران خطايانا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عودة للتسبحة",
+      "speaker": "الكاهن"
+    }
+  ]
+}

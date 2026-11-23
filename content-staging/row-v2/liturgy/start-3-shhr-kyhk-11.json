@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-3-shhr-kyhk-11",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "3- شهر كيهك"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b1-ar-1",
+          "ar": "عشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b2-ar-1",
+          "ar": "باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b3-ar-1",
+          "ar": "قداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b4-ar-1",
+          "ar": "عشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b5-ar-1",
+          "ar": "باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b6-ar-1",
+          "ar": "قداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b7-ar-1",
+          "ar": "عيد الميلاد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b8-ar-1",
+          "ar": "إذا جاء عيد الميلاد أو عيد الغطاس يوم أحد يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و إذا جاء العيد يوم إثنين يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و الأحد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-3-shhr-kyhk-11-b9-ar-1",
+          "ar": "تسبحة نصف الليل فى شهر كيهك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "عشية",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "باكر",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "قداس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عشية",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "باكر",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "قداس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "عيد الميلاد",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إذا جاء عيد الميلاد أو عيد الغطاس يوم أحد يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و إذا جاء العيد يوم إثنين يُصلى البرمون و تُقرأ قراءاته يومى الجمعة و السبت و الأحد",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "تسبحة نصف الليل فى شهر كيهك",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثالثة-مزمور فبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b1-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b2-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b3-co-1",
+          "co": "ابسالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b4-co-1",
+          "co": "Ϣⲉⲛⲁϫⲱⲣϫ ⲉ̀ϫⲉⲛ ⲧ̀ⲍⲩⲝⲍ ⲛ̀ⲟⲩϧⲙⲍⲓ : ⲟⲩⲟ’ϧ ⲟⲩϣ̀ⲛⲟϥ ⲛ̀ⲁϧⲛⲟⲃⲓ ϣⲉⲛϧⲓⲧϥ ⲉ̀ⲡ̀’ϧⲁⲡ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b5-co-1",
+          "co": "يتصيدون علي نفس الصديق.ويلقون الي الحكم دماً زكياً.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alsaah-althalthh-mzmwr-fbta-27-b6-co-1",
+          "co": "سينا جورج ﺇيجين ﺇت ﺇبسيشى اٍن اوﺇثمى Ⲑ أووه أو ﺇسنوف ﺇن أثنوفى سينا هيتف ﺇى ابهاب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ابسالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ϣⲉⲛⲁϫⲱⲣϫ ⲉ̀ϫⲉⲛ ⲧ̀ⲍⲩⲝⲍ ⲛ̀ⲟⲩϧⲙⲍⲓ : ⲟⲩⲟ’ϧ ⲟⲩϣ̀ⲛⲟϥ ⲛ̀ⲁϧⲛⲟⲃⲓ ϣⲉⲛϧⲓⲧϥ ⲉ̀ⲡ̀’ϧⲁⲡ:",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "يتصيدون علي نفس الصديق.ويلقون الي الحكم دماً زكياً.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "سينا جورج ﺇيجين ﺇت ﺇبسيشى اٍن اوﺇثمى",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲑ",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "أووه أو ﺇسنوف ﺇن أثنوفى سينا هيتف ﺇى ابهاب.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-557",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 87: 3 ومز 43: 19 ، 22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-557-b1-arCo-1",
+          "arCo": "قم ولا تقصنا عنك إلى الانقضاء. قم يا رب أعنا وإنقذنا من أجل إسمك القدوس: الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-557-b2-arCo-1",
+          "arCo": "طونك إبشويس إثـﭭـى أو إكئنكوت طونك إمبير هيتين إنسوك شا إيـﭭول: طونك إبشويس آرى ﭬويثين إيرون: أووه سوتتين إثـﭭـى بيك ران إثؤواب: الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-557-b3-co-1",
+          "co": "ⲧⲱⲛⲕ ⲙ̀ⲡⲉⲣϩⲓⲧⲉⲛ ⲛ̀ⲥⲱⲕ ϣⲁ ⲉ̀ⲃⲟⲗ.Ⲧⲱⲛⲕ Ⲡ̅ⲟ̅ⲥ ⲁⲣⲓⲃⲟⲏⲑⲓⲛ ⲉ̀ⲣⲟⲛ: ⲟⲩⲟϩ ⲥⲟⲧⲧⲉⲛ ⲉⲑⲃⲉ ⲡⲉⲕⲣⲁⲛ ⲉ̀ⲑⲟⲩⲁⲃ: ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "قم ولا تقصنا عنك إلى الانقضاء. قم يا رب أعنا وإنقذنا من أجل إسمك القدوس: الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "طونك إبشويس إثـﭭـى أو إكئنكوت طونك إمبير هيتين إنسوك شا إيـﭭول: طونك إبشويس آرى ﭬويثين إيرون: أووه سوتتين إثـﭭـى بيك ران إثؤواب: الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ⲧⲱⲛⲕ ⲙ̀ⲡⲉⲣϩⲓⲧⲉⲛ ⲛ̀ⲥⲱⲕ ϣⲁ ⲉ̀ⲃⲟⲗ.Ⲧⲱⲛⲕ Ⲡ̅ⲟ̅ⲥ ⲁⲣⲓⲃⲟⲏⲑⲓⲛ ⲉ̀ⲣⲟⲛ: ⲟⲩⲟϩ ⲥⲟⲧⲧⲉⲛ ⲉⲑⲃⲉ ⲡⲉⲕⲣⲁⲛ ⲉ̀ⲑⲟⲩⲁⲃ: ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

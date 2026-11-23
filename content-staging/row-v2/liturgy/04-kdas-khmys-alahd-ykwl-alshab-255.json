@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshab-255",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-255-b1-ar-1",
+          "ar": "أكسيون كي ذي كيئون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-255-b2-ar-1",
+          "ar": "مستحق وعادل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-255-b3-ar-1",
+          "ar": "مستحق وعادل.مستحق وعادل.مستحق وعادل.مستحق بالحقيقة وعادل ، أن نسبحك ونباركك ونخدمك ونسجد لك ونمجدك أيها الواحد وحده الحقيقي ، الله محب البشر، الذي لا ينطق به، غير المرئي، غير المحوي غير المبتدئ الأبدي، غير الزمني، الذي لا يحد، غير المفحوص، غير المستحيل، خالق الكل ، مخلص",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshab-255-b4-ar-1",
+          "ar": "الجميع ، غافر خطايانا، منقذ حياتنا من الفساد ، مكللنا بالمراحم والرأفات .أنت الذي تسبحك الملائكة وتسجد لك رؤساء الملائكة .أنت الذي تباركك الرؤساء، وتصرخ نحوك الآرباب ، أنت الذي تنطق السلاطين بمجدك، انت الذي ترسل لك الكراسي الكرامة، ألوف ألوف وقوف قدامك، وربوات ربوات يقدمون لك الخدمة، انت الذي يباركك غير المرئيين ، وأنت الذي يسجد لك الظاهرون ويصنعون كلهم كلمتك يا سيدنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أكسيون كي ذي كيئون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مستحق وعادل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مستحق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وعادل.مستحق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "وعادل.مستحق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وعادل.مستحق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "بالحقيقة وعادل ، أن نسبحك ونباركك ونخدمك ونسجد لك ونمجدك أيها الواحد وحده الحقيقي ، الله محب البشر، الذي لا ينطق به، غير المرئي، غير المحوي غير المبتدئ الأبدي، غير الزمني، الذي لا يحد، غير المفحوص، غير المستحيل، خالق الكل ، مخلص",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "الجميع ، غافر خطايانا، منقذ حياتنا من الفساد ،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "مكللنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "بالمراحم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "والرأفات",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": ".أنت الذي تسبحك الملائكة وتسجد لك رؤساء الملائكة .أنت الذي تباركك الرؤساء، وتصرخ نحوك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "الآرباب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "، أنت الذي تنطق السلاطين بمجدك، انت الذي ترسل لك الكراسي الكرامة، ألوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ألوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "وقوف قدامك، وربوات ربوات يقدمون لك الخدمة، انت الذي يباركك غير المرئيين ، وأنت الذي يسجد لك الظاهرون ويصنعون كلهم كلمتك يا سيدنا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الكاهن هذه الطلبة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-b1-arCo-1",
+          "arCo": "وأيضاً نسألك أيها الرب إله القوات، المتحنن القادر على كل شيء، لكي تطلع لعبيدك وتقيمهم من سرير أمراضهم وفراشهم، كما أقمت حماة سمعان من حُمتها الصعبة. أنعم بهم على كنيستك، لكي يتمجد أسمك القدوس أيها الآب والابن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-b2-ar-1",
+          "ar": "يارب اسمعنا. يا رب ارحمنا. يارب باركنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-thm-ykwl-alkahn-hthh-altlbh-312-b2-ar-2",
+          "ar": "إبتشويس سوتيم إيرون : إبتشويس ناى نان : إبتشويس إسمو إيرون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "وأيضاً نسألك أيها الرب إله القوات، المتحنن القادر على كل شيء، لكي تطلع لعبيدك وتقيمهم من سرير أمراضهم وفراشهم، كما أقمت حماة سمعان من حُمتها الصعبة. أنعم بهم على كنيستك، لكي يتمجد أسمك القدوس أيها الآب والابن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يارب اسمعنا. يا رب ارحمنا. يارب باركنا.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إبتشويس سوتيم إيرون : إبتشويس ناى نان : إبتشويس إسمو إيرون.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

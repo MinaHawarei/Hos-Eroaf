@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "هنا يفتح الكاهن ستر الهيكل وهو يقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b1-co-1",
+          "co": "إب ت شويس إفنوتي إنتي نيجوم شوبي نيمان ، جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إي يل إيروك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b1-ar-1",
+          "ar": "ارحمنا يا الله الآب ضابط الكل، أيها الثالوث القدُّوس ارحمنا. أيها الرب إله القوات كن معنا. لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b1-ar-2",
+          "ar": "إيليسون إيماس أوثيؤس أوباتير أوباندوكراطور: بان آجيا إترياس إيليسون إيماس. ڤ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b2-ar-1",
+          "ar": "يصلى خميس العهد فى الخورس الأول (خورس الشمامسة) و ليس فى الخورس الثانى ، نظراً لوجود قداس و خدمة ذبيحة سيتم تقديمها على المذبح ( الجسد و الدم ) ، بعكس أيام البصخة الثلاث الماضية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b3-co-1",
+          "co": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b3-ar-1",
+          "ar": "بالمسيح يسوع ربنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b3-ar-2",
+          "ar": "خين بخرستوس إيسوس بين تشويس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-hna-yfth-alkahn-str-alhykl-whw-ykwl-35-b4-co-1",
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ أبانا الذى فى السموات ...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ارحمنا يا الله الآب ضابط الكل، أيها الثالوث القدُّوس ارحمنا. أيها الرب إله القوات كن معنا. لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيليسون إيماس أوثيؤس أوباتير أوباندوكراطور: بان آجيا إترياس إيليسون إيماس. ڤ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إب ت شويس إفنوتي إنتي نيجوم شوبي نيمان ، جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إي يل إيروك.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يصلى خميس العهد فى الخورس الأول (خورس الشمامسة) و ليس فى الخورس الثانى ،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نظراً لوجود قداس و خدمة ذبيحة سيتم تقديمها على المذبح ( الجسد و الدم ) ، بعكس أيام البصخة الثلاث الماضية",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "بالمسيح يسوع ربنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "خين بخرستوس إيسوس بين تشويس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات ...",
+      "speaker": "الكاهن"
+    }
+  ]
+}

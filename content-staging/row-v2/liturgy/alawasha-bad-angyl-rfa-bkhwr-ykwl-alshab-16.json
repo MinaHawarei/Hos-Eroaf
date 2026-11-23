@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-16",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-16-b1-ar-1",
+          "ar": "خين أو آريه آريه إيروف نان إنهان ميش إن رومبي نيم هان سيو إنهيرينيكون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-16-b2-ar-1",
+          "ar": "حفظاً إحفظه لنا سنين كثيرة وأزمنة س لا م ي ة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-16-b3-ar-1",
+          "ar": "كيريه ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-16-b4-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "خين أو آريه آريه إيروف نان إنهان ميش إن رومبي نيم هان سيو إنهيرينيكون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "حفظاً إحفظه لنا سنين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كثيرة وأزمنة س",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "م",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "كيريه ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    }
+  ]
+}

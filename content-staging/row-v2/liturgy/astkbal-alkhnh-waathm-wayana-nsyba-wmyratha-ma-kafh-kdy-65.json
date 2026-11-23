@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "astkbal-alkhnh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-65",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأعطِهم وإيانا نصيباً وميراثاً مع كافة قديسيك."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-65-b1-arCo-1",
+          "arCo": "إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "astkbal-alkhnh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-65-b1-ar-1",
+          "ar": "موى نؤو نيمان إن أو ميروس نيم أو إكليروس نيم نى تيرو إنتاك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-65-b2-arCo-1",
+          "arCo": "كيريى ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "astkbal-alkhnh-waathm-wayana-nsyba-wmyratha-ma-kafh-kdy-65-b3-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "موى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نؤو نيمان",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إن أو",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ميروس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نيم أو",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إكليروس نيم",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "نى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "تيرو",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إنتاك.",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    }
+  ]
+}

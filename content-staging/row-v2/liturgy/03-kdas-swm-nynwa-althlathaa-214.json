@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-althlathaa-214",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الثلاثاء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-althlathaa-214-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-althlathaa-214-b2-co-1",
+          "co": "يا رب غفرت آثام شعبك. سترت على جميع خطاياهم حللت كل رجزك. رجعت عن سخط غضبك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-althlathaa-214-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "يا رب غفرت آثام شعبك. سترت على جميع خطاياهم حللت كل رجزك. رجعت عن سخط غضبك",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

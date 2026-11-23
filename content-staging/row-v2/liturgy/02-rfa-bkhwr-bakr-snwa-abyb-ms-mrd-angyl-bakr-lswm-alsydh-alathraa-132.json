@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل باكر لصوم السيدة العذراء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b1-co-1",
+          "co": "Ⲛⲓⲟⲩⲣⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ ⲡ̀ⲕⲁϩⲓ: ⲥⲉⲙⲟϣⲓ ϧⲉⲛ ⲟⲩⲓⲏⲱⲓⲛⲓ: ⲟⲩⲟϩ ⲛⲓⲉ̀ⲑⲛⲟⲥ ϧⲉⲛ ⲡⲉⲫⲓⲣⲓ: ⲱ̀Ⲙⲁⲣⲓⲁ̀ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫϯ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b1-ar-1",
+          "ar": "كل ملوك الارض، يسيرون في نورك، والأمم في ضيائك، يا مريم أم اللـه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b1-ar-2",
+          "ar": "نى أووروأوو تيرو إنتى إبكاهى: سيموشى خين بى أووأوينى: أووه نى إثنوس خين بى ايرفيرى: أو ماريا إثماﭫ إم إفنوتى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b2-co-1",
+          "co": "Ⲁⲣⲓⲡⲣⲉⲥⲃⲉⲩⲓⲛ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ: ⲱ̀ ⲧⲉⲛ̅ⲟ̅ⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ ϯⲑⲉⲟⲧⲟⲕⲟⲥ: Ⲙⲁⲣⲓⲁ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲉⲛⲤⲱⲧⲏⲣ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉⲃⲟⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b2-ar-1",
+          "ar": "إشفعى فينا، يا سيدتنا كلنا، السيدة والدة الإله، مريم ام مخلصنا، ليغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-mrd-angyl-bakr-lswm-alsydh-alathraa-132-b2-ar-2",
+          "ar": "آري برسڤيڤين إيه إهرى إيجون: أوتين تشويس إن نيب تيرين تي ثيؤطوكوس: ماريَّا إثماڤ إمبين سوتير: إنتيف كانين نوڤي نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كل ملوك الارض، يسيرون في نورك، والأمم في ضيائك، يا مريم أم اللـه.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نى أووروأوو تيرو إنتى إبكاهى: سيموشى خين بى أووأوينى: أووه نى إثنوس خين بى ايرفيرى: أو ماريا إثماﭫ إم إفنوتى.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲛⲓⲟⲩⲣⲱⲟⲩ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ ⲡ̀ⲕⲁϩⲓ: ⲥⲉⲙⲟϣⲓ ϧⲉⲛ ⲟⲩⲓⲏⲱⲓⲛⲓ: ⲟⲩⲟϩ ⲛⲓⲉ̀ⲑⲛⲟⲥ ϧⲉⲛ ⲡⲉⲫⲓⲣⲓ: ⲱ̀Ⲙⲁⲣⲓⲁ̀ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫϯ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إشفعى فينا، يا سيدتنا كلنا، السيدة والدة الإله، مريم ام مخلصنا، ليغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "آري برسڤيڤين إيه إهرى إيجون: أوتين تشويس إن نيب تيرين تي ثيؤطوكوس: ماريَّا إثماڤ إمبين سوتير: إنتيف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲁⲣⲓⲡⲣⲉⲥⲃⲉⲩⲓⲛ ⲉϩ̀ⲣⲏⲓ ⲉϫⲱⲛ: ⲱ̀ ⲧⲉⲛ̅ⲟ̅ⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ ϯⲑⲉⲟⲧⲟⲕⲟⲥ: Ⲙⲁⲣⲓⲁ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲉⲛⲤⲱⲧⲏⲣ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉⲃⲟⲗ.",
+      "speaker": null
+    }
+  ]
+}

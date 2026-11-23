@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن حلول الروح القدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-b1-co-1",
+          "co": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ̀ ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ̀ ⲉϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ϧⲉⲛ ̀ ⲡϣⲁⲓ ⲛ̀ϯ ⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ : ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ̀ ⲛⲗⲁⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-b1-ar-1",
+          "ar": "الروح المعزي، حلَّ على الرسل في عيد البنطيقسطي، فتكلَّموا بألسنة كثيرة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-lhn-hlwl-alrwh-alkds-205-b1-ar-2",
+          "ar": "بي إبنيـﭭما إمباراكليتون : في إيطاف إي إيـﭽين ني آبوسطولوس: خين إبشاي إنتي بينديكوستي: آﭭصاﭼـي خين هان ميش إنلاس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الروح المعزي، حلَّ على الرسل في عيد البنطيقسطي، فتكلَّموا بألسنة كثيرة.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بي إبنيـﭭما إمباراكليتون : في إيطاف إي إيـﭽين ني آبوسطولوس: خين إبشاي إنتي بينديكوستي: آﭭصاﭼـي خين هان ميش إنلاس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ̀ ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ̀ ⲉϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ϧⲉⲛ ̀ ⲡϣⲁⲓ ⲛ̀ϯ ⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ : ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ̀ ⲛⲗⲁⲥ .",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alagtmaaat-alkbyrh-ykwl-alshab-5",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b1-arCo-1",
+          "arCo": "طنك إبشويس إفنوتي ماروجور إيفول إنجي نيك جاجي تيرو مارو فوت إيفول خا إتهي إمبيك هو إنجي أؤون نيفين إثموستي  إم بيكران إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b1-ar-1",
+          "ar": ".",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b2-ar-1",
+          "ar": "قم أيها الرب الإله وليتفرق جميع اعدائك وليهرب من قدام وجهك كل مبغضي إسمك القدوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b3-arCo-1",
+          "arCo": "كيريى إليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b4-ar-1",
+          "ar": "يا رب إرحم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b5-ar-1",
+          "ar": "بيك لاؤس ذى ماريف شوبي خين بي إزمو إيهان آنشو إنشونيم هان أتفا إن إتفا إفئيري إمبيك أؤوش.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alagtmaaat-alkbyrh-ykwl-alshab-5-b6-ar-1",
+          "ar": "وأما شعبك يارب فليكن بالبركة ألوف ألوف وربوات ربوات يصنعون إرادتك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "طنك إبشويس إفنوتي ماروجور إيفول إنجي نيك جاجي تيرو مارو فوت إيفول خا إتهي إمبيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "هو إنجي أؤون نيفين إثموستي  إم بيكران إثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "قم أيها الرب الإله",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "وليتفرق جميع اعدائك وليهرب من قدام وجهك كل مبغضي إسمك القدوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "بيك لاؤس ذى ماريف شوبي خين بي إزمو إيهان آنشو إنشونيم هان أتفا إن إتفا إفئيري إمبيك أؤوش.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وأما شعبك يارب فليكن بالبركة ألوف ألوف وربوات ربوات يصنعون إرادتك",
+      "speaker": "الشعب"
+    }
+  ]
+}

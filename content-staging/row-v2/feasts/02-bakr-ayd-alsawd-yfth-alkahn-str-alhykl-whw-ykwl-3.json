@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alsawd-yfth-alkahn-str-alhykl-whw-ykwl-3",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يفتح الكاهن ستر الهيكل وهو يقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alsawd-yfth-alkahn-str-alhykl-whw-ykwl-3-b1-co-1",
+          "co": "إب ت شويس إفنوتي إنتي نيجوم شوبي نيمان ، جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إي يل إيروك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alsawd-yfth-alkahn-str-alhykl-whw-ykwl-3-b1-ar-1",
+          "ar": "ارحمنا يا الله الآب ضابط الكل، أيها الثالوث القدُّوس ارحمنا. أيها الرب إله القوات كن معنا. لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alsawd-yfth-alkahn-str-alhykl-whw-ykwl-3-b1-ar-2",
+          "ar": "إيليسون إيماس أوثيؤس أوباتير أوباندوكراطور: بان آجيا إترياس إيليسون إيماس. ڤ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ارحمنا يا الله الآب ضابط الكل، أيها الثالوث القدُّوس ارحمنا. أيها الرب إله القوات كن معنا. لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيليسون إيماس أوثيؤس أوباتير أوباندوكراطور: بان آجيا إترياس إيليسون إيماس. ڤ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إب ت شويس إفنوتي إنتي نيجوم شوبي نيمان ، جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إي يل إيروك.",
+      "speaker": null
+    }
+  ]
+}

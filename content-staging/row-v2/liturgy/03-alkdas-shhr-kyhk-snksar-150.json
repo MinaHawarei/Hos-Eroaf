@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-shhr-kyhk-snksar-150",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "سنكسار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-snksar-150-b1-ar-1",
+          "ar": "محير كيهك (باتشويس ايسوس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "محير كيهك",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(باتشويس ايسوس)",
+      "speaker": null
+    }
+  ]
+}

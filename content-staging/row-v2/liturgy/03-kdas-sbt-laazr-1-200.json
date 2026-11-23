@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-sbt-laazr-1-200",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-1-200-b1-co-1",
+          "co": "من مزامير ِ أبينا داود النبى بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-1-200-b2-co-1",
+          "co": "بَرَكة الرَّبّ عليكُمْ، بَارَكْنَاكُمْ بِاسْمِ الرَّبِّ. مِراراً كثيرةً حَارَبُونِي مُنذُ صِبايَ. وإنَّهُمْ لمْ يَقدِروا عليَّ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-1-200-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من مزامير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ِ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبينا داود النبى بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "بَرَكة الرَّبّ عليكُمْ، بَارَكْنَاكُمْ بِاسْمِ الرَّبِّ. مِراراً كثيرةً حَارَبُونِي مُنذُ صِبايَ. وإنَّهُمْ لمْ يَقدِروا عليَّ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

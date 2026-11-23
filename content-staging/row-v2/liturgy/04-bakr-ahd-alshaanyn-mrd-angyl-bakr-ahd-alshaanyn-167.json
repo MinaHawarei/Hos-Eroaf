@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل باكر أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b1-co-1",
+          "co": "Ⲧ̀ⲫⲁϣⲓ ⲛ̀ⲛⲓϩⲩⲡⲁⲣϧⲱⲛⲧⲁ: ⲡⲉϫⲉ Ⲍⲁⲕⲕⲉⲟⲥ ⲙ̀ⲡⲉϥ̅ⲟ̅ⲥ:ϯⲛⲁⲧⲏⲓϥ ⲱ̀ⲇⲉⲥⲡⲟⲧⲁ: ⲛ̀ⲛⲓϩⲏⲕⲓ ϧⲉⲛ ϣ̀ⲣⲱⲓⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b1-ar-1",
+          "ar": "فقال زكا لربه، نصف الاموال، اعطيها يا سيدي، للمساكين بحرص.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b1-ar-2",
+          "ar": "إتفاشي إنى هيبا رخوندا : بي جي زيكّيؤس إمبيفتشويس: تي ناتيف أوذيسبوطا: إننى هيكي خين إشرويس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b2-co-1",
+          "co": "Ⲓⲥ ⲡⲓⲟⲩϫⲁⲓ ⲁϥϣⲱⲡⲓ ⲛⲁⲕ: ⲡⲉ ϫⲉ Ⲡ̅ⲟ̅ⲥ Ⲫϯ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ: ⲙ̀ⲫⲟⲟⲩ ⲅⲁⲣ ϫⲉ ⲛ̀ⲑⲟⲕ ϩⲱⲕ: ⲟⲩϣⲏⲣⲓ ⲛ̀ⲧⲉ Ⲁⲃⲣⲁⲁⲙ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b2-ar-1",
+          "ar": "اجاب الرب، إله القوات، هوذا الخلاص قد وجب لك اليوم، لأنك انت ايضاً ابن إبراهيم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ahd-alshaanyn-mrd-angyl-bakr-ahd-alshaanyn-167-b2-ar-2",
+          "ar": "يس بي أوجاى أفشوبى ناك: بي جي إبتشويس إفنوتى إنتى نيجوم: إم فوؤو غار جى إنثوك هوك: أو شيري إنتى أبرآم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فقال زكا لربه، نصف الاموال، اعطيها يا سيدي، للمساكين بحرص.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إتفاشي إنى هيبا رخوندا : بي جي زيكّيؤس إمبيفتشويس: تي ناتيف أوذيسبوطا: إننى هيكي خين إشرويس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲧ̀ⲫⲁϣⲓ ⲛ̀ⲛⲓϩⲩⲡⲁⲣϧⲱⲛⲧⲁ: ⲡⲉϫⲉ Ⲍⲁⲕⲕⲉⲟⲥ ⲙ̀ⲡⲉϥ̅ⲟ̅ⲥ:ϯⲛⲁⲧⲏⲓϥ ⲱ̀ⲇⲉⲥⲡⲟⲧⲁ: ⲛ̀ⲛⲓϩⲏⲕⲓ ϧⲉⲛ ϣ̀ⲣⲱⲓⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "اجاب الرب، إله القوات، هوذا الخلاص قد وجب لك اليوم، لأنك انت ايضاً ابن إبراهيم.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يس بي أوجاى أفشوبى ناك: بي جي إبتشويس إفنوتى إنتى نيجوم: إم فوؤو غار جى إنثوك هوك: أو شيري إنتى أبرآم.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲓⲥ ⲡⲓⲟⲩϫⲁⲓ ⲁϥϣⲱⲡⲓ ⲛⲁⲕ: ⲡⲉ ϫⲉ Ⲡ̅ⲟ̅ⲥ Ⲫϯ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ: ⲙ̀ⲫⲟⲟⲩ ⲅⲁⲣ ϫⲉ ⲛ̀ⲑⲟⲕ ϩⲱⲕ: ⲟⲩϣⲏⲣⲓ ⲛ̀ⲧⲉ Ⲁⲃⲣⲁⲁⲙ.",
+      "speaker": null
+    }
+  ]
+}

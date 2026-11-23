@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الأنجيل"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b1-arCo-1",
+          "arCo": "ذوكساسى كيريى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b2-ar-1",
+          "ar": "المجد لك يارب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b3-ar-1",
+          "ar": "قفوا بخوف امام الله و انصتوا بحكمة لسماع الانجيل المقدس فصل من بشارة الانجيل لمعلمنا مار ( لوقا ) الانجيلى البشير التلميذ الطاهر بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b4-ar-1",
+          "ar": "بين شويس أووه بيننوتى أووه بين سوتير أووه بين أوروتيرين إيسوس بى اخرستوس ابشيرى ام افنوتى ايتؤنخ بى أوؤوناف شا إينيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b5-ar-1",
+          "ar": "ربنا و إلهنا و مخلصنا و ملكنا كلنا يسوع المسيح ابن الل ـ ه الحى له المجد إلى الأبد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b6-arCo-1",
+          "arCo": "ذوكساسى كيريى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-awshyh-alangyl-269-b7-ar-1",
+          "ar": "المجد لك يارب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "ذوكساسى كيريى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "المجد لك يارب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "قفوا بخوف امام الله و انصتوا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بحكمة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "لسماع الانجيل المقدس فصل من",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "بشارة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الانجيل لمعلمنا مار",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "لوقا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "الانجيلى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "البشير التلميذ الطاهر بركاته على جميعنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "بين شويس أووه بيننوتى أووه بين سوتير أووه بين أوروتيرين إيسوس بى اخرستوس ابشيرى ام افنوتى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "ايتؤنخ بى أوؤوناف شا إينيه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ربنا و إلهنا و مخلصنا و ملكنا كلنا يسوع المسيح ابن الل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ـ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "ه الحى له المجد إلى الأبد",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic_arabized",
+      "text": "ذوكساسى كيريى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "المجد لك يارب",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b1-arCo-1",
+          "arCo": "إخرستوس بين تشويس آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b1-ar-1",
+          "ar": "إف إسماروؤ و ت إنچ يه بيف مونوجينيس إنشير ي إيسوس ب ي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b2-arCo-1",
+          "arCo": "المسيح ربنا آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b2-ar-1",
+          "ar": "مبارك إبنه الوحيد يسوع",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b3-ar-1",
+          "ar": "آميــــــــــن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alkahn-43-b4-ar-1",
+          "ar": "أمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إف إسماروؤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ت إنچ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بيف مونوجينيس إنشير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إيسوس ب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "إخرستوس بين تشويس آمين.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "مبارك إبنه الوحيد يسوع",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "المسيح ربنا آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "آميــــــــــن",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "أمين",
+      "speaker": "الشماس"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-31-5-30",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 31 : 5"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-31-5-30-b1-co-1",
+          "co": "Ⲉⲓⲉ̀ⲝⲱ ⲙ̀ⲡⲁ ⲡ̀ⲛⲉⲩⲙⲁ 'ⲉⲛ ⲛⲉⲕϫⲓϫ : ⲁⲕϣⲟⲧⲧ Ⲡ̀ Ⲫ; ⲛ̀ⲧⲉ ;ⲙⲉϧⲙⲍⲓ : ⲁⲗ? .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-31-5-30-b2-co-1",
+          "co": "في يديك استودع روحي ولقد فديتني ايها الرب إله الحق الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-31-5-30-b3-co-1",
+          "co": "إي إيكو إم با إبنفما خين نيك جيج Ⲑ أك سوتّ ابشويس افنوتى انتى تى ميثمى الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲉⲓⲉ̀ⲝⲱ ⲙ̀ⲡⲁ ⲡ̀ⲛⲉⲩⲙⲁ 'ⲉⲛ ⲛⲉⲕϫⲓϫ : ⲁⲕϣⲟⲧⲧ Ⲡ̀ Ⲫ; ⲛ̀ⲧⲉ ;ⲙⲉϧⲙⲍⲓ : ⲁⲗ? .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "في يديك استودع روحي ولقد فديتني ايها الرب إله الحق الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إي إيكو إم با إبنفما خين نيك جيج Ⲑ أك سوتّ ابشويس افنوتى انتى تى ميثمى الليلويا.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "midnight_praise",
+  "title_ar": "تسبحة نصف الليل (إبصلمودية)",
+  "service_type": "praise",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": "01-alsaah-althalthh-slah-alshkr-3",
+      "label_ar": "مقدمة صلاة نصف الليل",
+      "orderSource": "library",
+      "status": "available",
+      "section": "opening"
+    },
+    {
+      "position": 2,
+      "unit_id": "07-nsf-allyl-angyl-alkhdmh-alawla-angyl-mta-25-1-13-79",
+      "label_ar": "الخدمة الأولى من صلاة نصف الليل",
+      "orderSource": "library",
+      "status": "available",
+      "section": "service_1"
+    },
+    {
+      "position": 3,
+      "unit_id": "07-nsf-allyl-ahkamk-gzat-thksasy-fylan-athrwby-almgd-64",
+      "label_ar": "ذكصاسي فيلان إثروبي (المجد لك يا محب البشر)",
+      "orderSource": "library",
+      "status": "available",
+      "section": "hymns"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-23",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-23-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲉ ̀ ⲉϧⲟⲩⲛ ̀ ⲉⲒⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-23-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: إيسوس بخرستوس إبشيرى إمفنوتى: آفشيه إيخون إيه يروساليم: الليلويا الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-mzmwr-ahd-alshaanyn-23-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، يسوع المسيح إبن الله، دخل اورشليم، هلليلويا هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، يسوع المسيح إبن الله، دخل اورشليم، هلليلويا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: إيسوس بخرستوس إبشيرى إمفنوتى: آفشيه إيخون إيه يروساليم: الليلويا الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲉ ̀ ⲉϧⲟⲩⲛ ̀ ⲉⲒⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ",
+      "speaker": null
+    }
+  ]
+}

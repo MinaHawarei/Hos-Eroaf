@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-ykwl-alkahn-82",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alkahn-82-b1-ar-1",
+          "ar": "ثاي إتشوب يسچين أڤرجس إنتيه إيكوميني شا أفرجس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alkahn-82-b2-ar-1",
+          "ar": "هذه الكائنة من أقاصي المسكونة إلى أقاصيها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ثاي إتشوب يسچين أڤرجس إنتيه إيكوميني شا أفرجس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "هذه الكائنة من أقاصي المسكونة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إلى أقاصيها",
+      "speaker": "الكاهن"
+    }
+  ]
+}

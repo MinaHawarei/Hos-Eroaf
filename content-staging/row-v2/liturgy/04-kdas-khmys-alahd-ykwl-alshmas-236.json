@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshmas-236",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-236-b1-arCo-1",
+          "arCo": "إليسون إليسون آمين .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-236-b1-ar-1",
+          "ar": "إن صوفيا ثيئوإبروس خومين كيريي كيريي خين أوميثمي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-236-b2-arCo-1",
+          "arCo": "انصتوا بحكمة الله يا رب إرحم يا رب إرحم بالحقيقة آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إن صوفيا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ثيئوإبروس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خومين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "كيريي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "كيريي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "خين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "أوميثمي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic_arabized",
+      "text": "إليسون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "إليسون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "آمين .",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "انصتوا بحكمة الله يا رب إرحم يا رب إرحم بالحقيقة آمين",
+      "speaker": "الشماس"
+    }
+  ]
+}

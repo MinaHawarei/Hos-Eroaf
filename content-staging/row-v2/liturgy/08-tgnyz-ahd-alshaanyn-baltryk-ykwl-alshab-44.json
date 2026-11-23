@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-b1-arCo-1",
+          "arCo": "الليلويا آمين الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-b1-ar-1",
+          "ar": "كاطا إيهوؤو نيم كاطا إيجوره ذوكسابترى كى إيو كى آجيو إبنيفماتى. كى نين كى آإى كى إسطوس إى أوناس طون إى أونون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-b2-arCo-1",
+          "arCo": "وكل أوان وإلى دهر  الدهور آمين هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-ykwl-alshab-44-b2-ar-1",
+          "ar": "النهارو الليل هلليلويا المجد للآب والإبن  والروح القدس الآن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كاطا إيهوؤو نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "كاطا إيجوره",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ذوكسابترى كى إيو كى آجيو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إبنيفماتى. كى نين كى آإى كى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إسطوس إى أوناس طون إى أونون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "النهارو الليل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "المجد للآب والإبن  والروح القدس الآن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "وكل أوان وإلى دهر  الدهور آمين هلليلويا",
+      "speaker": "الشعب"
+    }
+  ]
+}

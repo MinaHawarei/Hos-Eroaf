@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن الجسد الطاهر من الكأس بإصبعه ويقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b1-ar-1",
+          "ar": "فيئيطاف إير آجيازين إمبي سيوتينو أون آري آجيازين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b2-ar-1",
+          "ar": "يا من قدس في ذلك الزمان الآن أيضاً قدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b3-ar-1",
+          "ar": "فيئيطاف فوشي إمبي سيو ت ينو أون فوشي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b4-ar-1",
+          "ar": "يا من قسم في ذلك الزمان الآن أيضاً قسم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b5-arCo-1",
+          "arCo": "فيئيطاف تي أى طوطو إنتيف آجيوس إم ماثيتيس أووه إن آبسطولوس إثؤواب إم بي سيو تينو اون بين نيب موى نان نيم بيك لاؤس تيرف بي بانطوكراطور إبشويس بيننوتي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-algsd-altahr-mn-alkas-basba-276-b6-ar-1",
+          "ar": "يا من أعطي تلاميذه القديسين ورسله الأطهار في ذلك الزمان الآن أيضاً يا سيدنا أعطنا وكل شعبك يا ضابط الكل رب إلهنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فيئيطاف إير آجيازين إمبي سيوتينو أون آري آجيازين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا من قدس في ذلك الزمان الآن أيضاً قدس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "فيئيطاف فوشي إمبي سيو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ينو أون فوشي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يا من قسم في ذلك الزمان الآن أيضاً قسم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "فيئيطاف تي أى طوطو إنتيف آجيوس إم ماثيتيس أووه إن آبسطولوس إثؤواب إم بي سيو تينو اون بين نيب موى نان نيم بيك لاؤس تيرف بي بانطوكراطور إبشويس بيننوتي.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "يا من أعطي تلاميذه القديسين ورسله الأطهار في ذلك الزمان الآن أيضاً يا سيدنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أعطنا وكل شعبك يا ضابط الكل رب إلهنا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

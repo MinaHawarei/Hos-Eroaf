@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-129",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-129-b1-ar-1",
+          "ar": "إبروس إف إكساستى إيبرتو أجيو إف أنجيليو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-129-b2-ar-1",
+          "ar": "صلوا من أجل الإنجيل المقدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-129-b3-arCo-1",
+          "arCo": "كيريى إليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-129-b4-ar-1",
+          "ar": "يا رب إرحم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إبروس إف إكساستى إيبرتو أجيو إف أنجيليو.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل الإنجيل المقدس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    }
+  ]
+}

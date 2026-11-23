@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة البولس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b1-co-1",
+          "co": "Ⲡ ⲁⲩⲗⲟϣ ⲫ̀ⲃⲱⲕ ⲙ̀ⲡⲉⲛⲥⲟⲓϣ Ⲓⲍϣ? Ⲡⲝϣ? : ⲡⲓ✝ⲁⲡⲟϣⲧⲟⲗⲟϣ ⲉⲧϧⲁϧⲉⲙ : ⲫⲍ✝ⲉⲧⲁⲩϧⲁϯϥ  ⲉ̀ⲡⲓϧⲓϯⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲧⲉ ✝Ⲫ;",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b1-arCo-1",
+          "arCo": "شيننوفي إنتي إفنوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b1-ar-1",
+          "ar": "بولس عبد ربنا يسوع المسيح الرسول المدعو المُفرَز لبُشرى اللــــه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b1-ar-2",
+          "ar": "باڤلوس إفڤوك إمبين تشويس إيسوس بي إخرستوس: بي آبوسطولوس إيت ثاهيم: في إيتاڤ ثاشف إى بي هي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b2-co-1",
+          "co": "Ⲡⲁⲩⲗⲟϣ ⲡⲓ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ̀ ⲛⲧⲉ Ⲓϩ /ⲥ/ Ⲡⲝ /ⲥ/ ̀ ⲉⲃⲟⲗ ϧ ⲓⲧⲉⲛ ̀ ⲫⲟⲩⲱ ϯ ⲙ̀ⲫⲑ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b2-arCo-1",
+          "arCo": "باڤلوس بي آبوسطولوس إنتيه إيسوس بي إخرستوس: إيڤول هيتين إفؤوش إم إفنوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b2-ar-1",
+          "ar": "بولس رسول يسوع المسيح حسب مشيئة الله",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-sbt-laazr-mkdmh-albwls-kbtya-101-b3-ar-1",
+          "ar": "ثم يُقرأ إستيخون (جملة) من البولس باللغة القبطية أو هذا الاستيخون الموجود فى (2كو1:1)،(اف1:1)،(كو1:1)،(2تي1:1)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بولس عبد ربنا يسوع المسيح الرسول المدعو المُفرَز لبُشرى اللــــه",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "باڤلوس إفڤوك إمبين تشويس إيسوس بي إخرستوس: بي آبوسطولوس إيت ثاهيم: في إيتاڤ ثاشف إى بي هي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "شيننوفي إنتي إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲡ ⲁⲩⲗⲟϣ ⲫ̀ⲃⲱⲕ ⲙ̀ⲡⲉⲛⲥⲟⲓϣ Ⲓⲍϣ? Ⲡⲝϣ? : ⲡⲓ✝ⲁⲡⲟϣⲧⲟⲗⲟϣ ⲉⲧϧⲁϧⲉⲙ : ⲫⲍ✝ⲉⲧⲁⲩϧⲁϯϥ  ⲉ̀ⲡⲓϧⲓϯⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲧⲉ ✝Ⲫ;",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بولس رسول يسوع المسيح حسب مشيئة الله",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "باڤلوس بي آبوسطولوس إنتيه إيسوس بي إخرستوس: إيڤول هيتين إفؤوش إم إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲡⲁⲩⲗⲟϣ ⲡⲓ ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ̀ ⲛⲧⲉ Ⲓϩ /ⲥ/ Ⲡⲝ /ⲥ/ ̀ ⲉⲃⲟⲗ ϧ ⲓⲧⲉⲛ ̀ ⲫⲟⲩⲱ ϯ ⲙ̀ⲫⲑ",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ثم يُقرأ إستيخون (جملة) من البولس باللغة القبطية",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أو هذا الاستيخون الموجود فى",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "(2كو1:1)،(اف1:1)،(كو1:1)،(2تي1:1)",
+      "speaker": null
+    }
+  ]
+}

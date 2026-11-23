@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من حكمة سليمان ص 2: 12-22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b1-co-1",
+          "co": "Ⲉϥⲉ̀ϫⲟⲣϫϥ ̀ ⲛⲟⲩ ϧ̀ ⲣⲱⲙ ⲉⲑⲃⲉ ϫⲉ ̀ ⲙⲡⲉϥ ϯ ̀ ϩⲗⲟϫ ̀ ⲉⲡⲉⲛϩⲏⲧ : ⲟⲩⲟϩ ⲉϥ ϯ ̀ ⲉϩ̀ⲣⲉⲛ ⲛⲉⲛϩ̀ⲃⲏⲟⲩⲓ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b1-co-2",
+          "co": "لنكمن للصديق لأنه ثقيل علينا، لأنه يقاوم أعمالنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b1-co-3",
+          "co": "إفئيه جورجف إنؤ إكروم إثڤيه چيه إمبيفتي إهلوج إيبين هيتⲐ أووه إفتي إيه إهرين نين إهڤيؤوي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b2-co-1",
+          "co": "ⲟⲩⲟϩ ⲉϯ ⲉⲣϣⲱϣ ⲛⲁⲛ ̀ ⲉϫⲉⲛ ⲛⲉⲛϣⲱϥⲧ ̀ ⲉϫⲉⲛ ⲡⲓⲛⲟⲙⲟⲥ : Ⲉϥⲟⲩⲱⲛϩ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲱⲛ ̀ ⲉϫⲉⲛ ⲛⲓⲛⲟⲃⲓ ̀ ⲛⲧⲉ ϯ ⲙⲉⲧⲁⲧⲑⲱⲧ ̀ ⲛϩⲏⲧ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b2-co-2",
+          "co": "ويرذلنا على مخالفتنا للناموس، ويظهر علينا خطايا العصيان،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-hkmh-slyman-s-2-12-22-25-b2-co-3",
+          "co": "أووه إيتي إيرشوش نان إيچين نين شوفت إيچين بي نوموس Ⲑ إف أووأونه إيه إهري إيجون إيچين ني نوڤي إنتيه تي ميت أتثوت إنهيت Ⲑ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲉϥⲉ̀ϫⲟⲣϫϥ ̀ ⲛⲟⲩ ϧ̀ ⲣⲱⲙ ⲉⲑⲃⲉ ϫⲉ ̀ ⲙⲡⲉϥ ϯ ̀ ϩⲗⲟϫ ̀ ⲉⲡⲉⲛϩⲏⲧ : ⲟⲩⲟϩ ⲉϥ ϯ ̀ ⲉϩ̀ⲣⲉⲛ ⲛⲉⲛϩ̀ⲃⲏⲟⲩⲓ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "لنكمن للصديق لأنه ثقيل علينا، لأنه يقاوم أعمالنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إفئيه جورجف إنؤ إكروم إثڤيه چيه إمبيفتي إهلوج إيبين هيتⲐ أووه إفتي إيه إهرين نين إهڤيؤوي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ⲟⲩⲟϩ ⲉϯ ⲉⲣϣⲱϣ ⲛⲁⲛ ̀ ⲉϫⲉⲛ ⲛⲉⲛϣⲱϥⲧ ̀ ⲉϫⲉⲛ ⲡⲓⲛⲟⲙⲟⲥ : Ⲉϥⲟⲩⲱⲛϩ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲱⲛ ̀ ⲉϫⲉⲛ ⲛⲓⲛⲟⲃⲓ ̀ ⲛⲧⲉ ϯ ⲙⲉⲧⲁⲧⲑⲱⲧ ̀ ⲛϩⲏⲧ :",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ويرذلنا على مخالفتنا للناموس، ويظهر علينا خطايا العصيان،",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أووه إيتي إيرشوش نان إيچين نين شوفت إيچين بي نوموس Ⲑ إف أووأونه إيه إهري إيجون إيچين ني نوڤي إنتيه تي ميت أتثوت إنهيت Ⲑ",
+      "speaker": null
+    }
+  ]
+}

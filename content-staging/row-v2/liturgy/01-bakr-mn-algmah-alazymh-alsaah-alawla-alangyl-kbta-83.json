@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-alsaah-alawla-alangyl-kbta-83",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-الإنجيل قبطى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alsaah-alawla-alangyl-kbta-83-b1-co-1",
+          "co": "ⲉ̀ⲧⲁⲧⲟⲟⲩⲓ̀ ⲇⲉ  ϯⲱⲡⲓ ⲁⲩⲉⲣⲟⲩϣⲟⲥⲛⲓ ⲧⲍⲣⲟ ⲛ̀ϫⲉ ⲛⲓⲁⲣⲝⲍⲉⲣⲉⲩϣ ⲛⲉⲙ ⲛⲓⲡⲣⲉϣⲃⲩⲧⲉⲣⲟϣ ⲛ̀ⲧⲉ ⲡⲓⲗⲁⲟϣ 'ⲁ Ⲓⲍ?ϣ? : ϧⲱϣⲧⲉ ⲛ̀ϣⲉ'ⲟϧⲃⲉϥ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-alsaah-alawla-alangyl-kbta-83-b2-co-1",
+          "co": "إيطاتوؤ إيذى شوب أف إيرؤسوتشنى تيرو إنجى نى أرشى إيريفس نيم نى إبريسفيتيروس إنتى بى لآؤس خا إيسوسⲐهوس تى إنسيخوثفيفⲐ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ⲉ̀ⲧⲁⲧⲟⲟⲩⲓ̀ ⲇⲉ  ϯⲱⲡⲓ ⲁⲩⲉⲣⲟⲩϣⲟⲥⲛⲓ ⲧⲍⲣⲟ ⲛ̀ϫⲉ ⲛⲓⲁⲣⲝⲍⲉⲣⲉⲩϣ ⲛⲉⲙ ⲛⲓⲡⲣⲉϣⲃⲩⲧⲉⲣⲟϣ ⲛ̀ⲧⲉ ⲡⲓⲗⲁⲟϣ 'ⲁ Ⲓⲍ?ϣ? : ϧⲱϣⲧⲉ ⲛ̀ϣⲉ'ⲟϧⲃⲉϥ :",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إيطاتوؤ إيذى شوب أف إيرؤسوتشنى تيرو إنجى نى أرشى إيريفس نيم نى إبريسفيتيروس إنتى بى لآؤس خا إيسوسⲐهوس تى إنسيخوثفيفⲐ",
+      "speaker": "الشعب"
+    }
+  ]
+}

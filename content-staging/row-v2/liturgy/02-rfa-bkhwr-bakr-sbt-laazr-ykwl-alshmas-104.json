@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-sbt-laazr-ykwl-alshmas-104",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-ykwl-alshmas-104-b1-ar-1",
+          "ar": "بروس إڤ إكساست ي إيبرتو آ جيو إڤ أنجيليو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-ykwl-alshmas-104-b2-ar-1",
+          "ar": "صل ُّ وا م ِ ن أجل الإنجيل ِ الم ُ قد َّ س",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-ykwl-alshmas-104-b3-ar-1",
+          "ar": "كيري ه ل يسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-sbt-laazr-ykwl-alshmas-104-b4-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بروس إڤ إكساست",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إيبرتو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "آ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "جيو إڤ أنجيليو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "صل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ُّ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "وا م",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ن أجل الإنجيل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "الم",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "قد",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "َّ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "كيري",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ه ل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "يسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    }
+  ]
+}

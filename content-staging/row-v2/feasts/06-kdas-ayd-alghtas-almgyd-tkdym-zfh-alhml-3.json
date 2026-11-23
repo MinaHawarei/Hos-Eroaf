@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-tkdym-zfh-alhml-3",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تقديم (زفَّة) الحمل"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-tkdym-zfh-alhml-3-b1-ar-1",
+          "ar": "لـــحن (أل القربان )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لـــحن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(أل القربان )",
+      "speaker": "الكاهن"
+    }
+  ]
+}

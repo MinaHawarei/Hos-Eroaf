@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 125: 3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-b1-arCo-1",
+          "arCo": "أكثر الرب الصنيع معنا فصرنا فرحين: الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-b2-arCo-1",
+          "arCo": "آ إبشويس تاشى إيرى نيمان آن شوبى إن أونوف إممون: الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-mz-125-3-559-b3-co-1",
+          "co": "̀̀ⲁⲠ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲁⲛ ⲁⲛϣⲱⲡⲓ ⲉⲛⲟⲩⲛⲟϥⲙ̀ⲙⲟⲛ: ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "أكثر الرب الصنيع معنا فصرنا فرحين: الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آ إبشويس تاشى إيرى نيمان آن شوبى إن أونوف إممون: الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "̀̀ⲁⲠ̅ⲟ̅ⲥ ⲧⲁϣⲉ ⲓ̀ⲣⲓ ⲛⲉⲙⲁⲛ ⲁⲛϣⲱⲡⲓ ⲉⲛⲟⲩⲛⲟϥⲙ̀ⲙⲟⲛ: ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

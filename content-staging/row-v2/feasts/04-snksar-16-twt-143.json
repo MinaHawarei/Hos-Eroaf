@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-16-twt-143",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "16 توت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-16-twt-143-b1-co-1",
+          "co": "في مثل هذا اليوم من سنة 51 للشهداء ( 335م ) تم تكريس كنيسة القيامة بأورشليم. وذلك أنه بعد أن اكتشفت الملكة هيلانة خشبة الصليب، أمرت ببناء كنيسة القيامة، فتم بناؤها على أحسن طراز. ولما اكتمل البناء، أرسل الإمبراطور قسطنطين إلى البابا أثناسيوس بطريرك الإسكندرية وإلى بطريرك القسطنطينية وبطريرك أنطاكية، ليذهبوا إلى أورشليم ومعهم أساقفتهم. وهناك استقبلهم القديس مكاريوس أسقف أورشليم. وكرسوا كنيسة القيامة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-16-twt-143-b2-arCo-1",
+          "arCo": "صلواتهم فلتكن معنا، ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-16-twt-143-b2-ar-1",
+          "ar": "وفي اليوم التالي طافوا بالصليب المقدس داخل الكنيسة وبقية المواضع المقدسة. ثم عادوا إلى كراسيهم بسلام. بركة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-16-twt-143-b3-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "في مثل هذا اليوم من سنة 51 للشهداء ( 335م ) تم تكريس كنيسة القيامة بأورشليم. وذلك أنه بعد أن اكتشفت الملكة هيلانة خشبة الصليب، أمرت ببناء كنيسة القيامة، فتم بناؤها على أحسن طراز. ولما اكتمل البناء، أرسل الإمبراطور قسطنطين إلى البابا أثناسيوس بطريرك الإسكندرية وإلى بطريرك القسطنطينية وبطريرك أنطاكية، ليذهبوا إلى أورشليم ومعهم أساقفتهم. وهناك استقبلهم القديس مكاريوس أسقف أورشليم. وكرسوا كنيسة القيامة.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وفي اليوم التالي طافوا بالصليب المقدس داخل الكنيسة وبقية المواضع المقدسة. ثم عادوا إلى كراسيهم",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بسلام.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بركة",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "صلواتهم فلتكن معنا، ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

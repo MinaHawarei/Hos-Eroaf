@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "00-bakr-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-33",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بخلاصك. أسبح الرب المحسنَ إلي، وأرتل لاسم الرب العلي."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-33-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-33-b2-ar-1",
+          "ar": "انجيل باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "00-bakr-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-33-b3-ar-1",
+          "ar": "مزامير باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "انجيل باكر",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير باكر",
+      "speaker": null
+    }
+  ]
+}

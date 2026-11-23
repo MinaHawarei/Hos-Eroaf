@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإبركسيس قبطيا  28 : 11 - 31"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-b1-co-1",
+          "co": "Ⲙⲉⲛⲉⲛⲥⲁ ϣⲟⲙⲧ ⲇⲉ ⲛ̀ⲁ̀ⲃⲟⲧ ⲁ̀ ⲛⲓϩⲓⲟⲩϫⲓ ⲛ̀ⲧⲉ Ⲣⲁⲕⲟϯ: ⲉϥⲉ̀ⲟⲩⲟⲛ ϩⲁⲛⲉ̀ⲙⲏⲓⲛⲓ ϩⲓⲱⲧϥ ⲛ̀ⲧⲉ ϩⲁⲛⲆⲓⲟⲥⲕⲟⲣⲟⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-b1-ar-1",
+          "ar": "وَبَعْدَ ثَلاَثَةِ أَشْهُرٍ أَقْلَعْنَا فِي سَفِينَةٍ إِسْكَنْدَرِيَّةٍ مَوْسُومَةٍ بِعَلاَمَةِ الْجَوْزَاءِ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ahd-alshaanyn-alabrksys-kbtya-28-11-31-178-b1-ar-2",
+          "ar": "مينينسا شومت ذيه إن أفوت أه نى هيوجى إنتيه راكوتى: ايف أيه أو أون هان إيمينى هيوتس انتيه هان ذيوسكوروس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وَبَعْدَ ثَلاَثَةِ أَشْهُرٍ أَقْلَعْنَا فِي سَفِينَةٍ إِسْكَنْدَرِيَّةٍ مَوْسُومَةٍ بِعَلاَمَةِ الْجَوْزَاءِ،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مينينسا شومت ذيه إن أفوت أه نى هيوجى إنتيه راكوتى: ايف أيه أو أون هان إيمينى هيوتس انتيه هان ذيوسكوروس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲙⲉⲛⲉⲛⲥⲁ ϣⲟⲙⲧ ⲇⲉ ⲛ̀ⲁ̀ⲃⲟⲧ ⲁ̀ ⲛⲓϩⲓⲟⲩϫⲓ ⲛ̀ⲧⲉ Ⲣⲁⲕⲟϯ: ⲉϥⲉ̀ⲟⲩⲟⲛ ϩⲁⲛⲉ̀ⲙⲏⲓⲛⲓ ϩⲓⲱⲧϥ ⲛ̀ⲧⲉ ϩⲁⲛⲆⲓⲟⲥⲕⲟⲣⲟⲥ",
+      "speaker": null
+    }
+  ]
+}

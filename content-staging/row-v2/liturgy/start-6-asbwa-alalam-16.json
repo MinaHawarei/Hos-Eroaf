@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-6-asbwa-alalam-16",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "6- أسبوع الألام"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b1-ar-1",
+          "ar": "ليلة الإثنين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b2-ar-1",
+          "ar": "ليلة الثلاثاء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b3-ar-1",
+          "ar": "ليلة الأربعاء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b4-ar-1",
+          "ar": "خميس العهد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b5-ar-1",
+          "ar": "ليلة الجمعة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b6-ar-1",
+          "ar": "يوم الإثنين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b7-ar-1",
+          "ar": "يوم الثلاثاء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b8-ar-1",
+          "ar": "يوم الأربعاء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b9-ar-1",
+          "ar": "أحد الشعانين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b10-ar-1",
+          "ar": "ليلة الخميس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b11-ar-1",
+          "ar": "الجمعة العظيمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-6-asbwa-alalam-16-b12-ar-1",
+          "ar": "سبت الفرح",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ليلة الإثنين",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ليلة الثلاثاء",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ليلة الأربعاء",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "خميس العهد",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ليلة الجمعة",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يوم الإثنين",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "يوم الثلاثاء",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "يوم الأربعاء",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أحد الشعانين",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ليلة الخميس",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "الجمعة العظيمة",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "سبت الفرح",
+      "speaker": null
+    }
+  ]
+}

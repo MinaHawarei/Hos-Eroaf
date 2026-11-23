@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-almzmwr-271",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-271-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-almzmwr-271-b2-co-1",
+          "co": "إذ صرخت سمعتني يَا إِلَهَ بِرِّي. فِي الشدة فرَجتَ عني. تَرَاءَفْ عَلَيَّ يارب وَاسْمَعْ صَلاَتِي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إذ صرخت سمعتني يَا إِلَهَ بِرِّي. فِي الشدة فرَجتَ عني. تَرَاءَفْ عَلَيَّ يارب وَاسْمَعْ صَلاَتِي.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-thm-ykwl-alshab-61",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-thm-ykwl-alshab-61-b1-arCo-1",
+          "arCo": "آمين الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-thm-ykwl-alshab-61-b1-ar-1",
+          "ar": "ذوكسابترى كى إيو كى آجيو إبنيفماتى. كى نين كى آإى كى إسطوس إى أوناس طون إى أونون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-thm-ykwl-alshab-61-b2-arCo-1",
+          "arCo": "وكل أوان وإلى دهر  الدهور آمين هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-thm-ykwl-alshab-61-b2-ar-1",
+          "ar": "المجد للآب والإبن  والروح القدس الآن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ذوكسابترى كى إيو كى آجيو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إبنيفماتى. كى نين كى آإى كى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إسطوس إى أوناس طون إى أونون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "المجد للآب والإبن  والروح القدس الآن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "وكل أوان وإلى دهر  الدهور آمين هلليلويا",
+      "speaker": "الشعب"
+    }
+  ]
+}

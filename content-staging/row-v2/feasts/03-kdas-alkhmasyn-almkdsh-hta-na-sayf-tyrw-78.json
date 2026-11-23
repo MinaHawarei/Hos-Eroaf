@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alkhmasyn-almkdsh-hta-na-sayf-tyrw-78",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نى صاڤيف تيرو"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-na-sayf-tyrw-78-b1-co-1",
+          "co": "Ⲛ ⲓⲥⲁⲃⲉⲩ ⲧⲏⲣⲟⲩ ̀ ⲛⲧⲉ Ⲡⲓⲥⲣⲁⲏⲗ : ⲛⲏⲉ̀ⲧⲉⲣϩⲱⲃ ̀ ⲉⲛⲓⲕⲁⲡ ̀ ⲛⲛⲟⲩⲃ : ⲙⲁⲑⲁⲙⲓⲟ̀ ̀ ⲛⲟⲩϣ̀ⲑⲏⲛ ̀ ⲛⲧⲉ Ⲁⲁⲣⲱⲛ ⲕⲁⲧⲁ ̀ ⲡⲧⲁⲓⲟ̀ ⲛ̀ϯ ⲙⲉⲧⲟⲩⲏⲃ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-na-sayf-tyrw-78-b1-ar-1",
+          "ar": "يا كل َ حكماء إسرائيل صناع خيوط الذهب ، إصنعوا ثوبا ً ه ا رونياً لائقاً بكرامة كهنوت ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-na-sayf-tyrw-78-b1-ar-2",
+          "ar": "نى صاڤيڤ تيرو إنتيه بي إسرائيل: ني إت إيرهوب إيه ني كاب إن نوب: ماثاميو إن  او إشتين إنتيه آ آرون: كاطا إبطايو إنتيه ميت اوويب:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا كل َ حكماء إسرائيل صناع خيوط الذهب ، إصنعوا ثوبا ً ه ا رونياً لائقاً بكرامة كهنوت ،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نى صاڤيڤ تيرو إنتيه بي إسرائيل: ني إت إيرهوب إيه ني كاب إن نوب: ماثاميو إن  او إشتين إنتيه آ آرون: كاطا إبطايو إنتيه ميت اوويب:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲛ ⲓⲥⲁⲃⲉⲩ ⲧⲏⲣⲟⲩ ̀ ⲛⲧⲉ Ⲡⲓⲥⲣⲁⲏⲗ : ⲛⲏⲉ̀ⲧⲉⲣϩⲱⲃ ̀ ⲉⲛⲓⲕⲁⲡ ̀ ⲛⲛⲟⲩⲃ : ⲙⲁⲑⲁⲙⲓⲟ̀ ̀ ⲛⲟⲩϣ̀ⲑⲏⲛ ̀ ⲛⲧⲉ Ⲁⲁⲣⲱⲛ ⲕⲁⲧⲁ ̀ ⲡⲧⲁⲓⲟ̀ ⲛ̀ϯ ⲙⲉⲧⲟⲩⲏⲃ :",
+      "speaker": null
+    }
+  ]
+}

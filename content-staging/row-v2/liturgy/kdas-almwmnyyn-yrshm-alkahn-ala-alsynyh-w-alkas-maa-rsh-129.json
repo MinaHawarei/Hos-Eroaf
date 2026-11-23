@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-yrshm-alkahn-ala-alsynyh-w-alkas-maa-rsh-129",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن على الصينية و الكاس معاً رشماً واحداً و يقول:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-yrshm-alkahn-ala-alsynyh-w-alkas-maa-rsh-129-b1-ar-1",
+          "ar": "بحلول روحك القدوس عليها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بحلول روحك القدوس عليها",
+      "speaker": "الكاهن"
+    }
+  ]
+}

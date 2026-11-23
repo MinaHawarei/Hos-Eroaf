@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-tks-thana-ywm-ayd-alghtas-9",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "طقس ثانى يوم عيد الغطاس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-tks-thana-ywm-ayd-alghtas-9-b1-ar-1",
+          "ar": "طقس ثانى يوم عيد الغطاس مشابه تماماً لطقس عيد الغطاس على أن تُصلى مزامير الساعة الثالثة و السادسة تُقرأ قراءاته حتى إذا جاء يوم أحد إذا جاء يوم أربعاء أو جمعة لا يصام إنقطاعياً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-tks-thana-ywm-ayd-alghtas-9-b2-ar-1",
+          "ar": "الساعة الثالثة و السادسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "طقس ثانى يوم عيد الغطاس مشابه تماماً لطقس عيد الغطاس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "على أن تُصلى مزامير الساعة الثالثة و السادسة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تُقرأ قراءاته حتى إذا جاء يوم أحد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إذا جاء يوم أربعاء أو جمعة لا يصام إنقطاعياً",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "الساعة الثالثة و السادسة",
+      "speaker": null
+    }
+  ]
+}

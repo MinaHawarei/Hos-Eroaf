@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "`cmou `ev;‘ 'en nh`eqouab throu `ntaf> Allhloui`a."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b1-co-1",
+          "co": "سبحوا الله فى جميع قديسه هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b2-co-1",
+          "co": "اسمو ايه إفنوتى خين نى اثؤواب تيور إنتاف. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b3-co-1",
+          "co": "Ⲓⲱⲛⲁ ϧⲉⲛ ⲑ̀ⲛⲉϫⲓ ⲙ̀ⲡⲓⲕⲓⲧⲟⲥ ⲕⲁⲧⲁ ⲡ̀ⲧⲩⲡⲟⲥ : ⲙ̀Ⲡ̅ϧ̅ⲥ ϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ ⲛ̀ϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b4-co-1",
+          "co": "يونان في بطن الحوت كمثال، المسيح في القبر ثلاثة أيام.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b5-co-1",
+          "co": "يوناه خين إثنيچي إمبي كيتوس كاطا إبتيبوس Ⲑ إمبخرستوس خين بي إمهاڤ إن شومت إن إيهوؤو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-9-b6-ar-1",
+          "ar": "الختام (صوماتوس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "سبحوا الله فى جميع قديسه هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اسمو",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ايه إفنوتى خين نى اثؤواب تيور إنتاف. الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲓⲱⲛⲁ ϧⲉⲛ ⲑ̀ⲛⲉϫⲓ ⲙ̀ⲡⲓⲕⲓⲧⲟⲥ ⲕⲁⲧⲁ ⲡ̀ⲧⲩⲡⲟⲥ : ⲙ̀Ⲡ̅ϧ̅ⲥ ϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ ⲛ̀ϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "يونان في بطن الحوت كمثال، المسيح في القبر ثلاثة أيام.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "يوناه",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "خين",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "إثنيچي",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "إمبي",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "كيتوس",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "كاطا",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "إبتيبوس",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "Ⲑ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic",
+      "text": "إمبخرستوس",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "coptic",
+      "text": "خين بي",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic",
+      "text": "إمهاڤ",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "coptic",
+      "text": "إن شومت إن",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic",
+      "text": "إيهوؤو",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "(صوماتوس)",
+      "speaker": null
+    }
+  ]
+}

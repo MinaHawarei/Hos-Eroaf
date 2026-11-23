@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-altasah-shabh-fy-wst-awrshlym-36",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "شعبه، في وسط أورشليم."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-shabh-fy-wst-awrshlym-36-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-shabh-fy-wst-awrshlym-36-b2-ar-1",
+          "ar": "إنجيل التاسعة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-altasah-shabh-fy-wst-awrshlym-36-b3-ar-1",
+          "ar": "مزامير التاسعة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إنجيل التاسعة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير التاسعة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-tkrys-knysh-alshhyd-ashak-aldfrawy-194",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تكريس كنيسة الشهيد إسحاق الدفراوي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-tkrys-knysh-alshhyd-ashak-aldfrawy-194-b1-ar-1",
+          "ar": "وفيه أيضاً تذكار تكريس كنيسة القديس إسحاق الدفراوي الشهيد، فبعد استشهاده ( تُعيِّد الكنيسة بتاريخ استشهاد القديس إسحاق الدفراوي في 6 بشنس) أخذ المؤمنون جسده الطاهر في أكفان نقية، وأرسلوه إلى بلدته دفرة ( دفرة: قرية مازالت بنفس اسمها تابعة لمركز طنطا بمحافظة الغربية) حيث بُنيت له كنيسة في نفس المكان الذي كان يعيش فيه وكرسها أسقف الإيبارشية في مثل هذا اليوم، ووضع فيها الجسد الطاهر. وقد أظهر الرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-tkrys-knysh-alshhyd-ashak-aldfrawy-194-b2-arCo-1",
+          "arCo": "بركة صلوات هذا الشهيد الطاهر فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-tkrys-knysh-alshhyd-ashak-aldfrawy-194-b2-ar-1",
+          "ar": "عجائب كثيرة في هذه الكنيسة فكان كل الذين أصابتهم أمراض مستعصية يذهبون إليها وينالون الشفاء بمجرد دخولهم فيها والتبرُّك من جسد القديس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-tkrys-knysh-alshhyd-ashak-aldfrawy-194-b3-ar-1",
+          "ar": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً تذكار تكريس كنيسة القديس إسحاق الدفراوي الشهيد، فبعد استشهاده ( تُعيِّد الكنيسة بتاريخ استشهاد القديس إسحاق الدفراوي في 6 بشنس) أخذ المؤمنون جسده الطاهر في أكفان نقية، وأرسلوه إلى بلدته دفرة ( دفرة: قرية مازالت بنفس اسمها تابعة لمركز طنطا بمحافظة الغربية) حيث بُنيت له كنيسة في نفس المكان الذي كان يعيش فيه وكرسها أسقف الإيبارشية في مثل هذا اليوم، ووضع فيها الجسد الطاهر. وقد أظهر الرب",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عجائب كثيرة في هذه الكنيسة فكان كل الذين أصابتهم أمراض مستعصية يذهبون إليها وينالون الشفاء بمجرد دخولهم فيها والتبرُّك من جسد القديس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلوات هذا الشهيد الطاهر فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+      "speaker": null
+    }
+  ]
+}

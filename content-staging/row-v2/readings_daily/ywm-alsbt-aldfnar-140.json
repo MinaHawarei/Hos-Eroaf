@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alsbt-aldfnar-140",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "الدفنار"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-aldfnar-140-b1-ar-1",
+          "ar": "شهر أمشير",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-aldfnar-140-b2-ar-1",
+          "ar": "شهر برمهات",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alsbt-aldfnar-140-b3-ar-1",
+          "ar": "شهر برموده",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "شهر أمشير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شهر برمهات",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "شهر برموده",
+      "speaker": null
+    }
+  ]
+}

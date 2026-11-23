@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-lhn-akhrstws-anysta-alsghyr-163",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن اخرستوس انيستى الصغير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-akhrstws-anysta-alsghyr-163-b1-co-1",
+          "co": "Ⲭ̀ ⲣⲓⲥⲧⲟⲥ ̀ ⲁⲛⲉⲥⲧⲏ ⲉⲕ ⲛⲉⲕⲣⲱⲛ : ⲑ ⲁⲛⲁⲧⲱ ⲑ ⲁⲛⲁⲧⲟⲛ : ⲡⲁⲧⲏⲥⲁⲥ ⲕⲉ ⲧⲓⲥ ⲉⲛ ⲧⲓⲥ ̀ ⲙⲛⲏⲙⲁⲥⲓ ⲍⲱⲏⲛ ϧ ⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-akhrstws-anysta-alsghyr-163-b1-ar-1",
+          "ar": "المسيح قام من الأموات، بالموت داس الموت، والذين في القبور، أنعم لهم بالحياة الأبدية.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-akhrstws-anysta-alsghyr-163-b1-ar-2",
+          "ar": "إخرستوس آنيستى إكنيكرون: ثاناتو ثاناتون: باتيساس كى تيس إنتيس إمنى ماسى زوئين خاريسامينوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المسيح قام من الأموات، بالموت داس الموت، والذين في القبور، أنعم لهم بالحياة الأبدية.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إخرستوس آنيستى إكنيكرون: ثاناتو ثاناتون: باتيساس كى تيس إنتيس إمنى ماسى زوئين خاريسامينوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲭ̀ ⲣⲓⲥⲧⲟⲥ ̀ ⲁⲛⲉⲥⲧⲏ ⲉⲕ ⲛⲉⲕⲣⲱⲛ : ⲑ ⲁⲛⲁⲧⲱ ⲑ ⲁⲛⲁⲧⲟⲛ : ⲡⲁⲧⲏⲥⲁⲥ ⲕⲉ ⲧⲓⲥ ⲉⲛ ⲧⲓⲥ ̀ ⲙⲛⲏⲙⲁⲥⲓ ⲍⲱⲏⲛ ϧ ⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

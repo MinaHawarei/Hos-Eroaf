@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-ydhn-alkahn-alshab-balzyt-whw-ykwl-316",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يدهن الكاهن الشعب بالزيت وهو يقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ydhn-alkahn-alshab-balzyt-whw-ykwl-316-b1-ar-1",
+          "ar": "أيها القديسون الذين لكم ينبوع الشفاء بغير فضة، أمنحوا الشفاء لكل الطالبين، لأن الرب قال لكم مع الرسل: هوذا أنا معكم إلى كمال الدهور (ذوكصابتري ... الخ ) .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ydhn-alkahn-alshab-balzyt-whw-ykwl-316-b2-ar-1",
+          "ar": "ها أنا أعطيتكم سلطاناً على الأرواح النجسة لتخرجوها وتشفوا كل مرض وكل سقم. مجاناً أخذتم مجاناً أعطوا ( كى نين كى آ إى ... ).",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ydhn-alkahn-alshab-balzyt-whw-ykwl-316-b3-ar-1",
+          "ar": "أيتها القديسة العذراء، والدة الإله بغير زرع، اشفعي من أجل خلاص نفوسنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أيها القديسون الذين لكم ينبوع الشفاء بغير فضة، أمنحوا الشفاء لكل الطالبين، لأن الرب قال لكم مع الرسل: هوذا أنا معكم إلى كمال الدهور",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(ذوكصابتري ... الخ ) .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ها أنا أعطيتكم سلطاناً على الأرواح النجسة لتخرجوها وتشفوا كل مرض وكل سقم. مجاناً أخذتم مجاناً أعطوا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "( كى نين كى آ إى ... ).",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أيتها القديسة العذراء، والدة الإله بغير زرع، اشفعي من أجل خلاص نفوسنا.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

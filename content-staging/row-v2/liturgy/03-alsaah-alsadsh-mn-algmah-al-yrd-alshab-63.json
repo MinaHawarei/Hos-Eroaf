@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-63",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-63-b1-co-1",
+          "co": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ̀ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̅ⲛ̅ⲁⲧⲓ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-63-b1-ar-1",
+          "ar": "المجد للآب و الابن و الروح القدس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-63-b1-ar-2",
+          "ar": "ذوكساباترى كي إيوو كي أجيو إبنيڤماتى .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المجد للآب و الابن و الروح القدس.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ذوكساباترى كي إيوو كي أجيو إبنيڤماتى .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ̀ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̅ⲛ̅ⲁⲧⲓ.",
+      "speaker": null
+    }
+  ]
+}

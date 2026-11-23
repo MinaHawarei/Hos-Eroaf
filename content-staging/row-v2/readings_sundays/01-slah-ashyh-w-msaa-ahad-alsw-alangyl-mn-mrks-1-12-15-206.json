@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-slah-ashyh-w-msaa-ahad-alsw-alangyl-mn-mrks-1-12-15-206",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل من مرقس ( 1 : 12 ـ 15 )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-alangyl-mn-mrks-1-12-15-206-b1-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-slah-ashyh-w-msaa-ahad-alsw-alangyl-mn-mrks-1-12-15-206-b2-co-1",
+          "co": "وللوقتِ أخرجهُ الرُّوحُ إلي البرِّيَّة، فكانَ في البَرِّيَّة أربعينَ يوماً وأربعين ليلة يُجَرَّبُ مِنَ الشَّيطان. وكانَ مع الوُحُوش. وكانت الملائِكةُ تخدمُهُ. وبَعدما أُسلم يُوحَنَّا جاء يسُوعُ إلي الجليل يكرزُ بإنجيل ملكُوتِ اللَّهِ قائلاًⲐ \" قد كَملَ الزَّمانُ واقتربَ ملكُوتُ اللَّهِ، فتُوبُوا وآمِنُوا بالإنجيل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "وللوقتِ أخرجهُ الرُّوحُ إلي البرِّيَّة، فكانَ في البَرِّيَّة أربعينَ يوماً وأربعين ليلة يُجَرَّبُ مِنَ الشَّيطان. وكانَ مع الوُحُوش. وكانت الملائِكةُ تخدمُهُ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "وبَعدما أُسلم يُوحَنَّا جاء يسُوعُ إلي الجليل يكرزُ بإنجيل ملكُوتِ اللَّهِ قائلاًⲐ \" قد كَملَ الزَّمانُ واقتربَ ملكُوتُ اللَّهِ، فتُوبُوا وآمِنُوا بالإنجيل",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138",
+  "family": "readings_sundays",
+  "type": "hymn",
+  "titles": {
+    "ar": "ذكصولوجية الصوم الثالثة (أمويني أناڤ إيه بين سوتير/ تعالوا أنظروا مخلصنا)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b1-arCo-1",
+          "arCo": "تي نيستيا نيم بي إشليل خين أوو طوڤو نيم أوو ميت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b1-ar-1",
+          "ar": "ذكصولوجية الصوم الخامسة ( / الصوم والصلاة، بطهارة وعفاف )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b2-arCo-1",
+          "arCo": "(تى نيستيَّا نيم بي إشليل إنثؤو بيبه إبسوتى /الصوم والصلاة، هما خلاص نفوسنا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b2-ar-1",
+          "ar": "ذكصولوجية الصوم الثانية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b3-ar-1",
+          "ar": "باقى ذكصولوجيات",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b4-ar-1",
+          "ar": "الختام (شوبى انثو/كونى انت)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-thkswlwgyh-alswm-althalthh-amwyny-ana-ay-138-b5-ar-1",
+          "ar": "نعظمك يا أم النور",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ذكصولوجية الصوم الخامسة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "/",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الصوم والصلاة، بطهارة وعفاف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "تي نيستيا نيم بي إشليل خين أوو طوڤو نيم أوو ميت",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ذكصولوجية الصوم الثانية",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic_arabized",
+      "text": "(تى نيستيَّا نيم بي إشليل إنثؤو بيبه إبسوتى /الصوم والصلاة، هما خلاص نفوسنا)",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "باقى ذكصولوجيات",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "(شوبى انثو/كونى انت)",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "نعظمك يا أم النور",
+      "speaker": null
+    }
+  ]
+}

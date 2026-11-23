@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-lhn-ba-akhrstws-aftwnf-llsawd-201",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن بى إخرستوس أفتونف للصعود"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-ba-akhrstws-aftwnf-llsawd-201-b1-co-1",
+          "co": "Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ̀: ⲁϥϩⲉⲙⲥⲓ ⲥⲁⲟⲩⲓ̀ⲛⲁⲙ ⲙ̀Ⲡⲉϥⲓⲱⲧ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲁϥⲉⲣϩ̀ⲙⲟⲧ ⲛ̀ⲛⲉⲛ'ⲩϧⲏ ⲙ̀ⲡⲓⲱⲛϧ ⲛ̀ⲉ̀ⲛⲉϩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-ba-akhrstws-aftwnf-llsawd-201-b1-ar-1",
+          "ar": "بي خريستوس أفطونف إيﭬول خين ني إثموأووت : أووه أفشيناف إيه إبشوي إيه ني في أووي : آفهيمسي صا أووي نام إمبيفيوت خين ني إتتشوسي : آف إير إهموت إننين بسيشي إمبي أونخ إن إينيه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-ba-akhrstws-aftwnf-llsawd-201-b1-ar-2",
+          "ar": "المسيح قام من الأموات، وصعد إلى السموات، وجلس عن يمين أبيه في الأعالي، وأنعم لنفوسنا بالحياة الأبدية .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-ba-akhrstws-aftwnf-llsawd-201-b2-ar-1",
+          "ar": "أجيوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بي خريستوس أفطونف إيﭬول خين ني إثموأووت : أووه أفشيناف إيه إبشوي إيه ني في أووي : آفهيمسي صا أووي نام إمبيفيوت خين ني إتتشوسي : آف إير إهموت إننين بسيشي إمبي أونخ إن إينيه.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "المسيح قام من الأموات، وصعد إلى السموات، وجلس عن يمين أبيه في الأعالي، وأنعم لنفوسنا بالحياة الأبدية .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ̀: ⲁϥϩⲉⲙⲥⲓ ⲥⲁⲟⲩⲓ̀ⲛⲁⲙ ⲙ̀Ⲡⲉϥⲓⲱⲧ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲁϥⲉⲣϩ̀ⲙⲟⲧ ⲛ̀ⲛⲉⲛ'ⲩϧⲏ ⲙ̀ⲡⲓⲱⲛϧ ⲛ̀ⲉ̀ⲛⲉϩ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أجيوس",
+      "speaker": null
+    }
+  ]
+}

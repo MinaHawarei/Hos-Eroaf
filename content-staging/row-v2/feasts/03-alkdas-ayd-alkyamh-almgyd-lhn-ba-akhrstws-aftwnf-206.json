@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-lhn-ba-akhrstws-aftwnf-206",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن بى إخرستوس أفتونف"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-lhn-ba-akhrstws-aftwnf-206-b1-co-1",
+          "co": "Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ̀ ⲉⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ : ⲫⲏⲉ̀ⲧⲁϥⲙⲟⲩ ⲁϥϩⲱⲙⲓ ̀ ⲉϫⲉⲛ ̀ ⲫⲙⲟⲩ ⲟⲩⲟϩ ⲛⲏⲉⲧϧⲏ ϧⲉⲛ ⲛⲓⲙ̀ϩⲁⲩ ⲁϥⲉⲣϩ̀ⲙⲟⲧ ⲛⲱⲟⲩ ̀ ⲙⲡⲓⲱⲛϧ ̀ ⲛⲉ̀ⲛⲉϩ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-lhn-ba-akhrstws-aftwnf-206-b1-ar-1",
+          "ar": "المسيح قام من بين الأموات، الذي مات داس الموت والذين في القبور أنعم لهم بالحياة الأبدية.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-ayd-alkyamh-almgyd-lhn-ba-akhrstws-aftwnf-206-b1-ar-2",
+          "ar": "بي خريستوس افتونف اي ڤ ول خيـــن ني ايث موؤت: في ايطاف مــو افهومي ايجين افمــو اووه ني اتكي خين ني امهـاف افئير اهــموت نوؤ امبي اونخ ان اينيه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المسيح قام من بين الأموات، الذي مات داس الموت والذين في القبور أنعم لهم بالحياة الأبدية.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بي خريستوس افتونف اي ڤ ول خيـــن ني ايث موؤت: في ايطاف مــو افهومي ايجين افمــو اووه ني اتكي خين ني امهـاف افئير اهــموت نوؤ امبي اونخ ان اينيه.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ̀ ⲉⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ : ⲫⲏⲉ̀ⲧⲁϥⲙⲟⲩ ⲁϥϩⲱⲙⲓ ̀ ⲉϫⲉⲛ ̀ ⲫⲙⲟⲩ ⲟⲩⲟϩ ⲛⲏⲉⲧϧⲏ ϧⲉⲛ ⲛⲓⲙ̀ϩⲁⲩ ⲁϥⲉⲣϩ̀ⲙⲟⲧ ⲛⲱⲟⲩ ̀ ⲙⲡⲓⲱⲛϧ ̀ ⲛⲉ̀ⲛⲉϩ .",
+      "speaker": null
+    }
+  ]
+}

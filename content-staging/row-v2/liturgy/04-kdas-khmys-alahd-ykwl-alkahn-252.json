@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-252",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-252-b1-ar-1",
+          "ar": "إنثوك غاربي إتؤ أو هي إيراتو إم بيك كوتي إنجي ني شيروفيم إثميه إم ف ال نيم ني سيرافيم نابي سو إن تنه.إي ف ئير هيمنوس خين أومون إي ف ول إن أت كارورو إي ف جو إمموس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-252-b2-ar-1",
+          "ar": "انت هو الذي يقف حولك الشاروبيم الممتلئون أعيناً والسيرافيم ذوو الستة الجنحة يسبحون دائماً بغير سكوت قائلين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-252-b3-ar-1",
+          "ar": "إبروس خومين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-252-b4-ar-1",
+          "ar": "ننصت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إنثوك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "غاربي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إتؤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أو هي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إيراتو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إم بيك كوتي إنجي ني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "شيروفيم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إثميه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ال نيم ني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "سيرافيم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "نابي سو إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "تنه.إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ئير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "هيمنوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "خين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "أومون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "ول إن أت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "كارورو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "جو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "إمموس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "انت هو الذي يقف حولك الشاروبيم الممتلئون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "أعيناً والسيرافيم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "ذوو الستة الجنحة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "يسبحون دائماً بغير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "سكوت قائلين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "إبروس خومين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "ننصت",
+      "speaker": "الشماس"
+    }
+  ]
+}

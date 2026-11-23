@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مُحيَّر عيد حلول الروح القدس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-b1-co-1",
+          "co": "Ⲡⲁϭ ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ : ⲫⲏⲉⲑⲛⲏⲟⲩ ϧⲉⲛ ⲧⲉϥⲙⲁϩⲥ̀ⲛⲟⲩ ϯ ̀ ⲙⲡⲁⲣⲟⲩⲥⲓⲁ : ̀ ⲁⲣⲓⲟⲩⲛⲁⲓ ̀ ⲛⲁ̀ⲅⲁⲡⲏ ⲛⲉⲙⲁⲛ : ϧⲉⲛ ⲡⲉⲕⲃⲏⲙⲁ ⲉⲧⲟⲓ ̀ ⲛϩⲟ ϯ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-b1-ar-1",
+          "ar": "يا ربي يسوع المسيح، الآتي في ظهوره الثاني، إصنع معنا رحمة مُحبة، في منبرك المخوف.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alansrh-mhyr-ayd-hlwl-alrwh-alkds-212-b1-ar-2",
+          "ar": "باتشويس ايسوس بخريستوس في اثنيو خين تيف ماه اسنوتي امباروسيا: آري أووناي ان أغابي نيمان: خين تيك فيما ات أوي انهوتي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا ربي يسوع المسيح، الآتي في ظهوره الثاني، إصنع معنا رحمة مُحبة، في منبرك المخوف.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "باتشويس ايسوس بخريستوس في اثنيو خين تيف ماه اسنوتي امباروسيا: آري أووناي ان أغابي نيمان: خين تيك فيما ات أوي انهوتي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲁϭ ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ : ⲫⲏⲉⲑⲛⲏⲟⲩ ϧⲉⲛ ⲧⲉϥⲙⲁϩⲥ̀ⲛⲟⲩ ϯ ̀ ⲙⲡⲁⲣⲟⲩⲥⲓⲁ : ̀ ⲁⲣⲓⲟⲩⲛⲁⲓ ̀ ⲛⲁ̀ⲅⲁⲡⲏ ⲛⲉⲙⲁⲛ : ϧⲉⲛ ⲡⲉⲕⲃⲏⲙⲁ ⲉⲧⲟⲓ ̀ ⲛϩⲟ ϯ.",
+      "speaker": null
+    }
+  ]
+}

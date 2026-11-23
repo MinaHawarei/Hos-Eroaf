@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alnwm-khlash-whw-yftdy-asrayyl-mn-kl-athamh-13",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "خلاصه وهو يفتدي إسرائيل من كل آثامه."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alnwm-khlash-whw-yftdy-asrayyl-mn-kl-athamh-13-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alnwm-khlash-whw-yftdy-asrayyl-mn-kl-athamh-13-b2-ar-1",
+          "ar": "إنجيل النوم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alnwm-khlash-whw-yftdy-asrayyl-mn-kl-athamh-13-b3-ar-1",
+          "ar": "مزامير النوم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إنجيل النوم",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير النوم",
+      "speaker": null
+    }
+  ]
+}

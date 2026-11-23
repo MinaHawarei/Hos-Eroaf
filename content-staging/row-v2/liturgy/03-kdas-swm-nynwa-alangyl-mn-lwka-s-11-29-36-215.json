@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-alangyl-mn-lwka-s-11-29-36-215",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "(الإنجيل من لوقا ص 11: 29 – 36)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alangyl-mn-lwka-s-11-29-36-215-b1-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-alangyl-mn-lwka-s-11-29-36-215-b2-co-1",
+          "co": "ولما ازدحمت الجموع ابتدأ يقول إن هذا الجيل شرير يطلب آية فلا يُعطى إلا آية يونان النبي. لأنه مثلما كان يونان آية لأهل نينوى كذلك يكون ابن الإنسان أيضًا لهذا الجيل. ملكة التيمن ستقوم في الدين مع رجال هذا الجيل وتدينهم. لأنها أتت من أقاصي الأرض لتسمع حكمة سليمان وهوذا أعظم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ولما ازدحمت الجموع ابتدأ يقول إن هذا الجيل شرير يطلب آية فلا يُعطى إلا آية يونان النبي. لأنه مثلما كان يونان آية لأهل نينوى كذلك يكون ابن الإنسان أيضًا لهذا الجيل. ملكة التيمن ستقوم في الدين مع رجال هذا الجيل وتدينهم. لأنها أتت من أقاصي الأرض لتسمع حكمة سليمان وهوذا أعظم",
+      "speaker": null
+    }
+  ]
+}

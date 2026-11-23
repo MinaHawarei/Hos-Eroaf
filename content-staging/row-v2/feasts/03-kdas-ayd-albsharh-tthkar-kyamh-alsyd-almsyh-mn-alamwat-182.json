@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تذكار قيامة السيد المسيح من الأموات."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-b1-arCo-1",
+          "arCo": "وينعم لنا بالحياة الأبدية. له المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-b1-ar-1",
+          "ar": "وفيه أيضاً من سنة 34م أكمل الرب تدبير الخلاص والفداء بقيامته المقدسة من بين الأموات، وصار بكر الراقدين. نسأل إلهنا الصالح أن يقيمنا من موت الخطية ويغفر لنا آثامنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-tthkar-kyamh-alsyd-almsyh-mn-alamwat-182-b2-ar-1",
+          "ar": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً من سنة 34م أكمل الرب تدبير الخلاص والفداء بقيامته المقدسة من بين الأموات، وصار بكر الراقدين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نسأل إلهنا الصالح أن يقيمنا من موت الخطية ويغفر لنا آثامنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "وينعم لنا بالحياة الأبدية. له المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+      "speaker": null
+    }
+  ]
+}

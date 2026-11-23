@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ayd-almylad-bn-kynan-bn-anwsh-bn-shyth-bn-adm-abn-al-148",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "بن قينان، بن أنوشَ بن شيث بن آدم، ابن اللهِ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ayd-almylad-bn-kynan-bn-anwsh-bn-shyth-bn-adm-abn-al-148-b1-ar-1",
+          "ar": "والمجد لله دائماً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "والمجد لله دائماً",
+      "speaker": null
+    }
+  ]
+}

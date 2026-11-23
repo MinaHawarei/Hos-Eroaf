@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-fatlb-abdk-fany-lwsayak-lm-ans-78",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "فاطلب عبدك، فإني لوصاياك لم أنسَ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-fatlb-abdk-fany-lwsayak-lm-ans-78-b1-ar-1",
+          "ar": "انجيل الخدمة الأولى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-fatlb-abdk-fany-lwsayak-lm-ans-78-b2-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-fatlb-abdk-fany-lwsayak-lm-ans-78-b3-ar-1",
+          "ar": "المزمور ال118",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "انجيل الخدمة الأولى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "المزمور ال118",
+      "speaker": null
+    }
+  ]
+}

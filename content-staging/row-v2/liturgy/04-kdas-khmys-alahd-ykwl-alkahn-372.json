@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-372",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-372-b1-arCo-1",
+          "arCo": "تشيسي إنجي بيك نشتي إنران إثؤواب خين هوب نيفين إتطايوت أووه إيت إزماروؤت نيم إيسوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-372-b1-ar-1",
+          "ar": "نيم خين فاي كاطا إفريتي أون خين هوب نيفين إنتيف تشي أوأو أووه إنتيف تشي إزمو أووه إنتيف",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-372-b2-ar-1",
+          "ar": "لكي بهذا كما أيضا في كل شئ يتمجد ويتبارك ويرتفع إسمك العظيم القدوس في كل شيء كريم و مبارك مع يسوع",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نيم خين فاي كاطا إفريتي أون خين هوب نيفين إنتيف تشي أوأو أووه إنتيف تشي إزمو أووه إنتيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "تشيسي إنجي بيك نشتي إنران إثؤواب خين هوب نيفين إتطايوت أووه إيت إزماروؤت نيم إيسوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "لكي بهذا كما أيضا في كل شئ يتمجد ويتبارك ويرتفع",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إسمك العظيم القدوس في كل شيء كريم و مبارك مع يسوع",
+      "speaker": "الكاهن"
+    }
+  ]
+}

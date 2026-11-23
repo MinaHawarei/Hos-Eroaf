@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-anrwmby-nym-han-syw-an-hyryny-kwn-antyf-14",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنرومبي نيم هان سيو إن هيريني كون. إنتيف ثيڤيو إننيف جاچي تيرو صابيسيت إننيف تشالاڤج إن كوليم. أووه إنتيف تي ناف إن أوسيّو إن جامي إننو تيم. إنتيف تشي إن نى تيهو نيم ني طوبه\u000bإنتيه ني إثؤواب إنتاف: إنطوطو إيه إهري إيجون\u000bإيبي آغاثون إنسيّو نيڤين:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anrwmby-nym-han-syw-an-hyryny-kwn-antyf-14-b1-arCo-1",
+          "arCo": "إنتيه ني إثؤواب إنتاف: إنطوطو إيه إهري إيجون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anrwmby-nym-han-syw-an-hyryny-kwn-antyf-14-b1-ar-1",
+          "ar": "إنرومبي نيم هان سيو إن هيريني كون. إنتيف ثيڤيو إننيف جاچي تيرو صابيسيت إننيف تشالاڤج إن كوليم. أووه إنتيف تي ناف إن أوسيّو إن جامي إننو تيم. إنتيف تشي إن نى تيهو نيم ني طوبه إيبي آغاثون إنسيّو نيڤين:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-anrwmby-nym-han-syw-an-hyryny-kwn-antyf-14-b2-ar-1",
+          "ar": "كرسيه سنين عديدة وأزمنة سلامية. ويُخضِع أعداءه جميعاً تحت قدميه سريعاً. ويعطيه زماناً هادئاً بهيجاً. ويقبل سؤالات وطلبات قديسيه منهم بالصلاح عنا في",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إنرومبي نيم هان سيو إن هيريني كون. إنتيف ثيڤيو إننيف جاچي تيرو صابيسيت إننيف تشالاڤج إن كوليم. أووه إنتيف تي ناف إن أوسيّو إن جامي إننو تيم. إنتيف تشي إن نى تيهو نيم ني طوبه",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيبي آغاثون إنسيّو نيڤين:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "إنتيه ني إثؤواب إنتاف: إنطوطو إيه إهري إيجون",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "كرسيه سنين عديدة وأزمنة سلامية. ويُخضِع أعداءه جميعاً تحت قدميه سريعاً. ويعطيه زماناً هادئاً بهيجاً. ويقبل سؤالات وطلبات قديسيه منهم بالصلاح عنا في",
+      "speaker": null
+    }
+  ]
+}

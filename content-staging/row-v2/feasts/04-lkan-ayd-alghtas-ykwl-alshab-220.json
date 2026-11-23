@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-ykwl-alshab-220",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshab-220-b1-ar-1",
+          "ar": "أكسيون كي ذي كيئون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshab-220-b2-ar-1",
+          "ar": "مستحق و عادل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshab-220-b3-ar-1",
+          "ar": "مستحق وعادل مستحق وعادل لانه حقاً بالحقيقة مستحق وعادل أنت الإله العظيم الرب وعجيبة هى أعمالك وليس شىء من الكلام كافياً فى التسبيح بعجائبك لانك بقوتك كونت سائر الاشياء مما لم يكن ضبطت كل الخليقة بعزتك ودبرت العالم بعنايتك بدعتَ الخليقة من الاربعة العناصر ، كللت دور السنة بأربعة الازمنة أنت الذى ترتعد منك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshab-220-b4-ar-1",
+          "ar": "القوات العقلية. انت الذى تسبحك الشمس. انت الذى يمجدك القمر. انت الذى تعلّيك النجوم. انت الذى يطيعك النور. انت الذى تخافك وترتعد منك الاعماق. انت الذى تتعبد لك الينابيع.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أكسيون كي ذي كيئون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مستحق",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "و عادل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "مستحق وعادل مستحق وعادل لانه حقاً بالحقيقة مستحق وعادل أنت الإله العظيم الرب وعجيبة هى أعمالك وليس شىء من الكلام كافياً فى التسبيح بعجائبك لانك بقوتك كونت سائر الاشياء مما لم يكن ضبطت كل الخليقة بعزتك ودبرت العالم بعنايتك بدعتَ الخليقة من الاربعة العناصر ، كللت دور السنة بأربعة الازمنة أنت الذى ترتعد منك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "القوات العقلية. انت الذى تسبحك الشمس. انت الذى يمجدك القمر. انت الذى تعلّيك النجوم. انت الذى يطيعك النور. انت الذى تخافك وترتعد منك الاعماق. انت الذى تتعبد لك الينابيع.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

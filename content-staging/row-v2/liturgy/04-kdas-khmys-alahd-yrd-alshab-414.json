@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-yrd-alshab-414",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b1-arCo-1",
+          "arCo": "آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b1-ar-1",
+          "ar": "آجيون تيمون سوما كي إيما آليثينون إيسو ا خرستو طوإيو طوثيئو إيمون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b2-arCo-1",
+          "arCo": "مقدس وكريم جسد ودم حقيقي ليسوع المسيح إبن إلهنا آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b3-ar-1",
+          "ar": "آميـــــــــــــن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b4-ar-1",
+          "ar": "حقـــــــــــاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b5-ar-1",
+          "ar": "آميـــــــــــــن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-yrd-alshab-414-b6-ar-1",
+          "ar": "حقـــــــــــاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آجيون تيمون سوما كي إيما آليثينون إيسو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خرستو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "طوإيو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "طوثيئو إيمون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "مقدس وكريم جسد ودم حقيقي ليسوع المسيح إبن إلهنا آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "آميـــــــــــــن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "حقـــــــــــاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "آميـــــــــــــن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "حقـــــــــــاً",
+      "speaker": "الشعب"
+    }
+  ]
+}

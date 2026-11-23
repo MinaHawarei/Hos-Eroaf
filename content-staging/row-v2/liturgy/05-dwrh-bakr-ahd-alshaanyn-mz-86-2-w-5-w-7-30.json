@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-mz-86-2-w-5-w-7-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 86 : 2 و 5 و 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mz-86-2-w-5-w-7-30-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mz-86-2-w-5-w-7-30-b2-ar-1",
+          "ar": "أعمال مجيدة قد قيلت لأجلك يا مدينة الله هو العلي الذي أسسها إلى الأبد لأن سكنى الفرحين جميعهم فيك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أعمال مجيدة قد قيلت لأجلك يا مدينة الله هو العلي الذي أسسها إلى الأبد لأن سكنى الفرحين جميعهم فيك",
+      "speaker": null
+    }
+  ]
+}

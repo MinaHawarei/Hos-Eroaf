@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-mhyr-ayd-alsawd-171",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مُحيَّر عيد الصعود"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-mhyr-ayd-alsawd-171-b1-co-1",
+          "co": "Ⲡⲁϭ ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ : ⲫⲏⲉ̀ⲧⲁϥⲧⲱⲛϥ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ : ⲁϥϣⲉⲛⲁϥ ̀ ⲉⲡ̀ϣⲱⲓ ̀ ⲉⲛⲓⲫⲏⲟⲩⲓ̀ : ⲁϥϩⲉⲙⲥⲓ ⲥⲁⲟⲩⲓ̀ⲛⲁⲙ ̀ ⲙⲠⲉϥⲓⲱⲧ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-mhyr-ayd-alsawd-171-b1-ar-1",
+          "ar": "يا ربي يسوع المسيح، الذي قام من الأموات، وصعد إلى السموات، وجلس عن يمين أبيه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-mhyr-ayd-alsawd-171-b1-ar-2",
+          "ar": "باتشويس إيسوس بي إخريستوس : فى إيطاف طونف إيڤول خين نى إثموأووت : أفشيناف إى إبشوى إيه ني فيئووي : أفهيمسى صا أووى نام إمبيف يوت.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا ربي يسوع المسيح، الذي قام من الأموات، وصعد إلى السموات، وجلس عن يمين أبيه.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "باتشويس إيسوس بي إخريستوس : فى إيطاف طونف إيڤول خين نى إثموأووت : أفشيناف إى إبشوى إيه ني فيئووي : أفهيمسى صا أووى نام إمبيف يوت.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲁϭ ⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ : ⲫⲏⲉ̀ⲧⲁϥⲧⲱⲛϥ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ : ⲁϥϣⲉⲛⲁϥ ̀ ⲉⲡ̀ϣⲱⲓ ̀ ⲉⲛⲓⲫⲏⲟⲩⲓ̀ : ⲁϥϩⲉⲙⲥⲓ ⲥⲁⲟⲩⲓ̀ⲛⲁⲙ ̀ ⲙⲠⲉϥⲓⲱⲧ .",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-0-altsbhh-snwa-8",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "0- التسبحة (سنوى)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-0-altsbhh-snwa-8-b1-ar-1",
+          "ar": "تسبحة عشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-0-altsbhh-snwa-8-b2-ar-1",
+          "ar": "تسبحة نصف الليل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-0-altsbhh-snwa-8-b3-ar-1",
+          "ar": "تسبحة باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تسبحة عشية",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تسبحة نصف الليل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تسبحة باكر",
+      "speaker": null
+    }
+  ]
+}

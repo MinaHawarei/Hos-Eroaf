@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-ykwl-alshmas-236",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b1-arCo-1",
+          "arCo": "أجياسموس إبنفما أجيون. آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b1-ar-1",
+          "ar": "إفلوجيتوس كيريوس إيسوس بخرستوس إيوثيؤو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b2-arCo-1",
+          "arCo": "مبارك الرب يسوع المسيح إبن الله وقدوس الروح القدس آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b3-ar-1",
+          "ar": "يرشم رئيس الكهنة ماء اللقان ثلاث رشوم و يقول:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b4-arCo-1",
+          "arCo": "سوتيس آمين : كيطو ابنيفما تى سو ميتا فوفو ثيؤ بروس خومين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ykwl-alshmas-236-b5-ar-1",
+          "ar": "حقاً خلصت حقاً ومع روحك ننصت بخوف الله.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إفلوجيتوس كيريوس إيسوس بخرستوس إيوثيؤو.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "أجياسموس إبنفما أجيون. آمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "مبارك الرب يسوع المسيح إبن الله وقدوس الروح القدس آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يرشم رئيس الكهنة ماء اللقان",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ثلاث رشوم و يقول:",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "سوتيس آمين : كيطو ابنيفما تى سو ميتا فوفو ثيؤ بروس خومين.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "حقاً خلصت حقاً ومع روحك ننصت بخوف الله.",
+      "speaker": "الشماس"
+    }
+  ]
+}

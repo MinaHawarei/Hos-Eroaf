@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-w-almgd-llh-dayma-42",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-w-almgd-llh-dayma-42-b1-co-1",
+          "co": "ودحرج  حجراً علي باب القبر، وكانت مريم المجدلية و مريم أم يوسي تنظران أين وضع ولما إنقضى السبت إشترت مريم المجدلية ومريم أم يعقوب وسلومه حنوطا ليأتين ويحنطنه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ودحرج  حجراً علي باب القبر،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "وكانت مريم المجدلية و مريم أم يوسي تنظران أين وضع ولما إنقضى السبت إشترت مريم المجدلية ومريم أم يعقوب وسلومه حنوطا ليأتين ويحنطنه.",
+      "speaker": null
+    }
+  ]
+}

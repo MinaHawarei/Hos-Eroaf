@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يجاوبه الشعب قائلين"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b1-ar-1",
+          "ar": "آنو إيمون طاس كارذياس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b2-ar-1",
+          "ar": "إرفعوا قلوبكم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b3-ar-1",
+          "ar": "كي مي طاطو إبنيفماتو سو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b4-ar-1",
+          "ar": "ومع روحك أيضاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b5-ar-1",
+          "ar": "إيخومين إبروس طون كيريون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b6-ar-1",
+          "ar": "هي عند الرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b7-ar-1",
+          "ar": "إيفخاريس تيسومين طوكيريو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-ygawbh-alshab-kaylyn-217-b8-ar-1",
+          "ar": "فلنشكر الرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آنو إيمون طاس كارذياس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إرفعوا قلوبكم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كي مي طاطو إبنيفماتو سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ومع روحك أيضاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إيخومين إبروس طون كيريون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "هي عند الرب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إيفخاريس تيسومين طوكيريو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "فلنشكر الرب",
+      "speaker": "الشعب"
+    }
+  ]
+}

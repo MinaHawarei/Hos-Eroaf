@@ -1,0 +1,670 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "مجدا و اكراما"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b1-arCo-1",
+          "arCo": "بان آجيا إترياس إفيوت نيم إبشير نيم بى إبنيڤما إثؤواب ى إمماڤاتس إثؤواب إن كاثوليك إن  إككليسيا إنتيه إفنوتي آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b1-ar-1",
+          "ar": "ا و و اؤ ا و نيم ا و طايو ا وطايو نيم ا و اؤ ا و إنت يه ي أ و هيرين ي نيم أ وكوت إيچين ت ي أ و ّ ي إن أبوسطوليك ي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b2-arCo-1",
+          "arCo": "الرسولية آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b2-ar-1",
+          "ar": "مجداً وإكراماً إكراماً ومجداً للثالوث القدوس الآب والإبن والروح القدس سلاماً وبنياناً لكنيسة الله الواحدة الوحيدة المقدسة الجامعة .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b3-ar-1",
+          "ar": "لحن (أل القربان)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b4-ar-1",
+          "ar": "لحن (آبيناف شوبي)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b5-ar-1",
+          "ar": "آر ي إ ڤ مي ڤ ئ ي إبتشويس إن ن ي إيطا ڤ إين ي ناك إيخون إن ناى ذورون . نيم ن ي إيطا ڤ إينو إيجوؤو نيم ن ي إيطا ڤ إينو إي ڤ ول هي ط و ط و . موى نؤو تيرو إمبي ڤ يك ي ب ي إي ڤ ول خين ن ي فيئوى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-mgda-w-akrama-35-b6-ar-1",
+          "ar": "أذكر يا رب الذين قدموا لك هذه القرابين والذين ق ُ دمت عنهم والذين ق ُ دمت بواسطتهم . أ عطهم كلهم الأجر الذي من السماوات.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "و اؤ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "و نيم",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "و طايو",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وطايو نيم",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "اؤ",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "و إنت",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "و هيرين",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "وكوت إيچين ت",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ّ",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إن أبوسطوليك",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "coptic_arabized",
+      "text": "بان آجيا إترياس إفيوت نيم إبشير",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "coptic_arabized",
+      "text": "نيم بى إبنيڤما إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "coptic_arabized",
+      "text": "ى إمماڤاتس إثؤواب إن كاثوليك",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "coptic_arabized",
+      "text": "إن  إككليسيا إنتيه إفنوتي آمين.",
+      "speaker": null
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "مجداً وإكراماً",
+      "speaker": null
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "إكراماً ومجداً للثالوث",
+      "speaker": null
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "القدوس",
+      "speaker": null
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "الآب والإبن والروح القدس سلاماً وبنياناً لكنيسة الله الواحدة الوحيدة المقدسة الجامعة",
+      "speaker": null
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 38,
+      "lang_type": "coptic_arabized",
+      "text": "الرسولية آمين",
+      "speaker": null
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "لحن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "(أل القربان)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "لحن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "(آبيناف شوبي)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "آر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "مي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "ئ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "إبتشويس إن ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "إيطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "إين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "ناك إيخون إن ناى ذورون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": ". نيم ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": "إيطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 62,
+      "lang_type": "arabic",
+      "text": "إينو إيجوؤو نيم ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 64,
+      "lang_type": "arabic",
+      "text": "إيطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 65,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 66,
+      "lang_type": "arabic",
+      "text": "إينو إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 67,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 68,
+      "lang_type": "arabic",
+      "text": "ول هي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 69,
+      "lang_type": "arabic",
+      "text": "ط",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 70,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 71,
+      "lang_type": "arabic",
+      "text": "ط",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 72,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 73,
+      "lang_type": "arabic",
+      "text": ". موى نؤو تيرو إمبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 74,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 75,
+      "lang_type": "arabic",
+      "text": "يك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 76,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 77,
+      "lang_type": "arabic",
+      "text": "ب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 78,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 79,
+      "lang_type": "arabic",
+      "text": "إي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 80,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 81,
+      "lang_type": "arabic",
+      "text": "ول خين ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 82,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 83,
+      "lang_type": "arabic",
+      "text": "فيئوى.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 84,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب الذين قدموا لك هذه القرابين والذين ق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 85,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 86,
+      "lang_type": "arabic",
+      "text": "دمت عنهم والذين ق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 87,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 88,
+      "lang_type": "arabic",
+      "text": "دمت بواسطتهم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 89,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 90,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 91,
+      "lang_type": "arabic",
+      "text": "عطهم كلهم الأجر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 92,
+      "lang_type": "arabic",
+      "text": "الذي من السماوات.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

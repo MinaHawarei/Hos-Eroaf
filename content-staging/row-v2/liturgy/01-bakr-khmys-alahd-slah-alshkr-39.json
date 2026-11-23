@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-slah-alshkr-39",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة الشكر:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b1-arCo-1",
+          "arCo": "مارين إفنوتي إفيوت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b1-ar-1",
+          "ar": "شيبئهموت إن توت ف إم بيريف إير بيثنا نيف او وه إن نائيت إم بين تشويس اووه بيننوتي اووه بنسوتير إيسوس بي إخريستوس چيه أفئير إسكيبازين إيجون آفئير ڤ ويثين إيرون أف أريه إيرون آف شوبتين إيروف آف تي  آسو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b2-ar-1",
+          "ar": "ف ل نشكر صانع الخيرات الرحوم الله أبا ربنا وإلهنا ومخلصنا يسوع المسيح لأنه سترنا وأعننا وحفظنا وقبلنا إليه و أ شفق علينا وعضدنا وأتي بنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b3-arCo-1",
+          "arCo": "آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b3-ar-1",
+          "ar": "إيرون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-slah-alshkr-39-b4-ar-1",
+          "ar": "إلى هذه الساعة. هو أيضاً فلنسأله أن يحفظنا في هذا اليــــــوم المقدس وكل أيام حياتنا بكل ســــــــــــلام ضابط الكل الـــــــــرب إلهنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "شيبئهموت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "توت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بيريف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "بيثنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "نيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "او",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "وه إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "نائيت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إم بين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "تشويس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "اووه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "بيننوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "اووه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "بنسوتير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إيسوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إخريستوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "چيه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "أفئير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "إسكيبازين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إيجون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "آفئير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "ويثين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "أف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "أريه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "آف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "شوبتين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "إيروف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "آف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "تي  آسو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "coptic_arabized",
+      "text": "مارين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "coptic_arabized",
+      "text": "إفنوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "coptic_arabized",
+      "text": "إفيوت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "ل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "نشكر صانع الخيرات الرحوم الله أبا ربنا وإلهنا ومخلصنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "يسوع المسيح لأنه سترنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "وأعننا وحفظنا وقبلنا إليه و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "شفق علينا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "وعضدنا وأتي بنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 48,
+      "lang_type": "coptic_arabized",
+      "text": "آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "إلى هذه الساعة. هو أيضاً فلنسأله أن يحفظنا في هذا اليــــــوم المقدس وكل أيام حياتنا بكل ســــــــــــلام ضابط الكل الـــــــــرب إلهنا.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

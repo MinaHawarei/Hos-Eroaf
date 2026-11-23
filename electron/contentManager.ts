@@ -12,6 +12,41 @@ const moduleDirname = path.dirname(fileURLToPath(import.meta.url));
 
 export type { SearchResultItem, LiturgyRequestData };
 
+function validateRowUnitContent(content: unknown): void {
+  if (!content || typeof content !== 'object' || (content as { schemaVersion?: unknown }).schemaVersion !== '2.0.0') return;
+  const unit = content as { id?: unknown; family?: unknown; type?: unknown; titles?: unknown; content?: unknown };
+  if (typeof unit.id !== 'string' || typeof unit.family !== 'string' || typeof unit.type !== 'string'
+      || !unit.titles || !Array.isArray(unit.content)) {
+    throw new Error('Invalid row-schema unit metadata.');
+  }
+  for (const [blockIndex, block] of unit.content.entries()) {
+    if (!block || typeof block !== 'object' || !Array.isArray((block as { rows?: unknown }).rows)) {
+      throw new Error(`Row-schema content block ${blockIndex + 1} must contain rows.`);
+    }
+    for (const [rowIndex, row] of (block as { rows: unknown[] }).rows.entries()) {
+      if (!row || typeof row !== 'object' || typeof (row as { id?: unknown }).id !== 'string') {
+        throw new Error(`Invalid row id in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
+      }
+      const item = row as Record<string, unknown>;
+      const flags = Array.isArray(item.flags) ? item.flags.filter((flag): flag is string => typeof flag === 'string') : [];
+      const languages = ['co', 'arCo', 'ar'];
+      if (!languages.some((language) => typeof item[language] === 'string' && item[language].length > 0)) {
+        throw new Error(`Empty row in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
+      }
+      for (const language of languages) {
+        if (item[language] !== undefined && typeof item[language] !== 'string') {
+          throw new Error(`Invalid ${language} value in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
+        }
+      }
+      const hasArabicInCoptic = typeof item.co === 'string' && /[\u0600-\u06FF]/u.test(item.co);
+      const hasCopticInArabic = ['ar', 'arCo'].some((language) => typeof item[language] === 'string' && /[\u2C80-\u2CFF\u03E2-\u03EF]/u.test(item[language] as string));
+      if ((hasArabicInCoptic || hasCopticInArabic) && !flags.includes('language-field-script-mismatch')) {
+        throw new Error(`Script mismatch in block ${blockIndex + 1}, row ${rowIndex + 1} needs a quality flag.`);
+      }
+    }
+  }
+}
+
 export interface ContentManifest {
   version: string;
   files: Record<string, { bundledHash: string; userModified: boolean }>;
@@ -51,7 +86,10 @@ export class ContentManager {
 
     const useStaging = process.env.USE_CONTENT_STAGING === '1' || process.env.USE_CONTENT_STAGING === 'true';
     if (useStaging) {
-      const stagingDir = path.join(process.cwd(), 'content-staging');
+      const rowStagingDir = path.join(process.cwd(), 'content-staging', 'row-v2');
+      const stagingDir = fs.existsSync(path.join(rowStagingDir, 'navigation_index.json'))
+        ? rowStagingDir
+        : path.join(process.cwd(), 'content-staging');
       this.contentDir = stagingDir;
       this.bundledDir = stagingDir;
       this.loadManifest();
@@ -337,6 +375,7 @@ export class ContentManager {
     const candidates = [
       path.join(this.contentDir, 'navigation_index.json'),
       path.join(this.bundledDir, 'navigation_index.json'),
+      path.join(process.cwd(), 'content-staging', 'row-v2', 'navigation_index.json'),
       path.join(process.cwd(), 'content-staging', 'navigation_index.json'),
     ];
     for (const p of candidates) {
@@ -357,6 +396,7 @@ export class ContentManager {
     const searchDirs = [
       this.contentDir,
       this.bundledDir,
+      path.join(process.cwd(), 'content-staging', 'row-v2'),
       path.join(process.cwd(), 'content-staging'),
     ];
     const subDirs = [
@@ -461,9 +501,11 @@ export class ContentManager {
     // Validate JSON before saving
     let jsonString: string;
     if (typeof content === 'string') {
-      JSON.parse(content);
+      const parsed = JSON.parse(content);
+      validateRowUnitContent(parsed);
       jsonString = content;
     } else {
+      validateRowUnitContent(content);
       jsonString = JSON.stringify(content, null, 2);
     }
 
@@ -486,9 +528,11 @@ export class ContentManager {
     // Validate JSON before saving
     let jsonString: string;
     if (typeof content === 'string') {
-      JSON.parse(content);
+      const parsed = JSON.parse(content);
+      validateRowUnitContent(parsed);
       jsonString = content;
     } else {
+      validateRowUnitContent(content);
       jsonString = JSON.stringify(content, null, 2);
     }
 

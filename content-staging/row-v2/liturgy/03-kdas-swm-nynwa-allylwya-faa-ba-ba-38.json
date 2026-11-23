@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الليلويا فاى بى بى"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ . Ⲉⲓⲉ̀ⲓ̀ ̀ ⲉϧⲟⲩⲛ ϣⲁ ⲡⲓⲙⲁⲉ̀ⲛⲉ̀ⲣϣⲱⲟ̀ⲩϣⲓ ̀ ⲛⲧⲉ Ⲫ̀ϯ: ⲛⲁϩⲣⲉⲛ ̀ ⲡϩⲟ ⲙ̀Ⲫ̀ϯ ⲫⲏⲉ̀ⲧⲁϥ ϯ ⲙ̀̀ ⲡⲟ̀ⲩⲛⲟϥ ̀ ⲛⲧⲉ ⲧⲁⲙⲉⲧⲁ̀ⲗⲟⲩ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b1-arCo-1",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b1-ar-1",
+          "ar": "هلليلويا. ادخل إلي مذبح الله أمام الله ، الذي يبتهج بشبابي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b1-ar-2",
+          "ar": ": إي إيه إى إيخون شا بى ما إن إرشوؤوشى إنتيه إفنوتى: ناهرين إبهو إم إفنوتى فى إيطاف تي إم إبؤنوف إنتيه طاميت آلو:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b2-co-1",
+          "co": "Ϯ ⲛⲁⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲕ ̀ ⲉⲃⲟⲗ Ⲫ̀ϯ ⲡⲁⲚⲟⲩ ϯ ϧⲉⲛ ̀ ⲟⲩⲕⲩⲑⲁⲣⲁ . ̀ Ⲁⲣⲓⲫ̀ⲙⲉⲩⲓ̀ Ⲡ̀̅ⲟ̅ⲥ ̀ ⲛⲆⲁⲩⲓⲇ : ⲛⲉⲙ ⲧⲉϥⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ ⲧⲏⲣⲥ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b2-arCo-1",
+          "arCo": "تى نا أو أونه ناك إيڤول إفنوتي بانوتي خين أو كيثارا : آرى إفميڤى إبتشويس إن داڤيد : نيم تيف ميت ريم راڤش تيرس. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-allylwya-faa-ba-ba-38-b2-ar-1",
+          "ar": "أعترف لك يا الله إلهي بالقيثارة. أذكر يا رب داود و كل دعته. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا. ادخل إلي مذبح الله أمام الله ، الذي يبتهج بشبابي.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ": إي إيه إى إيخون شا بى ما إن إرشوؤوشى إنتيه إفنوتى: ناهرين إبهو إم إفنوتى فى إيطاف تي إم إبؤنوف إنتيه طاميت آلو:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ . Ⲉⲓⲉ̀ⲓ̀ ̀ ⲉϧⲟⲩⲛ ϣⲁ ⲡⲓⲙⲁⲉ̀ⲛⲉ̀ⲣϣⲱⲟ̀ⲩϣⲓ ̀ ⲛⲧⲉ Ⲫ̀ϯ: ⲛⲁϩⲣⲉⲛ ̀ ⲡϩⲟ ⲙ̀Ⲫ̀ϯ ⲫⲏⲉ̀ⲧⲁϥ ϯ ⲙ̀̀ ⲡⲟ̀ⲩⲛⲟϥ ̀ ⲛⲧⲉ ⲧⲁⲙⲉⲧⲁ̀ⲗⲟⲩ .",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أعترف لك يا الله إلهي بالقيثارة. أذكر يا رب داود و كل دعته. هلليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "تى نا أو أونه ناك إيڤول إفنوتي بانوتي خين أو كيثارا : آرى إفميڤى إبتشويس إن داڤيد : نيم تيف ميت ريم راڤش تيرس. الليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ϯ ⲛⲁⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲕ ̀ ⲉⲃⲟⲗ Ⲫ̀ϯ ⲡⲁⲚⲟⲩ ϯ ϧⲉⲛ ̀ ⲟⲩⲕⲩⲑⲁⲣⲁ . ̀ Ⲁⲣⲓⲫ̀ⲙⲉⲩⲓ̀ Ⲡ̀̅ⲟ̅ⲥ ̀ ⲛⲆⲁⲩⲓⲇ : ⲛⲉⲙ ⲧⲉϥⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ ⲧⲏⲣⲥ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ .",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b1-co-1",
+          "co": "Ⲱⲫⲏⲉⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲙ̀ⲙⲁϩ ⲥⲟⲟⲩ ϧⲉⲛ ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ ⲥⲟⲟⲩ: ⲁⲩϯⲓϥⲧ ⲛⲁⲕ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉⲑⲃⲉ ⲫ̀ⲛⲟⲃⲓ ⲉ̀ⲧⲁϥⲉⲣⲧⲟⲗⲙⲁⲛ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ Ⲁⲇⲁⲙ ϧⲉⲛ ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b1-ar-1",
+          "ar": "يا من فى اليوم السادس وفى وقت الساعة السادسة، سُمرتَ على الصليب، من أجل الخطية التى تجرأ عليها آدم فى الفردوس ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b1-ar-2",
+          "ar": "آو فيئت خين بى إيهوؤ إم ماه سو خين إفناف إن أجب سو: آفتى إيفت ناك إيخون إيبى إستافروس. إثفى إفنو ف ى إيتاف إيرتولمان إيروف. إنجى آدام خين بى باراذيسوس:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b2-co-1",
+          "co": "ⲫⲱϧ ⲙ̀ⲡⲓⲥ̀ϧⲓ ⲛ̀ϫⲓϫ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ: ⲱ̀Ⲡ̅ϧ̅ⲥ ⲡⲉⲛⲚⲟⲩϯ ⲟⲩⲟϩ ⲛⲁϩⲙⲉⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b2-ar-1",
+          "ar": "مزِق كتاب يد خطايانا أيها المسيح إلهنا و خلصنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-yrd-alshab-44-b2-ar-2",
+          "ar": "فوخ إمبى إسخى إن جيج إنتى نين نوفى. أو بى إخرستوس بين نوتى أووه ناهمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا من فى اليوم السادس وفى وقت الساعة السادسة، سُمرتَ على الصليب، من أجل الخطية التى تجرأ عليها آدم فى الفردوس ،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "آو فيئت خين بى إيهوؤ إم ماه سو خين إفناف إن أجب سو: آفتى إيفت ناك إيخون إيبى إستافروس. إثفى إفنو ف ى إيتاف إيرتولمان إيروف. إنجى آدام خين بى باراذيسوس:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲱⲫⲏⲉⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲙ̀ⲙⲁϩ ⲥⲟⲟⲩ ϧⲉⲛ ⲫ̀ⲛⲁⲩ ⲛ̀ⲁϫⲡ ⲥⲟⲟⲩ: ⲁⲩϯⲓϥⲧ ⲛⲁⲕ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉⲑⲃⲉ ⲫ̀ⲛⲟⲃⲓ ⲉ̀ⲧⲁϥⲉⲣⲧⲟⲗⲙⲁⲛ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ Ⲁⲇⲁⲙ ϧⲉⲛ ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "مزِق كتاب يد خطايانا أيها المسيح إلهنا و خلصنا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فوخ إمبى إسخى إن جيج إنتى نين نوفى. أو بى إخرستوس بين نوتى أووه ناهمين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ⲫⲱϧ ⲙ̀ⲡⲓⲥ̀ϧⲓ ⲛ̀ϫⲓϫ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ: ⲱ̀Ⲡ̅ϧ̅ⲥ ⲡⲉⲛⲚⲟⲩϯ ⲟⲩⲟϩ ⲛⲁϩⲙⲉⲛ.",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-106",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b1-arCo-1",
+          "arCo": "إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b1-ar-1",
+          "ar": "آف جيمتيبي أف تيف أون إنني إيتينوف إن آجيوس إم ماثيتيس أووه إن آبوسطولوس إفجو إمموس . جي تشي سو إيفول",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b2-ar-1",
+          "ar": "وذاق واعطاها أيضاً لتلاميذه القديسين ورسله ال أ طهار قائلاً خذوا اشربوا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b3-ar-1",
+          "ar": "كى بالين بي س تيف أومين كي أومولوغومين كي ذوكساذومين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b4-ar-1",
+          "ar": "و أ يضا نؤمن ونعترف ونمجد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b5-ar-1",
+          "ar": "إنخيتف تيرو فاي غاربي با إسنوف إنتي تي ذيائيكي إم ف يري إ ي طو نافونف إيفول إيجين ثينو نيم هان كي ميش إنسيتيف إي إبكو إيفول إنتي ني نوفي فاي آريتف إيبا إير إفمي ف ئي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b6-ar-1",
+          "ar": "منها كلكم لأن هذا هو دمي الذي للعهد الجديد الذي يسفك عنكم وعن كثيرين يعطي لمغفرة الخطايا هذا إصنعوه لذكري",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b7-arCo-1",
+          "arCo": "فاي أون بي خين أو ميثمي آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b8-arCo-1",
+          "arCo": "بالحقيقة آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-106-b8-ar-1",
+          "ar": "هذا هو أ يض ً ا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "جيمتيبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أف تيف أون إنني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إيتينوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "آجيوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ماثيتيس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أووه إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "آبوسطولوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إفجو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إمموس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "جي تشي سو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "وذاق واعطاها أيضاً لتلاميذه القديسين ورسله ال",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "طهار قائلاً خذوا اشربوا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "كى بالين بي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "تيف أومين كي أومولوغومين كي ذوكساذومين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "يضا نؤمن ونعترف ونمجد",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "إنخيتف تيرو فاي غاربي با إسنوف إنتي تي ذيائيكي إم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "يري إ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "طو نافونف إيفول إيجين ثينو نيم هان كي ميش إنسيتيف إي إبكو إيفول إنتي ني نوفي فاي آريتف إيبا إير إفمي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "ئي.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "منها",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "كلكم لأن هذا هو دمي الذي للعهد الجديد الذي يسفك عنكم وعن كثيرين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "يعطي لمغفرة الخطايا هذا إصنعوه لذكري",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 35,
+      "lang_type": "coptic_arabized",
+      "text": "فاي أون بي خين أو ميثمي آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "هذا هو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "يض",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "ً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 41,
+      "lang_type": "coptic_arabized",
+      "text": "بالحقيقة آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

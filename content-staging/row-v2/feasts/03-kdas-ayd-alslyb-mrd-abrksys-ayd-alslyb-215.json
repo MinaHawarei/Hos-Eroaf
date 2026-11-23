@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إبركسيس عيد الصليب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b1-co-1",
+          "co": "Ⲭⲉⲣⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲫⲏⲉ̀ⲧⲁⲩⲉϣ ⲡⲁ̅ⲟ̅ⲥ ̀̀ⲉⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ: ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b1-ar-1",
+          "ar": "السلام للصليب، الذي صلب عليه ربي، حتي خلصنا، من خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b1-ar-2",
+          "ar": "شيري بي إستاﭬروس: في إيتاﭫ إيش باتشويس إروف: شا إنتيف سوتي إممون: إي ڤ ول خين نين نو ڤ ي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b2-co-1",
+          "co": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫϯ ⲡⲓⲖⲟⲅⲟⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b2-arCo-1",
+          "arCo": "شيريه نيه ماريا : تي إتشرومبي إثنيسوس : ثي إيطاس ميسي نان : إم إفنوتي بي لوغوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-abrksys-ayd-alslyb-215-b2-ar-1",
+          "ar": "السلام لك يا مريم، الحمامة الحسنة، التي ولدت لنا، الله الكلمة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "السلام للصليب، الذي صلب عليه ربي، حتي خلصنا، من خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شيري بي إستاﭬروس: في إيتاﭫ إيش باتشويس إروف: شا إنتيف سوتي إممون: إي ڤ ول خين نين نو ڤ ي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲭⲉⲣⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲫⲏⲉ̀ⲧⲁⲩⲉϣ ⲡⲁ̅ⲟ̅ⲥ ̀̀ⲉⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ: ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "السلام لك يا مريم، الحمامة الحسنة، التي ولدت لنا، الله الكلمة.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "شيريه نيه ماريا : تي إتشرومبي إثنيسوس : ثي إيطاس ميسي نان : إم إفنوتي بي لوغوس.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫϯ ⲡⲓⲖⲟⲅⲟⲥ",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم تقال نهاية قانون الإيمان باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-b1-co-1",
+          "co": "Ⲧ ⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ‘‘ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ‘ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-b2-co-1",
+          "co": "و ننتظر ُ قيامة الأموات ، وحياة الدهر الآتى . آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-b3-arCo-1",
+          "arCo": "آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "slah-tbryk-almnazl-thm-tkal-nhayh-kanwn-alayman-ballhn-121-b3-ar-1",
+          "ar": "تين جوشت إيڤول خا إت هينتي آناسطاسيس إنتيه نى ريفموؤوت : نيم بي أونخ إنتيه بى إيه أون إثنيو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲧ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ‘‘ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ‘ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "و ننتظر",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ُ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "قيامة الأموات",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "وحياة الدهر",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "الآتى",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "آمين",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "تين",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "جوشت",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إيڤول",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "خا",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إت",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "هينتي",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "آناسطاسيس",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "نى",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "ريفموؤوت",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": ": نيم بي",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "أونخ",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "إيه أون",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "إثنيو",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "coptic_arabized",
+      "text": "آمين.",
+      "speaker": null
+    }
+  ]
+}

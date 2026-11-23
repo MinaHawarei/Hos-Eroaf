@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-151393-28",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 15،13:93"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-151393-28-b1-co-1",
+          "co": "Ⲟⲩⲟϧ ⲉϥⲉⲧⲱⲃⲛⲱⲟⲩ ⲛ̀ⲧⲟⲩⲁⲛⲟⲙⲓⲁ ⲛⲉⲙ ⲡⲟⲩⲡⲉⲧϧⲟⲩ : ⲟⲩⲟϧ ⲉϥⲉⲧⲁⲕⲱⲟⲩ ⲛ̀ϫⲉ Ⲡⲟϣ? ⲡⲁⲛⲟⲩ;: ⲁⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-151393-28-b2-co-1",
+          "co": "وسيكافئهم بأثمهم وشرهم ويبيدهم الرب الهيⲐ هللويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-151393-28-b3-co-1",
+          "co": "أووه إف ايتوف نوؤو إن تو أنوميا نيم بوبيت هوؤⲐ أووه إفئى تاكوؤ إنجى إبشويس بانوتى. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟϧ ⲉϥⲉⲧⲱⲃⲛⲱⲟⲩ ⲛ̀ⲧⲟⲩⲁⲛⲟⲙⲓⲁ ⲛⲉⲙ ⲡⲟⲩⲡⲉⲧϧⲟⲩ : ⲟⲩⲟϧ ⲉϥⲉⲧⲁⲕⲱⲟⲩ ⲛ̀ϫⲉ Ⲡⲟϣ? ⲡⲁⲛⲟⲩ;: ⲁⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "وسيكافئهم بأثمهم وشرهم ويبيدهم الرب الهيⲐ هللويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أووه إف ايتوف نوؤو إن تو أنوميا نيم بوبيت هوؤⲐ أووه إفئى تاكوؤ إنجى إبشويس بانوتى. الليلويا.",
+      "speaker": null
+    }
+  ]
+}

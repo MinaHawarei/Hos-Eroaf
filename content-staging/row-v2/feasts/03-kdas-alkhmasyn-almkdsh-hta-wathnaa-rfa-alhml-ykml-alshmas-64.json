@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alkhmasyn-almkdsh-hta-wathnaa-rfa-alhml-ykml-alshmas-64",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "وأثناء رفع الحمل يكمل الشماس"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-wathnaa-rfa-alhml-ykml-alshmas-64-b1-ar-1",
+          "ar": "فى حضور الأسقف:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-wathnaa-rfa-alhml-ykml-alshmas-64-b2-arCo-1",
+          "arCo": "إنتيف أي تين إن إمبشا إثرين تشى إيڤول خين تي كينونيا: إنتيه نيــف ميستيريون إثؤواب: إت إسمارؤوت إيبي كو إيڤول إنتيه نين نوڤي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "03-kdas-alkhmasyn-almkdsh-hta-wathnaa-rfa-alhml-ykml-alshmas-64-b3-ar-1",
+          "ar": "و يجعلنا مستحقين أن ننال من شركة أسراره المُقدَّسة المباركة لمغفرة خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف:",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إنتيف أي تين إن إمبشا إثرين تشى إيڤول خين تي كينونيا: إنتيه نيــف ميستيريون إثؤواب: إت إسمارؤوت إيبي كو إيڤول إنتيه نين نوڤي.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "و يجعلنا مستحقين أن ننال من شركة أسراره المُقدَّسة المباركة لمغفرة خطايانا.",
+      "speaker": "الشماس"
+    }
+  ]
+}

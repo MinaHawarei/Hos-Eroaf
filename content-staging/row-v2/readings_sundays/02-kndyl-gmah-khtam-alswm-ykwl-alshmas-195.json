@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195-b1-ar-1",
+          "ar": "إ سطاثيينى ميتا فو فو ثيئو آكو سومين طو أجيو ايف أنجيليو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195-b2-ar-1",
+          "ar": "قفوا بخوف الله لسماع الانجيل المقدس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195-b3-arCo-1",
+          "arCo": "تى جوم كيريى افلوجيصون إك طو كاطا (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195-b3-ar-1",
+          "ar": "اف ازمارؤوت انجى فيئثينو خين افران ام إبشويس انتى .. ) أجيو ايف أنجيليون طو آناغنوسما",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-ykwl-alshmas-195-b4-ar-1",
+          "ar": "مبارك الآتى باسم رب القوات يارب بارك فصل الإنجيل المقدس من ( .. )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "سطاثيينى ميتا فو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "فو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ثيئو آكو سومين طو أجيو ايف أنجيليو .",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "قفوا بخوف الله لسماع الانجيل المقدس .",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "اف ازمارؤوت انجى فيئثينو خين افران ام إبشويس انتى",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "..",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أجيو ايف أنجيليون طو آناغنوسما",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "تى جوم كيريى افلوجيصون إك طو كاطا (",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "مبارك الآتى باسم رب القوات يارب بارك فصل الإنجيل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "المقدس من (",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "..",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشماس"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وبعد ذلك يقول الكاهن:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389-b1-ar-1",
+          "ar": "آري إهموت إمبيك لاؤس إنتي ميتهيت إن أوأوت موى إن أوسيمني إمبي كوزموس أوثوت إينانيف إمبي آإير.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389-b2-ar-1",
+          "ar": "انعم على شعبك بوحدانية القلب أعط طمأنينة للعالم وإعتدالاً حسناً للهواء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389-b3-ar-1",
+          "ar": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389-b4-ar-1",
+          "ar": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wbad-thlk-ykwl-alkahn-389-b5-ar-1",
+          "ar": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آري إهموت إمبيك لاؤس إنتي ميتهيت إن أوأوت موى إن أوسيمني إمبي كوزموس أوثوت إينانيف إمبي آإير.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "انعم على شعبك",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بوحدانية القلب",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أعط طمأنينة للعالم وإعتدالاً حسناً للهواء",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+      "speaker": "الكاهن"
+    }
+  ]
+}

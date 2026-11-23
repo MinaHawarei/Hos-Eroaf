@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-22",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "بخلاصك. أسبح الرب المحسنَ إلي، وأرتل لاسم الرب العلي."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-22-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-22-b2-ar-1",
+          "ar": "مزامير الخدمة الأولى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-bkhlask-asbh-alrb-almhsn-aly-wartl-lasm-22-b3-ar-1",
+          "ar": "انجيل الخدمة الأولى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مزامير الخدمة الأولى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "انجيل الخدمة الأولى",
+      "speaker": null
+    }
+  ]
+}

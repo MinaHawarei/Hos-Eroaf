@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-sbt-laazr-khtam-alslah-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ختام الصلاة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b1-co-1",
+          "co": "Ⲁⲙⲏⲛ ⲁ̅ⲗ: Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ. Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b1-arCo-1",
+          "arCo": "آمين الليلويا المجد للآب والابن والروح القدس. الآن وكل اوان والى دهر الدهور. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b1-arCo-2",
+          "arCo": "آمين الليلويا ذوكسابترى كيه إيو كيه أجيو إبنفماتى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b1-ar-1",
+          "ar": ": كيه نيه كيه آ إى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b2-co-1",
+          "co": "Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b2-ar-1",
+          "ar": "نصرخ قائلين ياربنا يسوع  المسيح.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-sbt-laazr-khtam-alslah-40-b2-ar-2",
+          "ar": "تين أوأوش ايڤول ان جو امموس جى او بين شويس ايسوس بى اخرستوس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": ": كيه نيه كيه آ إى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا المجد للآب والابن والروح القدس. الآن وكل اوان والى دهر الدهور. آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا ذوكسابترى كيه إيو كيه أجيو إبنفماتى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲁⲙⲏⲛ ⲁ̅ⲗ: Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ. Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نصرخ قائلين ياربنا يسوع  المسيح.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "تين أوأوش ايڤول ان جو امموس جى او بين شويس ايسوس بى اخرستوس .",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ:",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "abda-hna-ayd-almylad-21",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عيد الميلاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b1-ar-1",
+          "ar": "عودة للقائمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b2-ar-1",
+          "ar": "رفع بخور عشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b3-ar-1",
+          "ar": "رفع بخور باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b4-ar-1",
+          "ar": "قداس الكلمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b5-ar-1",
+          "ar": "تسبحة نصف الليل لعيد الميلاد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b6-ar-1",
+          "ar": "تسبحة عشية عيد الميلاد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b7-ar-1",
+          "ar": "التوزيع",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "abda-hna-ayd-almylad-21-b8-ar-1",
+          "ar": "قداس المؤمنين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "عودة للقائمة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "رفع بخور عشية",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "رفع بخور باكر",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "قداس الكلمة",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "تسبحة نصف الليل لعيد الميلاد",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "تسبحة عشية عيد الميلاد",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "التوزيع",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "قداس المؤمنين",
+      "speaker": null
+    }
+  ]
+}

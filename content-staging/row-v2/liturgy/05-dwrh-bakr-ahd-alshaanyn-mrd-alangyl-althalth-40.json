@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل الثالث"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b1-co-1",
+          "co": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ: ⲁϥⲛⲁⲩ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ Ⲇⲁⲛⲓⲏⲗ: ⲉϥⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧϥ ϩⲓϫⲉⲛ ⲛⲉϥⲫⲁⲧ: ϩⲓϫⲉⲛ ⲛⲉⲛⲥ̀ⲫⲟⲧⲟⲩ ⲙ̀ⲫ̀ⲓⲁⲣⲟ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b1-ar-1",
+          "ar": "غبريال الملاك، رآه دنيال، واقفا علي قدميه، علي شاطئ النهر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b1-ar-2",
+          "ar": "غبرييل بى آنجيلوس: آفناف إيروف إن جى دانييل: آف أوهى إيراتف هى جين نيف فات: هى جين نين إسفوطو إم إفياروؤو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b2-co-1",
+          "co": "Ⲱⲥⲁⲛⲛⲁ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲫⲁⲓ ⲡⲉ ⲡ̀ⲟⲩⲣⲟ ⲙ̀ⲡⲒⲥⲣⲁⲏⲗ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲫⲏⲉⲑⲛⲏⲟⲩ: ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̅ⲟ̅ⲥ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b2-ar-1",
+          "ar": "أوصنا فى الأعالى، هذا هو ملك إسرائيل، مبارك الآتى، باسم رب القوات.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-mrd-alangyl-althalth-40-b2-ar-2",
+          "ar": "أوصنـا خين ني إتتشوسى: فاى بى إبؤرو إمبي إسرائيل: إف إسمارؤوت إنچى في إثنيو: خين إفران إم إبتشويس إنتى نيجوم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "غبريال الملاك، رآه دنيال، واقفا علي قدميه، علي شاطئ النهر.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "غبرييل بى آنجيلوس: آفناف إيروف إن جى دانييل: آف أوهى إيراتف هى جين نيف فات: هى جين نين إسفوطو إم إفياروؤو.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ: ⲁϥⲛⲁⲩ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ Ⲇⲁⲛⲓⲏⲗ: ⲉϥⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧϥ ϩⲓϫⲉⲛ ⲛⲉϥⲫⲁⲧ: ϩⲓϫⲉⲛ ⲛⲉⲛⲥ̀ⲫⲟⲧⲟⲩ ⲙ̀ⲫ̀ⲓⲁⲣⲟ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أوصنا فى الأعالى، هذا هو ملك إسرائيل، مبارك الآتى، باسم رب القوات.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أوصنـا خين ني إتتشوسى: فاى بى إبؤرو إمبي إسرائيل: إف إسمارؤوت إنچى في إثنيو: خين إفران إم إبتشويس إنتى نيجوم.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲱⲥⲁⲛⲛⲁ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲫⲁⲓ ⲡⲉ ⲡ̀ⲟⲩⲣⲟ ⲙ̀ⲡⲒⲥⲣⲁⲏⲗ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲫⲏⲉⲑⲛⲏⲟⲩ: ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̅ⲟ̅ⲥ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ.",
+      "speaker": null
+    }
+  ]
+}

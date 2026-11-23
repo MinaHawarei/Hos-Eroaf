@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ywm-alathnyn-thywtwkyh-alathnyn-60",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثيؤطوكية الاثنين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b1-co-1",
+          "co": "Ⲁⲇⲁⲙ ⲉ̀ⲧⲓⲉ̀ϥⲟⲓ: ⲛ̀ⲉ̀ⲙⲕⲁϩⲛ̀ϩⲏⲧ: ⲁϥϯⲙⲁϯ ⲛ̀ϫⲉ Ⲡ̅ⲟ̅ⲥ: ⲉⲧⲁⲥⲑⲟϥ ⲉ̀ⲧⲉϥⲁ̀ⲣϧⲏ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b1-ar-1",
+          "ar": "أدم بينما، هو حزين، سر الرب أن يرده، إلى رئاسته.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b1-ar-2",
+          "ar": "آدام إيه تى إفؤى: إن إمكاه إنهيت: أفتى ماتى إنچيه إبتشويس: إيطاس طوف إيه تيف أرشى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b2-co-1",
+          "co": "Ⲁϥϣⲁⲓ ⲥⲱⲙⲁⲧⲓⲕⲱⲥ: ⲉ̀ⲃⲟⲗϧⲉⲛ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲁϭⲛⲉ ⲥ̀ⲡⲉⲣⲙⲁ ⲛ̀ⲣⲱⲙⲓ: ϣⲁⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b2-ar-1",
+          "ar": "أشرق جسدياً، من العذراء، بغير زرع بشر، حتى خلصنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "ywm-alathnyn-thywtwkyh-alathnyn-60-b2-ar-2",
+          "ar": "أفشاي سوما تيكوس: إيفول خين تى بارثينوس: أتشينيه إسبيرما إنرومى: شا إنتيف سوتى إممون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أدم بينما، هو حزين، سر الرب أن يرده، إلى رئاسته.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "آدام إيه تى إفؤى: إن إمكاه إنهيت: أفتى ماتى إنچيه إبتشويس: إيطاس طوف إيه تيف أرشى.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲇⲁⲙ ⲉ̀ⲧⲓⲉ̀ϥⲟⲓ: ⲛ̀ⲉ̀ⲙⲕⲁϩⲛ̀ϩⲏⲧ: ⲁϥϯⲙⲁϯ ⲛ̀ϫⲉ Ⲡ̅ⲟ̅ⲥ: ⲉⲧⲁⲥⲑⲟϥ ⲉ̀ⲧⲉϥⲁ̀ⲣϧⲏ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أشرق جسدياً، من العذراء، بغير زرع بشر، حتى خلصنا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أفشاي سوما تيكوس: إيفول خين تى بارثينوس: أتشينيه إسبيرما إنرومى: شا إنتيف سوتى إممون.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲁϥϣⲁⲓ ⲥⲱⲙⲁⲧⲓⲕⲱⲥ: ⲉ̀ⲃⲟⲗϧⲉⲛ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲁϭⲛⲉ ⲥ̀ⲡⲉⲣⲙⲁ ⲛ̀ⲣⲱⲙⲓ: ϣⲁⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+      "speaker": null
+    }
+  ]
+}

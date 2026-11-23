@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshmas-290",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-290-b1-arCo-1",
+          "arCo": "آمين آمين آمين تيناهتي تيناهتي تيناهتيجي ثاي تي خين أوميثمي آمين ط إيريني كي آغابي إيسو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-290-b1-ar-1",
+          "ar": "ب ه إي إهري إيجون نيم إيجين إخرستيانوس نيفين  إيطاف جوس نان إثفيطوجي آريبنمي ف ئي خين إبئي إم إبشويس إي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-290-b2-arCo-1",
+          "arCo": "آمين آمين آمين أؤمن أؤمن أؤمن أن هذا هو بالحقيقة آمين. أطلبوا عنا وعن كل المسيحيين الذين قالوا لنا من أجلهم أن نذكرهم في بيت الرب. سلام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-290-b2-ar-1",
+          "ar": "ومحبة يسوع المسيح",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ه إي إهري إيجون نيم إيجين إخرستيانوس نيفين  إيطاف جوس نان إثفيطوجي آريبنمي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ئي خين إبئي إم إبشويس إي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "آمين آمين آمين تيناهتي تيناهتي تيناهتيجي ثاي تي خين أوميثمي آمين ط",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني كي آغابي إيسو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ومحبة يسوع المسيح",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic_arabized",
+      "text": "آمين آمين آمين أؤمن أؤمن أؤمن أن هذا هو بالحقيقة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "آمين. أطلبوا عنا وعن كل المسيحيين الذين قالوا لنا من أجلهم أن نذكرهم في بيت الرب. سلام",
+      "speaker": "الشماس"
+    }
+  ]
+}

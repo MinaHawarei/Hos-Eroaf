@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alkahn-156",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b1-arCo-1",
+          "arCo": "نيم ني إتشوب إنخيتو خين بي ناهتي إنتي إفنوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b2-ar-1",
+          "ar": "والساكنين فيها بإيمان الله",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b3-ar-1",
+          "ar": "بيك لاؤس غار (شعبك) / جى ناى نان",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b4-ar-1",
+          "ar": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b5-ar-1",
+          "ar": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b6-ar-1",
+          "ar": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-156-b7-ar-1",
+          "ar": "او تقال الثلاث اواشى معا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "نيم ني إتشوب إنخيتو خين بي ناهتي إنتي إفنوتي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "والساكنين فيها بإيمان الله",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بيك لاؤس غار (شعبك) / جى ناى نان",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "او تقال الثلاث اواشى معا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

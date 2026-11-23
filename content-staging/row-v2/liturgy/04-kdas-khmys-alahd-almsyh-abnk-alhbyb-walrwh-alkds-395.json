@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "المسيح إبنك الحبيب والروح القدس"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b1-arCo-1",
+          "arCo": "إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b1-ar-1",
+          "ar": "بي إخرستوس بيك مينريت إنشيري نيم بي إبنيفما .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b2-arCo-1",
+          "arCo": "إيريني باسى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b3-ar-1",
+          "ar": "السلام للكل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b4-arCo-1",
+          "arCo": "كيطو إبنيفما تى سو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b5-ar-1",
+          "ar": "ولروحك أيضاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-almsyh-abnk-alhbyb-walrwh-alkds-395-b6-ar-1",
+          "ar": "مقدمة القسمة الغريغورى (يا سيدنا/ بين نيب بيسنوتير )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إخرستوس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بيك",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "مينريت",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إنشيري",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "نيم بي",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إبنيفما",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باسى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو إبنيفما تى سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ولروحك أيضاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "مقدمة القسمة الغريغورى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "(يا سيدنا/",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "بين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "نيب بيسنوتير",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    }
+  ]
+}

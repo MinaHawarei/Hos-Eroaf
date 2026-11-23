@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-btnk-mn-alan-w-kl-awan-alkh-39",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "بطنك من الآن و كل أوان .... الخ"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-btnk-mn-alan-w-kl-awan-alkh-39-b1-ar-1",
+          "ar": "يارب اسمعنا. يا رب ارحمنا. يارب باركنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-btnk-mn-alan-w-kl-awan-alkh-39-b1-ar-2",
+          "ar": "إبتشويس سوتيم إيرون : إبتشويس ناى نان : إبتشويس إسمو إيرون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kndyl-gmah-khtam-alswm-btnk-mn-alan-w-kl-awan-alkh-39-b2-ar-1",
+          "ar": "خلّصت أبانا آدم، من الغواية، وعتقت أمنا حواء، من طلقات الموت. وأعطيتنا، روح البنوة، نسبحك ونباركك، مع الملائكة. بالحقيقة تباركت، أيها المسيح إلهنا، مع أبيك الصالح، والروح القدس، لأنك أتيت وخلّصتنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يارب اسمعنا. يا رب ارحمنا. يارب باركنا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إبتشويس سوتيم إيرون : إبتشويس ناى نان : إبتشويس إسمو إيرون.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خلّصت أبانا آدم، من الغواية، وعتقت أمنا حواء، من طلقات الموت. وأعطيتنا، روح البنوة، نسبحك ونباركك، مع الملائكة. بالحقيقة تباركت، أيها المسيح إلهنا، مع أبيك الصالح، والروح القدس، لأنك أتيت وخلّصتنا.",
+      "speaker": "الشعب"
+    }
+  ]
+}

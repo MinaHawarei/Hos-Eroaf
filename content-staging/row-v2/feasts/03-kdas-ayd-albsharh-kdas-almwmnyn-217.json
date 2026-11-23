@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-albsharh-kdas-almwmnyn-217",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "قداس المؤمنين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-kdas-almwmnyn-217-b1-ar-1",
+          "ar": "توزيع عيد البشارة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-kdas-almwmnyn-217-b2-ar-1",
+          "ar": "عند دخول الأب الأسقف البيعة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-albsharh-kdas-almwmnyn-217-b3-ar-1",
+          "ar": "عودة للصلاة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "توزيع عيد البشارة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عند دخول الأب الأسقف البيعة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "عودة للصلاة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-bakr-ayd-almylad-thm-allhn-alata-87",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم اللحن الآتى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b1-co-1",
+          "co": "Ⲛⲁⲓ ⲉⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ̀ ⲛϫⲉ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ̀ ⲙⲫ̀ⲣⲏ ϯ ̀ ⲛⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ̀ ⲛⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b1-arCo-1",
+          "arCo": "ناى إيطاف هوتبو إڤسوب: إنچى بي ابنڤما إثؤواب: إم إفريتى إنؤكيثارا : إف إسمو إى إفنوتي إنسيو ني ڤين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b1-ar-1",
+          "ar": "هؤلاء الذين ألفهم ، الروح القدس ، معا كقيثارة ، مسبحين الل ـ ه .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b2-co-1",
+          "co": "Ϧⲉⲛ ϩⲁⲛ ' ⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀̅ⲡ̅ⲛ̅ ⲁⲧⲓⲕⲟⲛ : ̀ ⲙⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ̀ ⲟⲩϩⲏⲧ ̀ ⲛⲁ̀ⲧϧⲁⲣⲱϥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b2-ar-1",
+          "ar": "بمزامير و تسابيح ، وترانيم روحية ، النهار والليل ، بقلب لا يفتر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-bakr-ayd-almylad-thm-allhn-alata-87-b2-ar-2",
+          "ar": "خين هان إبصالموس نيم هان هوس: نيم هان هوذي إمبنڤما تيكون: إمبى إيهوؤ نيم بى إيجوره: خين أوهيت إن آت كاروف.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هؤلاء الذين ألفهم ، الروح القدس ، معا كقيثارة ، مسبحين الل ـ ه .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "ناى إيطاف هوتبو إڤسوب: إنچى بي ابنڤما إثؤواب: إم إفريتى إنؤكيثارا : إف إسمو إى إفنوتي إنسيو ني ڤين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲛⲁⲓ ⲉⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ̀ ⲛϫⲉ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ̀ ⲙⲫ̀ⲣⲏ ϯ ̀ ⲛⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ̀ ⲛⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بمزامير و تسابيح ، وترانيم روحية ، النهار والليل ، بقلب لا يفتر.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "خين هان إبصالموس نيم هان هوس: نيم هان هوذي إمبنڤما تيكون: إمبى إيهوؤ نيم بى إيجوره: خين أوهيت إن آت كاروف.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ϧⲉⲛ ϩⲁⲛ ' ⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀̅ⲡ̅ⲛ̅ ⲁⲧⲓⲕⲟⲛ : ̀ ⲙⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ̀ ⲟⲩϩⲏⲧ ̀ ⲛⲁ̀ⲧϧⲁⲣⲱϥ .",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-nsf-allyl-mkdmh-alslah-89",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة الصلاة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b1-co-1",
+          "co": "Ⲡ̀ϭ ⲟⲓⲥ ⲛⲁⲓ ⲛⲁⲛ Ⲁⲙⲏⲛ ⲁ̅ⲗ Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ : Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b1-arCo-1",
+          "arCo": "أرحمنا آمين المجد للآب والابن والروح القدس، الآن وكل اوان والى دهر الدهور. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b1-arCo-2",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b1-ar-1",
+          "ar": "يارب هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b1-ar-2",
+          "ar": "إ ب ت شويس ناي نان أمين ذوكسابتر ي كيه إيو كيه أجيو إبن ي فمات ي: كيه ني ن كيه آ إ ي كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-nsf-allyl-mkdmh-alslah-89-b2-ar-1",
+          "ar": "صلاة الخدمة الثانية من نصف الليل، أقدمها للمسيح ملكي وإلهي، وأرجوه أن يغفر لي خطاياي. من مزامير معلمنا داود النبي بركاته علينا أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يارب هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إ ب ت شويس ناي نان أمين ذوكسابتر ي كيه إيو كيه أجيو إبن ي فمات ي: كيه ني ن كيه آ إ ي كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "أرحمنا آمين المجد للآب والابن والروح القدس، الآن وكل اوان والى دهر الدهور. آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲡ̀ϭ ⲟⲓⲥ ⲛⲁⲓ ⲛⲁⲛ Ⲁⲙⲏⲛ ⲁ̅ⲗ Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ : Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "صلاة الخدمة الثانية من نصف الليل، أقدمها للمسيح ملكي وإلهي، وأرجوه أن يغفر لي خطاياي.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "من مزامير معلمنا داود النبي بركاته علينا أمين.",
+      "speaker": null
+    }
+  ]
+}

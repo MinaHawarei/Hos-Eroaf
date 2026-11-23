@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى ص 27: 57 - 61"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alangyl-mn-mta-s-27-57-61-40-b1-co-1",
+          "co": "و لما كان المساء جاء رجل غني من الرامة اسمه يوسف. و كان هذا أيضا ً تلميذا ً ليسوع فهذا جاء إلي بيلاطس و طلب جسد يسوع ، فأمر بيلاطس حينئذ أن يعطى الجسد. فأخذ يوسف الجسد و لفة بلفائف من الكتان النقي ، ووضعه في قبره الجديد الذي كان قد نحته في الصخر. ثم دحرج حجرا عظيما ً على باب القبر و مضى. و كانت هناك مريم  المجدلية و مريم الاخرى جالستين تجاه القبر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "و لما كان المساء جاء رجل غني من الرامة اسمه يوسف. و كان هذا أيضا ً تلميذا ً ليسوع",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "فهذا جاء إلي بيلاطس و طلب جسد يسوع ، فأمر بيلاطس حينئذ أن يعطى الجسد.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "فأخذ يوسف الجسد و لفة بلفائف من الكتان النقي ، ووضعه في قبره الجديد الذي كان قد نحته في الصخر. ثم دحرج حجرا عظيما ً على باب القبر و مضى. و كانت هناك مريم  المجدلية و مريم الاخرى جالستين تجاه القبر.",
+      "speaker": null
+    }
+  ]
+}

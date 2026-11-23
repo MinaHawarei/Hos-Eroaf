@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-ykwl-alshmas-128",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b1-arCo-1",
+          "arCo": "طوبه إيجين إب إسميني إمباى طوبوس إثؤواب فاى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b2-ar-1",
+          "ar": "اطلبوا عن طمأنينة هذا الموضع المقدس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b3-arCo-1",
+          "arCo": "كيريى إليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b4-ar-1",
+          "ar": "يا رب إرحم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b5-ar-1",
+          "ar": "نيم بولس نيفين نيم خورا نيفين نيم نى تيمى نيم بو سولسيل تيرف أووه ناهمين تيرين إيفول ها أو إهفون نيم او مونيم أو منمين نيم أو كاطا بونتسموس نيم او إكروم نيم أو إخمالوسيا إنتى هان فرفاروس نيم إيفول ها إتسيفى إنتى بى شيممو نيم إيفول ها إيجين طنف إى إبشوى إنتى هان هيريتيكوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-ykwl-alshmas-128-b6-ar-1",
+          "ar": "و كل مدينة وكل كورة والقري وكل زينتها ونجنا كلنا من الغلاء والوباء والزلازل والغرق والحريق وسبي البربر ومن سيف الغريب ومن قيام الهراطقة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "طوبه إيجين إب إسميني إمباى طوبوس إثؤواب فاى.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "اطلبوا عن طمأنينة هذا الموضع المقدس.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نيم بولس نيفين نيم خورا نيفين نيم نى تيمى نيم بو سولسيل تيرف أووه ناهمين تيرين إيفول ها أو إهفون نيم او مونيم أو منمين نيم أو كاطا بونتسموس نيم او إكروم نيم أو إخمالوسيا إنتى هان فرفاروس نيم إيفول ها إتسيفى إنتى بى شيممو نيم إيفول ها إيجين طنف إى إبشوى إنتى هان هيريتيكوس.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "كل مدينة وكل كورة والقري وكل زينتها ونجنا كلنا من الغلاء والوباء والزلازل والغرق والحريق وسبي البربر ومن سيف الغريب ومن قيام الهراطقة",
+      "speaker": "الكاهن"
+    }
+  ]
+}

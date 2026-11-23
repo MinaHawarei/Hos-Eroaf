@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-alahad-w-gmah-khtam-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2",
+  "family": "readings_sundays",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن البركة يُرتَل قبل صلاة السواعي\u000bعند ارتداء الكهنة و الشمامسة لتونهم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-b1-co-1",
+          "co": "Ⲧ ⲉⲛⲟⲩⲱϣⲧ ̀ ⲙⲪ̀ⲓⲱⲧ ̀ ⲛⲧⲉ ⲡⲓⲟ̀ⲩⲱⲓⲛⲓ : ⲛⲉⲙ Ⲡⲉϥϣⲏⲣⲓ ̀ ⲙⲙⲟⲛⲟⲅⲉⲛⲏⲥ : ⲛⲉⲙ Ⲡⲓⲡⲛⲉⲩⲙⲁ ̀ ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : Ϯ ⲧⲣⲓⲁⲥ ̀ ⲛⲟⲙⲟⲟⲩⲥⲓⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-b1-arCo-1",
+          "arCo": "تين أوأوشت إم إفيوت: إنتيه بي أوأويني: نيم بيف شيري إممونوجينيس: نيم بي بنيڤما إمباراكليطون: تي إترياس إن أوموسيوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-alahad-w-gmah-khtam-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2-b1-ar-1",
+          "ar": "نسجد لآب النور، وإبنه الوحيد، والروح المعزي، الثالوث المساوي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نسجد لآب النور، وإبنه الوحيد، والروح المعزي، الثالوث المساوي.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "تين أوأوشت إم إفيوت: إنتيه بي أوأويني: نيم بيف شيري إممونوجينيس: نيم بي بنيڤما إمباراكليطون: تي إترياس إن أوموسيوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲧ ⲉⲛⲟⲩⲱϣⲧ ̀ ⲙⲪ̀ⲓⲱⲧ ̀ ⲛⲧⲉ ⲡⲓⲟ̀ⲩⲱⲓⲛⲓ : ⲛⲉⲙ Ⲡⲉϥϣⲏⲣⲓ ̀ ⲙⲙⲟⲛⲟⲅⲉⲛⲏⲥ : ⲛⲉⲙ Ⲡⲓⲡⲛⲉⲩⲙⲁ ̀ ⲙⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ : Ϯ ⲧⲣⲓⲁⲥ ̀ ⲛⲟⲙⲟⲟⲩⲥⲓⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

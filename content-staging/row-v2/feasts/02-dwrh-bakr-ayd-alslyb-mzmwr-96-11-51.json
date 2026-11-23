@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-mzmwr-96-11-51",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور 96: 11"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mzmwr-96-11-51-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-mzmwr-96-11-51-b2-ar-1",
+          "ar": "نور أشرق للصديقين وفرح للمستقيمين بقلبهم افرحوا أيها الصديقون بالرب واعترفوا لذكر قدسه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نور أشرق للصديقين وفرح للمستقيمين بقلبهم افرحوا أيها الصديقون بالرب واعترفوا لذكر قدسه",
+      "speaker": null
+    }
+  ]
+}

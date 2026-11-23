@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "القرار يونانى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-b1-co-1",
+          "co": "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-b2-co-1",
+          "co": "آنيلسون إيس أورانوس. أكسيتون بارا كليتون.  تو ابنيفما تيس اليثياس. آمين الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-b3-co-1",
+          "co": "Ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲟⲩⲣⲁⲛⲟⲥ: ⲁⲝⲓⲧⲟⲛ Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲧⲟ Ⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲥ ⲁ̀ⲗⲏⲑⲓⲁⲥ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-b4-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-twzya-ayd-alansrh-alkrar-ywnana-19-b4-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "صعد إلى أعلى السموات، وأرسل لنا البارقليط، روح الحق المعزي. آمين هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "آنيلسون إيس أورانوس. أكسيتون بارا كليتون.  تو ابنيفما تيس اليثياس. آمين الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲟⲩⲣⲁⲛⲟⲥ: ⲁⲝⲓⲧⲟⲛ Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲧⲟ Ⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲥ ⲁ̀ⲗⲏⲑⲓⲁⲥ. Ⲁ̀ⲙⲏⲛ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

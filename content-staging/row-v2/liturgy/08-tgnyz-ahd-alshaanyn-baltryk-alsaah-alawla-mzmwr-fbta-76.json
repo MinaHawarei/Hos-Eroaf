@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-مزمور فبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b1-co-1",
+          "co": "\" ⲁⲗⲙⲟⲥ ⲧⲱ Ⲇⲁⲫⲩⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b1-ar-1",
+          "ar": "مزمــور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b1-ar-2",
+          "ar": "إبصالموس تو داڤيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b2-co-1",
+          "co": "Ⲱⲟⲩⲛⲓⲁⲧϥ ̀ ⲙⲫⲏⲉ̀ⲧⲁⲕⲥⲟⲧⲡϥ ⲟⲩⲟϩ ⲁⲕϣⲟⲡϥ ̀ ⲉⲣⲟⲕ : ⲉϥⲉϣⲱⲡⲓ ϧⲉⲛ ⲛⲉⲕⲁⲩⲗⲏⲟⲩ ϣⲁ ̀ ⲉⲛⲉϩ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b2-co-2",
+          "co": "طوبي لمن اخترته و قبلته ليسكن في ديارك إلي الأبد ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alawla-mzmwr-fbta-76-b2-co-3",
+          "co": "أوأونياتف إمفى إيطاك سوتبف أووه أكشوبف إيروك Ⲑ إف إيشوبي خين نيك أفليّو شا إينيهⲐ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مزمــور لداود",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إبصالموس تو داڤيد",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "\" ⲁⲗⲙⲟⲥ ⲧⲱ Ⲇⲁⲫⲩⲇ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲱⲟⲩⲛⲓⲁⲧϥ ̀ ⲙⲫⲏⲉ̀ⲧⲁⲕⲥⲟⲧⲡϥ ⲟⲩⲟϩ ⲁⲕϣⲟⲡϥ ̀ ⲉⲣⲟⲕ : ⲉϥⲉϣⲱⲡⲓ ϧⲉⲛ ⲛⲉⲕⲁⲩⲗⲏⲟⲩ ϣⲁ ̀ ⲉⲛⲉϩ :",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "طوبي لمن اخترته و قبلته ليسكن في ديارك إلي الأبد ،",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أوأونياتف إمفى إيطاك سوتبف أووه أكشوبف إيروك Ⲑ إف إيشوبي خين نيك أفليّو شا إينيهⲐ",
+      "speaker": null
+    }
+  ]
+}

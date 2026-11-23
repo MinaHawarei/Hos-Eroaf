@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101-b1-co-1",
+          "co": "خلص نفسك، إن كنت أنت هو ابن الـله فإنزل عن الخشبة. و كذلك رؤساء الكهنة و الكتبة و الشيوخ كانوا يستهزؤون به قائلينⲐ خلص آخرين ولم يقدر أن يخلص نفسه، إن كان هو ملك اسرائيل فلينزل الآن عن الصليب لنؤمن به. إن كان متوكلاً علي الـله فلينقذه الآن إن كان يريده . لأنه قال أنا هو ابن الـله. و كذلك اللصان اللذان صلبا معه كان يعيرانه، و من وقت الساعة السادسة إلي وقت الساعة التاسعة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-101-b1-ar-1",
+          "ar": "كانت ظلمة علي كل الأرض كلها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كانت ظلمة علي كل الأرض كلها",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "خلص نفسك، إن كنت أنت هو ابن الـله فإنزل عن الخشبة. و كذلك رؤساء الكهنة و الكتبة و الشيوخ كانوا يستهزؤون به قائلينⲐ خلص آخرين ولم يقدر أن يخلص نفسه، إن كان هو ملك اسرائيل فلينزل الآن عن الصليب لنؤمن به. إن كان متوكلاً علي الـله فلينقذه الآن إن كان يريده . لأنه قال أنا هو ابن الـله. و كذلك اللصان اللذان صلبا معه كان يعيرانه، و من وقت الساعة السادسة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إلي وقت الساعة التاسعة.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83-b1-co-1",
+          "co": "طوبي للرجل الذي لم يسلك في مشورة المنافقين، وفي طريق الخطاة لم يقف، وفي مجلس المستهزئين لم يجلس، لكن في ناموس الرب إرادته، وفي ناموسه يلهج نهاراً وليلاً فيكون كالشجرة المغروسة علي مجاري المياه التي تعطي ثمرها في حينه وورقها لا ينتثر، وكل ما يصنع ينجح فيه، ليس كذلك المنافقون، ليسوا كذلك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-alawl-83-b2-ar-1",
+          "ar": "يقرأ الكهنة أول 3 مزامير حتى جملة ( ... أنا اضجعت و نمت . هلليلويا ) فى المزمور الثالث:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "طوبي للرجل الذي لم يسلك في مشورة المنافقين، وفي طريق الخطاة لم يقف، وفي مجلس المستهزئين لم يجلس، لكن في ناموس الرب إرادته، وفي ناموسه يلهج نهاراً وليلاً فيكون كالشجرة المغروسة علي مجاري المياه التي تعطي ثمرها في حينه وورقها لا ينتثر، وكل ما",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "يصنع ينجح فيه، ليس كذلك المنافقون، ليسوا كذلك.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "يقرأ الكهنة أول 3 مزامير حتى جملة ( ... أنا اضجعت و نمت . هلليلويا ) فى المزمور الثالث:",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-ayd-altgla-antyf-kanyn-nwy-nan-aywl-15",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنتيف كانين نوڤي نان إيڤول."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-antyf-kanyn-nwy-nan-aywl-15-b1-ar-1",
+          "ar": "كل حين. و يغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-antyf-kanyn-nwy-nan-aywl-15-b2-ar-1",
+          "ar": "إنتيف آريه إيه نيم إبطاهو إيراتف إم بينيوت إتطايوت إن أرشي إيريڤس بابا أڤا (...) نيم بيف كيه إشفير إن ليتورغوس بينيوت إن إيبيسكوبوس أڤا (...) : إنتيف كانين نوڤي نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-ayd-altgla-antyf-kanyn-nwy-nan-aywl-15-b3-ar-1",
+          "ar": "و أن يحفظ حياة و قيام أبينا المُكرَّم البابا الأنبا (...) و شريكه فى الخدمة أبينا الأسقف أنبا (...) و يغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كل حين. و يغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إنتيف آريه إيه نيم إبطاهو إيراتف إم بينيوت إتطايوت إن أرشي إيريڤس بابا أڤا (...) نيم بيف كيه إشفير إن ليتورغوس بينيوت إن إيبيسكوبوس أڤا (...) : إنتيف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "و أن يحفظ حياة و قيام أبينا المُكرَّم البابا الأنبا (...) و شريكه فى الخدمة أبينا الأسقف أنبا (...) و يغفر لنا خطايانا.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور (40: 9، 5)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-b1-ar-1",
+          "ar": "و أنت يا رب إرحمني و أقمني فأجازيهم. إن أعدائي تقاولوا على شرًا، أن متى يموت ويبيد إسمه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-b2-co-1",
+          "co": "إنثوك ذى ابشويس ناى نى أووه ماتونوست. أووه اى ايتى نوؤو انتو شيفيو... ناجاجى آفجو ان هان بيتوؤو نى جى آف نامو ان اثناف انتيف تاكو إنجى بيفران",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-b3-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-b4-ar-1",
+          "ar": "ابصالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alsaah-altasah-mn-sbt-alnwr-almzmwr-40-9-5-8-b5-ar-1",
+          "ar": "مزمور لداوود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و أنت يا رب",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إرحمني",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أقمني",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فأجازيهم. إن",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أعدائي تقاولوا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "على",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "شرًا،",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أن متى يموت",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ويبيد",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إسمه",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "إنثوك ذى ابشويس ناى نى أووه ماتونوست. أووه اى ايتى نوؤو انتو شيفيو... ناجاجى آفجو ان هان بيتوؤو نى جى آف نامو ان اثناف انتيف تاكو إنجى بيفران",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "ابصالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "مزمور لداوود",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "`cmou `ev;‘ 'en nh`eqouab throu `ntaf> Allhloui`a."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1-b1-co-1",
+          "co": "سبحوا الله فى جميع قديسه هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1-b2-co-1",
+          "co": "أزمو ايه إفنوتى خين نى اثؤواب تيور إنتاف. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1-b3-co-1",
+          "co": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ⲡⲓⲧⲁϫⲣⲟ ⲛ̀ⲧⲉ ⲧⲉϥϫⲟⲙ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1-b4-co-1",
+          "co": "سبحوه فى جلد قوته هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-ev-en-nheqouab-throu-ntaf-allhlouia-1-b5-co-1",
+          "co": "ازمو ايروف خين بى تاجرو انتيه تيف جوم. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "سبحوا الله فى جميع قديسه هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أزمو ايه إفنوتى خين نى اثؤواب تيور إنتاف. الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ⲡⲓⲧⲁϫⲣⲟ ⲛ̀ⲧⲉ ⲧⲉϥϫⲟⲙ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "سبحوه فى جلد قوته هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ازمو ايروف خين بى تاجرو انتيه تيف جوم. الليلويا.",
+      "speaker": null
+    }
+  ]
+}

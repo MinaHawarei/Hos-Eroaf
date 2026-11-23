@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "start-altsbhh-snwa-27",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "التسبحة (سنوى)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-altsbhh-snwa-27-b1-ar-1",
+          "ar": "تسبحة عشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-altsbhh-snwa-27-b2-ar-1",
+          "ar": "تسبحة نصف الليل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-altsbhh-snwa-27-b3-ar-1",
+          "ar": "تسبحة باكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "start-altsbhh-snwa-27-b4-ar-1",
+          "ar": "عودة للقائمة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تسبحة عشية",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تسبحة نصف الليل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تسبحة باكر",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عودة للقائمة",
+      "speaker": null
+    }
+  ]
+}

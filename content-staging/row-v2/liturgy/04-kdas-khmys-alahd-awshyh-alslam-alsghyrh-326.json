@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية السلام الصغيرة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326-b1-arCo-1",
+          "arCo": "تس إثؤواب إن كاثوليكي إن آبوسطوليكي إن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326-b1-ar-1",
+          "ar": "آري إفمي ف ئي إبشويس إنتي هيريني إنتي تيك أوى إمما ف إككليسيا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326-b2-ar-1",
+          "ar": "أذكر يا رب سلام كنيستك الواحدة الوحيدة المقدسة الجامعة الرسولية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326-b3-ar-1",
+          "ar": "إكليروس نيم نيئثؤواب تيروإيتافراناك يسجين إبئينيه .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-awshyh-alslam-alsghyrh-326-b4-ar-1",
+          "ar": "جميع القديسين الذين أرضوك منذ البدء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آري إفمي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ئي إبشويس إنتي هيريني إنتي تيك أوى إمما",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إككليسيا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "تس إثؤواب إن كاثوليكي إن آبوسطوليكي إن",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب سلام كنيستك الواحدة الوحيدة المقدسة الجامعة الرسولية",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إكليروس نيم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "نيئثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "تيروإيتافراناك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "يسجين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إبئينيه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "جميع القديسين الذين أرضوك منذ البدء",
+      "speaker": "الكاهن"
+    }
+  ]
+}

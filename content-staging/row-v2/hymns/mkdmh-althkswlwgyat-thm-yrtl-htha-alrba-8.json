@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يرتل هذا الربع:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b1-co-1",
+          "co": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ϯⲟⲩⲣⲱ ⲙ̀ⲙⲏⲓ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲏ: ϧⲉⲣⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲛ̀ⲧⲉ ⲡⲉⲛⲅⲉⲛⲟⲥ: ⲁⲣⲉϫ̀ⲫⲟ ⲛⲁⲛ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b1-ar-1",
+          "ar": "شيري ني أوتي بارثينوس: تي أورو إممي إن آليثيني : شيريه إبشوشو إنتيه بين جينوس : آري إجفو نان إن إممانوئيل.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b1-ar-2",
+          "ar": "السلام لك ايتها العذراء ، الملكة الحقيقية الحقانية، السلام لفخر جنسنا ، ولدت لنا عمانوئيل.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b2-co-1",
+          "co": "Ⲧⲉⲛϯϩⲟ ⲁ̀ⲣⲉⲡⲉⲛⲙⲉⲩⲓ̀: ⲱ̀ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ ⲉ̀ⲧⲉⲛϩⲟⲧ: ⲛⲁϩⲣⲉⲛ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b2-ar-1",
+          "ar": "تين تي هو آري بين ميڤئي : أوتي إبروس طاتيس إتين هوت : ناهرين بين تشويس إيسوس  بي إخرستوس : إنتيف كانين نوڤي نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b2-ar-2",
+          "ar": "نسألك أذكرينا ، ايتها الشفيعة المؤتمنة ، أمام ربنا يسوع المسيح ، ليغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mkdmh-althkswlwgyat-thm-yrtl-htha-alrba-8-b3-ar-1",
+          "ar": "ذكصولوجية عيد التجلى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "شيري ني أوتي بارثينوس: تي أورو إممي إن آليثيني : شيريه إبشوشو إنتيه بين جينوس : آري إجفو نان إن إممانوئيل.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "السلام لك ايتها العذراء ، الملكة الحقيقية الحقانية، السلام لفخر جنسنا ، ولدت لنا عمانوئيل.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ϯⲟⲩⲣⲱ ⲙ̀ⲙⲏⲓ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲏ: ϧⲉⲣⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲛ̀ⲧⲉ ⲡⲉⲛⲅⲉⲛⲟⲥ: ⲁⲣⲉϫ̀ⲫⲟ ⲛⲁⲛ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "تين تي هو آري بين ميڤئي : أوتي إبروس طاتيس إتين هوت : ناهرين بين تشويس إيسوس  بي إخرستوس : إنتيف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نسألك أذكرينا ، ايتها الشفيعة المؤتمنة ، أمام ربنا يسوع المسيح ، ليغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲛϯϩⲟ ⲁ̀ⲣⲉⲡⲉⲛⲙⲉⲩⲓ̀: ⲱ̀ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ ⲉ̀ⲧⲉⲛϩⲟⲧ: ⲛⲁϩⲣⲉⲛ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ذكصولوجية عيد التجلى",
+      "speaker": null
+    }
+  ]
+}

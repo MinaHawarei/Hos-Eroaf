@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-303",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b1-ar-1",
+          "ar": "بين شويس أووه بيننوتي اووه بين سوتير إيسوس بي إخرستوس إفتي إمموف إإبكو إيفول إنتي ني نوفى نيم أوأونخ إن إنيه إن نيئثناتشي إيفول إنخيتف .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b2-ar-1",
+          "ar": "ربنا وإلهنا ومخلصنا يسوع المسيح يعطي لغفران الخطايا وحياة أبدية لمن يتناول منه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b3-ar-1",
+          "ar": "كيريليسون 3",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b4-ar-1",
+          "ar": "امين يا رب إرحم 3",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b5-ar-1",
+          "ar": "الطلبة الأولى (نعم نسألك أيها المسيح)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b6-ar-1",
+          "ar": "طلبة القداس الكيرلسى (لكى يكون لنا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b7-arCo-1",
+          "arCo": "كي بالين تيناهتي آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-303-b7-ar-1",
+          "ar": "وأيضاً نؤمن حقاً /",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بين",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شويس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أووه",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "بيننوتي",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "اووه بين سوتير",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إيسوس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "بي",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إخرستوس",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إفتي",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إمموف",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إإبكو",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "ني نوفى نيم",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "أوأونخ",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إن إنيه إن",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "نيئثناتشي",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إنخيتف",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "ربنا وإلهنا ومخلصنا يسوع المسيح يعطي لغفران الخطايا وحياة أبدية لمن يتناول منه",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "كيريليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "3",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "امين يا رب إرحم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "3",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "الطلبة الأولى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "(نعم نسألك أيها المسيح)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "طلبة القداس الكيرلسى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "(لكى يكون لنا)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "وأيضاً نؤمن حقاً",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "/",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "coptic_arabized",
+      "text": "كي بالين تيناهتي آمين",
+      "speaker": "الكاهن"
+    }
+  ]
+}

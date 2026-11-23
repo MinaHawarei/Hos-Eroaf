@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الخميس الـ1"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b2-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b3-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b4-co-1",
+          "co": "وفى اليوم التال ي ذهب إلى مدينة تدعى نايينⲐ وكان تلاميذه وجمع كثير يسيرون معه. فلما قرب من باب المدينة إذا ميت محمول ًا وهو ابن وحيد لامه. وهذه كانت أرملة وكان معها جمع كثير من المدينة. فلما رآها يسوع تحنن عليها وقال لها لا تبك ي . ودنا ولمس النعش فوقف الحاملون. فقال أيها الشاب لك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b5-co-1",
+          "co": "أنت أقول قم. فجلس الميت وبدأ يتكلم فسلمه إلى أمه. فاعترى الجميع خوف ومجدوا الله قائلين. لقد قام فينا نب ي عظيم وافتقد الله شعبه. وزاع عنه هذا الخبر ف ي كل اليهودية وجميع نواحيها .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-mzmwr-wangyl-alkdas-alkhmas-alkhmys-al1-18-b6-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "وفى اليوم التال",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "ذهب إلى مدينة تدعى نايينⲐ وكان تلاميذه وجمع كثير يسيرون معه. فلما قرب من باب المدينة إذا ميت محمول",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "ًا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "وهو ابن وحيد لامه. وهذه كانت أرملة وكان معها جمع كثير من المدينة. فلما رآها يسوع تحنن عليها وقال لها لا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "تبك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": ". ودنا ولمس النعش فوقف الحاملون. فقال أيها الشاب لك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic",
+      "text": "أنت أقول قم. فجلس الميت وبدأ يتكلم فسلمه إلى أمه. فاعترى الجميع خوف ومجدوا الله قائلين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "coptic",
+      "text": "لقد قام فينا نب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "coptic",
+      "text": "عظيم وافتقد الله شعبه.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic",
+      "text": "وزاع",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "coptic",
+      "text": "عنه هذا الخبر ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "coptic",
+      "text": "كل اليهودية وجميع نواحيها",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الشعب"
+    }
+  ]
+}

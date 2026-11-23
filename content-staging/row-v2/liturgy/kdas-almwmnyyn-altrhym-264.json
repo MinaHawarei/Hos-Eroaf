@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-altrhym-264",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الترحيم:"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-altrhym-264-b1-arCo-1",
+          "arCo": "اوس بيرين كي إستي إستين آبو جينيآس يسجي ني آن كي بانطاس طوس إيئوناس طون إيئونون آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-altrhym-264-b2-arCo-1",
+          "arCo": "هكذا يكون من جيل إلى جيل وإلى دهر الدهور آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-altrhym-264-b2-ar-1",
+          "ar": "كما كان",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "اوس بيرين كي إستي إستين آبو جينيآس يسجي ني آن كي بانطاس طوس إيئوناس طون إيئونون آمين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "كما",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كان",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "هكذا يكون من جيل إلى جيل وإلى دهر الدهور آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshmas-asgdwa-llh-alab-dabt-alkl-139",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس: اسجدوا لله الآب ضابط  الكل."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-asgdwa-llh-alab-dabt-alkl-139-b1-ar-1",
+          "ar": "المنبثق منك. شريك عرش مملكة مجدك، وإبنك الوحيد ربنا وإلهنا ومخلصنا وملكنا كلنا يسوع المسيح. علينا نحن عبيدك وعلى هذه القرابين التي لك المكرمة السابق وضعها أمامك. ثم يشير إلى الجسد والدم علي هذا الخبز وعلي هذه الكأس لكي يتطهرا وينتقلا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshmas-asgdwa-llh-alab-dabt-alkl-139-b2-ar-1",
+          "ar": "ربنا وإلهنا ومخلصنا وملكنا كلنا يسوع المسيح يعطي مغفرة الخطايا وحياة أبدية لمن يتناوله منه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المنبثق منك. شريك عرش مملكة مجدك، وإبنك الوحيد ربنا وإلهنا ومخلصنا وملكنا كلنا يسوع المسيح. علينا نحن عبيدك وعلى هذه القرابين التي لك المكرمة السابق وضعها أمامك.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ثم يشير إلى الجسد والدم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "علي هذا الخبز وعلي هذه الكأس لكي يتطهرا وينتقلا.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ربنا وإلهنا ومخلصنا وملكنا كلنا يسوع المسيح يعطي مغفرة الخطايا وحياة أبدية لمن يتناوله منه",
+      "speaker": "الشعب"
+    }
+  ]
+}

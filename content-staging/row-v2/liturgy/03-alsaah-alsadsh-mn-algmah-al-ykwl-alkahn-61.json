@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b1-co-1",
+          "co": "Ⲁⲕⲓ̀ⲣⲓ ⲛ̀ⲟⲩϫⲁⲓ 'ⲉⲛ ϧ̀ⲙⲍ; ⲙ̀ⲡ̀ⲕⲁϧⲓ : ⲱ̀Ⲡⲝϣ? Ⲡⲉⲛⲛⲟⲩ;: 'ⲉⲛ ⲡ̀ϫⲓⲛϧ̀ⲣⲉⲕϣⲟⲩⲧⲉⲛ ⲛⲉⲕϫⲓϫ ⲉϧ?ⲩ? ̀",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b2-co-1",
+          "co": "صنعت خلاصا فى وسط الارض ايها المسيح إلهنا عندما بسطت يديك الطاهرتين ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b3-co-1",
+          "co": "اك ايرى انوجاى خين اثميتى امبكاهى او بخريستوس بينوتى خين ابجين اثريك سوتين نيك جيج اثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b4-co-1",
+          "co": "ⲉ̀ⲃⲟⲗ ϧⲓϫⲉⲛ ⲡⲓϣ̀ⲧⲁⲩⲣⲟϣ : ⲉϧⲃⲉ ⲫⲁⲓ ⲛⲓⲉϧⲛⲟϣ ⲧⲍⲣⲟⲩ ϣⲉⲱϯ ⲉ̀ⲃⲟⲗ ϫⲉ ⲟⲩⲱ̀ⲟⲩ ⲛⲁⲕ Ⲡ̀ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b5-co-1",
+          "co": "على الصليب فلهذا كل الامم تصرخ و تقول المجد لك يارب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-ykwl-alkahn-61-b6-co-1",
+          "co": "ايفول هيجين بيستافروس اثفى فاى نى اثنوس تيرو سيؤش إيفول جى أوأووأو ناك إبشويس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲁⲕⲓ̀ⲣⲓ ⲛ̀ⲟⲩϫⲁⲓ 'ⲉⲛ ϧ̀ⲙⲍ; ⲙ̀ⲡ̀ⲕⲁϧⲓ : ⲱ̀Ⲡⲝϣ? Ⲡⲉⲛⲛⲟⲩ;: 'ⲉⲛ ⲡ̀ϫⲓⲛϧ̀ⲣⲉⲕϣⲟⲩⲧⲉⲛ ⲛⲉⲕϫⲓϫ ⲉϧ?ⲩ? ̀",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "صنعت خلاصا فى وسط الارض ايها المسيح إلهنا عندما بسطت يديك الطاهرتين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "اك ايرى انوجاى خين اثميتى امبكاهى او بخريستوس بينوتى خين ابجين اثريك سوتين نيك جيج اثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ⲉ̀ⲃⲟⲗ ϧⲓϫⲉⲛ ⲡⲓϣ̀ⲧⲁⲩⲣⲟϣ : ⲉϧⲃⲉ ⲫⲁⲓ ⲛⲓⲉϧⲛⲟϣ ⲧⲍⲣⲟⲩ ϣⲉⲱϯ ⲉ̀ⲃⲟⲗ ϫⲉ ⲟⲩⲱ̀ⲟⲩ ⲛⲁⲕ Ⲡ̀ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "على الصليب فلهذا كل الامم تصرخ و تقول المجد لك يارب.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "ايفول هيجين بيستافروس اثفى فاى نى اثنوس تيرو سيؤش إيفول جى أوأووأو ناك إبشويس.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-29-mn-kl-shhr-kbty-layd-almylad-141",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "لعيد الميلاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-29-mn-kl-shhr-kbty-layd-almylad-141-b1-co-1",
+          "co": "ⲟⲩⲟϩ ̅ ⲁⲥⲙⲁⲥϥ ̀ ⲛϫⲉ ϯ ⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ̀ ⲛⲧⲉ ϯ Ⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-29-mn-kl-shhr-kbty-layd-almylad-141-b1-ar-1",
+          "ar": "و ولد من العذراء، في بيت لحم اليهودية كالأصوات النبوية،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-29-mn-kl-shhr-kbty-layd-almylad-141-b1-ar-2",
+          "ar": "أووه أسماسف إنجي تي بارثينوس: خين فيثليئيم إنتي تي يوذيئا كاتا ني إسمي إم إبروفيتيكون:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و ولد من العذراء، في بيت لحم اليهودية كالأصوات النبوية،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أووه أسماسف إنجي تي بارثينوس: خين فيثليئيم إنتي تي يوذيئا كاتا ني إسمي إم إبروفيتيكون:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ⲟⲩⲟϩ ̅ ⲁⲥⲙⲁⲥϥ ̀ ⲛϫⲉ ϯ ⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ̀ ⲛⲧⲉ ϯ Ⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ .",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mt-7-22-25-5",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مت 7 : 22 – 25"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mt-7-22-25-5-b1-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mt-7-22-25-5-b2-co-1",
+          "co": "لأنه يوجد كثيرون سيقولون لي في ذلك اليوم يا رب يا رب أ ليس باسمك تنب أ نا و باسمك اخرجنا شياطين و باسمك صنعنا قوات كثيرة. فحينئذ اصرح لهم اني لم اعرفكم قط اذهبوا عني يا فاعلي الاثم. فكل من يسمع اقوالي هذه و يعمل بها اشبهه برجل عاقل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "لأنه يوجد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "كثيرون سيقولون لي في ذلك اليوم",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "يا رب يا رب",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "ليس باسمك تنب",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "نا و باسمك اخرجنا شياطين و باسمك صنعنا قوات كثيرة. فحينئذ اصرح لهم اني لم اعرفكم قط اذهبوا عني يا فاعلي الاثم. فكل من يسمع اقوالي هذه و يعمل بها اشبهه برجل عاقل",
+      "speaker": null
+    }
+  ]
+}

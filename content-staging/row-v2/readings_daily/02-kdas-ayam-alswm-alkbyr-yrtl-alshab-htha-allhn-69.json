@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69",
+  "family": "readings_daily",
+  "type": "hymn",
+  "titles": {
+    "ar": "يُرتل الشعب هذا اللحن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69-b1-ar-1",
+          "ar": "فى حضور الأسقف (ني صاڤيڤ تيرو)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69-b2-co-1",
+          "co": "Ⲥ ⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ : ⲕⲉ ⲧⲱ ̀ ⲡⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69-b2-arCo-1",
+          "arCo": "تيس آمين ك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69-b2-ar-1",
+          "ar": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-yrtl-alshab-htha-allhn-69-b2-ar-2",
+          "ar": "س ـــ و يه طو إبنيڤما ت ي سو و",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(ني صاڤيڤ تيرو)",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "س ـــ و يه طو إبنيڤما ت ي سو و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "تيس آمين ك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲥ ⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ : ⲕⲉ ⲧⲱ ̀ ⲡⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ",
+      "speaker": "الكاهن"
+    }
+  ]
+}

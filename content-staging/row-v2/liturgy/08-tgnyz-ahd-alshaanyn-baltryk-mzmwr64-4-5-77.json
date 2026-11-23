@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-mzmwr64-4-5-77",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور(64 :4-5)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mzmwr64-4-5-77-b1-co-1",
+          "co": "ⲉⲛⲉ̀ⲥⲓ ̀ ⲉⲃⲟⲗϧⲉⲛ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ̀ ⲛⲧⲉ ⲡⲉⲕⲏⲓ : ̀ ϥⲟⲩⲁⲃ ̀ ⲛϫⲉ ⲡⲉⲕⲉⲣⲫⲉⲓ ⲟⲩⲟϩ ̀ ϥⲟⲓ ̀ ⲛϣ̀ⲫⲏⲣⲓ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mzmwr64-4-5-77-b1-co-2",
+          "co": "سنشبع من خيرات بيتك. قدوس هو هيكلك و عجيب بالبر. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mzmwr64-4-5-77-b1-co-3",
+          "co": "إن إيسي إيفول خين ني آغاثون إنتى بيكيⲐ إفؤواب إنجى بيك إرفى أووه إفؤى إن إشفيري خين أوميثمي . الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ⲉⲛⲉ̀ⲥⲓ ̀ ⲉⲃⲟⲗϧⲉⲛ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ̀ ⲛⲧⲉ ⲡⲉⲕⲏⲓ : ̀ ϥⲟⲩⲁⲃ ̀ ⲛϫⲉ ⲡⲉⲕⲉⲣⲫⲉⲓ ⲟⲩⲟϩ ̀ ϥⲟⲓ ̀ ⲛϣ̀ⲫⲏⲣⲓ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "سنشبع من خيرات بيتك. قدوس هو هيكلك و عجيب بالبر. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إن إيسي إيفول خين ني آغاثون إنتى بيكيⲐ إفؤواب إنجى بيك إرفى أووه إفؤى إن إشفيري خين أوميثمي . الليلويا",
+      "speaker": null
+    }
+  ]
+}

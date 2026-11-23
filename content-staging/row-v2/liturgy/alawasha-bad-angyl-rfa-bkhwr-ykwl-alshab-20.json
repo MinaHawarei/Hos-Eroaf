@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b1-ar-1",
+          "ar": "كيريه ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b2-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b3-ar-1",
+          "ar": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b4-ar-1",
+          "ar": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b5-ar-1",
+          "ar": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "alawasha-bad-angyl-rfa-bkhwr-ykwl-alshab-20-b6-ar-1",
+          "ar": "أو تقال الثلاث أواشى معاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كيريه ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أوشية المياه من 12 بؤونه إلى 9 بابه:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أوشيه الزروع من 10 بابه إلى 10 طوبه:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "اوشية الأهوية والثمار من 11 طوبه إلى 11 بؤونه:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أو تقال الثلاث أواشى معاً",
+      "speaker": "الشعب"
+    }
+  ]
+}

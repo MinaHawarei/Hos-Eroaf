@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل فصح نينوى (باللحن السنوى)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b1-co-1",
+          "co": "Ⲅ ⲉ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ: ⲙⲁⲑⲁⲙⲓⲟ ⲛⲁⲕ ⲛ̀ϧ̀ⲣⲏⲓ ⲛ̀ϧⲏⲧⲉⲛ: ⲛ̀ⲟⲩⲉⲣⲫⲉⲓ ⲛ̀ⲧⲉ Ⲡⲉⲕⲡ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ⲉⲩϯⲇⲟⲝⲟⲗⲟⲅⲓⲁ ⲛⲁⲕ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b1-arCo-1",
+          "arCo": "چيه بين تشويس إيسوس بخريستوس: ماثاميُّو ناك إن إخري إنخيتين: إن أو إرفيه إنتيه بيك إبنڤما إثؤواب: إڤئي ذوكصولوجيَّا ناك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b1-ar-1",
+          "ar": "يا ربنا يسوع المسيح، إجعل لك فينا هيكلاً، لروحك القدوس، لتمجيدك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b2-co-1",
+          "co": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀̅ⲟ̅ⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲣⲉϥϩⲓⲱⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉⲙⲚⲓⲛⲉⲩⲏ̀: Ⲓⲱⲛⲁ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b2-ar-1",
+          "ar": "أطلب من الرب عنا، أيها الكاروز لأهل نينوي، يونان النبي، ليغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-alsnwa-twbh-w-amshyr-mrd-angyl-fsh-nynwa-ballhn-alsnwa-176-b2-ar-2",
+          "ar": "طوبه إم إبتشويس إيه إهري إيجون: أوبي ريفهي أويش إنتيه ني ريم ني نيڤي: يونا بي إبروفيتيس: إنتيف كانين نوڤي نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا ربنا يسوع المسيح، إجعل لك فينا هيكلاً، لروحك القدوس، لتمجيدك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "چيه بين تشويس إيسوس بخريستوس: ماثاميُّو ناك إن إخري إنخيتين: إن أو إرفيه إنتيه بيك إبنڤما إثؤواب: إڤئي ذوكصولوجيَّا ناك.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲅ ⲉ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ: ⲙⲁⲑⲁⲙⲓⲟ ⲛⲁⲕ ⲛ̀ϧ̀ⲣⲏⲓ ⲛ̀ϧⲏⲧⲉⲛ: ⲛ̀ⲟⲩⲉⲣⲫⲉⲓ ⲛ̀ⲧⲉ Ⲡⲉⲕⲡ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ⲉⲩϯⲇⲟⲝⲟⲗⲟⲅⲓⲁ ⲛⲁⲕ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أطلب من الرب عنا، أيها الكاروز لأهل نينوي، يونان النبي، ليغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "طوبه إم إبتشويس إيه إهري إيجون: أوبي ريفهي أويش إنتيه ني ريم ني نيڤي: يونا بي إبروفيتيس: إنتيف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀̅ⲟ̅ⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲣⲉϥϩⲓⲱⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉⲙⲚⲓⲛⲉⲩⲏ̀: Ⲓⲱⲛⲁ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲛ̀ⲧⲉϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+      "speaker": null
+    }
+  ]
+}

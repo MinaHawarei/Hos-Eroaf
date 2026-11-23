@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mkdmh-alazh-67",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة العظة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alazh-67-b1-co-1",
+          "co": "Ⲟⲩⲕⲁⲧⲏϧⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉ̅ⲑ̅ⲩ Ⲁⲃⲃⲁ Ⲓ̅ⲱ̅ⲁ ⲡⲓϧⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ : ⲉ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ⲉ̅ⲑ̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alazh-67-b1-co-2",
+          "co": "عظة لأبينا القديس أ نبا يوحنا فم الذهب ، بركته المقدسة تكون معنا آمين .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alazh-67-b1-co-3",
+          "co": "اوكاتى شيسيس انتيه بينيوت اثؤواب أ ا يؤانس بيخريسوستوموسⲐ ايرى بيف اسمو اثؤاب شوبى نيمان امين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mkdmh-alazh-67-b1-ar-1",
+          "ar": "ﭭ ـ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ﭭ ـ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲕⲁⲧⲏϧⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉ̅ⲑ̅ⲩ Ⲁⲃⲃⲁ Ⲓ̅ⲱ̅ⲁ ⲡⲓϧⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ : ⲉ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ⲉ̅ⲑ̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "عظة لأبينا القديس أ نبا يوحنا فم الذهب ، بركته المقدسة تكون معنا آمين .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "اوكاتى شيسيس انتيه بينيوت اثؤواب أ ا يؤانس بيخريسوستوموسⲐ ايرى بيف اسمو اثؤاب شوبى نيمان امين.",
+      "speaker": null
+    }
+  ]
+}

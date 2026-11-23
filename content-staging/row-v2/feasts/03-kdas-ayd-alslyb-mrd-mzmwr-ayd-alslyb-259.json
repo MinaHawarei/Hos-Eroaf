@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-mrd-mzmwr-ayd-alslyb-259",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد الصليب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-mzmwr-ayd-alslyb-259-b1-co-1",
+          "co": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫ̀ϯ: ⲫⲏⲉ̀ⲧⲁⲩⲁϣϥ ⲉ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉⲕⲉ̀ϧⲱⲙϧⲉⲙ ⲙ̀ⲡ̀Ⲥⲁⲧⲁⲛⲁⲥ: ⲥⲁⲡⲉⲥⲏⲧ ⲛ̀ⲛⲉⲛϭ̀ⲁⲗⲁⲩϫ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-mzmwr-ayd-alslyb-259-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: ايسوس بخريستوس إبشيرى إمفنوتى: في إيتاﭫ آشف إيبي إستاﭬروس: إك إيخوم خيم إم إبساطاناس سابيسيت إننين تشالاﭬج: الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-mrd-mzmwr-ayd-alslyb-259-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، يسوع المسيح ابن الله، الذى صلب على الصليب، اسحق الشيطان تحت أرجلنا، هلليلويا هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، يسوع المسيح ابن الله، الذى صلب على الصليب، اسحق الشيطان تحت أرجلنا، هلليلويا هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: ايسوس بخريستوس إبشيرى إمفنوتى: في إيتاﭫ آشف إيبي إستاﭬروس: إك إيخوم خيم إم إبساطاناس سابيسيت إننين تشالاﭬج: الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫ̀ϯ: ⲫⲏⲉ̀ⲧⲁⲩⲁϣϥ ⲉ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲉⲕⲉ̀ϧⲱⲙϧⲉⲙ ⲙ̀ⲡ̀Ⲥⲁⲧⲁⲛⲁⲥ: ⲥⲁⲡⲉⲥⲏⲧ ⲛ̀ⲛⲉⲛϭ̀ⲁⲗⲁⲩϫ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

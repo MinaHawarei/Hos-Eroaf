@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الليلويا چيه إڤميڤئي"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b1-ar-1",
+          "ar": "اوشيه الأنجيل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b2-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ . Ϫⲉ ̀ ⲫⲙⲉⲩⲓ̀ ⲛ̀̀ ⲟⲩⲣⲱⲙⲓ ⲉϥⲉ̀ⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲕ ̀ ⲉⲃⲟⲗ Ⲡ̀̅ⲟ̅ⲥ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b2-arCo-1",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b2-ar-1",
+          "ar": "هلليلويا ، إن فكر َ الإنسان ِ يعترف لك َ يا رب ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b2-ar-2",
+          "ar": ": چ يه إڤميڤئ ي إن أوروم ي إف إ يه أؤونه ناك إيڤول إب ت شويس :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b3-co-1",
+          "co": "ⲟⲩⲟϩ ̀ ⲡⲥⲱϫⲡ ̀ ⲛⲧⲉ ̀ ⲟⲩⲙⲉⲩⲓ̀ ⲉϥⲉ̀ⲉⲣϣⲁⲓ ⲛⲁⲕ . ⲛⲓⲑⲩⲥⲓⲁ ⲛⲓⲡ̀ⲣⲟⲥⲫⲟⲣⲁ ϣⲟⲡⲟⲩ ̀ ⲉⲣⲟⲕ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b3-arCo-1",
+          "arCo": "أووه إبصوجب إنتيه أو ميڤئي إف إي إيرشايناك : ني ثيسيا ني إبروسفورا شوبو إيروك. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-allylwya-yh-amyyy-40-b3-ar-1",
+          "ar": "وبقية الفكر تُعيِّد لك، الذبائح والتقدمات إقبلها إليك هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "اوشيه الأنجيل",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "هلليلويا ، إن فكر َ الإنسان ِ يعترف لك َ يا رب ،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": ": چ يه إڤميڤئ ي إن أوروم ي إف إ يه أؤونه ناك إيڤول إب ت شويس :",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ . Ϫⲉ ̀ ⲫⲙⲉⲩⲓ̀ ⲛ̀̀ ⲟⲩⲣⲱⲙⲓ ⲉϥⲉ̀ⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲕ ̀ ⲉⲃⲟⲗ Ⲡ̀̅ⲟ̅ⲥ:",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وبقية الفكر تُعيِّد لك، الذبائح والتقدمات إقبلها إليك هلليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "أووه إبصوجب إنتيه أو ميڤئي إف إي إيرشايناك : ني ثيسيا ني إبروسفورا شوبو إيروك. الليلويا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "ⲟⲩⲟϩ ̀ ⲡⲥⲱϫⲡ ̀ ⲛⲧⲉ ̀ ⲟⲩⲙⲉⲩⲓ̀ ⲉϥⲉ̀ⲉⲣϣⲁⲓ ⲛⲁⲕ . ⲛⲓⲑⲩⲥⲓⲁ ⲛⲓⲡ̀ⲣⲟⲥⲫⲟⲣⲁ ϣⲟⲡⲟⲩ ̀ ⲉⲣⲟⲕ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ .",
+      "speaker": "الشعب"
+    }
+  ]
+}

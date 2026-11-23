@@ -1,0 +1,555 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-kanwn-alayman-237",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "قانون الايمان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b1-ar-1",
+          "ar": "بالحقيقة نؤمن باله واحد .الله الآب ضابط الكل .خالق السماء و الأرض ، ما يرى و ما لا يرى .نؤمن برب واحد يسوع المسيح ابن الله الوحيد، المولود من الآب قبل كل الدهور نور من نور ، إ له حق من إ له حق ، مولود غير مخلوق ، مساو للآب فى الجوهر ، الذى به كان كل شئ .هذا الذى من أجلنا نحن البشر ، و من أجل خلاصنا ، نزل من السماء، و تجسد من الروح القدس ، و من مريم العذراء ، تأنس و صلب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b2-arCo-1",
+          "arCo": "آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b2-ar-1",
+          "ar": "عنا، على عهد بيلاطس البنطى ، و تألم وقبر، و قام من بين الأموات فى اليوم الثالث كما فى الكتب و صعد إ لى السموات و جلس عن يمين أبيه ، و أيضا يأتى فى مجده ليدين الأحياء و الأموات.الذى ليس لملكه انقضاء .نعم نؤمن بالروح القدس الرب المحيى ، المنبثق من الآب.نسجد له و نمجده مع الآب و الابن ، الناطق فى الأنبياء .و بكنيسة واحدة , مقدسة , جامعة , رسولية .و نعترف بمعمودية واحدة لمغفرة الخطايا .و ننتظر قيامة الأموات وحياة الدهر الآتى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b3-co-1",
+          "co": "Ⲧⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ‘‘ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ‘ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b4-co-1",
+          "co": "و ننتظر قيامة الأموات وحياة الدهر الآتى آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b5-arCo-1",
+          "arCo": "تين جوشت ايفول خا اتهى انتى اناسطاسيس انتى نى ريفموؤوت نيم بى اونخ انتيه بى إاون اثنيو  آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-kanwn-alayman-237-b6-ar-1",
+          "ar": "الأسبزموس الآدام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بالحقيقة نؤمن باله واحد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".الله الآب ضابط الكل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": ".خالق السماء و",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الأرض ، ما",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "يرى و",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ما لا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "يرى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": ".نؤمن برب واحد يسوع المسيح ابن الله الوحيد، المولود من الآب قبل كل الدهور نور من نور",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "له حق من",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "له حق",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "، مولود غير مخلوق",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "، مساو للآب",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "الجوهر",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "، الذى به كان كل",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "شئ",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": ".هذا الذى من أجلنا نحن البشر",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "، و",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "من أجل خلاصنا",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "، نزل من السماء، و",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "تجسد من الروح القدس",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "، و",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "من مريم العذراء ،",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "تأنس و",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "صلب",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "عنا، على عهد بيلاطس",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "البنطى",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "، و",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "تألم وقبر، و",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "قام",
+      "speaker": null
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "من بين الأموات",
+      "speaker": null
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "اليوم الثالث كما",
+      "speaker": null
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "الكتب و",
+      "speaker": null
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "صعد",
+      "speaker": null
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "لى",
+      "speaker": null
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "السموات و",
+      "speaker": null
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "جلس عن يمين أبيه",
+      "speaker": null
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "، و",
+      "speaker": null
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "أيضا",
+      "speaker": null
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "يأتى",
+      "speaker": null
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "مجده ليدين الأحياء و",
+      "speaker": null
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "الأموات.الذى",
+      "speaker": null
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "ليس لملكه انقضاء",
+      "speaker": null
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": ".نعم نؤمن بالروح القدس الرب",
+      "speaker": null
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "المحيى",
+      "speaker": null
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "، المنبثق من",
+      "speaker": null
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "الآب.نسجد",
+      "speaker": null
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "له و",
+      "speaker": null
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "نمجده مع الآب و",
+      "speaker": null
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "الابن",
+      "speaker": null
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "، الناطق",
+      "speaker": null
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "الأنبياء",
+      "speaker": null
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": ".و",
+      "speaker": null
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "بكنيسة واحدة",
+      "speaker": null
+    },
+    {
+      "id": 62,
+      "lang_type": "arabic",
+      "text": ", مقدسة",
+      "speaker": null
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": ", جامعة",
+      "speaker": null
+    },
+    {
+      "id": 64,
+      "lang_type": "arabic",
+      "text": ", رسولية",
+      "speaker": null
+    },
+    {
+      "id": 65,
+      "lang_type": "arabic",
+      "text": ".و",
+      "speaker": null
+    },
+    {
+      "id": 66,
+      "lang_type": "arabic",
+      "text": "نعترف بمعمودية واحدة لمغفرة الخطايا",
+      "speaker": null
+    },
+    {
+      "id": 67,
+      "lang_type": "arabic",
+      "text": ".و",
+      "speaker": null
+    },
+    {
+      "id": 68,
+      "lang_type": "arabic",
+      "text": "ننتظر قيامة الأموات وحياة الدهر",
+      "speaker": null
+    },
+    {
+      "id": 69,
+      "lang_type": "arabic",
+      "text": "الآتى",
+      "speaker": null
+    },
+    {
+      "id": 70,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": null
+    },
+    {
+      "id": 71,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲛϫⲟⲩϯⲧ ⲉ̀ⲃⲟⲗ ‘‘ⲁⲧ̀ϧⲍ ⲛ̀;ⲁⲛⲁϣⲧⲁϣⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ: ⲛⲉⲙ ⲡⲓⲱⲛ‘ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲱⲛ ⲉϧⲛⲍⲟⲩ : ⲁ̀ⲙⲍⲛ .",
+      "speaker": null
+    },
+    {
+      "id": 72,
+      "lang_type": "coptic",
+      "text": "و ننتظر قيامة الأموات وحياة الدهر الآتى آمين",
+      "speaker": null
+    },
+    {
+      "id": 73,
+      "lang_type": "coptic_arabized",
+      "text": "تين جوشت ايفول خا اتهى انتى اناسطاسيس انتى نى ريفموؤوت نيم بى اونخ انتيه بى إاون اثنيو  آمين.",
+      "speaker": null
+    },
+    {
+      "id": 74,
+      "lang_type": "arabic",
+      "text": "الأسبزموس الآدام",
+      "speaker": null
+    }
+  ]
+}

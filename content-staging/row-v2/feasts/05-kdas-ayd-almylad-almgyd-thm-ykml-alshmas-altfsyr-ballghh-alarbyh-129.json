@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-129",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ثم يُكمل الشماس التفسير باللغة العربية"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-129-b1-arCo-1",
+          "arCo": "آمين الآب البطريرك المعظَّم أنبا  (...) آمين الشعب ( آمين )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-129-b1-ar-1",
+          "ar": "الرابعة الطهارة.الخامسة البتولية.السادسة السلام. هذه الفضائل تحل علي رأس السيد المُكرَّم يرد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-129-b2-arCo-1",
+          "arCo": "آمين الآب البطريرك المعظَّم أنبا  (...) آمين الشعب ( آمين ) الآب البطريرك المعظَّم أنبا  (...) آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-129-b2-ar-1",
+          "ar": "السابعة الحكمة.الثامنة البر التاسعة الوداعة. هذه الفضائل تحل علي رأس السيد المُكرَّم يرد العاشرة الصبر. الحادية عشر طول الروح. الثانية عشر النسك. هذه الإثنتا عشر فضيلة تحل علي رأس السيد المُكرَّم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الرابعة الطهارة.الخامسة البتولية.السادسة السلام. هذه الفضائل تحل علي رأس السيد المُكرَّم يرد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الآب البطريرك المعظَّم أنبا  (...) آمين الشعب ( آمين )",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "السابعة الحكمة.الثامنة البر التاسعة الوداعة. هذه الفضائل تحل علي رأس السيد المُكرَّم يرد العاشرة الصبر. الحادية عشر طول الروح. الثانية عشر النسك. هذه الإثنتا عشر فضيلة تحل علي رأس السيد المُكرَّم",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الآب البطريرك المعظَّم أنبا  (...) آمين الشعب ( آمين ) الآب البطريرك المعظَّم أنبا  (...) آمين",
+      "speaker": "الشماس"
+    }
+  ]
+}

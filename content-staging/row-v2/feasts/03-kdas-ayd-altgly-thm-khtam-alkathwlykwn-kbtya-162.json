@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-altgly-thm-khtam-alkathwlykwn-kbtya-162",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام الكاثوليكون قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-altgly-thm-khtam-alkathwlykwn-kbtya-162-b1-co-1",
+          "co": "Ⲛⲁⲥ̀ⲛⲏⲟⲩ ⲙ̀ⲡⲉⲣⲙⲉⲛⲣⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ ⲟ̀ⲩⲇⲉ ⲛⲏⲉ̀ⲧϣⲟⲡ ϧⲉⲛ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲡⲓⲕⲟⲥⲙⲟⲥ ⲛⲁⲥⲓⲛⲓ ⲛⲉⲙ ⲧⲉϥⲉ̀ⲡⲓⲑⲩⲙⲓⲁ: ⲫⲏ ⲇⲉ ⲉⲧⲓ̀ⲣⲓ ⲙ̀ⲫ̀ⲟ̀ⲩⲱ̀ϣ ⲙ̀Ⲫ̀ϯ ϥ̀ⲛⲁϣⲱⲡⲓ ϣⲁ ⲉ̀ⲛⲉϩ. Ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-altgly-thm-khtam-alkathwlykwn-kbtya-162-b1-arCo-1",
+          "arCo": "يا اخوتي لا تحبوا العالم ولا الأشياء التي في العالم، العالم يزول وشهواته،والذي يصنع إرادة الله يدوم إلى الأبد. آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-altgly-thm-khtam-alkathwlykwn-kbtya-162-b1-arCo-2",
+          "arCo": "نا إسنيّو إمبير مين ريبي كوزموس : أوذيه ني إتشوب خين بي كوزموس : بي كوزموس ناسيني نيم تيف إيبي ثيميا : في ذيه إتئيري إم إفؤوش إم إفنوتي: إفنا شوبي شا إينيه . أمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "يا اخوتي لا تحبوا العالم ولا الأشياء التي في العالم، العالم يزول وشهواته،والذي يصنع إرادة الله يدوم إلى الأبد. آمين",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "نا إسنيّو إمبير مين ريبي كوزموس : أوذيه ني إتشوب خين بي كوزموس : بي كوزموس ناسيني نيم تيف إيبي ثيميا : في ذيه إتئيري إم إفؤوش إم إفنوتي: إفنا شوبي شا إينيه . أمين",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲛⲁⲥ̀ⲛⲏⲟⲩ ⲙ̀ⲡⲉⲣⲙⲉⲛⲣⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ ⲟ̀ⲩⲇⲉ ⲛⲏⲉ̀ⲧϣⲟⲡ ϧⲉⲛ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲡⲓⲕⲟⲥⲙⲟⲥ ⲛⲁⲥⲓⲛⲓ ⲛⲉⲙ ⲧⲉϥⲉ̀ⲡⲓⲑⲩⲙⲓⲁ: ⲫⲏ ⲇⲉ ⲉⲧⲓ̀ⲣⲓ ⲙ̀ⲫ̀ⲟ̀ⲩⲱ̀ϣ ⲙ̀Ⲫ̀ϯ ϥ̀ⲛⲁϣⲱⲡⲓ ϣⲁ ⲉ̀ⲛⲉϩ. Ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    }
+  ]
+}

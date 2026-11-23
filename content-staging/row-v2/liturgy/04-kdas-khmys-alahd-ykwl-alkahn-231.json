@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alkahn-231",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-b1-arCo-1",
+          "arCo": "إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-b1-ar-1",
+          "ar": "ميس إثروشوبي نان إن أتئير كولين إن أتطاهنو : إثرين آيتو كاطا بيك أوو أوش أووه إم ماكاريون.هاني إن إڤشي : هاني إن توڤو : هاني إن إسمو : آري خاري ذيستيه إموؤو نان إبتشويس نيم نيك إيڤي آيك إثنيو مين إنصون شا إينيه :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alkahn-231-b2-ar-1",
+          "ar": "أعطِ أن تكون لنا بغير مانع و لا عائق لنصنعها كمشيئتك المقدسة الطوباوية.بيوت صلاة، بيوت طهارة، بيوت بركة أنعم بها لنا يا رب و لعبيدك الآتيين بعدنا إلى الأبد،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ميس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إثروشوبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نان إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أتئير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "كولين إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أتطاهنو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": ": إثرين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "آيتو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "كاطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "بيك أوو أوش",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "أووه إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ماكاريون.هاني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إڤشي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": ": هاني إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "توڤو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": ": هاني إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إسمو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": ": آري",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "خاري",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "ذيستيه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إموؤو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "نان",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إبتشويس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "نيم نيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "إيڤي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "آيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إثنيو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "مين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "إنصون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "شا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "إينيه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "أعطِ أن تكون لنا بغير مانع و لا عائق لنصنعها كمشيئتك المقدسة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "الطوباوية.بيوت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "صلاة، بيوت طهارة، بيوت بركة أنعم بها لنا يا رب و لعبيدك الآتيين بعدنا إلى الأبد،",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد عرس قانا الجليل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-b1-co-1",
+          "co": "Ⲥⲟⲟⲩ (^) ⲛ̀ϩⲩⲇⲣⲓⲁ̀ ⲙ̀ⲙⲱⲟⲩ: ⲁϥⲁⲓⲧⲟⲩ ̀ ⲛⲟⲩⲏⲣⲡ ⲉϥⲥⲱⲧⲡ: ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲉϥⲛⲓϣϯ ⲛ̀ⲱ̀ⲟⲩ: ϧⲉⲛ ⲡ̀ϩⲟⲡ ⲛ̀ⲧ̀Ⲕⲁⲛⲁ ⲛ̀ⲧⲉ ϯⲄⲁⲗⲓⲗⲉⲁ̀.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-b1-ar-1",
+          "ar": "سته أجران ماء، حولها الى خمر مختار، بمجده العظيم، فى عرس قانا الجليل.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-ars-kana-alglyl-rba-ayd-ars-kana-alglyl-30-b1-ar-2",
+          "ar": "سواو إن هيذريا إمواوو أف ايتو: إن أوو إيرب إفسوتب : إيڤول هيتين بيف نيشتي إن اواوو: خين إبهوب إن إت كانا إنتيه تي جاليليئا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "سته أجران ماء، حولها الى خمر مختار، بمجده العظيم، فى عرس قانا الجليل.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "سواو إن هيذريا إمواوو أف ايتو: إن أوو إيرب إفسوتب : إيڤول هيتين بيف نيشتي إن اواوو: خين إبهوب إن إت كانا إنتيه تي جاليليئا .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲥⲟⲟⲩ (^) ⲛ̀ϩⲩⲇⲣⲓⲁ̀ ⲙ̀ⲙⲱⲟⲩ: ⲁϥⲁⲓⲧⲟⲩ ̀ ⲛⲟⲩⲏⲣⲡ ⲉϥⲥⲱⲧⲡ: ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲉϥⲛⲓϣϯ ⲛ̀ⲱ̀ⲟⲩ: ϧⲉⲛ ⲡ̀ϩⲟⲡ ⲛ̀ⲧ̀Ⲕⲁⲛⲁ ⲛ̀ⲧⲉ ϯⲄⲁⲗⲓⲗⲉⲁ̀.",
+      "speaker": null
+    }
+  ]
+}

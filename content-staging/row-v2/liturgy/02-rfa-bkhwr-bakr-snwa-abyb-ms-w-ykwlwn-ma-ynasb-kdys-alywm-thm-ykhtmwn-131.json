@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-131",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و يقولون ما يناسب قديس اليوم ، ثم يختمون قائلين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-131-b1-co-1",
+          "co": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱⲟ̀ⲩ ⲛⲁⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-131-b1-arCo-1",
+          "arCo": "چيه إف إسماروؤت إنچيه إفيوت نيم إبشيري: نيم بي إبنيڤما إثؤواب: تي إترياس إتچيك إيڤول: تين أوأوشت إمموس تين تي أوأوناس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-131-b1-ar-1",
+          "ar": "لأنه مبارك الآب والإبن، والروح القدس، الثالوث الكامل، نسجد له ونمجده.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-abyb-ms-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-131-b2-ar-1",
+          "ar": "الأواشى بعد الإنجيل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لأنه مبارك الآب والإبن، والروح القدس، الثالوث الكامل، نسجد له ونمجده.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "چيه إف إسماروؤت إنچيه إفيوت نيم إبشيري: نيم بي إبنيڤما إثؤواب: تي إترياس إتچيك إيڤول: تين أوأوشت إمموس تين تي أوأوناس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱⲟ̀ⲩ ⲛⲁⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الأواشى بعد الإنجيل",
+      "speaker": null
+    }
+  ]
+}

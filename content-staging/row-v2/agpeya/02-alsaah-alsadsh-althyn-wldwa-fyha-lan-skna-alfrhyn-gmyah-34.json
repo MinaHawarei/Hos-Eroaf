@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-alsadsh-althyn-wldwa-fyha-lan-skna-alfrhyn-gmyah-34",
+  "family": "agpeya",
+  "type": "prayer",
+  "titles": {
+    "ar": "الذين ولدوا فيها. لأن سكنى الفرحين جميعهم فيكِ."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-althyn-wldwa-fyha-lan-skna-alfrhyn-gmyah-34-b1-ar-1",
+          "ar": "هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-althyn-wldwa-fyha-lan-skna-alfrhyn-gmyah-34-b2-ar-1",
+          "ar": "إنجيل السادسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-alsadsh-althyn-wldwa-fyha-lan-skna-alfrhyn-gmyah-34-b3-ar-1",
+          "ar": "مزامير السادسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إنجيل السادسة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير السادسة",
+      "speaker": null
+    }
+  ]
+}

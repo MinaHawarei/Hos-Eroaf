@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-rfa-bkhwr-ashyh-alangyl-ashyh-alahad-104",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الإنجيل عشية الأحاد"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-rfa-bkhwr-ashyh-alangyl-ashyh-alahad-104-b1-ar-1",
+          "ar": "الإنجيل عشية الأيام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الإنجيل",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عشية الأيام",
+      "speaker": null
+    }
+  ]
+}

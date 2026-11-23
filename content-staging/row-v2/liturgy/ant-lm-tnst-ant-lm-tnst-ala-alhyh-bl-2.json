@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أنت لم تنصت إلى الحيّةِ                         بل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-b1-ar-1",
+          "ar": "أنت لم تنصت إلى الحيّةِ بل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-ant-lm-tnst-ala-alhyh-bl-2-b2-ar-1",
+          "ar": "أخطأت أمي وأصغت لنداها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أنت لم تنصت إلى الحيّةِ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أخطأت",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أمي",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "وأصغت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "لنداها",
+      "speaker": null
+    }
+  ]
+}

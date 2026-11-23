@@ -1,0 +1,666 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أسبسمس واطس لشهر كيهك"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b1-ar-1",
+          "ar": "أسبسمس واطس أول (غبريل بى أنجيلوس / غبريال الملاك )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b2-arCo-1",
+          "arCo": "(بى أنجيلوس إثؤواب / الملاك المقدس )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b2-ar-1",
+          "ar": "أسبسمس واطس ثانى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b3-co-1",
+          "co": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ϫⲉ ϧⲉⲣⲉ ⲑ ⲏⲉ̀ⲑⲙⲉϩ ̀ ⲛϩ̀ⲙⲟⲧ : ⲟⲩⲟϩ Ⲡ̅ⲟ̅ⲥ ϣⲟⲡ ⲛⲉⲙⲉ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b3-co-2",
+          "co": "غبريال الملاك بشر العذراء قائلاًⲐ افرحي يا ممتلة نعمة، الرب معك،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b3-co-3",
+          "co": "غبريل بى أنجيلوس أفهى شينوفى انتى بارثينوسⲐ جى شيريه ثى إثميه إن إهموتⲐ أووه إبتشويس شوب نى ميه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b4-co-1",
+          "co": "Ⲧⲉⲣⲁⲉ̀ⲣⲃⲟⲕⲓ ⲟⲩⲟϩ ̀ ⲛⲧⲉ ⲙⲓⲥⲓ ̀ ⲛⲟⲩϢⲏⲣⲓ : ⲉⲩⲉ̀ⲙⲟⲩ ϯ ̀ ⲉⲡⲉϥⲣⲁⲛ ̀ ⲛϫⲉ Ⲓ̅ⲏ̅ⲥ: ⲁⲥⲉ̀ⲣⲟⲩⲱ ̀ ⲛϫⲉ ϯ ⲥⲁⲃⲉ : ⲡⲉⲧϩ̀ⲛⲁⲕ Ⲡ̅ⲟ̅ⲥ ⲙⲁⲣⲉϥϣⲱⲡⲓ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b4-co-2",
+          "co": "ستحبلين وتلدين ابناً، ويدعي اسمه يسوع، فأجابت الحكيمةⲐ لتكن مشيئتك يا رب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b4-co-3",
+          "co": "تيرا إيرڤوكى أووه إنتى ميسى إن أوشيرىⲐ إڤ إيموتى إي بيفران إنجى إيسوسⲐ اس إيرؤو إنجى تى سافيهⲐ بيت إهناك إبشويس ماريف شوبى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b5-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b5-co-2",
+          "co": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b5-co-3",
+          "co": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b6-co-1",
+          "co": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b6-ar-1",
+          "ar": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b6-ar-2",
+          "ar": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b7-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b8-co-1",
+          "co": "Ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ : ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲙⲉⲛⲉⲛⲥⲁ ⲡⲓⲁ̀ⲥⲡⲁⲥⲙⲟⲥ ⲁϥⲧⲁϫⲣⲟ ̀ ⲙⲙⲟⲥ ϧⲉⲛ ⲡⲉϥⲥⲁϫⲓ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b8-co-2",
+          "co": "الملاك المقدس غبريال، بشَّر العذراء، وبعد السلام قوَّها بقولهⲐ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b8-co-3",
+          "co": "بى أنجيلوس إثؤواب غبريلⲐ أفهى شينوفى انتى تى بارثينوسⲐ مينينسا بى أسباسموس أفتاجرو إمموس خين بيف ساجى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b9-co-1",
+          "co": "Ϫⲉ ̀ ⲙⲡⲉⲣⲉⲣϩⲟ ϯ Ⲙⲁⲣⲓⲁⲙ: ̀ ⲁⲣⲉϫⲓⲙⲓ ⲅⲁⲣ ̀ ⲛⲟⲩϩ̀ⲙⲟⲧ : ϧⲁⲧⲉⲛ Ⲫϯ ϩⲏⲡⲡⲉ ⲅⲁⲣ ⲧⲉⲣⲁⲉ̀ⲣⲃⲟⲕⲓ : ⲟⲩⲟϩ ̀ ⲛⲧⲉⲙⲓⲥⲓ ̀ ⲛⲟⲩϢⲏⲣⲓ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b9-co-2",
+          "co": "لا تخافي يا مريم، لأنك وجدت نعمة عند الله، ها ستحبلين، وتلدين ابناً.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b9-co-3",
+          "co": "جى إمبير ابرهوت ماريامⲐ أفجيمى غار إنؤو إهموتⲐ هاتين إفنوتى هيببيه غار تيرا إرڤوكىⲐ أووه إنتى ميسى إنوشيرى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b10-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b10-co-2",
+          "co": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b10-co-3",
+          "co": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b11-co-1",
+          "co": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b11-ar-1",
+          "ar": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b11-ar-2",
+          "ar": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b12-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b13-co-1",
+          "co": "Ⲟⲩⲟϩ Ⲍⲁϧⲁⲣⲓⲁⲥ ⲡⲓⲟⲩⲏⲃ : ̀ ⲛⲑⲟⲕ ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁϥ : ϧⲉⲛ ̀ ⲡϫⲓⲛⲙⲓⲥⲓ ̀ ⲙⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ : Ⲓⲱⲁ̀ⲛⲛⲏⲥ ⲡⲓⲣⲉϥ ϯ ⲱⲙⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b13-co-2",
+          "co": "وزكريا الكاهن، أنت بشرته، بميلاد السابق، يوحنا المعمدان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b13-co-3",
+          "co": "أووه زخارياس بى اوويبⲐ إنثوك أكهى شينوفى نافⲐ خين إبجين ميسى إمبى إبرودروموسⲐ يؤأنس بى رفتى أومس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b14-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b14-co-2",
+          "co": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b14-co-3",
+          "co": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b15-co-1",
+          "co": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b15-ar-1",
+          "ar": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b15-ar-2",
+          "ar": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "alasbsms-alwats-asbsms-wats-lshhr-kyhk-15-b16-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أسبسمس واطس أول",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(غبريل بى أنجيلوس / غبريال الملاك )",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أسبسمس واطس ثانى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "(بى أنجيلوس إثؤواب / الملاك المقدس )",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ϫⲉ ϧⲉⲣⲉ ⲑ ⲏⲉ̀ⲑⲙⲉϩ ̀ ⲛϩ̀ⲙⲟⲧ : ⲟⲩⲟϩ Ⲡ̅ⲟ̅ⲥ ϣⲟⲡ ⲛⲉⲙⲉ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "غبريال الملاك بشر العذراء قائلاًⲐ افرحي يا ممتلة نعمة، الرب معك،",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "غبريل بى أنجيلوس أفهى شينوفى انتى بارثينوسⲐ جى شيريه ثى إثميه إن إهموتⲐ أووه إبتشويس شوب نى ميه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "Ⲧⲉⲣⲁⲉ̀ⲣⲃⲟⲕⲓ ⲟⲩⲟϩ ̀ ⲛⲧⲉ ⲙⲓⲥⲓ ̀ ⲛⲟⲩϢⲏⲣⲓ : ⲉⲩⲉ̀ⲙⲟⲩ ϯ ̀ ⲉⲡⲉϥⲣⲁⲛ ̀ ⲛϫⲉ Ⲓ̅ⲏ̅ⲥ: ⲁⲥⲉ̀ⲣⲟⲩⲱ ̀ ⲛϫⲉ ϯ ⲥⲁⲃⲉ : ⲡⲉⲧϩ̀ⲛⲁⲕ Ⲡ̅ⲟ̅ⲥ ⲙⲁⲣⲉϥϣⲱⲡⲓ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "ستحبلين وتلدين ابناً، ويدعي اسمه يسوع، فأجابت الحكيمةⲐ لتكن مشيئتك يا رب.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "تيرا إيرڤوكى أووه إنتى ميسى إن أوشيرىⲐ إڤ إيموتى إي بيفران إنجى إيسوسⲐ اس إيرؤو إنجى تى سافيهⲐ بيت إهناك إبشويس ماريف شوبى.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ : ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲙⲉⲛⲉⲛⲥⲁ ⲡⲓⲁ̀ⲥⲡⲁⲥⲙⲟⲥ ⲁϥⲧⲁϫⲣⲟ ̀ ⲙⲙⲟⲥ ϧⲉⲛ ⲡⲉϥⲥⲁϫⲓ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "coptic",
+      "text": "الملاك المقدس غبريال، بشَّر العذراء، وبعد السلام قوَّها بقولهⲐ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "coptic",
+      "text": "بى أنجيلوس إثؤواب غبريلⲐ أفهى شينوفى انتى تى بارثينوسⲐ مينينسا بى أسباسموس أفتاجرو إمموس خين بيف ساجى.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ̀ ⲙⲡⲉⲣⲉⲣϩⲟ ϯ Ⲙⲁⲣⲓⲁⲙ: ̀ ⲁⲣⲉϫⲓⲙⲓ ⲅⲁⲣ ̀ ⲛⲟⲩϩ̀ⲙⲟⲧ : ϧⲁⲧⲉⲛ Ⲫϯ ϩⲏⲡⲡⲉ ⲅⲁⲣ ⲧⲉⲣⲁⲉ̀ⲣⲃⲟⲕⲓ : ⲟⲩⲟϩ ̀ ⲛⲧⲉⲙⲓⲥⲓ ̀ ⲛⲟⲩϢⲏⲣⲓ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "coptic",
+      "text": "لا تخافي يا مريم، لأنك وجدت نعمة عند الله، ها ستحبلين، وتلدين ابناً.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "coptic",
+      "text": "جى إمبير ابرهوت ماريامⲐ أفجيمى غار إنؤو إهموتⲐ هاتين إفنوتى هيببيه غار تيرا إرڤوكىⲐ أووه إنتى ميسى إنوشيرى.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic",
+      "text": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "coptic",
+      "text": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟϩ Ⲍⲁϧⲁⲣⲓⲁⲥ ⲡⲓⲟⲩⲏⲃ : ̀ ⲛⲑⲟⲕ ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁϥ : ϧⲉⲛ ̀ ⲡϫⲓⲛⲙⲓⲥⲓ ̀ ⲙⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ : Ⲓⲱⲁ̀ⲛⲛⲏⲥ ⲡⲓⲣⲉϥ ϯ ⲱⲙⲥ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "coptic",
+      "text": "وزكريا الكاهن، أنت بشرته، بميلاد السابق، يوحنا المعمدان.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "coptic",
+      "text": "أووه زخارياس بى اوويبⲐ إنثوك أكهى شينوفى نافⲐ خين إبجين ميسى إمبى إبرودروموسⲐ يؤأنس بى رفتى أومس.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: ⲡⲓⲙⲓⲥⲓ ̀ ⲉⲃⲟⲗ ϧⲉⲛ ̀ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ̀ ⲛⲛⲓ ̀ ⲉⲱ̀ⲛ ⲧⲏⲣⲟⲩ : ⲥⲱ ϯ ̀ ⲙⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "coptic",
+      "text": "هلليلويا هلليلويا هلليلويا، المولود من الآب قبل كل الدهور، خلصنا وارحمنا.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "coptic",
+      "text": "الليلويا الليلويا الليلوياⲐ بى ميسى إيڤول خين إيفيوت خاجؤو إن نى أؤون تيروⲐ سوتى إممون اووه ناى نان.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "قدوس قدوس قدوس رب الصباؤوت، السماء والأرض مملوءتان من مجدك الأقدس .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "آجيوس آجيوس آجيوس كيريوس سافاؤوت : إبلي ريس أو أورانوس كي إيجي تيس آجياس سوذوكسيس.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ ̀ ⲁⲅⲓⲟⲥ : Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱ ⲑ: ̀ ⲡⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲁⲓ ⲏ̀ ⲅⲏ : ⲧⲏⲥ ̀ ⲁⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ .",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-lwka-s-23-47-49-47",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من لوقا ص 23 : 47 - 49"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alangyl-mn-lwka-s-23-47-49-47-b1-co-1",
+          "co": "و لما رأى قائد المئة ما حدث مجد الله قائلاًⲐ بالحقيقة كان هذا الإنسان باراً. وكان الجموع الذين أتوا إلى هذا المنظر لما عاينوا ما حدث رجعوا و هم يقرعون صدورهم . و كان جميع معارفه و النسوة اللواتى كن يتبعنه من الجليل واقفين من بعيد. كن ينظرن ذلك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "و لما رأى قائد المئة ما حدث مجد الله قائلاًⲐ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "بالحقيقة كان هذا الإنسان باراً. وكان",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "الجموع الذين أتوا إلى هذا المنظر لما عاينوا ما حدث",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "رجعوا و هم يقرعون صدورهم . و كان جميع معارفه و النسوة اللواتى كن يتبعنه من الجليل واقفين من بعيد. كن ينظرن ذلك.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alnyrwz-awshyh-alkrabyn-78",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه القرابين:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-awshyh-alkrabyn-78-b1-arCo-1",
+          "arCo": "شيبئهموت إنتيه نى إيتاف إر إبروسفيرين إى أوطايو نيم او أوؤو إمبيك ران إثؤواب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alnyrwz-awshyh-alkrabyn-78-b1-ar-1",
+          "ar": "تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى آرى إفميفئى إبشويس إن نى ثيسيا نى إبروسفورا نى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-awshyh-alkrabyn-78-b2-ar-1",
+          "ar": "نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب صعائد وقرابين وشكر الذين يقربون كرامة ومجداً لإسمك القدوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى آرى إفميفئى إبشويس إن نى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ثيسيا نى إبروسفورا نى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "شيبئهموت إنتيه نى إيتاف إر إبروسفيرين إى أوطايو نيم او أوؤو إمبيك ران إثؤواب.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب صعائد وقرابين",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "وشكر الذين",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يقربون كرامة ومجداً لإسمك القدوس.",
+      "speaker": null
+    }
+  ]
+}

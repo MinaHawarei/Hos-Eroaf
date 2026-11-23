@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-khmys-alahd-khtam-alazh-250",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ختام العظة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b1-co-1",
+          "co": "Ⲙⲁⲣⲉⲛⲉⲣ ⲥ̀ⲫ̀ⲣⲁϫⲓⲍⲓⲛ ⲛ̀ϯⲕⲁⲧⲏϧⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉ̅ⲑ̅ⲩ Ⲁⲃⲃⲁ Ⲓ̅ⲱ̅ⲁ ⲡⲓϧⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ : ⲫⲏⲉ̀ⲧⲁϥⲉⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ: ⲛⲉⲙ ⲛⲓⲃⲁⲗ ⲛ̀ⲧⲉ ⲛⲉⲛϩⲏⲧ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b1-co-2",
+          "co": "فلنختم عظة أبينا القديس أ نبا يوحنا فم الذهب الذى أنار عقولنا و عيون قلوبنا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b1-co-3",
+          "co": "مارين اير سفراجيزين انتى كاتى شيسيس انتيه بينيوت إثؤواب أ ا يؤانس بيخريسوستوموسⲐ ڤى ايتاف اير اؤوينى امبينوس نيم نى ڤال انتيه نين هيت.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b1-ar-1",
+          "ar": "ﭭ ـ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b2-co-1",
+          "co": "ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓ̅ⲡ̅ⲛ̅ⲁ ⲉ̅ⲑ̅ⲩ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b2-co-2",
+          "co": "بإسم الآب و الأبن و الروح القدس الإله ال واحد آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-lkan-khmys-alahd-khtam-alazh-250-b2-co-3",
+          "co": "خين إفران إم افيوت نيم  ابشيرى نيم بى ابنڤما اثؤواب اونوتى انؤوت امين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ﭭ ـ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "Ⲙⲁⲣⲉⲛⲉⲣ ⲥ̀ⲫ̀ⲣⲁϫⲓⲍⲓⲛ ⲛ̀ϯⲕⲁⲧⲏϧⲏⲥⲓⲥ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉ̅ⲑ̅ⲩ Ⲁⲃⲃⲁ Ⲓ̅ⲱ̅ⲁ ⲡⲓϧⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ : ⲫⲏⲉ̀ⲧⲁϥⲉⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ: ⲛⲉⲙ ⲛⲓⲃⲁⲗ ⲛ̀ⲧⲉ ⲛⲉⲛϩⲏⲧ:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "فلنختم عظة أبينا القديس أ نبا يوحنا فم الذهب الذى أنار عقولنا و عيون قلوبنا .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "مارين اير سفراجيزين انتى كاتى شيسيس انتيه بينيوت إثؤواب أ ا يؤانس بيخريسوستوموسⲐ ڤى ايتاف اير اؤوينى امبينوس نيم نى ڤال انتيه نين هيت.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓ̅ⲡ̅ⲛ̅ⲁ ⲉ̅ⲑ̅ⲩ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "بإسم الآب و الأبن و الروح القدس الإله ال واحد آمين.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "خين إفران إم افيوت نيم  ابشيرى نيم بى ابنڤما اثؤواب اونوتى انؤوت امين.",
+      "speaker": null
+    }
+  ]
+}

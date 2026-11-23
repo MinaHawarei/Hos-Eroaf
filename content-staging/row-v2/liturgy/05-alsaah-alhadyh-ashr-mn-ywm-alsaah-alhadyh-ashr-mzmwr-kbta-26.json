@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b1-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b2-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b3-co-1",
+          "co": "ابسالموس تو دافيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b4-co-1",
+          "co": "Ⲛϧⲟⲕ ⲇⲉ ⲁⲕⲙⲉϣⲧⲉ ⲧⲁϣ̀ⲃⲱ: ⲟⲩⲟϧ ⲁⲕϧⲓⲟⲩⲓ ⲛ̀ⲛⲁϣⲁϫⲓ ϣⲁⲫⲁϧⲟⲩ ⲙ̀ⲙⲟⲕ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b5-ar-1",
+          "ar": "وأنت قد أبغضت أدبى. وألقيت كلامى إلى خلفك .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-ywm-alsaah-alhadyh-ashr-mzmwr-kbta-26-b6-ar-1",
+          "ar": "إنثوك ذيه أك ميستي طا إسفو: أووه أكه اوى إن نا ساچى سافا هو إمموك:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ابسالموس تو دافيد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲛϧⲟⲕ ⲇⲉ ⲁⲕⲙⲉϣⲧⲉ ⲧⲁϣ̀ⲃⲱ: ⲟⲩⲟϧ ⲁⲕϧⲓⲟⲩⲓ ⲛ̀ⲛⲁϣⲁϫⲓ ϣⲁⲫⲁϧⲟⲩ ⲙ̀ⲙⲟⲕ :",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "وأنت قد أبغضت أدبى. وألقيت كلامى إلى خلفك .",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إنثوك ذيه أك ميستي طا إسفو: أووه أكه اوى إن نا ساچى سافا هو إمموك:",
+      "speaker": null
+    }
+  ]
+}

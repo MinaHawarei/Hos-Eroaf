@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-nbwat-alsaah-alsadsh-mn-ywm-algmah-alazy-18",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "نبوات الساعة السادسة من يوم الجمعة العظيمة من البصخة المقدسة"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-nbwat-alsaah-alsadsh-mn-ywm-algmah-alazy-18-b1-ar-1",
+          "ar": "النبوات قبطيا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-nbwat-alsaah-alsadsh-mn-ywm-algmah-alazy-18-b2-co-1",
+          "co": "فقال الرب لموسىⲐ إصنع لك حيةً من نحاسٍ و إرفعها على سارية حتى إذا لدغت الحية إنساناً فينظر إلى الحية النحاس فيحيا. فصنع موسى حيةً من نحاس ورفعها على الراية ، فكان أي إنسان لدغته حية و نظر إلى الحية النحاسية يحيا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-nbwat-alsaah-alsadsh-mn-ywm-algmah-alazy-18-b3-arCo-1",
+          "arCo": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "النبوات قبطيا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "فقال الرب لموسىⲐ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إصنع",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "لك حيةً من نحاسٍ و",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "إرفعها",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "على سارية حتى إذا لدغت الحية إنساناً فينظر إلى الحية النحاس فيحيا. فصنع موسى حيةً من نحاس ورفعها على الراية ، فكان أي إنسان لدغته حية و نظر إلى الحية النحاسية يحيا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

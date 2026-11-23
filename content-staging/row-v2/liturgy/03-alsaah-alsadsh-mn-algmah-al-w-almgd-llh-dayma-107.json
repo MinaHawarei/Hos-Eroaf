@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-107",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-w-almgd-llh-dayma-107-b1-co-1",
+          "co": "جئت فى ملكوتِك . فقال له يسوع الحق اقول لك انك اليوم تكون معى فى الفردوس. و كان وقت الساعة السادسة، فكانت ظلمة على الارض كلها الى الساعة التاسعة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "جئت فى ملكوتِك . فقال له يسوع الحق اقول لك انك اليوم تكون معى فى الفردوس. و كان وقت الساعة السادسة، فكانت ظلمة على الارض كلها الى الساعة التاسعة.",
+      "speaker": null
+    }
+  ]
+}

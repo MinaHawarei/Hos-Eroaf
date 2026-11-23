@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "خين بخرستوس ايسوس بين تشويس"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b1-ar-1",
+          "ar": "طاس كيفالاس إيمون طو كيريو إكليناتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b2-ar-1",
+          "ar": "أحنوا رؤوسكم للــــــــــــرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b3-ar-1",
+          "ar": "إينوبيون سو كيريي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b4-ar-1",
+          "ar": "أمامك يا رب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b5-arCo-1",
+          "arCo": "إبروس خومين ثيئوميطافوفو آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b6-ar-1",
+          "ar": "ننصت بخوف الله آمــــــــــــــين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b7-arCo-1",
+          "arCo": "إيريني باسى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b8-ar-1",
+          "ar": "السلام للكل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-khyn-bkhrstws-aysws-byn-tshwys-410-b9-ar-1",
+          "ar": "بالمسيح يسوع ربنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "طاس كيفالاس إيمون طو كيريو إكليناتي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أحنوا رؤوسكم للــــــــــــرب",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إينوبيون سو كيريي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أمامك يا رب",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "إبروس خومين ثيئوميطافوفو آمين",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ننصت بخوف الله آمــــــــــــــين",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باسى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "بالمسيح يسوع ربنا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

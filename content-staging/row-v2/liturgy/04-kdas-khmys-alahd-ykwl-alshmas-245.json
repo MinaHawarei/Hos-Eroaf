@@ -1,0 +1,403 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshmas-245",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b1-ar-1",
+          "ar": "إبروسفرين كاطا إطروبو إستاثيتي كاطا إطرومو إيس أناطولاس إفليبساتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b2-ar-1",
+          "ar": "تقدموا على هذا الرسم  قفوا بخوف ورعدة وإلى الشرق أنظروا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b3-ar-1",
+          "ar": "اوشيه الأنجيل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b4-arCo-1",
+          "arCo": "إثؤواب إيرينيس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b4-ar-1",
+          "ar": "هيتين ني إبريسفيا إنتي تي ثيئو طوكوس ماريا إبشويس آري إهموت نانإمبي كو إيفول إنتي نين نوفي تين أوأوشت إمموك أوبي إخرستوس نيم بيك يوت إن آغاثوس نيم بي إبنيفما اثؤواب جي ( أف آشك ) آك سوتي إممون إى ليئوس ثيسيا إيني سيئوس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-ykwl-alshmas-245-b5-ar-1",
+          "ar": "بشفاعات والدة الإله القديسة مريم يا رب انعم لنا بمغفرة خطايانا نسجد لك أيها المسيح مع أبيك الصالح والروح القدس لأنك ( صُلبت ) وخلصتنا رحمة السلام ذبيحة التسبيح",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إبروسفرين كاطا إطروبو إستاثيتي كاطا إطرومو إيس أناطولاس إفليبساتي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تقدموا على هذا الرسم  قفوا بخوف ورعدة وإلى الشرق أنظروا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "اوشيه الأنجيل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "هيتين ني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إبريسفيا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "تي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ثيئو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "طوكوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ماريا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إبشويس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "آري",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إهموت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "نانإمبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "كو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "نين نوفي تين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "أوأوشت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إمموك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "أوبي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إخرستوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "نيم بيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "يوت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "آغاثوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "نيم بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إبنيفما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "اثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "جي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "أف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "آشك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "آك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "سوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "إممون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "ليئوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "ثيسيا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "إيني",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "سيئوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 43,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 44,
+      "lang_type": "coptic_arabized",
+      "text": "إيرينيس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "بشفاعات والدة الإله القديسة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "مريم يا رب انعم لنا بمغفرة خطايانا نسجد لك أيها المسيح مع أبيك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "الصالح والروح القدس لأنك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "صُلبت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "وخلصتنا رحمة السلام ذبيحة التسبيح",
+      "speaker": "الكاهن"
+    }
+  ]
+}

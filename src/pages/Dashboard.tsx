@@ -74,10 +74,18 @@ import { getDashboardDataForDate } from '@/services/dashboardService';
 
 export default function Dashboard(props: Partial<Props>) {
     const [contentFamilies, setContentFamilies] = useState<Array<{ id: string; title: string }>>([]);
+    const [hierarchicalNavigation, setHierarchicalNavigation] = useState(false);
     const [services, setServices] = useState<Array<{ id: string; title: string }>>([]);
     useEffect(() => {
         window.electronAPI.content.getNavigationIndex().then((idx) => {
-            setContentFamilies(Object.entries(idx?.families || {}).map(([id, items]: [string, any]) => ({ id, title: items?.[0]?.title_ar || id })));
+            const groups = Array.isArray(idx?.groups) ? idx.groups : [];
+            if (groups.length) {
+                setHierarchicalNavigation(true);
+                setContentFamilies(groups.filter((group: any) => group.showOnHome).sort((a: any, b: any) => a.order - b.order)
+                    .map((group: any) => ({ id: group.id, title: group.title_ar || group.id })));
+            } else {
+                setContentFamilies(Object.entries(idx?.families || {}).map(([id, items]: [string, any]) => ({ id, title: items?.[0]?.title_ar || id })));
+            }
         }).catch((error) => console.error('Failed to load content navigation index', error));
         window.electronAPI.content.listSequences().then(async (ids) => {
             const loaded = await Promise.all(ids.map(async (id) => ({ id, sequence: await window.electronAPI.content.getSequence(id) })));
@@ -406,7 +414,7 @@ export default function Dashboard(props: Partial<Props>) {
                             </div>
                             <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
                         </Link>)}
-                        {services.map(({ id, title }) => <Link key={id}
+                        {!hierarchicalNavigation && services.map(({ id, title }) => <Link key={id}
                             href={`/presentation/sequence/${encodeURIComponent(id)}`}
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >

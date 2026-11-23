@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-ambyn-ywt-81",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إمبين يوت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b1-co-1",
+          "co": "Ⲙ ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ̀ ⲛⲁⲣϧⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (...) : ⲛⲉⲙ ⲡⲉⲛⲱⲓⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ̀ ⲁⲃⲃⲁ (...) ⲛⲓⲙⲉⲛⲣⲁ ϯ ̀ ⲛⲧⲉ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b1-ar-1",
+          "ar": "أبينا المُكرَّم رئيس الكهنة ابابا أنبا (...) و أبانا الأسقف أنبا (...) أحباء المسيح.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b1-ar-2",
+          "ar": "إمبين يوت إت طايوت إن أرشي إيريڤس بابا أڤا (...) نيم بين يوت إن إيبسكوبوس أڤا (...) ني مين راتي إنتيه بي خرستوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b2-arCo-1",
+          "arCo": "تيس آمين ك",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b2-ar-1",
+          "ar": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-ambyn-ywt-81-b2-ar-2",
+          "ar": "س ـــو يه طو إبنيڤما ت ي سو و",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أبينا المُكرَّم رئيس الكهنة ابابا أنبا (...) و أبانا الأسقف أنبا (...) أحباء المسيح.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إمبين يوت إت طايوت إن أرشي إيريڤس بابا أڤا (...) نيم بين يوت إن إيبسكوبوس أڤا (...) ني مين راتي إنتيه بي خرستوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲙ ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ̀ ⲛⲁⲣϧⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (...) : ⲛⲉⲙ ⲡⲉⲛⲱⲓⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ̀ ⲁⲃⲃⲁ (...) ⲛⲓⲙⲉⲛⲣⲁ ϯ ̀ ⲛⲧⲉ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "س ـــو يه طو إبنيڤما ت ي سو و",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "تيس آمين ك",
+      "speaker": null
+    }
+  ]
+}

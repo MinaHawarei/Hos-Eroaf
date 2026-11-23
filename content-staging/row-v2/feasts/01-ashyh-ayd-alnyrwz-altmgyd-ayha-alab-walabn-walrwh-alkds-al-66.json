@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "التمجيد. أيها الآب والإبن والروح القدس الكائن منذ البدء والآن وإلى الآبد. آمين.    جيد هو الإعتراف للرب، والترتيل لإسمك أيها العلى. أن يخبر برحمتك فى الغدوات وحقك فى كل ليلة."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66-b1-arCo-1",
+          "arCo": "آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-altmgyd-ayha-alab-walabn-walrwh-alkds-al-66-b1-ar-1",
+          "ar": "التمجيد. أيها الآب والإبن والروح القدس الكائن منذ البدء والآن وإلى الآبد . جيد هو الإعتراف للرب، والترتيل لإسمك أيها العلى. أن يخبر برحمتك فى الغدوات وحقك فى كل ليلة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "التمجيد. أيها الآب والإبن والروح القدس الكائن منذ البدء والآن وإلى الآبد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "جيد هو الإعتراف للرب، والترتيل لإسمك أيها العلى. أن يخبر برحمتك فى الغدوات وحقك فى كل ليلة.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "آمين.",
+      "speaker": null
+    }
+  ]
+}

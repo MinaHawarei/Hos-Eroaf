@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "~Cmou `erof kata `p`a]ai `nte tefmetni];> Allhloui`a."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b1-co-1",
+          "co": "سبحوه ككثرة عظمته. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b2-co-1",
+          "co": "اسمو ايروف كاتا اب اشاى انتيه تيف ميت نيشتى. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b3-co-1",
+          "co": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b4-co-1",
+          "co": "يسوع المسيح إبن الله، إعتمد في الأردن.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b5-co-1",
+          "co": "إيسوس بخرستوس إبشيرى إمفنوتى ، أفتشى أومس خين بى يورذانيس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b6-arCo-1",
+          "arCo": "(أمين الليلويا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "07-twzya-ayd-alghtas-cmou-erof-kata-paai-nte-tefmetni-allhlou-4-b6-ar-1",
+          "ar": "الختام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "سبحوه ككثرة عظمته. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اسمو ايروف كاتا اب اشاى انتيه تيف ميت نيشتى. الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "يسوع المسيح إبن الله، إعتمد في الأردن.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "إيسوس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "بخرستوس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "إبشيرى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "إمفنوتى",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "، أفتشى أومس خين",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "بى",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "يورذانيس",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic_arabized",
+      "text": "(أمين الليلويا)",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-ars-kana-alglyl-mrd-mzmwr-ayd-ars-kana-alglyl-114",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد عرس قانا الجليل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-ars-kana-alglyl-mrd-mzmwr-ayd-ars-kana-alglyl-114-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥⲥ̀ⲙⲟⲩ ̀ ⲉⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ̀ ⲛⲏⲣⲡ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-ars-kana-alglyl-mrd-mzmwr-ayd-ars-kana-alglyl-114-b1-arCo-1",
+          "arCo": "الليلويا الليلويا: إيسوس بخرستوس إبشيرى إمفنوتى: أف إسمو اى نى موأوو أف أيتو إن إيرب: الليلويا. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-ars-kana-alglyl-mrd-mzmwr-ayd-ars-kana-alglyl-114-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، يسوع المسيح ابن الله، بارك المياه فصيرها خمراً. هلليلويا هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، يسوع المسيح ابن الله، بارك المياه فصيرها خمراً. هلليلويا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا: إيسوس بخرستوس إبشيرى إمفنوتى: أف إسمو اى نى موأوو أف أيتو إن إيرب: الليلويا. الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ ̀ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥⲥ̀ⲙⲟⲩ ̀ ⲉⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ̀ ⲛⲏⲣⲡ : ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

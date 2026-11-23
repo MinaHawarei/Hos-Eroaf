@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثانية عشر -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-b1-co-1",
+          "co": "كرسيك يا الله إلى دهر الدهور، قضيب الإستقامة  هو قضيب ملكك.المر و الميعة و السليخة من ثيابك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-mzmwr-arba-39-b2-co-1",
+          "co": "جعلونى فى جب سفلي . فى مواضع مظلمة و ظلال الموت. و ان سلكت فى وسط ظلال الموت فلا أخشى من الشر لأنك معى .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "كرسيك يا الله إلى دهر الدهور، قضيب الإستقامة  هو قضيب ملكك.المر و الميعة و السليخة من ثيابك.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "جعلونى فى جب سفلي . فى مواضع مظلمة و ظلال الموت. و ان سلكت فى وسط ظلال الموت فلا أخشى من الشر لأنك معى .",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة القسمة الغيرغورى"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-b1-arCo-1",
+          "arCo": "إفنوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-b1-ar-1",
+          "ar": "بيننيب بيسنوتير بي ماى رومي إن آغاثوس.بي ريف تانخو إنتي نين إبسيشي فيئيتافتيف إم مين إمموف إنسوتي خارون إث ف ي نيننوفي . فيئيتي إيفول هيتين إب آشاى إنتي بيف ناي أف فول أي ق ول إنتي ميتجاجي إ نتي ني رومي بي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-mkdmh-alksmh-alghyrghwra-401-b2-ar-1",
+          "ar": "يا سيدنا ومخلصنا محب البشر الصالح محيي أنفسنا يا الله الذي أسلم ذاته عنا خلاصاً من أجل خطايانا الذي بكثرة رحمته حل عداو ة البشر أيها الإله",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بيننيب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بيسنوتير",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ماى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "رومي إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "آغاثوس.بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ريف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "تانخو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "نين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إبسيشي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "فيئيتافتيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إم مين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إمموف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إنسوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "خارون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "إث",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "نيننوفي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "فيئيتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "إيفول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "هيتين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "إب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "آشاى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "بيف ناي أف فول أي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "ق",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "ول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "ميتجاجي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "نتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "ني رومي بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "coptic_arabized",
+      "text": "إفنوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "يا سيدنا ومخلصنا محب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "البشر الصالح محيي أنفسنا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "يا الله الذي أسلم ذاته عنا خلاصاً من أجل خطايانا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "الذي بكثرة رحمته",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "حل عداو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "ة",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "البشر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "أيها الإله",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من ميخا النبي ص 7: 1-8"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b1-co-1",
+          "co": "Ⲟⲩⲟⲓ ̀ ⲛⲧⲁ'ⲩϧⲏ ϫⲉ ⲁϥⲙⲟⲩⲛⲕ ̀ ⲛϫⲉ ⲡⲓⲣⲉϥⲉⲣϩⲟ ϯ ̀ ⲉⲃⲟⲗ ϩⲓϫⲉⲛ ̀ ⲡⲕⲁϩⲓ : ⲟⲩⲟϩ ⲫⲏⲉⲧⲥⲟⲩⲧⲱⲛ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ ̀ ϥϣⲟⲡ ⲁⲛ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b1-co-2",
+          "co": "الويل لنفس ي لأنه قد فنى التقى من الأرض، وليس يوجد مستقيم بين الناس جميعهم،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b1-co-3",
+          "co": "أووي إنطا بسيشي چيه أفمونك إنچيه بي ريف إيرهوتي إيڤول هيچين إبكاهي Ⲑ أووه في إتصوطون خين ني رومي إفشوب أنⲐ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b2-co-1",
+          "co": "ⲥⲉ ϭ ⲓ ϩⲁⲡⲧⲏⲣⲟⲩ ̀ ⲉϩⲁⲛ ̀ ⲥⲛⲟϥ : ̀ ⲫⲟⲩⲁⲓ ̀ ⲫⲟⲩⲁⲓ ̀ ϥϩⲟϫϩⲉϫ ̀ ⲙⲡⲉϥϣ̀ⲫⲏⲣ ϧⲉⲛ ⲟⲩϩⲟϫϩⲉϫ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b2-co-2",
+          "co": "يدانون على دماء، كل واحد يضايق صاحبه ضيقاً .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-7-1-8-40-b2-co-3",
+          "co": "سيتشي هاب تيرو إيهان إسنوف Ⲑ إفؤواي إفؤواي إف هوج هيج إمبيف إشفير خين أوو هوج هيج.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟⲓ ̀ ⲛⲧⲁ'ⲩϧⲏ ϫⲉ ⲁϥⲙⲟⲩⲛⲕ ̀ ⲛϫⲉ ⲡⲓⲣⲉϥⲉⲣϩⲟ ϯ ̀ ⲉⲃⲟⲗ ϩⲓϫⲉⲛ ̀ ⲡⲕⲁϩⲓ : ⲟⲩⲟϩ ⲫⲏⲉⲧⲥⲟⲩⲧⲱⲛ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ ̀ ϥϣⲟⲡ ⲁⲛ :",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "الويل لنفس ي لأنه قد فنى التقى من الأرض، وليس يوجد مستقيم بين الناس جميعهم،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أووي إنطا بسيشي چيه أفمونك إنچيه بي ريف إيرهوتي إيڤول هيچين إبكاهي Ⲑ أووه في إتصوطون خين ني رومي إفشوب أنⲐ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ⲥⲉ ϭ ⲓ ϩⲁⲡⲧⲏⲣⲟⲩ ̀ ⲉϩⲁⲛ ̀ ⲥⲛⲟϥ : ̀ ⲫⲟⲩⲁⲓ ̀ ⲫⲟⲩⲁⲓ ̀ ϥϩⲟϫϩⲉϫ ̀ ⲙⲡⲉϥϣ̀ⲫⲏⲣ ϧⲉⲛ ⲟⲩϩⲟϫϩⲉϫ .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "يدانون على دماء، كل واحد يضايق صاحبه ضيقاً .",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "سيتشي هاب تيرو إيهان إسنوف Ⲑ إفؤواي إفؤواي إف هوج هيج إمبيف إشفير خين أوو هوج هيج.",
+      "speaker": null
+    }
+  ]
+}

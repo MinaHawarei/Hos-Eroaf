@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "الألحان التى تُرتل فى حضور الأسقف\u000bبعد قراءة البولس باللغة القبطية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b1-arCo-1",
+          "arCo": "بي إهموت غار إم إفنوتي إفيوت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b1-ar-1",
+          "ar": "لحن بى إهموت غار الكبير( )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b2-ar-1",
+          "ar": "لحن بى إهموت غار الصغير( بي إهموت غار إمبين تشويس )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b3-ar-1",
+          "ar": "لحن إي آغابي ( إي آغابي طو ثيئو باطروس كيه إي خاريس )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b4-arCo-1",
+          "arCo": "إن آريتي إمبي بنيڤما إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b4-ar-1",
+          "ar": "لحن الفضائل ( تي ميت إسنوتي )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-kdas-ayd-alghtas-almgyd-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-95-b5-ar-1",
+          "ar": "لحن طو ماكاريو ( ..... طو ماكاريو طاطو أجيُّو طاطو تيكيه )",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لحن بى إهموت غار الكبير(",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بي إهموت غار إم إفنوتي إفيوت",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لحن بى إهموت غار الصغير(",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بي إهموت غار إمبين تشويس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "لحن إي آغابي (",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إي آغابي طو ثيئو باطروس كيه إي خاريس",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "لحن الفضائل (",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "تي ميت إسنوتي",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic_arabized",
+      "text": "إن آريتي إمبي بنيڤما إثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "لحن طو ماكاريو (",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": ".....",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "طو ماكاريو طاطو",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "أجيُّو طاطو تيكيه",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": null
+    }
+  ]
+}

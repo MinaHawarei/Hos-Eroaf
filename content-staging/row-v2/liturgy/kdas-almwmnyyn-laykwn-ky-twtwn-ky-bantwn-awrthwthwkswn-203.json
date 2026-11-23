@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-laykwn-ky-twtwn-ky-bantwn-awrthwthwkswn-203",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "لائكون كي طوطون كي بانطون اورثوذوكسون أمين."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-laykwn-ky-twtwn-ky-bantwn-awrthwthwkswn-203-b1-ar-1",
+          "ar": "العلمانيون وهــــؤلاء وجميع الأرثوذكسيون أمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "العلمانيون وهــــؤلاء وجميع الأرثوذكسيون أمين",
+      "speaker": null
+    }
+  ]
+}

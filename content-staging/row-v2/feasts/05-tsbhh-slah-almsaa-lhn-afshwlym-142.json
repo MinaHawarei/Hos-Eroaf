@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن أفشوليم"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b1-co-1",
+          "co": "Ⲁϥϣⲱⲗⲉⲙ ⲉ̀ⲣⲟϥ: ⲛ̀ϫⲉ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ⲧⲉ ϩⲁⲛⲁ̀ⲣⲟⲩϩⲓ: ϩⲓϫⲉⲛ Ϯⲅⲟⲗⲅⲟⲑⲁ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b1-co-2",
+          "co": "فإشتمه، أبوه الصالح، وقت المساء، على الجلجثة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b1-co-3",
+          "co": "أفشوليم إيروفⲐ إنجيه بيف يوت إن آغاثوسⲐ إم إفناف إنتيه هان آرووهىⲐ هيجين تى غولغوثا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b2-co-1",
+          "co": "Ⲁϥⲟⲩⲱⲛ ⲙ̀ⲫ̀ⲣⲟ: ⲙ̀Ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ: ⲁϥⲧⲁⲥⲑⲟ ⲛ̀Ⲁ̀ⲇⲁⲙ: ⲉ̀ⲧⲉϥⲁⲣϧⲏ ⲛ̀ⲕⲉⲥⲟⲡ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b2-co-2",
+          "co": "فتح باب الفردوس، وردَّ آدم، إلى رئاسته، مرة أخرى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "05-tsbhh-slah-almsaa-lhn-afshwlym-142-b2-co-3",
+          "co": "أف أوو أون إم إفروⲐ إمبى باراذيصوسⲐ أف طاسطو إن آدامⲐ إيه تيف أرشى إن كيه صوب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲁϥϣⲱⲗⲉⲙ ⲉ̀ⲣⲟϥ: ⲛ̀ϫⲉ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ⲧⲉ ϩⲁⲛⲁ̀ⲣⲟⲩϩⲓ: ϩⲓϫⲉⲛ Ϯⲅⲟⲗⲅⲟⲑⲁ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "فإشتمه، أبوه الصالح، وقت المساء، على الجلجثة.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أفشوليم إيروفⲐ إنجيه بيف يوت إن آغاثوسⲐ إم إفناف إنتيه هان آرووهىⲐ هيجين تى غولغوثا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲁϥⲟⲩⲱⲛ ⲙ̀ⲫ̀ⲣⲟ: ⲙ̀Ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ: ⲁϥⲧⲁⲥⲑⲟ ⲛ̀Ⲁ̀ⲇⲁⲙ: ⲉ̀ⲧⲉϥⲁⲣϧⲏ ⲛ̀ⲕⲉⲥⲟⲡ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "فتح باب الفردوس، وردَّ آدم، إلى رئاسته، مرة أخرى.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أف أوو أون إم إفروⲐ إمبى باراذيصوسⲐ أف طاسطو إن آدامⲐ إيه تيف أرشى إن كيه صوب.",
+      "speaker": null
+    }
+  ]
+}

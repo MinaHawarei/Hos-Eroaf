@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-alangyl-mn-mta-16-24-28-57",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى 16: 24 – 28"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-mn-mta-16-24-28-57-b1-co-1",
+          "co": "فصلً من بشارةِ معلمنا متى البشير التلميذ الطاهر بركاته على جميعنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-mn-mta-16-24-28-57-b2-ar-1",
+          "ar": "حينئذ قال يسوع لتلاميذه أن أراد أحد أن يأتي ورائي فلينكر نفسه ويحمل صليبه ويتبعني. فإن من أراد أن يخلص نفسه يهلكها. ومن يهلك نفسه من أجلى يجدها لأنه ماذا ينتفع الإنسان لو ربح العالم كله وخسر نفسه. أو ماذا يعطي الإنسان فداء عن نفسه. فإن ابن الانسان سوف يأتي في مجد أبيه مع ملائكته وحينئذ يجازى كل واحد حسب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فصلً من بشارةِ معلمنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "متى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "البشير التلميذ الطاهر بركاته على جميعنا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "حينئذ قال يسوع لتلاميذه أن أراد أحد أن يأتي ورائي فلينكر نفسه ويحمل صليبه ويتبعني. فإن من أراد أن يخلص نفسه يهلكها. ومن يهلك نفسه من أجلى يجدها لأنه ماذا ينتفع الإنسان لو ربح العالم كله وخسر نفسه. أو ماذا يعطي الإنسان فداء عن نفسه. فإن ابن الانسان سوف يأتي في مجد أبيه مع ملائكته وحينئذ يجازى كل واحد",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "حسب",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-tlbh-afnwta-naa-nan-99",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طلبة افنوتى ناى نان"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-tlbh-afnwta-naa-nan-99-b1-co-1",
+          "co": "̀ Ϥ ϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣ ⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-tlbh-afnwta-naa-nan-99-b1-ar-1",
+          "ar": "اللهم ارحمنا، قرر لنا رحمة، ترأف علينا،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-snwa-twt-bab-tlbh-afnwta-naa-nan-99-b1-ar-2",
+          "ar": "إفنوتى ناى نان: ثيه شو ناى إيرون: شينهيت خارون:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "اللهم ارحمنا، قرر لنا رحمة، ترأف علينا،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إفنوتى ناى نان: ثيه شو ناى إيرون: شينهيت خارون:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "̀ Ϥ ϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣ ⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ.",
+      "speaker": null
+    }
+  ]
+}

@@ -109,9 +109,28 @@ function LiturgyForm({ content, onChange }: { content: any; onChange: (c: any) =
         onChange({ ...content, content: next });
     };
 
+    const setRow = (blockIndex: number, rowIndex: number, key: 'ar' | 'arCo' | 'co', value: string) => {
+        const next = [...blocks];
+        const rows = [...(next[blockIndex].rows || [])];
+        rows[rowIndex] = { ...rows[rowIndex], [key]: value };
+        next[blockIndex] = { ...next[blockIndex], rows };
+        onChange({ ...content, content: next });
+    };
+
+    const addRow = (blockIndex: number) => {
+        const next = [...blocks];
+        const rows = [...(next[blockIndex].rows || [])];
+        rows.push({ id: `${content.id || 'unit'}-block${blockIndex + 1}-row${rows.length + 1}`, ar: '', arCo: '', co: '' });
+        next[blockIndex] = { ...next[blockIndex], rows };
+        onChange({ ...content, content: next });
+    };
+
     /** Adds a new empty قطعة/block to the content list */
     const addBlock = () => {
-        onChange({ ...content, content: [...blocks, { speaker: '', text_ar: [], text_ar_co: [], text_co: [] }] });
+        const block = content.schemaVersion === '2.0.0'
+            ? { speaker: '', rows: [] }
+            : { speaker: '', text_ar: [], text_ar_co: [], text_co: [] };
+        onChange({ ...content, content: [...blocks, block] });
     };
 
     /** Removes a content block by index */
@@ -168,8 +187,15 @@ function LiturgyForm({ content, onChange }: { content: any; onChange: (c: any) =
                             </select>
                         </div>
 
-                        {/* Multi-script text area for the liturgical block */}
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4" dir="rtl">
+                        {Array.isArray(block.rows) ? <div className="space-y-3" dir="rtl">
+                            {block.rows.map((row: any, rowIndex: number) => <div key={row.id} className="grid grid-cols-1 md:grid-cols-3 gap-3 rounded-xl border border-border/30 p-3">
+                                <textarea aria-label={`عربي، سطر ${rowIndex + 1}`} className="field-textarea min-h-16 !bg-white text-black" dir="rtl" value={row.ar || ''} onChange={e => setRow(idx, rowIndex, 'ar', e.target.value)} placeholder="عربي" />
+                                <textarea aria-label={`قبطي معرب، سطر ${rowIndex + 1}`} className="field-textarea min-h-16 !bg-white text-black" dir="rtl" value={row.arCo || ''} onChange={e => setRow(idx, rowIndex, 'arCo', e.target.value)} placeholder="قبطي معرب" />
+                                <textarea aria-label={`قبطي، سطر ${rowIndex + 1}`} className="field-textarea min-h-16 !bg-white text-black" value={row.co || ''} onChange={e => setRow(idx, rowIndex, 'co', e.target.value)} placeholder="قبطي" />
+                                {row.flags?.length > 0 && <p className="md:col-span-3 text-xs text-amber-700">مراجعة مطلوبة: {row.flags.join('، ')}</p>}
+                            </div>)}
+                            <button type="button" onClick={() => addRow(idx)} className="rounded-lg border px-3 py-2 text-sm">إضافة سطر مرتبط باللغات</button>
+                        </div> : <div className="grid grid-cols-1 md:grid-cols-3 gap-4" dir="rtl">
                             <div>
                                 <label className="label-xs">النص عربي</label>
                                 <textarea
@@ -199,7 +225,7 @@ function LiturgyForm({ content, onChange }: { content: any; onChange: (c: any) =
                                     placeholder="Native Coptic characters..."
                                 />
                             </div>
-                        </div>
+                        </div>}
                     </div>
                 ))}
             </div>

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-dwrh-bakr-ayd-alslyb-alangyl-mn-lwka-7-28-35-77",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من لوقا 7: 28 – 35"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-dwrh-bakr-ayd-alslyb-alangyl-mn-lwka-7-28-35-77-b1-co-1",
+          "co": "فصلً من بشارةِ معلمنا لوقا البشير التلميذ الطاهر بركاته على جميعنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فصلً من بشارةِ معلمنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "لوقا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "البشير التلميذ الطاهر بركاته على جميعنا.",
+      "speaker": null
+    }
+  ]
+}

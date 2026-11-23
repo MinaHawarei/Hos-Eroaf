@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و أيضاً من إشعياء النبي ص 1 : 2 ـ 9"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49-b1-co-1",
+          "co": "وقرحة ملتهبة ، وما من مرهم يوضع عليها ولا دهن ولا عصائب ، أرضكم تخرب ومدنكم تحرق بالنار وكوركم تؤكل قدامكم ، وقد خربت وإنهدمت من الشعوب الغرباء وتبقى إبنة صهيون كمظلة فى كرم ، وكمثل المحرس المتقطع فى المقشأة وكالمدن المنهوبة ، ولولا أن رب الجنود أبقى لنا بقية لصرنا مثل سدوم وشابهنا عمورة .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-w-ayda-mn-ashayaa-alnby-s-1-2-9-49-b2-arCo-1",
+          "arCo": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "وقرحة ملتهبة ، وما من مرهم يوضع عليها ولا دهن ولا عصائب ، أرضكم تخرب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ومدنكم تحرق بالنار وكوركم تؤكل قدامكم ، وقد خربت وإنهدمت من الشعوب الغرباء وتبقى إبنة صهيون كمظلة فى كرم ، وكمثل المحرس المتقطع فى المقشأة وكالمدن المنهوبة ، ولولا أن رب الجنود أبقى لنا بقية لصرنا مثل سدوم وشابهنا عمورة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hos-erof.local/schemas/liturgical-unit-v2.schema.json",
+  "title": "Hos Erof Liturgical Unit v2",
+  "type": "object",
+  "required": ["schemaVersion", "id", "family", "type", "titles", "content"],
+  "properties": {
+    "schemaVersion": { "const": "2.0.0" },
+    "id": { "type": "string", "minLength": 1 },
+    "family": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "minLength": 1 },
+    "titles": { "type": "object" },
+    "speaker": { "type": ["string", "null"] },
+    "style": { "type": "number" },
+    "intonation": { "type": ["string", "null"] },
+    "conclusion": { "type": ["string", "null"] },
+    "has_coptic": { "type": "boolean" },
+    "content": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rows"],
+        "properties": {
+          "speaker": { "type": ["string", "null"] },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id"],
+              "anyOf": [{ "required": ["co"] }, { "required": ["arCo"] }, { "required": ["ar"] }, { "required": ["unresolved"] }],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "co": { "type": "string" },
+                "arCo": { "type": "string" },
+                "ar": { "type": "string" },
+                "role": { "type": "string" },
+                "flags": { "type": "array", "items": { "type": "string" } },
+                "unresolved": {
+                  "type": "object",
+                  "required": ["text", "candidates"],
+                  "properties": {
+                    "text": { "type": "string", "minLength": 1 },
+                    "candidates": { "type": "array", "items": { "enum": ["co", "arCo", "ar"] }, "minItems": 1 },
+                    "evidence": { "type": "array", "items": { "type": "string" } }
+                  },
+                  "additionalProperties": false
+                },
+                "source": {
+                  "type": "object",
+                  "required": ["file", "slide", "shapeIndex", "paragraphIndex"],
+                  "properties": {
+                    "file": { "type": "string" },
+                    "slide": { "type": "integer", "minimum": 1 },
+                    "shapeIndex": { "type": "integer", "minimum": 0 },
+                    "shapeId": { "type": ["integer", "null"] },
+                    "paragraphIndex": { "type": "integer", "minimum": 0 },
+                    "cellRow": { "type": "integer", "minimum": 0 },
+                    "cellColumn": { "type": "integer", "minimum": 0 },
+                    "leftEmu": { "type": ["integer", "null"] },
+                    "topEmu": { "type": ["integer", "null"] }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

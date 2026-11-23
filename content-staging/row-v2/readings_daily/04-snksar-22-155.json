@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-22-155",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-155-b1-ar-1",
+          "ar": "في مثل هذا اليوم تنيَّح القديس ماروتا أسقف ميافرقين من بلاد ما بين النهرين. كان ماروتا فاضلاً عالماً، أوفده الملك ثاؤدوسيوس الكبير إلى سابور ملك الفُرس لمفاوضته في أمر الهدنة التي كانا يرغبان في توقيعها. ولما وصل إلى هناك علم أن للملك ابنة مريضة فطلب إحضارها إليه وصلى عليها فشُفيت ففرح الملك بذلك، فلما وجد ماروتا نعمة في عينيّ الملك طلب منه أجساد القديسين الذين استشهدوا في بلاد فارس فجمع الأجساد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-155-b2-arCo-1",
+          "arCo": "بركة صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-22-155-b2-ar-1",
+          "ar": "وبنى لها كنيسة وسوراً كبيراً حولها وفيما بعد بُنيت مدينة داخل هذا السور سُميت باسم (ماروتا). وبعد أن أكمل جهاده الحسن تنيَّح بسلام.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-22-155-b3-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "في",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مثل هذا اليوم تنيَّح القديس ماروتا أسقف ميافرقين من بلاد ما بين النهرين. كان ماروتا فاضلاً عالماً، أوفده الملك ثاؤدوسيوس الكبير إلى سابور ملك الفُرس لمفاوضته في أمر الهدنة التي كانا يرغبان في توقيعها. ولما وصل إلى هناك علم أن للملك ابنة مريضة فطلب إحضارها إليه وصلى عليها فشُفيت ففرح الملك بذلك، فلما وجد ماروتا نعمة في عينيّ الملك طلب منه أجساد القديسين الذين استشهدوا في بلاد فارس فجمع",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الأجساد",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وبنى لها كنيسة وسوراً كبيراً حولها وفيما بعد بُنيت مدينة داخل هذا السور سُميت",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "باسم (ماروتا).",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وبعد أن أكمل جهاده الحسن تنيَّح بسلام.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

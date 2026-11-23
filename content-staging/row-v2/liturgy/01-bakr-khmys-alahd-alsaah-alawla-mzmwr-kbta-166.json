@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-مزمور قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b1-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b2-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b3-co-1",
+          "co": "بص الموس ط و دا يد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b3-ar-1",
+          "ar": "ڤ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b4-co-1",
+          "co": "Ⲁⲩⲥ̀ⲛⲟⲛ ⲛ̀ϫⲉ ⲛⲉϥϣⲁϫⲓ ⲉ̀ϧⲟⲧⲉ ⲟⲩⲛⲉϧ ⲁ?ⲗ?:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b5-co-1",
+          "co": "كلامه ألين من الدهن وهو نصال هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b6-co-1",
+          "co": "أ إ تش ي نون إن ى ن ي ف سا ي إيهوت ى أونيهⲐ الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b6-ar-1",
+          "ar": "ڤ چ چ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-alsaah-alawla-mzmwr-kbta-166-b7-ar-1",
+          "ar": "شرح و تأملات فى اللحن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "بص",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "الموس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ط",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "و دا",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "يد",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "Ⲁⲩⲥ̀ⲛⲟⲛ ⲛ̀ϫⲉ ⲛⲉϥϣⲁϫⲓ ⲉ̀ϧⲟⲧⲉ ⲟⲩⲛⲉϧ ⲁ?ⲗ?:",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "كلامه ألين من الدهن وهو نصال",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "چ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "چ",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "coptic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "coptic",
+      "text": "تش",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "coptic",
+      "text": "نون",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "coptic",
+      "text": "إن",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "coptic",
+      "text": "ى ن",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "coptic",
+      "text": "ف سا",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic",
+      "text": "ي إيهوت",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic",
+      "text": "ى",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "coptic",
+      "text": "أونيهⲐ",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "coptic",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "شرح و تأملات فى اللحن",
+      "speaker": null
+    }
+  ]
+}

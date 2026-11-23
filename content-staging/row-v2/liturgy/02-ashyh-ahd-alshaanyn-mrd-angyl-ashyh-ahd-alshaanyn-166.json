@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-ashyh-ahd-alshaanyn-mrd-angyl-ashyh-ahd-alshaanyn-166",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل عشية أحد الشعانين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-angyl-ashyh-ahd-alshaanyn-166-b1-co-1",
+          "co": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ (̅ⲇ) ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-angyl-ashyh-ahd-alshaanyn-166-b1-ar-1",
+          "ar": "السلام للعازر الذي اقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، لقد قتلت الشر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-ashyh-ahd-alshaanyn-mrd-angyl-ashyh-ahd-alshaanyn-166-b1-ar-2",
+          "ar": "شيري لازاروس في ايطاف توونوسف: مينينسا افتوو ان ايهوأوو: ماتوونوس باهيت باتشويس ايسوس: في ايطاف خوثفيف انجي بي بيتهوأوو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "السلام للعازر الذي اقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، لقد قتلت الشر.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "شيري لازاروس في ايطاف توونوسف: مينينسا افتوو ان ايهوأوو: ماتوونوس باهيت باتشويس ايسوس: في ايطاف خوثفيف انجي بي بيتهوأوو.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ (̅ⲇ) ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+      "speaker": null
+    }
+  ]
+}

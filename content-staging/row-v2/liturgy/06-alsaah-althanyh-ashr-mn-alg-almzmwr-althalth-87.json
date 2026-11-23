@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور الثالث"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-almzmwr-althalth-87-b1-co-1",
+          "co": "يارب لماذا كثر الذين يحزنونني، كثيرون قاموا علي ، كثيرون يقولون لنفسيⲐ ليس له خلاص بإلهه، فأنت يارب أنت هو ناصري، مجدي ورافع رأسي، بصوتي إلي الرب صرخت، فأستجاب لي من جبل قدسه. أنا اضطجعت ونمت ...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "يارب لماذا كثر الذين يحزنونني، كثيرون قاموا علي ، كثيرون يقولون لنفسيⲐ ليس له خلاص بإلهه، فأنت يارب أنت هو ناصري، مجدي ورافع رأسي، بصوتي إلي الرب صرخت، فأستجاب لي من جبل قدسه.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أنا اضطجعت ونمت",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "...",
+      "speaker": null
+    }
+  ]
+}

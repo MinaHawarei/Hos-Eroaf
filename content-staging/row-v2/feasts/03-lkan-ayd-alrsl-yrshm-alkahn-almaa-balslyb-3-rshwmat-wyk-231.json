@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن الماء بالصليب 3 رشومات ويقول:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b1-arCo-1",
+          "arCo": "إفلوجيطوس كيريروس إيسوس إخرستوس إيوس ثيئو آجياسموس إبنيفما آجيون آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b2-arCo-1",
+          "arCo": "مبارك الرب يسوع المسيح  إبن الله وقدوس الروح القدس آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b3-ar-1",
+          "ar": "إيس أوبان آجيوس باتير إيس أوبان آجيـــــــوس غيوس إنطوبـــــانجيون إبنيفما آمـــــــــــــين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b4-arCo-1",
+          "arCo": "آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b4-ar-1",
+          "ar": "واحد هو الآب القدوس واحد هو الابن القدوس واحد هو الروح القدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-yrshm-alkahn-almaa-balslyb-3-rshwmat-wyk-231-b5-ar-1",
+          "ar": "مزمور 150",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إفلوجيطوس كيريروس إيسوس إخرستوس إيوس ثيئو آجياسموس إبنيفما آجيون آمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "مبارك الرب يسوع المسيح  إبن الله وقدوس الروح القدس آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إيس أوبان آجيوس باتير إيس أوبان آجيـــــــوس غيوس إنطوبـــــانجيون إبنيفما آمـــــــــــــين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "واحد هو الآب القدوس واحد هو الابن القدوس واحد هو الروح القدس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "مزمور 150",
+      "speaker": "الكاهن"
+    }
+  ]
+}

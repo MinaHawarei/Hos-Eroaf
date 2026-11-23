@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-w-almgd-llh-dayma-72",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-w-almgd-llh-dayma-72-b1-co-1",
+          "co": "كان بيلاطس يطلب أن يطلقه وأما اليهود فكانوا يصرخون قائلينⲐ إن أنت أطلقته فلست بصاحب لقيصر، لأن كل من يجعل نفسه ملكاً فهو يقاوم قيصر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "كان بيلاطس يطلب أن يطلقه وأما اليهود فكانوا يصرخون قائلينⲐ إن أنت أطلقته فلست بصاحب لقيصر، لأن كل من يجعل نفسه ملكاً فهو يقاوم قيصر.",
+      "speaker": null
+    }
+  ]
+}

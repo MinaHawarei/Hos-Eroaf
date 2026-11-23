@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-124-6-7-29",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 124 : 6 , 7"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-124-6-7-29-b1-co-1",
+          "co": "ⲙ̀ⲡⲉϥⲧⲁϣϧⲟ ⲙ̀ⲡⲉⲕϧⲟ ϣⲁⲃⲟⲗ ⲙ̀ⲙⲟⲓ : ⲟⲩⲟϧ ⲛ̀ⲧⲁⲉⲣ ⲙ̀ⲫ̀ⲣⲍ; ⲛ̀ⲛⲍⲉϧⲛⲁ ⲉ̀'ⲣⲍⲓ ⲉ̀ⲫ̀ⲗⲁⲕⲕⲟϣ : ⲁⲗ? .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-124-6-7-29-b2-co-1",
+          "co": "لا تصرف وجهك عنى. فأشابه الهابطين فى الجب. هلليلوياه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-almzmwr-124-6-7-29-b3-co-1",
+          "co": "إممبيرف تاستو إمبيك هو سافول إمموىⲐ أووه انطائير إم إفريتي إن نى اثنا اي اخري اي افلاككوسⲐ الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ⲙ̀ⲡⲉϥⲧⲁϣϧⲟ ⲙ̀ⲡⲉⲕϧⲟ ϣⲁⲃⲟⲗ ⲙ̀ⲙⲟⲓ : ⲟⲩⲟϧ ⲛ̀ⲧⲁⲉⲣ ⲙ̀ⲫ̀ⲣⲍ; ⲛ̀ⲛⲍⲉϧⲛⲁ ⲉ̀'ⲣⲍⲓ ⲉ̀ⲫ̀ⲗⲁⲕⲕⲟϣ : ⲁⲗ? .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "لا تصرف وجهك عنى. فأشابه الهابطين فى الجب. هلليلوياه.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إممبيرف تاستو إمبيك هو سافول إمموىⲐ أووه انطائير إم إفريتي إن نى اثنا اي اخري اي افلاككوسⲐ الليلويا.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alsadsh-alangyl-kbta-81",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة السادسة -الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alsadsh-alangyl-kbta-81-b1-ar-1",
+          "ar": "فَقَالَ يَسُوعُ لَهُمُ: الْحَقَّ الْحَقَّ أَقُولُ لَكُمْ: لاَ يَقْدِرُ الاِبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئاً إِلاَّ مَا يَنْظُرُ الآبَ يَعْمَلُ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alsadsh-alangyl-kbta-81-b2-arCo-1",
+          "arCo": "أف إيروؤو ذي إنجى إيسوس أووه بيجاف نوؤو جى آمين آمين تي جو إمموس نوتين جى إممون إشجوم إنتى إبشيري إير إهلى إيفول هيتوتف أفشتيم ناف إفيوت إف إيري",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-alsaah-alsadsh-alangyl-kbta-81-b3-co-1",
+          "co": "Ⲁϥⲉⲣⲟⲩⲱ ⲇⲉ ⲛ̀ϫⲉ Ⲓⲏⲥⲟⲩⲥ ⲟⲩⲟϩ ⲡⲉϫⲁϥ ⲛⲱⲟⲩ ϫⲉ ⲁⲙⲏⲛ ⲁⲙⲏⲛ ϯϫⲱ ̀̀ⲙⲙⲟⲥ ⲛⲱⲧⲉⲛ ϫⲉ ⲙ̀ⲙⲟⲛ ϣϫⲟⲙ ⲛ̀ⲧⲉ ⲡ̀Ϣⲏⲣⲓ ⲉⲣ ϩ̀ⲗⲓ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲟⲧϥ ⲁϥϣⲧⲉⲙⲛⲁⲩ ⲉⲫⲓⲱⲧ ⲉϥⲓⲣ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فَقَالَ يَسُوعُ لَهُمُ: الْحَقَّ الْحَقَّ أَقُولُ لَكُمْ: لاَ يَقْدِرُ الاِبْنُ أَنْ يَعْمَلَ مِنْ نَفْسِهِ شَيْئاً إِلاَّ مَا يَنْظُرُ الآبَ يَعْمَلُ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "أف إيروؤو ذي إنجى إيسوس أووه بيجاف نوؤو جى آمين آمين تي جو إمموس نوتين جى إممون إشجوم إنتى إبشيري إير إهلى إيفول هيتوتف أفشتيم ناف إفيوت إف إيري",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁϥⲉⲣⲟⲩⲱ ⲇⲉ ⲛ̀ϫⲉ Ⲓⲏⲥⲟⲩⲥ ⲟⲩⲟϩ ⲡⲉϫⲁϥ ⲛⲱⲟⲩ ϫⲉ ⲁⲙⲏⲛ ⲁⲙⲏⲛ ϯϫⲱ ̀̀ⲙⲙⲟⲥ ⲛⲱⲧⲉⲛ ϫⲉ ⲙ̀ⲙⲟⲛ ϣϫⲟⲙ ⲛ̀ⲧⲉ ⲡ̀Ϣⲏⲣⲓ ⲉⲣ ϩ̀ⲗⲓ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲟⲧϥ ⲁϥϣⲧⲉⲙⲛⲁⲩ ⲉⲫⲓⲱⲧ ⲉϥⲓⲣ",
+      "speaker": null
+    }
+  ]
+}

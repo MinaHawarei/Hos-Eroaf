@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-trh-569",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طرح"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-trh-569-b1-ar-1",
+          "ar": "صلبوا مخلصنا على خشبة الصليب وصلبوا معه لصين واحد ً ا عن يمينه وأخر عن يساره والمسيح في وسطهما يغفر الخطايا. وكتب بيلاطس لوح ً ا على الصليب فوق رأس مخلصنا وكل من عبر يقرأ المكتوب أن هذا هو يسوع ملك اليهود. واليهود المخالفون قالوا للوالي لا تكتب هكذا أنه ملك اليهود بل أكتب أنت أن هذا قال أنا يسوع ملك اليهود. فكلم بيلاطس اليهود المخالفين قائل ًا ما كتب قد كتب وكمل الأمر. كتب بالعبرانية وكتب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "صلبوا مخلصنا على خشبة الصليب وصلبوا معه لصين واحد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ً",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ا عن يمينه وأخر عن يساره والمسيح في وسطهما يغفر الخطايا. وكتب بيلاطس لوح",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ً",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ا على الصليب فوق رأس مخلصنا وكل من عبر يقرأ المكتوب أن هذا هو يسوع ملك اليهود. واليهود المخالفون قالوا للوالي لا تكتب هكذا أنه ملك اليهود بل أكتب أنت أن هذا قال أنا يسوع ملك اليهود. فكلم بيلاطس اليهود المخالفين قائل",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ًا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ما كتب قد كتب وكمل الأمر. كتب بالعبرانية وكتب",
+      "speaker": null
+    }
+  ]
+}

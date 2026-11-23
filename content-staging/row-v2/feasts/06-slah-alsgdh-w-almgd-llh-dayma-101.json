@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-w-almgd-llh-dayma-101",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-w-almgd-llh-dayma-101-b1-co-1",
+          "co": "أيضاً أكون فيهم.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "أيضاً أكون فيهم.",
+      "speaker": null
+    }
+  ]
+}

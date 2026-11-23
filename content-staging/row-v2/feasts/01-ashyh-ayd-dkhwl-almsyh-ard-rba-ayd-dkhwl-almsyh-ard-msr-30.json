@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-dkhwl-almsyh-ard-rba-ayd-dkhwl-almsyh-ard-msr-30",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ربع عيد دخول المسيح أرض مصر"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-rba-ayd-dkhwl-almsyh-ard-msr-30-b1-co-1",
+          "co": "Ⲣⲁϣⲓ ⲑⲉⲗⲏⲗ ⲱ̀ ⲛⲓⲣⲉⲙ ⲛ̀Ⲭⲏⲙⲓ : ⲛⲉⲙ ⲛⲉⲥϣⲏⲣⲓ ⲛⲉⲙ ⲛⲉⲥⲑⲱϣ ⲧⲏⲣⲟⲩ : ϫⲉ ⲁϥⲓ̀ ϣⲁⲣⲟ ⲛ̀ϫⲉ ⲡⲓⲙⲁⲓⲣⲱⲙⲓ : ⲫⲏⲉⲧϣⲟⲡ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-rba-ayd-dkhwl-almsyh-ard-msr-30-b1-ar-1",
+          "ar": "إفرحوا و تهللوا ياآل مصر، و كل أقاليمها، لأنه أتي إليك محب البشر، الكائن قبل كل الدهور.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-rba-ayd-dkhwl-almsyh-ard-msr-30-b1-ar-2",
+          "ar": "راشى ثيليل أو نى ريم إن كيمى نيم نستوش تيرو: چيه أف اى شارو إنچيه بى ماى رومى: فى إت شوب خاجواوو إنى اى اون تيرو.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إفرحوا و تهللوا ياآل مصر، و كل أقاليمها، لأنه أتي إليك محب البشر، الكائن قبل كل الدهور.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "راشى ثيليل أو نى ريم إن كيمى نيم نستوش تيرو: چيه أف اى شارو إنچيه بى ماى رومى: فى إت شوب خاجواوو إنى اى اون تيرو.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲣⲁϣⲓ ⲑⲉⲗⲏⲗ ⲱ̀ ⲛⲓⲣⲉⲙ ⲛ̀Ⲭⲏⲙⲓ : ⲛⲉⲙ ⲛⲉⲥϣⲏⲣⲓ ⲛⲉⲙ ⲛⲉⲥⲑⲱϣ ⲧⲏⲣⲟⲩ : ϫⲉ ⲁϥⲓ̀ ϣⲁⲣⲟ ⲛ̀ϫⲉ ⲡⲓⲙⲁⲓⲣⲱⲙⲓ : ⲫⲏⲉⲧϣⲟⲡ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ.",
+      "speaker": null
+    }
+  ]
+}

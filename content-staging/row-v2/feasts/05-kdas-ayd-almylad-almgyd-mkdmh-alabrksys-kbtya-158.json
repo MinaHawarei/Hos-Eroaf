@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alabrksys-kbtya-158",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة الإبركسيس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alabrksys-kbtya-158-b1-co-1",
+          "co": "Ⲡⲣⲁⲝⲓⲥ ⲛ̀ⲧⲉ ⲛⲉⲛⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alabrksys-kbtya-158-b1-arCo-1",
+          "arCo": "إن آبوسطولوس : إيريه بو إسمو إثؤواب شوبي نيمان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alabrksys-kbtya-158-b1-ar-1",
+          "ar": "أعمال آبائنا الرسل، بركتهم المقدسة تكون معنا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-ayd-almylad-almgyd-mkdmh-alabrksys-kbtya-158-b1-ar-2",
+          "ar": "پراكسيس إنتيه نين يوتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أعمال آبائنا الرسل، بركتهم المقدسة تكون معنا .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "پراكسيس إنتيه نين يوتي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "إن آبوسطولوس : إيريه بو إسمو إثؤواب شوبي نيمان.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲡⲣⲁⲝⲓⲥ ⲛ̀ⲧⲉ ⲛⲉⲛⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ̅ⲉ̅ⲑ̅ⲩ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ",
+      "speaker": null
+    }
+  ]
+}

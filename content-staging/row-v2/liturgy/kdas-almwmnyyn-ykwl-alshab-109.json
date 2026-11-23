@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-109",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-109-b1-ar-1",
+          "ar": "أقدم لك يا سيدي مشورات حريتي وأكتب أعمالي تبعاً لأقوالك. أنت الذي أعطيتني هذه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-109-b2-ar-1",
+          "ar": "تي إيني ناك إى إهري بانيب إنني سيمفولون إنتي تاميت ريمهي. تي إسخاي إننا إهفيئوي إنسا نيكساجي إنثوك بي إيتاكتي إيتوت إمباي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-109-b3-ar-1",
+          "ar": "كاطا طو إيليؤوس سو كيريي كي مي كاطاطس أمرتياس إيمون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-109-b4-ar-1",
+          "ar": "كرحمتك يا رب وليس كخطايانا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أقدم لك يا سيدي مشورات حريتي وأكتب أعمالي تبعاً لأقوالك. أنت الذي أعطيتني هذه",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تي إيني ناك إى إهري بانيب إنني سيمفولون إنتي تاميت ريمهي. تي إسخاي إننا إهفيئوي إنسا نيكساجي إنثوك بي إيتاكتي إيتوت إمباي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كاطا طو إيليؤوس سو كيريي كي مي كاطاطس أمرتياس إيمون.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "كرحمتك يا رب وليس كخطايانا",
+      "speaker": "الشعب"
+    }
+  ]
+}

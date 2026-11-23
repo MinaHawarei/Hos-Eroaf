@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "thwk-ta-ta-gwm-1-wagalna-msthkyn-an-nkwl-lk-bshkr-37",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "واجعلنا مستحقين أن نقول لك بشكر:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "thwk-ta-ta-gwm-1-wagalna-msthkyn-an-nkwl-lk-bshkr-37-b1-co-1",
+          "co": "أبانا الذى فى السموات ، ليتقدس أسمك، ليأت ملكوتك، لتكن مشيئتك، كما فى السماء كذلك على الأرض، خبزنا كفافنا اعطنا اليوم، وأغفر لنا ذنوبنا كما نغفر نحن أيضاً للمذنبين إلينا ولا تدخلنا فى تجربة لكن نجنا من الشرير بالمسيح يسوع ربنا، لأن لك الملك والقوة والمجد إلى الأبد أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "، ليتقدس أسمك، ليأت ملكوتك، لتكن مشيئتك، كما فى السماء كذلك على الأرض،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "خبزنا كفافنا اعطنا اليوم، وأغفر لنا ذنوبنا كما نغفر نحن أيضاً للمذنبين إلينا ولا تدخلنا فى تجربة لكن نجنا من الشرير بالمسيح يسوع ربنا، لأن لك الملك والقوة والمجد إلى الأبد أمين.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "ant-lm-tnst-flmatha-kamt-aldnya-ala-shkhsk-alhany-wz-10",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فلماذا قامت الدنيا  على    شخصك الحاني وزادت       في أذاها"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "ant-lm-tnst-flmatha-kamt-aldnya-ala-shkhsk-alhany-wz-10-b1-ar-1",
+          "ar": "فلماذا قامت الدنيا على شخصك الحاني وزادت في أذاها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فلماذا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "قامت",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الدنيا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "على",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "شخصك الحاني وزادت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "في أذاها",
+      "speaker": null
+    }
+  ]
+}

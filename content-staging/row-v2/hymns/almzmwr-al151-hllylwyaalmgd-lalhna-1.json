@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "هلليلويا\u000bالمجد لالهنا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1-b1-arCo-1",
+          "arCo": "الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1-b1-ar-1",
+          "ar": "بي أوأوفا بين نوتي بيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1-b2-ar-1",
+          "ar": "+ بعد انتهاء الدفنة ، تصلى الكنيسة الـ 150 مزمور ، ثم تبدأ صلوات ليلة أبو غلمسيس بالمزمور 151 و هو هذا اللحن . + لقد أنشد داود النبي هذا المزمور و هو أمام الغنم فى الخلاء، بعدما تغلب على جليات الذي كان يعير شعب الله ، قصة انتصار داود على جليات هي رمز لانتصار المسيح على الشيطان لنزع عار البشر إذ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1-b3-ar-1",
+          "ar": "صفحة 1 من 6",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "almzmwr-al151-hllylwyaalmgd-lalhna-1-b4-ar-1",
+          "ar": "عودة لباكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بي أوأوفا بين نوتي",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بيه",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "+",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بعد انتهاء الدفنة ، تصلى الكنيسة الـ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "150",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "مزمور ، ثم تبدأ صلوات ليلة أبو غلمسيس بالمزمور",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "151",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "و هو هذا اللحن .",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "+ لقد أنشد داود النبي هذا المزمور و هو أمام الغنم فى الخلاء، بعدما تغلب على جليات الذي كان يعير شعب الله ، قصة انتصار داود على جليات هي رمز لانتصار المسيح على الشيطان لنزع عار البشر إذ",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "صفحة",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "1",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "من",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "6",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "عودة لباكر",
+      "speaker": null
+    }
+  ]
+}

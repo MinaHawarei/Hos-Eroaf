@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-kdas-sbt-alnwr-htha-alrba-llanba-antwnyws-31",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للأنبا أنطونيوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-kdas-sbt-alnwr-htha-alrba-llanba-antwnyws-31-b1-co-1",
+          "co": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-sbt-alnwr-htha-alrba-llanba-antwnyws-31-b1-ar-1",
+          "ar": "بركة أبينا الصديق العظيم أنبا أنطونيوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-kdas-sbt-alnwr-htha-alrba-llanba-antwnyws-31-b1-ar-2",
+          "ar": "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة أبينا الصديق العظيم أنبا أنطونيوس.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

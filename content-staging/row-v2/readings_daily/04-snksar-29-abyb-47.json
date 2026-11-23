@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-snksar-29-abyb-47",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "29 أبيب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-29-abyb-47-b1-arCo-1",
+          "arCo": "بركة مخلصنا الصالح فلتكن معنا. آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-29-abyb-47-b1-ar-1",
+          "ar": "في هذا اليوم تُعيِّد الكنيسة بتذكار الأعياد السيدية الكبرى البشارة والميلاد والقيامة. ويصلى بالطقس الفرايحي ويمنع الصوم الانقطاعي والميطانيات. .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-29-abyb-47-b2-arCo-1",
+          "arCo": "بركة صلوات القديس أندراوس فلتكن معنا. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-29-abyb-47-b2-ar-1",
+          "ar": "وفي مثل هذا اليوم من سنة 357م، تم نقل جسد القديس أندراوس الرسول إلى القسطنطينية بأمر الملك قسطنطين حيث بنى له كنيسة تم تكريسها في مثل هذا اليوم وتم وضع جسده فيها.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-29-abyb-47-b3-ar-1",
+          "ar": "وفيه أيضاً استشهد القديس ورشنوفيوس (برصنوفيوس)، وكان رجلاً عالماً فاضلاً، فوقع عليه الاختيار أن يكون أسقفاً فهرب، واتفق أن بات عند أختين وأمهما (هما دابامون وبصطامون وأمهما صوفية وتجد سيرتهما يوم 10 بؤونه)، وفي الليل ظهر له ملاك الرب وأمره أن يمضى إلى الوالي ويعترف بالسيد المسيح، وفي الصباح أعلم الأختين وأمهما بالرؤيا فذهبوا جميعاً إلى الوالي، ولما بدأ الوالي يقرأ عليهم أوامر الملك القاضية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-29-abyb-47-b4-arCo-1",
+          "arCo": "صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-snksar-29-abyb-47-b4-ar-1",
+          "ar": "بعبادة الأوثان وثب هذا القديس فخطف الورقة ومزقها، فغضب الوالي وأمر بطرحه في أتون النار ففاضت روحه ونال إكليل الشهادة. بركة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-snksar-29-abyb-47-b5-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "في هذا اليوم تُعيِّد الكنيسة بتذكار الأعياد السيدية الكبرى البشارة والميلاد والقيامة. ويصلى بالطقس الفرايحي ويمنع الصوم الانقطاعي والميطانيات.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بركة مخلصنا الصالح فلتكن معنا. آمين",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وفي مثل هذا اليوم من سنة 357م، تم نقل جسد القديس أندراوس الرسول إلى القسطنطينية بأمر الملك قسطنطين حيث بنى له كنيسة تم تكريسها في مثل هذا اليوم وتم وضع جسده فيها.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلوات القديس أندراوس فلتكن معنا. آمين.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً استشهد القديس ورشنوفيوس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "(برصنوفيوس)،",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "وكان رجلاً عالماً فاضلاً، فوقع عليه الاختيار أن يكون أسقفاً فهرب، واتفق أن بات عند أختين وأمهما (هما دابامون وبصطامون وأمهما صوفية وتجد سيرتهما يوم 10 بؤونه)، وفي الليل ظهر له ملاك الرب وأمره أن يمضى إلى الوالي ويعترف بالسيد المسيح، وفي الصباح أعلم الأختين وأمهما بالرؤيا فذهبوا جميعاً إلى الوالي، ولما بدأ الوالي يقرأ عليهم أوامر الملك",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "القاضية",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "بعبادة الأوثان وثب هذا القديس فخطف الورقة ومزقها، فغضب الوالي وأمر بطرحه في أتون النار ففاضت روحه ونال إكليل",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "الشهادة.",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "بركة",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic_arabized",
+      "text": "صلواته فلتكن معنا. ولربنا المجد دائماً أبدياً آمين.",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

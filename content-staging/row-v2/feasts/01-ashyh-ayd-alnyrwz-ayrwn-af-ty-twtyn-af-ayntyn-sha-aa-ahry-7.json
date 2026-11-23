@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إيرون آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7-b1-arCo-1",
+          "arCo": "آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7-b1-ar-1",
+          "ar": "إيرون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-ayrwn-af-ty-twtyn-af-ayntyn-sha-aa-ahry-7-b2-ar-1",
+          "ar": "إلى هذه الساعة. هو أيضاً فلنسأله أن يحفظنا في هذا اليــــــوم المقدس وكل أيام حياتنا بكل ســــــــــــلام ضابط الكل الـــــــــرب إلهنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إيرون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آف تي توتين آف إينتين شا إى إهري إيطاي أو نوثاي. إنثوف أون مارين تيهو إيروف هوبوس إنتيف آريه إيرون خين باي إيهوؤو إثؤواب فاى نيم ني إيهوؤو تيرو إنتيه بين اونخ خين هيريني نيڤين إنچيه بي باندوكراطور إبتشويس بيننوتي.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إلى هذه الساعة. هو أيضاً فلنسأله أن يحفظنا في هذا اليــــــوم المقدس وكل أيام حياتنا بكل ســــــــــــلام ضابط الكل الـــــــــرب إلهنا.",
+      "speaker": null
+    }
+  ]
+}

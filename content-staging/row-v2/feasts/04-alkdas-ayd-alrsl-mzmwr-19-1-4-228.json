@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور 19 : 1 ، 4"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228-b1-co-1",
+          "co": "Ⲁ̀ ⲡⲟⲩϧ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ̀ ⲉⲃⲟⲗ ϩⲓϫⲉⲛ ̀ ⲡⲕⲁϩⲓ ⲧⲏⲣϥ . Ⲟⲩⲟϩ ⲛⲟⲩⲥⲁϫⲓ ⲁⲩⲫⲟϩ ϣⲁ ⲁⲩⲣⲏϫⲥ ⲛ̀ϯ ⲟⲓⲕⲟⲩⲙⲉⲛⲏ : ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228-b1-arCo-1",
+          "arCo": "أبوخروؤو شيناف إيفول هيجين إبكاهي تيرف : أووه نو صاجي أففوه شا أفريجس إنتيه إيكوميني. الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228-b1-ar-1",
+          "ar": "فى كل الأرض خرج منطقهم. و إلى أقطار المسكونة بلغت أقوالهم. هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228-b2-co-1",
+          "co": "ماروتشاسف)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "04-alkdas-ayd-alrsl-mzmwr-19-1-4-228-b2-ar-1",
+          "ar": "فى حضور الأسقف (",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فى كل الأرض خرج منطقهم. و إلى أقطار المسكونة بلغت أقوالهم. هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "أبوخروؤو شيناف إيفول هيجين إبكاهي تيرف : أووه نو صاجي أففوه شا أفريجس إنتيه إيكوميني. الليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁ̀ ⲡⲟⲩϧ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ̀ ⲉⲃⲟⲗ ϩⲓϫⲉⲛ ̀ ⲡⲕⲁϩⲓ ⲧⲏⲣϥ . Ⲟⲩⲟϩ ⲛⲟⲩⲥⲁϫⲓ ⲁⲩⲫⲟϩ ϣⲁ ⲁⲩⲣⲏϫⲥ ⲛ̀ϯ ⲟⲓⲕⲟⲩⲙⲉⲛⲏ : ̅ⲁ̅ⲗ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ماروتشاسف)",
+      "speaker": null
+    }
+  ]
+}

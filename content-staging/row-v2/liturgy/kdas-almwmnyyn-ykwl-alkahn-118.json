@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alkahn-118",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b1-arCo-1",
+          "arCo": "إنئيري اون هون إم إفميفئي إن نيف خيسي إثؤواب نيم نيف جين طنف إيفول خين ني إثموؤوت نيم بيف جين شي إي إبشوى إي نيفيئوي نيم بيف جين هيمسي ساتيك أؤي نام إفيو نيم نيف ماه إسنوتي إمباروسيا إثنيو إيفول خين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b2-ar-1",
+          "ar": "ففيما نحن أيضاً نصنع ذكر آلامه المقدسة وقيامته من الأموات وصعوده إلى السموات وجلوسه عن يمينك أيها الآب وظهوره",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b3-ar-1",
+          "ar": "القدس الغريغورى (فإذا يا سيدنا)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b4-ar-1",
+          "ar": "نيفيئوي إتئوي إنهوتي اووه إثميه إن أوأو.تين إير إبروس فير ين ناك إن نيئيتينوك إنذورون إيفول خين نييئينوك كاطا هوب نيفين نيم إتفي هوب نيفين نيم خين هوب نيفين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b5-ar-1",
+          "ar": "الثاني الآتي من السموات المخوف المملوء مجداً نقرب لك قرابينك من الذي لك على كل حال ومن اجل كل حال وفي كل حال",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b6-arCo-1",
+          "arCo": "أوأوشت إم إفنوتي خين أوهوتي نيم أو إستيرتير.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alkahn-118-b7-ar-1",
+          "ar": "اُ سجدوا لله بخوف ورعدة ٍ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إنئيري اون هون إم إفميفئي إن نيف خيسي إثؤواب نيم نيف جين طنف إيفول خين ني إثموؤوت نيم بيف جين شي إي إبشوى إي نيفيئوي نيم بيف جين هيمسي ساتيك أؤي نام إفيو نيم نيف ماه إسنوتي إمباروسيا إثنيو إيفول خين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ففيما نحن أيضاً نصنع ذكر آلامه المقدسة وقيامته من الأموات وصعوده إلى السموات وجلوسه عن يمينك أيها الآب وظهوره",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "القدس الغريغورى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فإذا يا سيدنا)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نيفيئوي إتئوي إنهوتي اووه إثميه إن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أوأو.تين إير إبروس فير ين ناك إن نيئيتينوك إنذورون إيفول خين نييئينوك كاطا هوب نيفين نيم إتفي هوب نيفين نيم خين هوب نيفين.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الثاني الآتي من السموات المخوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "المملوء مجداً نقرب لك قرابينك من الذي لك على كل حال ومن اجل كل حال وفي كل حال",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "أوأوشت إم إفنوتي خين أوهوتي نيم أو إستيرتير.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "اُ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "سجدوا لله بخوف ورعدة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ٍ",
+      "speaker": "الشماس"
+    }
+  ]
+}

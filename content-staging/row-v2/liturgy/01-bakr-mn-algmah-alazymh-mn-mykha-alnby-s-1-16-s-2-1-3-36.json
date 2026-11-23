@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من ميخا النبي ص 1: 16 ، ص 2: 1-3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b1-co-1",
+          "co": "̀ Ⲡⲱⲟⲩ ̀ ⲛⲧ̀ϣⲉⲣⲓ ̀ ⲛⲥⲓⲱⲛ ϩⲉⲉⲕⲉ ϫⲱ ̀ ⲛⲧⲉϣⲉϥϫⲱ ̀ ⲉϫⲉⲛ ⲛⲟⲩϣⲏⲣⲓ ⲉⲧϫⲏⲛ ⲧⲁϣⲟ ̀ ⲛⲧⲟⲩⲙⲉⲧϧⲏⲣⲁ ̀ ⲛⲑⲉ ̀ ⲛⲧⲁ ⲟⲩⲁⲓⲧⲟⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b1-co-2",
+          "co": "إحلق ي رأسك وإصلع ي نفسك لأجل أولادك اللطفاء، وسعى ترملك كالنسر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b1-co-3",
+          "co": "إب أوأوو إن إت شيري إن سيون هيكيه جو إنتيش إفجو إيچين نو شيري إتچين طاشو إنطو ميت كيرا إنثيه إنطا أوو أيطوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b2-co-1",
+          "co": "ϫⲉ ⲁⲩϥⲓⲧⲟⲩ ⲛⲁⲓ ϧ̀ ⲙⲁⲗⲱⲧⲟⲥ ̀ ⲛⲧⲟⲟⲧⲉ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b2-co-2",
+          "co": "لأن رجالك ذهبوا عنك إلى السب ي .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-mykha-alnby-s-1-16-s-2-1-3-36-b2-co-3",
+          "co": "چيه أڤ فيطو ناي إخمالوطوس إنطوتيه .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "̀ Ⲡⲱⲟⲩ ̀ ⲛⲧ̀ϣⲉⲣⲓ ̀ ⲛⲥⲓⲱⲛ ϩⲉⲉⲕⲉ ϫⲱ ̀ ⲛⲧⲉϣⲉϥϫⲱ ̀ ⲉϫⲉⲛ ⲛⲟⲩϣⲏⲣⲓ ⲉⲧϫⲏⲛ ⲧⲁϣⲟ ̀ ⲛⲧⲟⲩⲙⲉⲧϧⲏⲣⲁ ̀ ⲛⲑⲉ ̀ ⲛⲧⲁ ⲟⲩⲁⲓⲧⲟⲥ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إحلق ي رأسك وإصلع ي نفسك لأجل أولادك اللطفاء، وسعى ترملك كالنسر",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إب أوأوو إن إت شيري إن سيون هيكيه جو إنتيش إفجو إيچين نو شيري إتچين طاشو إنطو ميت كيرا إنثيه إنطا أوو أيطوس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ϫⲉ ⲁⲩϥⲓⲧⲟⲩ ⲛⲁⲓ ϧ̀ ⲙⲁⲗⲱⲧⲟⲥ ̀ ⲛⲧⲟⲟⲧⲉ .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "لأن رجالك ذهبوا عنك إلى السب ي .",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "چيه أڤ فيطو ناي إخمالوطوس إنطوتيه .",
+      "speaker": null
+    }
+  ]
+}

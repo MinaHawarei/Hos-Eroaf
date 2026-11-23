@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-122-118",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 1:22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-122-118-b1-co-1",
+          "co": "ⲁϥϯⲁⲛⲟⲩϯⲧ ϧⲓϫⲉⲛ ⲫ̀ⲙⲱⲟⲩ ⲛ̀ⲧⲉ ⲡⲉ̀ⲙⲧⲟⲛ . ⲁ/ⲗ/",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-122-118-b2-co-1",
+          "co": "على ماء الراحة ربانى Ⲑ هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-122-118-b3-co-1",
+          "co": "أف شانوشت هيجين ﺇف موؤو انتى اب امتونⲐ الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "ⲁϥϯⲁⲛⲟⲩϯⲧ ϧⲓϫⲉⲛ ⲫ̀ⲙⲱⲟⲩ ⲛ̀ⲧⲉ ⲡⲉ̀ⲙⲧⲟⲛ . ⲁ/ⲗ/",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "على ماء الراحة ربانى Ⲑ هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أف شانوشت هيجين ﺇف موؤو انتى اب امتونⲐ الليلويا",
+      "speaker": null
+    }
+  ]
+}

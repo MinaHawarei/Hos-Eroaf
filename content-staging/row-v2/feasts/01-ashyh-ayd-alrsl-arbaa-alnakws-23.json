@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ارباع الناقوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b1-co-1",
+          "co": "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b1-arCo-1",
+          "arCo": "كيريى ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b1-ar-1",
+          "ar": "ياربُ إرحَم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b2-arCo-1",
+          "arCo": "(أموينى مارين)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b2-ar-1",
+          "ar": "أدام",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alrsl-arbaa-alnakws-23-b3-ar-1",
+          "ar": "واطُس (تين أؤوشت)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ياربُ إرحَم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى ليسون",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أدام",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "(أموينى مارين)",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "واطُس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "(تين أؤوشت)",
+      "speaker": null
+    }
+  ]
+}

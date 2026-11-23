@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alslyb-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-184",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و يقولون ما يناسب قديس اليوم، ثم يختمون قائلين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alslyb-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-184-b1-co-1",
+          "co": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁϥⲁ ϯⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-184-b1-arCo-1",
+          "arCo": "إك إسماروؤوت آليثوس: نيم بيك يوت إن آغاثوس: نيم بي إبنيڤما إثؤواب: چى آفشك أك سوتي إممون ناى نان.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alslyb-w-ykwlwn-ma-ynasb-kdys-alywm-thm-ykhtmwn-184-b1-ar-1",
+          "ar": "مبارك أنت بالحقيقة ، مع أبيك الصالح ، والروح القدس ، لأنك صلبت وخلصتنا. إرحمنا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مبارك أنت بالحقيقة ، مع أبيك الصالح ، والروح القدس ، لأنك صلبت وخلصتنا. إرحمنا .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إك إسماروؤوت آليثوس: نيم بيك يوت إن آغاثوس: نيم بي إبنيڤما إثؤواب: چى آفشك أك سوتي إممون ناى نان.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁϥⲁ ϯⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+      "speaker": null
+    }
+  ]
+}

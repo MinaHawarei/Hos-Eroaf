@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-23",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-23-b1-co-1",
+          "co": "و لا احد يعرف الاب الا الابن و من اراد الابن ان يعلن له. تعالوا الي يا جميع المتعبين و الثقيلي الاحمال و انا اريحكم. احملوا نيري عليكم و تعلموا مني لاني وديع و متواضع القلب فتجدوا راحة لنفوسكم. لان نيري هين و حملي خفيف .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-23-b2-ar-1",
+          "ar": "عودة لعشية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "و لا احد يعرف الاب الا الابن و من اراد الابن ان يعلن له.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "تعالوا الي يا جميع المتعبين و الثقيلي الاحمال و انا اريحكم. احملوا نيري عليكم و تعلموا مني لاني وديع و متواضع القلب فتجدوا راحة لنفوسكم.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "لان نيري هين و حملي خفيف",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "عودة لعشية",
+      "speaker": null
+    }
+  ]
+}

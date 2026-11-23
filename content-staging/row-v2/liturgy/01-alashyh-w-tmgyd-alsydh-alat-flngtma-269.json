@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فلنجتمع"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-b1-co-1",
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-b2-co-1",
+          "co": "✝ السلام لك يا عروس القدوس ، السلام لك يا ذات الطهارة ، السلام لك يا مريم يا من صرت قبة ومنارة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-flngtma-269-b3-co-1",
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "آكسيا تي آجيا ماريا تي بارثينوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "✝",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "السلام لك يا عروس القدوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "السلام لك يا ذات الطهارة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "،",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "السلام لك يا مريم يا من صرت قبة ومنارة",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "آكسيا تي آجيا ماريا تي بارثينوس",
+      "speaker": "الشعب"
+    }
+  ]
+}

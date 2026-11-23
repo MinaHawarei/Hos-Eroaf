@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشماس:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b1-ar-1",
+          "ar": "طاس كيفالاس إيمون طو كيريو إكليناتي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b2-ar-1",
+          "ar": "أحنوا رؤوسكم للــــــــــــرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b3-ar-1",
+          "ar": "إينوبيون سو كيريي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b4-ar-1",
+          "ar": "أمامك يا رب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b5-arCo-1",
+          "arCo": "إبروس خومين ثيئوميطافوفو آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b6-ar-1",
+          "ar": "ننصت بخوف الله آمــــــــــــــين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b7-arCo-1",
+          "arCo": "إيريني باسى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ykwl-alshmas-231-b8-ar-1",
+          "ar": "السلام للكل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "طاس كيفالاس إيمون طو كيريو إكليناتي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أحنوا رؤوسكم للــــــــــــرب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إينوبيون سو كيريي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أمامك يا رب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "إبروس خومين ثيئوميطافوفو آمين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ننصت بخوف الله آمــــــــــــــين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باسى",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": "الشماس"
+    }
+  ]
+}

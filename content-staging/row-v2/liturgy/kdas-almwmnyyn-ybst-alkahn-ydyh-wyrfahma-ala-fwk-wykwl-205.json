@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يبسط الكاهن يديه ويرفعهما إلى فوق ويقول"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b1-ar-1",
+          "ar": "نيمين إبشويس إي آكتشي إن نو إبسيشي ما إمطون نوؤو خين بي باراذيسوس إنتي إبؤونوف خين إتخورا إنتي نيئيت أونخ شا إبنيه خين يروساليم إنتي إتفي خين بي ما إيتي إمما ف أنون خين يروساليم إنتي إتفي خين بي ما إيتي إمماف أنون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b2-ar-1",
+          "ar": "أولئك يا رب الذين أخذت نفو س هم نيحهم في فردوس النعيم و في كــــــورة الأحياء إلى الأبد في أورشليم السمائية في ذلك الموضع ونحن أيضا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b3-ar-1",
+          "ar": "ذي هون خانيئتؤوي إنريم إنجويلي إم باي ما آريه إيرون خين بيك ناهتي آريئهموت نان إنتيك هيريني شا إيفول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b4-ar-1",
+          "ar": "الغرباء في هذا العالم إحفظنا في إيمانك وإنعم علينا بسلامك إلى الإنقضاء",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b5-arCo-1",
+          "arCo": "اوس بيرين كي إستي إستين آبو جينيآس يسجي ني آن كي بانطاس طوس إيئوناس طون إيئونون آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b6-arCo-1",
+          "arCo": "هكذا يكون من جيل إلى جيل وإلى دهر الدهور آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ybst-alkahn-ydyh-wyrfahma-ala-fwk-wykwl-205-b6-ar-1",
+          "ar": "كما كان",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "نيمين إبشويس إي آكتشي إن نو إبسيشي ما إمطون نوؤو خين بي باراذيسوس إنتي إبؤونوف خين إتخورا إنتي نيئيت أونخ شا إبنيه خين يروساليم إنتي إتفي خين بي ما إيتي إمما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أنون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "خين يروساليم إنتي إتفي خين بي ما إيتي إمماف أنون",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أولئك يا رب الذين أخذت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "نفو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "هم نيحهم في فردوس النعيم و في كــــــورة الأحياء",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إلى الأبد في",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "أورشليم السمائية",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "في ذلك الموضع ونحن أيضا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ذي هون خانيئتؤوي إنريم إنجويلي إم باي ما آريه إيرون خين بيك ناهتي آريئهموت نان إنتيك هيريني شا إيفول.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "الغرباء في هذا العالم إحفظنا في إيمانك وإنعم علينا بسلامك إلى الإنقضاء",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic_arabized",
+      "text": "اوس بيرين كي إستي إستين آبو جينيآس يسجي ني آن كي بانطاس طوس إيئوناس طون إيئونون آمين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "كما",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "كان",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "coptic_arabized",
+      "text": "هكذا يكون من جيل إلى جيل وإلى دهر الدهور آمين",
+      "speaker": "الشعب"
+    }
+  ]
+}

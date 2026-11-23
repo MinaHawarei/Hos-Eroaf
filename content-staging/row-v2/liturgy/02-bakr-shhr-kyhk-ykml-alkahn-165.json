@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-shhr-kyhk-ykml-alkahn-165",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يكمل الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b1-co-1",
+          "co": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b1-ar-1",
+          "ar": "و اسمعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b1-ar-2",
+          "ar": "صوتيم إيرون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b2-co-1",
+          "co": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲉϩ ⲉ̀ⲣⲟⲛ ⲁⲣⲓⲃⲟⲏ̀ⲑⲓⲛ ⲉ̀ⲣⲟⲛ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b2-ar-1",
+          "ar": "باركنا، واحفظنا، وأعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b2-ar-2",
+          "ar": "إسمو إيرون: آريه إيرون: آري ڤو يثين إيرون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b3-co-1",
+          "co": "Ⲱ̀ⲗⲓ ⲙ̀ⲡⲉⲕϫⲱⲛⲧ ⲉ̀ⲃⲟⲗϩⲁⲣⲟⲛ ϫⲉⲙⲡⲉⲛϣⲓⲛⲓ ϧⲉⲛ ⲡⲉⲕⲟⲩϫⲁⲓ ⲟⲩⲟϩ ϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b3-ar-1",
+          "ar": "وارفع غضبك عنا، وافتقدنا بخلاصك، واغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-shhr-kyhk-ykml-alkahn-165-b3-ar-2",
+          "ar": "أولي إمبيك جونت ايڤول هارون: چيم بين شيني خين بيك اوجاى: أووه كا نين نوڤى نان إيڤول.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و اسمعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "صوتيم إيرون",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "باركنا، واحفظنا، وأعنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إسمو إيرون: آريه إيرون: آري ڤو يثين إيرون.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲉϩ ⲉ̀ⲣⲟⲛ ⲁⲣⲓⲃⲟⲏ̀ⲑⲓⲛ ⲉ̀ⲣⲟⲛ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "وارفع غضبك عنا، وافتقدنا بخلاصك، واغفر لنا خطايانا.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "أولي إمبيك جونت ايڤول هارون: چيم بين شيني خين بيك اوجاى: أووه كا نين نوڤى نان إيڤول.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "Ⲱ̀ⲗⲓ ⲙ̀ⲡⲉⲕϫⲱⲛⲧ ⲉ̀ⲃⲟⲗϩⲁⲣⲟⲛ ϫⲉⲙⲡⲉⲛϣⲓⲛⲓ ϧⲉⲛ ⲡⲉⲕⲟⲩϫⲁⲓ ⲟⲩⲟϩ ϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+      "speaker": "الشعب"
+    }
+  ]
+}

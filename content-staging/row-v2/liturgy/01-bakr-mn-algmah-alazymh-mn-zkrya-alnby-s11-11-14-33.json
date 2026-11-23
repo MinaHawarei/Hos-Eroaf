@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من زكريا النبي ص11: 11-14"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-b1-co-1",
+          "co": "Ⲟⲩⲟϩ ⲁⲩⲉ̀ⲙⲓ ̀ ⲛϫⲉ ⲛⲓϧⲁⲛⲁⲛⲉⲟⲥ : ⲛⲓⲉⲥⲱⲟⲩ ̀ ⲉⲧⲟⲩⲁ̀ⲣⲉϩ ̀ ⲉⲣⲱⲟⲩ : ϫⲉ ⲟⲩⲥⲁϫⲓ ̀ ⲛⲧⲉ Ⲡ̀ϭ ⲟⲓⲥ ⲡⲉ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-b1-co-2",
+          "co": "وعلم الكنعانيون ، الأغنام الت ي يحرسونها، إنها كلمة الرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-mn-zkrya-alnby-s11-11-14-33-b1-co-3",
+          "co": "أووه أڤئيمي إنچيه ني كانانيؤس Ⲑ ني إسوؤو إيطو آريه إيروؤو Ⲑ چيه أوو صاچي إنتيه إبتشويس بيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲟϩ ⲁⲩⲉ̀ⲙⲓ ̀ ⲛϫⲉ ⲛⲓϧⲁⲛⲁⲛⲉⲟⲥ : ⲛⲓⲉⲥⲱⲟⲩ ̀ ⲉⲧⲟⲩⲁ̀ⲣⲉϩ ̀ ⲉⲣⲱⲟⲩ : ϫⲉ ⲟⲩⲥⲁϫⲓ ̀ ⲛⲧⲉ Ⲡ̀ϭ ⲟⲓⲥ ⲡⲉ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "وعلم الكنعانيون ، الأغنام الت ي يحرسونها، إنها كلمة الرب",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أووه أڤئيمي إنچيه ني كانانيؤس Ⲑ ني إسوؤو إيطو آريه إيروؤو Ⲑ چيه أوو صاچي إنتيه إبتشويس بيه",
+      "speaker": null
+    }
+  ]
+}

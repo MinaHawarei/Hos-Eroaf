@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "بدء قداس الكلمة (قداس الموعوظين)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b1-ar-1",
+          "ar": "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية: ثم تبدأ صلوات الأجبية",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b2-arCo-1",
+          "arCo": "(تين أوأوشت)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b2-ar-1",
+          "ar": "لحن البركة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b3-ar-1",
+          "ar": "شيريه ماريا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b4-ar-1",
+          "ar": "السلامُ لمريم الملكة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b5-ar-1",
+          "ar": "ثالثة وسادسة وتاسعة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b6-ar-1",
+          "ar": "ثالثة و سادسة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b7-ar-1",
+          "ar": "فى السبوت و الأحاد:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18-b8-ar-1",
+          "ar": "فى باقى أيام الأسبوع:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يرتدي الكهنة و الشمامسة ملابس الخدمة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(التونية) و يمكن أن تُرتَّل الألحان التالية:",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ثم تبدأ صلوات الأجبية",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لحن البركة",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "(تين أوأوشت)",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "شيريه ماريا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "السلامُ لمريم الملكة",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ثالثة وسادسة وتاسعة",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ثالثة و سادسة",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "فى السبوت و الأحاد:",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "فى باقى أيام الأسبوع:",
+      "speaker": null
+    }
+  ]
+}

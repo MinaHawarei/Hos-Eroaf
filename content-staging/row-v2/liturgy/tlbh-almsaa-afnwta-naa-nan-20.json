@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "tlbh-almsaa-afnwta-naa-nan-20",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "إفنوتى ناى نان"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-afnwta-naa-nan-20-b1-co-1",
+          "co": "Ⲫ̀ⲛⲟⲩϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-afnwta-naa-nan-20-b2-co-1",
+          "co": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-afnwta-naa-nan-20-b3-co-1",
+          "co": "إفنوتى ناى نان ثى شو ناى إيرون أري أو ناى نيمان خين تيك ميت أورو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "tlbh-almsaa-afnwta-naa-nan-20-b4-ar-1",
+          "ar": "كيريليسون 12 مرة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲫ̀ⲛⲟⲩϯ ⲛⲁⲓ ⲛⲁⲛ ⲑⲉϣⲟⲩⲛⲁⲓ ⲉ̀ⲣⲟⲛ ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اللهم إرحمنا قرر لنا رحمة اصنع معنا رحمة فى ملكوتك .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إفنوتى ناى نان ثى شو ناى إيرون أري أو ناى نيمان خين تيك ميت أورو",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "كيريليسون",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "12",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "مرة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "slah-tbryk-almnazl-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-99",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "فى حالة سفر الآب البطريرك يُكمل الكاهن قائلاً"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-99-b1-ar-1",
+          "ar": "هينا إنتيه بخرستوس بيننوتي طاكتو إيروف إم إب أنجيلوس إنتيه تي هيريني أووه إنتيف إير إهموت نان إمبيف چينئي خين أونوف نيڤين نيم نيف إسنيو إم إبنيڤماتيكون بي باطريارشيس إن أت أنطيوكيا مارإغناطيوس (. . ) نيم بي باطر يارشيس إن إيريتريا آبونا (..)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "slah-tbryk-almnazl-fa-halh-sfr-alab-albtryrk-ykml-alkahn-ka-99-b2-ar-1",
+          "ar": "لكى ي حيطه المسيح إلهنا بملاك السلامة و ت نعم لنا بقدومه بكل فرح أخويه الروحيين مارإغناطيوس (..) بطريرك أنطاكيه، وأبونا ( . .) بطريرك إريتريا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هينا إنتيه بخرستوس بيننوتي طاكتو إيروف إم إب أنجيلوس إنتيه تي هيريني أووه إنتيف إير إهموت نان إمبيف چينئي خين أونوف نيڤين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نيم نيف إسنيو إم إبنيڤماتيكون بي باطريارشيس إن أت أنطيوكيا مارإغناطيوس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "(.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": ") نيم بي باطر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "يارشيس إن إيريتريا آبونا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "(..)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "لكى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "حيطه المسيح إلهنا بملاك السلامة و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "نعم لنا بقدومه بكل فرح",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "أخويه الروحيين مارإغناطيوس (..) بطريرك أنطاكيه، وأبونا (",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": ".) بطريرك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إريتريا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-50",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-w-almgd-llh-dayma-50-b1-ar-1",
+          "ar": "يكون لسدوم في ذلك اليوم حالة أكثر احتمالاً مما لتلك المدينة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يكون لسدوم في ذلك اليوم حالة أكثر احتمالاً مما لتلك المدينة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-yrd-alshab-kayla-51",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب قائلاً"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-yrd-alshab-kayla-51-b1-co-1",
+          "co": "Ⲇ ⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ̀ ⲁⲅⲓⲱ ̀ Ⲡⲛⲉⲩⲙⲁⲧⲓ : ⲕⲉ ⲛⲩⲛ ⲕⲉ ̀ ⲁⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ̀ ⲉⲱ̀ⲛⲁⲥ ⲧⲱⲛ ̀ ⲉⲱ̀ⲛⲱⲛ : ⲁⲙⲏⲛ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-yrd-alshab-kayla-51-b1-co-2",
+          "co": "المجد للآب والإبن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين هلليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-yrd-alshab-kayla-51-b1-co-3",
+          "co": "ذو كسابتري كى إيّوكى أجيو إبني ماتي كى نين كى آ إي كى إسطوس إى اوناس طون إى اونون آمين . الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-yrd-alshab-kayla-51-b1-ar-1",
+          "ar": "ڤ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ڤ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "Ⲇ ⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ̀ ⲁⲅⲓⲱ ̀ Ⲡⲛⲉⲩⲙⲁⲧⲓ : ⲕⲉ ⲛⲩⲛ ⲕⲉ ̀ ⲁⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ̀ ⲉⲱ̀ⲛⲁⲥ ⲧⲱⲛ ̀ ⲉⲱ̀ⲛⲱⲛ : ⲁⲙⲏⲛ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "المجد للآب والإبن والروح القدس الآن وكل أوان وإلى دهر الدهور آمين هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "ذو كسابتري كى إيّوكى أجيو إبني ماتي كى نين كى آ إي كى إسطوس إى اوناس طون إى اونون آمين . الليلويا",
+      "speaker": null
+    }
+  ]
+}

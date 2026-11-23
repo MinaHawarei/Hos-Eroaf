@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-mkdmh-albwls-kbtya-blhn-altgnyz-49",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة البولس قبطياً بلحن التجنيز"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": "مقدمة البولس قبطياً بلحن التجنيز",
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mkdmh-albwls-kbtya-blhn-altgnyz-49-b1-co-1",
+          "co": "Ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ ⲉ̀ⲧⲁⲩⲉⲛⲕⲟⲩⲧ: ⲁⲩⲉⲙⲧⲟⲛ ⲙ̀ⲙⲱⲟⲩ ϧⲉⲛ ⲫ̀ⲛⲁϩϯ ⲙ̀Ⲡ̅ϧ̅ⲥ: Ⲡ̀̅ⲟ̅ⲥ ⲙⲁⲙ̀ⲧⲟⲛ ⲛ̀ⲛⲟⲩ'ⲩϧⲏ ⲧⲏⲣⲟⲩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mkdmh-albwls-kbtya-blhn-altgnyz-49-b1-ar-1",
+          "ar": "من أجل قيامة الأموات ، الذين رقدوا و تنيحوا فى الإيمان ب المسيح ، يارب نيح نفوسهم اجمعين .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-mkdmh-albwls-kbtya-blhn-altgnyz-49-b1-ar-2",
+          "ar": "إثفى تى آناستاسيس إنتى نى ريف موؤت نى إيتاف إنكوت : أف أيمتون أم مؤوو خين إفناهتى إم بى إخرستوس: إبشويس ما إمتون إن نو إبسيشى تيرو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "من أجل قيامة الأموات ، الذين رقدوا و تنيحوا فى الإيمان ب المسيح ، يارب نيح نفوسهم اجمعين .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إثفى تى آناستاسيس إنتى نى ريف موؤت نى إيتاف إنكوت : أف أيمتون أم مؤوو خين إفناهتى إم بى إخرستوس: إبشويس ما إمتون إن نو إبسيشى تيرو .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ ⲉ̀ⲧⲁⲩⲉⲛⲕⲟⲩⲧ: ⲁⲩⲉⲙⲧⲟⲛ ⲙ̀ⲙⲱⲟⲩ ϧⲉⲛ ⲫ̀ⲛⲁϩϯ ⲙ̀Ⲡ̅ϧ̅ⲥ: Ⲡ̀̅ⲟ̅ⲥ ⲙⲁⲙ̀ⲧⲟⲛ ⲛ̀ⲛⲟⲩ'ⲩϧⲏ ⲧⲏⲣⲟⲩ.",
+      "speaker": null
+    }
+  ]
+}

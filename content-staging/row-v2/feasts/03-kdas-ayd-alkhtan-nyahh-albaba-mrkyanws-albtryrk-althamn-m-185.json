@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نياحة البابا مركيانوس البطريرك الثامن من بطاركة الكرازة المرقسية"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185-b1-arCo-1",
+          "arCo": "بركة صلواته فلتكن معنا. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-nyahh-albaba-mrkyanws-albtryrk-althamn-m-185-b1-ar-1",
+          "ar": "وبعد أن أقام على الكرسي عشر سنوات وشهرين تنيَّح بسلام ودُفن بالكنيسة المرقسية بالإسكندرية.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وبعد أن أقام على الكرسي عشر سنوات وشهرين تنيَّح بسلام ودُفن بالكنيسة المرقسية بالإسكندرية.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواته فلتكن معنا. آمين.",
+      "speaker": "الشعب"
+    }
+  ]
+}

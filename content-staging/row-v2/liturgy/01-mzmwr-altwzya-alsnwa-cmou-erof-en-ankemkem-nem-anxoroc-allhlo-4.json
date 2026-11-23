@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "~Cmou `erof 'en \\ankemkem  nem \\anxoroc> Allhloui`a."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b1-co-1",
+          "co": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲉⲙⲕⲉⲙ ⲛⲉⲙ ϧⲁⲛⲝⲟⲣⲟϣ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b2-co-1",
+          "co": "سبحوه بدفوف وصفوف. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b3-co-1",
+          "co": "إزمو إيروف خين هان كيم كيم نيم هان خوروس الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b4-co-1",
+          "co": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲁⲡ ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b5-co-1",
+          "co": "سبحوه بأوتار وأرغن. هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-mzmwr-altwzya-alsnwa-cmou-erof-en-ankemkem-nem-anxoroc-allhlo-4-b6-co-1",
+          "co": "ازمو ايروف خين هان كاب نيم او اورغانون. الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲉⲙⲕⲉⲙ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ⲛⲉⲙ ϧⲁⲛⲝⲟⲣⲟϣ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "سبحوه بدفوف وصفوف. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "إزمو إيروف خين هان كيم كيم نيم هان خوروس الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "✝Ϣⲙⲟⲩ ⲉ̀ⲣⲟϥ 'ⲉⲛ ϧⲁⲛⲕⲁⲡ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ: Ⲁⲗⲗⲍⲗⲟⲩⲓⲁ̀.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "سبحوه بأوتار وأرغن. هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "ازمو ايروف خين هان كاب نيم او اورغانون. الليلويا.",
+      "speaker": null
+    }
+  ]
+}

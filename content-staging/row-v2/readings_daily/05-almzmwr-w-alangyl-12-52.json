@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-almzmwr-w-alangyl-12-52",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "12"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b2-co-1",
+          "co": "الرب يُعطى كلمة للمُبشرين . بقوة عظيمة . ملك القوات هو المحبوب . و فى بهاء بيت الحبيب أُقسِّم الغنائم .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b3-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b4-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b5-ar-1",
+          "ar": "و بعد هذا خرج يسوع فنظر عشاراً أسمه لاوى جالساً عند مكان الجباية فقال له أتبعنى . فترك كل شىء و قام و تبعه . و صنع له لاوى وليمة عظيمة فى بيته . و كان جمع عظيم من العشارين و آخرين متكئين معهم . فتذمَّر الفريسيون والكتبة على",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b6-ar-1",
+          "ar": "تلاميذه قائلين لماذا تأكلون و تشربون مع العشارين و الخطاة . فأجاب يسوع و قال لهم لا يحتاج الأقوياء إلى طبيب بل المرضى لأنى لم آتِ لأدعوا الأبرار بل الخطاةَ إلى التوبة .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b7-ar-1",
+          "ar": "والمجد لله دائماً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-almzmwr-w-alangyl-12-52-b8-ar-1",
+          "ar": "عودة للقداس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "الرب يُعطى كلمة للمُبشرين . بقوة عظيمة . ملك القوات هو المحبوب . و فى بهاء بيت الحبيب أُقسِّم الغنائم .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "و بعد هذا خرج يسوع فنظر عشاراً أسمه لاوى جالساً عند مكان الجباية فقال له أتبعنى . فترك كل شىء و قام و تبعه . و صنع له لاوى وليمة عظيمة فى بيته . و كان جمع عظيم من العشارين و آخرين متكئين معهم . فتذمَّر الفريسيون والكتبة على",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "تلاميذه قائلين لماذا تأكلون و تشربون مع العشارين و الخطاة . فأجاب يسوع و قال لهم لا يحتاج الأقوياء إلى طبيب بل المرضى لأنى لم آتِ لأدعوا الأبرار بل الخطاةَ إلى التوبة .",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "والمجد لله دائماً",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "عودة للقداس",
+      "speaker": null
+    }
+  ]
+}

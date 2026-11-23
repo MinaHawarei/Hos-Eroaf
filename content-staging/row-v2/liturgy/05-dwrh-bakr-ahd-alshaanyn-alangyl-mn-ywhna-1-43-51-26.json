@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من يوحنا 1: 43 – 51"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26-b1-co-1",
+          "co": "فصلً من بشارةِ معلمنا يوحنا البشير التلميذ الطاهر بركاته على جميعنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-dwrh-bakr-ahd-alshaanyn-alangyl-mn-ywhna-1-43-51-26-b2-ar-1",
+          "ar": "وللغد أراد أن يخرج إلى الجليل فوجد فيلبس وقال له يسوع اتبعني. وفيلبس كان من بيت صيدا من مدينة اندراوس وبطرس. وفيلبس وجد نثنائيل وقال له: الذي كتب موسى من أجله في الناموس والأنبياء وجدناه وهو يسوع ابن يوسف الذي من الناصرة. فقال له نثنائيل هل يمكن أن يخرج من  الناصرة شيء صلاح فقال له فيلبس تعال وانظر.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فصلً من بشارةِ معلمنا يوحنا البشير التلميذ الطاهر بركاته على جميعنا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وللغد أراد أن يخرج إلى الجليل فوجد فيلبس وقال له يسوع اتبعني. وفيلبس كان من بيت صيدا من مدينة اندراوس وبطرس. وفيلبس وجد نثنائيل وقال له: الذي كتب موسى من أجله في الناموس والأنبياء وجدناه وهو يسوع ابن يوسف الذي من الناصرة. فقال له نثنائيل هل يمكن أن يخرج من  الناصرة شيء صلاح فقال له فيلبس تعال وانظر.",
+      "speaker": null
+    }
+  ]
+}

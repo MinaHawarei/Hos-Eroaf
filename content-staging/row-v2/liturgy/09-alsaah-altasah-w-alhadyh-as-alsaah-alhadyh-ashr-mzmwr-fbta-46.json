@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر-مزمور فبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b1-co-1",
+          "co": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b2-co-1",
+          "co": "مزمور لداود",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b3-co-1",
+          "co": "ابسالموس تو داڤيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b4-co-1",
+          "co": "✝Ⲉⲃⲟⲗ 'ⲉⲛ ⲣⲱⲟⲩ ⲛ̀ϧⲁⲛⲕⲟⲩϫⲓ ⲛ̀ⲁⲗⲱⲟⲩⲓ ⲛⲉⲙ ⲛⲍⲉϧⲟⲩⲉⲙⲥⲓ ⲁⲕϣⲉⲃⲧⲉ ⲡⲓϣ̀ⲙⲟⲩ :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b5-co-1",
+          "co": "من أفواه الاطفال والرضعان هيأت سبحاً.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-alsaah-alhadyh-ashr-mzmwr-fbta-46-b6-co-1",
+          "co": "إيفول خين روأوو إنهان كووجى إنألواوى نيم نى إثؤو ا ي ه متشى أكسيبته بى إسموو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲍⲁⲗⲙⲟϣ ⲧⲱ Ⲇⲁⲩⲓⲇ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "مزمور لداود",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ابسالموس تو",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "داڤيد",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "✝Ⲉⲃⲟⲗ 'ⲉⲛ ⲣⲱⲟⲩ ⲛ̀ϧⲁⲛⲕⲟⲩϫⲓ ⲛ̀ⲁⲗⲱⲟⲩⲓ ⲛⲉⲙ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "ⲛⲍⲉϧⲟⲩⲉⲙⲥⲓ ⲁⲕϣⲉⲃⲧⲉ ⲡⲓϣ̀ⲙⲟⲩ :",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "من أفواه الاطفال والرضعان هيأت سبحاً.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "إيفول خين روأوو إنهان كووجى إنألواوى نيم نى إثؤو",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "ه",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "متشى أكسيبته بى إسموو",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": ".",
+      "speaker": null
+    }
+  ]
+}

@@ -85,12 +85,29 @@ export interface LiturgicalLine {
   speaker?: string | null;
 }
 
-export interface LiturgicalContentBlock {
+export interface LegacyLiturgicalContentBlock {
   speaker?: string | null;
   text_ar: string[];
   text_co: string[];
   text_ar_co: string[];
 }
+
+/** One source line, with each language explicitly attached to that row. */
+export interface LiturgicalRow {
+  id: string;
+  co?: string;
+  arCo?: string;
+  ar?: string;
+  role?: 'priest' | 'people' | 'deacon' | string;
+  flags?: string[];
+}
+
+export interface LiturgicalContentBlock {
+  speaker?: string | null;
+  rows: LiturgicalRow[];
+}
+
+export type AnyLiturgicalContentBlock = LiturgicalContentBlock | LegacyLiturgicalContentBlock;
 
 export interface LiturgicalTitles {
   ar?: string;
@@ -110,7 +127,7 @@ export interface LiturgicalUnitJSON {
   intonation?: string | null;
   conclusion?: string | null;
   has_coptic: boolean;
-  content: LiturgicalContentBlock[];
+  content: AnyLiturgicalContentBlock[];
   lines: LiturgicalLine[];
 }
 

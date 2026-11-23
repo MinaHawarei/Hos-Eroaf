@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "السنكسار 24 بشنس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-b1-ar-1",
+          "ar": "مجىء العائلة المقدسة الى مصر نياحة حبقوق النبي إستشهاد الراهب القديس بشنونة المقاري",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-b2-ar-1",
+          "ar": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-dkhwl-almsyh-ard-msr-alsnksar-24-bshns-177-b3-ar-1",
+          "ar": "المحير (أبنشويس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مجىء العائلة المقدسة الى مصر",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نياحة حبقوق النبي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إستشهاد الراهب القديس بشنونة المقاري",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الألحان التى تُرَتَّل بعد السنكسار للتمجيد",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "المحير",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(أبنشويس)",
+      "speaker": null
+    }
+  ]
+}

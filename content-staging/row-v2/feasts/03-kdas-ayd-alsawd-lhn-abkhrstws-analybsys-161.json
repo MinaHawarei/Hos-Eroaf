@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-lhn-abkhrstws-analybsys-161",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن آبخرستوس آناليبسيس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-abkhrstws-analybsys-161-b1-co-1",
+          "co": "Ⲁ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ̀ ⲁⲛⲉⲗⲩⲙ'ⲩⲥ ⲧⲟⲛ ⲟⲩⲣⲁⲛⲟⲛ : ⲉⲝⲁⲡⲉⲥⲧⲓⲗⲉ Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ ⲧⲟ ̀ Ⲡⲛⲉⲩⲙⲁ ⲧⲟ ̀ ⲁⲅⲓⲟⲛ : ⲍⲱⲏⲛ ϧ ⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ ̀ ⲉⲡⲓⲧⲱⲛ ' ⲩϧⲱⲛ ̀ ⲏⲙⲱⲛ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-abkhrstws-analybsys-161-b1-ar-1",
+          "ar": "المسيح صعد إلى السماء، وأرسل المعزي الروح القدس، وأنعم لنفوسنا بالحياة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-lhn-abkhrstws-analybsys-161-b1-ar-2",
+          "ar": "آ بي خريستوس آناليم بسيس إسطون أوورانون: إكصا بيستيليه باراكليطون طو بني ڤ ما طو آجيون: زوئين خاري سامينوس إيه بيطون بسيخون إيمون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المسيح صعد إلى السماء، وأرسل المعزي الروح القدس، وأنعم لنفوسنا بالحياة.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "آ بي خريستوس آناليم بسيس إسطون أوورانون: إكصا بيستيليه باراكليطون طو بني ڤ ما طو آجيون: زوئين خاري سامينوس إيه بيطون بسيخون إيمون.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁ Ⲡⲓϧ̀ ⲣⲓⲥⲧⲟⲥ ̀ ⲁⲛⲉⲗⲩⲙ'ⲩⲥ ⲧⲟⲛ ⲟⲩⲣⲁⲛⲟⲛ : ⲉⲝⲁⲡⲉⲥⲧⲓⲗⲉ Ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ ⲧⲟ ̀ Ⲡⲛⲉⲩⲙⲁ ⲧⲟ ̀ ⲁⲅⲓⲟⲛ : ⲍⲱⲏⲛ ϧ ⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ ̀ ⲉⲡⲓⲧⲱⲛ ' ⲩϧⲱⲛ ̀ ⲏⲙⲱⲛ .",
+      "speaker": null
+    }
+  ]
+}

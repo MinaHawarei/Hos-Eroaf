@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "استشهاد الأربعة أراخنة بإسنا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-b1-ar-1",
+          "ar": "وفيه أيضاً من سنة 19 للشهداء ( 303م )، استشهد الأربعة أراخنة بإسنا، ففي عودة الوالي إريانوس إلى إسنا للمرة الثانية، قابله الأربعة أراخنة أوسافيوس وسامان وهرواج وباخوش، وقد كانوا من رؤساء إسنا وكتّابها والمشرفين على أمورها، وكانوا يعطون الفقراء والمساكين ويعولون الأرامل والأيتام، فوقفوا أمام الوالي معترفين بإيمانهم بالسيد المسيح غير مبالين بالتهديد والتعذيب، فأمر الوالي بتعذيبهم عذاباً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-b2-arCo-1",
+          "arCo": "بركة صلواتهم فلتكن معنا آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alkhtan-astshhad-alarbah-arakhnh-basna-183-b2-ar-1",
+          "ar": "وحشياً فلم يتزعزعوا عن إيمانهم. أخيراً أمر الوالي بقطع رؤوسهم فنالوا أكاليل الشهادة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وفيه أيضاً من سنة 19 للشهداء ( 303م )، استشهد الأربعة أراخنة بإسنا، ففي عودة الوالي إريانوس إلى إسنا للمرة الثانية، قابله الأربعة أراخنة أوسافيوس وسامان وهرواج وباخوش، وقد كانوا من رؤساء إسنا وكتّابها والمشرفين على أمورها، وكانوا يعطون الفقراء والمساكين ويعولون الأرامل والأيتام، فوقفوا أمام الوالي معترفين بإيمانهم بالسيد المسيح غير مبالين بالتهديد والتعذيب، فأمر الوالي بتعذيبهم عذاباً",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وحشياً فلم يتزعزعوا عن إيمانهم. أخيراً أمر الوالي بقطع رؤوسهم فنالوا أكاليل الشهادة.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بركة صلواتهم فلتكن معنا آمين.",
+      "speaker": null
+    }
+  ]
+}

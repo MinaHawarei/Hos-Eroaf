@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-swm-nynwa-htha-alrba-labaa-albryh-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع لآباء البرية"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-swm-nynwa-htha-alrba-labaa-albryh-32-b1-co-1",
+          "co": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ̀ ⲡϧⲟⲣⲟⲥ ̀ ⲛⲧⲉ ⲛⲓⲥⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ : ⲛⲉⲙ ⲛⲓ ⲑ̀ ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-htha-alrba-labaa-albryh-32-b1-ar-1",
+          "ar": "بركة صفوف لباس الصليب و الأبرار و الصديقون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-swm-nynwa-htha-alrba-labaa-albryh-32-b1-ar-2",
+          "ar": "إيريه بي إسمو إنتيه إبخوروس إنتيه ني سطا ڤروفوروس : نيم ني إثمي نيم ني ذيكيئوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة صفوف لباس الصليب و الأبرار و الصديقون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إنتيه إبخوروس إنتيه ني سطا ڤروفوروس : نيم ني إثمي نيم ني ذيكيئوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ̀ ⲡϧⲟⲣⲟⲥ ̀ ⲛⲧⲉ ⲛⲓⲥⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ : ⲛⲉⲙ ⲛⲓ ⲑ̀ ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ .",
+      "speaker": null
+    }
+  ]
+}

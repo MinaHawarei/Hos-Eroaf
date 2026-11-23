@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "عظة لأبينا القديس أنبا يوحنا فم الذهب"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-b1-co-1",
+          "co": "هذا هو يوم التقدم الى المائدة الرهيبة، فلنتقدم كلنا اليها بطهارة ولا يكن أحدنا شريراً مثل يهوذا، لأنه مكتوب لما تناول الخبز دخله الشيطان فسلّم رب المجد، وليفحص كل واحد، منا ذاته قبل أن يتقدم إلى جسد ودم المسيح لكى لا يكن لـه دينونة، لأنه ليس إنسان الذى يناول الخبز والدم  ولكن هو المسيح الذى صلب عنا، وهو القائم على هذة المائدة بسر. هذا الذى لـه القوة  والنعمة يقول Ⲑ  هذا هو جسدى. وكما أن الكلمة التى نطق بها مرة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-b2-co-1",
+          "co": "واحدة منذ البدء قائلاًⲐ أكثروا وأنموا وإملأوا الأرض هى دائمة فى كل حين تفعل فى طبيعتنا زيادة التناسل ، كذلك الكلمة التى قالها المسيح على تلك المائدة الباقية فى الكنائس إلى هذا اليوم وإلى مجيئه مكلمة كل عمل الذبيحة.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-khmys-alahd-azh-labyna-alkdys-anba-ywhna-fm-althhb-30-b3-arCo-1",
+          "arCo": "فلنختم عظة أبينا القديس الأنبا يوحنا فم الذهب الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "هذا هو يوم التقدم الى المائدة الرهيبة، فلنتقدم كلنا اليها بطهارة ولا يكن أحدنا شريراً مثل يهوذا، لأنه مكتوب لما تناول الخبز دخله الشيطان فسلّم رب المجد، وليفحص كل واحد، منا ذاته قبل أن يتقدم إلى جسد ودم المسيح لكى لا يكن لـه دينونة، لأنه ليس إنسان الذى يناول الخبز والدم  ولكن هو المسيح الذى صلب عنا، وهو القائم على هذة المائدة بسر. هذا الذى لـه القوة  والنعمة يقول Ⲑ  هذا هو جسدى. وكما أن الكلمة التى نطق بها مرة",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "واحدة منذ البدء قائلاًⲐ أكثروا وأنموا وإملأوا الأرض هى دائمة فى كل حين تفعل فى طبيعتنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "زيادة التناسل ، كذلك الكلمة التى قالها المسيح على تلك المائدة الباقية فى الكنائس إلى هذا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "اليوم وإلى مجيئه مكلمة كل عمل الذبيحة.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "فلنختم عظة أبينا القديس الأنبا يوحنا فم الذهب الذى أنار عقولنا وعيون قلوبنا بإسم الآب والإبن والروح القدس الإله الواحد آمين.",
+      "speaker": null
+    }
+  ]
+}

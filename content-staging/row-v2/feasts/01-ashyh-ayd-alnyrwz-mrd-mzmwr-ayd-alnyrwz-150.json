@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-mrd-mzmwr-ayd-alnyrwz-150",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد النيروز"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mrd-mzmwr-ayd-alnyrwz-150-b1-co-1",
+          "co": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: ̀ ⲥⲙⲟⲩ ̀ ⲉⲡⲓ ϧ̀ ⲗⲟⲙ ̀ ⲛⲧⲉ ϯ ⲣⲟⲙⲡⲓ : ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧ ϧ̀ ⲣⲏⲥⲧⲟⲥ Ⲡ̀̅ⲟ̅ⲥ: ⲛⲓⲁ̀ⲣⲱⲟⲩ ⲛⲉⲙ ⲛⲓⲙⲟⲩⲙⲓ : ⲛⲉⲙ ⲛⲓⲥⲓ ϯ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mrd-mzmwr-ayd-alnyrwz-150-b1-arCo-1",
+          "arCo": "الليلويا الليلويا نيم ني سيتي نيم ني كاربوس. الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mrd-mzmwr-ayd-alnyrwz-150-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، بارك إكليل هذه السنة ، بصلاحك يا رب ، الأنهار والينابيع والزروع والأثمار ، هلليلويا، هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-mrd-mzmwr-ayd-alnyrwz-150-b1-ar-2",
+          "ar": ": إسمو إيه بي إكلوم انتيه تي رومبي : هيتين تيك ميت إخريستوس إبشويس : ني ياروؤ نيم ني مومي :",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، بارك إكليل هذه السنة ، بصلاحك يا رب ، الأنهار والينابيع والزروع والأثمار ، هلليلويا، هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ": إسمو إيه بي إكلوم انتيه تي رومبي : هيتين تيك ميت إخريستوس إبشويس : ني ياروؤ نيم ني مومي :",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا نيم ني سيتي نيم ني كاربوس. الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ: ̀ ⲥⲙⲟⲩ ̀ ⲉⲡⲓ ϧ̀ ⲗⲟⲙ ̀ ⲛⲧⲉ ϯ ⲣⲟⲙⲡⲓ : ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧ ϧ̀ ⲣⲏⲥⲧⲟⲥ Ⲡ̀̅ⲟ̅ⲥ: ⲛⲓⲁ̀ⲣⲱⲟⲩ ⲛⲉⲙ ⲛⲓⲙⲟⲩⲙⲓ : ⲛⲉⲙ ⲛⲓⲥⲓ ϯ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ . Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

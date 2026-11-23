@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-bakr-ayd-alghtas-almgyd-khtam-alslah-245",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ختام الصلاة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-bakr-ayd-alghtas-almgyd-khtam-alslah-245-b1-co-1",
+          "co": "Ⲁⲙⲏⲛ ⲁ̅ⲗ: Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ. Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-bakr-ayd-alghtas-almgyd-khtam-alslah-245-b1-arCo-1",
+          "arCo": "آمين الليلويا المجد للآب والابن والروح القدس. الآن وكل اوان والى دهر الدهور. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-bakr-ayd-alghtas-almgyd-khtam-alslah-245-b1-arCo-2",
+          "arCo": "آمين الليلويا ذوكسابترى كيه إيو كيه أجيو إبنفماتى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "05-bakr-ayd-alghtas-almgyd-khtam-alslah-245-b1-ar-1",
+          "ar": ": كيه نيه كيه آ إى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": ": كيه نيه كيه آ إى كيه إسطوس إيه أوناس طون إيه أونون أمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا المجد للآب والابن والروح القدس. الآن وكل اوان والى دهر الدهور. آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "آمين الليلويا ذوكسابترى كيه إيو كيه أجيو إبنفماتى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲁⲙⲏⲛ ⲁ̅ⲗ: Ⲇⲟⲍⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ. Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱⲛ̀ⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    }
+  ]
+}

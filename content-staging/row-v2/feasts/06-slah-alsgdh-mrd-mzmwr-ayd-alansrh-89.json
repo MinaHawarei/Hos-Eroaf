@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد مزمور عيد العنصرة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-b1-co-1",
+          "co": "̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ. Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏⲓ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-b1-arCo-1",
+          "arCo": "الليلويا الليلويا الليلويا الليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-b1-ar-1",
+          "ar": "هلليلويا هلليلويا، المسيح قام ثم صعد، وأرسل لنا البارقليط، روح الحق، هلليلويا هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-mrd-mzmwr-ayd-alansrh-89-b1-ar-2",
+          "ar": ": بى اخرستوس أفطونف أووه أفشيناف : أف أوأورب نان إمبى باراكليتون : بي إبنفما إنتى تي ميثمي .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا هلليلويا، المسيح قام ثم صعد، وأرسل لنا البارقليط، روح الحق، هلليلويا هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ": بى اخرستوس أفطونف أووه أفشيناف : أف أوأورب نان إمبى باراكليتون : بي إبنفما إنتى تي ميثمي .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا الليلويا الليلويا الليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ. Ⲡⲓϧ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏⲓ. ̅Ⲁ̅ⲗ ̅ⲁ̅ⲗ.",
+      "speaker": null
+    }
+  ]
+}

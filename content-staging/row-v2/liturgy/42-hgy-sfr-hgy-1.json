@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "42-hgy-sfr-hgy-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "سفر حجي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "42-hgy-sfr-hgy-1-b1-ar-1",
+          "ar": "1",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "42-hgy-sfr-hgy-1-b2-ar-1",
+          "ar": "2",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "1",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "2",
+      "speaker": null
+    }
+  ]
+}

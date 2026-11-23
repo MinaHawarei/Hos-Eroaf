@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "ouo\\ etaucon\\f auolf ouo\\ authif `mpilatoc pi\\hgemwn"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84-b1-co-1",
+          "co": "أووه إيطاف سونهف أف أولف أووه أف تيف إم بيلاطوس بى هيجيمون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84-b2-ar-1",
+          "ar": "ف أ وثقوة و أ خذوة و أ سلموة إ لى بيلاطس الوالى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84-b3-co-1",
+          "co": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84-b3-co-2",
+          "co": "أسجدوا للإنجيل المقدس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "01-bakr-mn-algmah-alazymh-ouo-etauconf-auolf-ouo-authif-mpilatoc-p-84-b3-co-3",
+          "co": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "أووه إيطاف سونهف أف أولف أووه أف تيف إم بيلاطوس بى هيجيمون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وثقوة و",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "خذوة و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "سلموة",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "لى بيلاطس الوالى.",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "أسجدوا للإنجيل المقدس",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مديح لصوم نينوى (الصوم الصوم للنفس ثبات)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-b1-ar-1",
+          "ar": "قطعة بى ماى رومى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-b2-ar-1",
+          "ar": "لحن يونا بى ابروفيتيس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-b3-ar-1",
+          "ar": "الختام (صوماتوس)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-twzya-swm-nynwa-mdyh-lswm-nynwa-alswm-alswm-llnfs-thbat-24-b4-ar-1",
+          "ar": "ألحان التمجيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قطعة بى ماى رومى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "لحن يونا بى ابروفيتيس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(صوماتوس)",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ألحان التمجيد",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kdas-ayam-alswm-alkbyr-anthw-ta-ta-shwra-fa-ayam-alswm-almkds-82",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنثو تى تى شورى (فى أيام الصوم المقدس)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-anthw-ta-ta-shwra-fa-ayam-alswm-almkds-82-b1-ar-1",
+          "ar": "تين اواوشت",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-anthw-ta-ta-shwra-fa-ayam-alswm-almkds-82-b2-co-1",
+          "co": "Ⲛⲑⲟ ⲧⲉ ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ̀ ⲛⲕⲁⲑⲁⲣⲟⲥ : ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓϫⲉⲃⲥ ⲛ̀ϧ̀ ⲣⲱⲙ ⲉⲧⲥ̀ⲙⲁⲣⲱⲟ̀ⲩⲧ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-anthw-ta-ta-shwra-fa-ayam-alswm-almkds-82-b2-ar-1",
+          "ar": "أنت هي المجمرة الذهب النقي ، الحاملة جمر النار المبارك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-kdas-ayam-alswm-alkbyr-anthw-ta-ta-shwra-fa-ayam-alswm-almkds-82-b2-ar-2",
+          "ar": "إنثو تيه تى شورى إن نوب إن كاثاروس : إتفاى خا بى چيبس إن إكروم إت إسماروؤوت.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تين اواوشت",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أنت هي المجمرة الذهب النقي ، الحاملة جمر النار المبارك.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إنثو تيه تى شورى إن نوب إن كاثاروس : إتفاى خا بى چيبس إن إكروم إت إسماروؤوت.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲛⲑⲟ ⲧⲉ ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ̀ ⲛⲕⲁⲑⲁⲣⲟⲥ : ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓϫⲉⲃⲥ ⲛ̀ϧ̀ ⲣⲱⲙ ⲉⲧⲥ̀ⲙⲁⲣⲱⲟ̀ⲩⲧ",
+      "speaker": null
+    }
+  ]
+}

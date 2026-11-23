@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 87: 3 ومز 43: 19 ، 22"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-b1-ar-1",
+          "ar": "صرت مثل إنسان ليس له معين. صرت حرًا بين الأموات استيقظ يا رب لماذا تنام. قم ولا تقصنا عنك إلى الانقضاء. قم يا رب أعنا وإنقذنا من أجل إسمك القدوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-tsbhh-wbakr-sbt-alnwr-almzmwr-87-3-wmz-43-19-22-565-b2-ar-1",
+          "ar": "حينئذ امتلأ فمنا فرحًا ولساننا تهليلًا، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم. أكثر الرب الصنيع معنا فصرنا فرحين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "صرت مثل إنسان ليس له معين. صرت حرًا بين الأموات استيقظ يا رب لماذا تنام. قم ولا تقصنا عنك إلى الانقضاء. قم يا رب أعنا وإنقذنا من أجل إسمك القدوس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "حينئذ امتلأ فمنا فرحًا ولساننا تهليلًا، حينئذ يقال في الأمم أن الرب قد عظم الصنيع معهم. أكثر الرب الصنيع معنا فصرنا فرحين.",
+      "speaker": null
+    }
+  ]
+}

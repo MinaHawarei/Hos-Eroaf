@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-alsawd-w-fa-hdwr-alab-alaskf-ykal-165",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "و فى حضور الآب الأسقف يقال:"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-alsawd-w-fa-hdwr-alab-alaskf-ykal-165-b1-co-1",
+          "co": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲙ̀ⲡⲉⲛⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲧ ⲁⲃⲃⲁ (...).",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-w-fa-hdwr-alab-alaskf-ykal-165-b1-ar-1",
+          "ar": "(إيريه بي إسمو إمبين إيبيسكوبوس) 2 : إنيوت إتطايوت أڤا (...).",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-alsawd-w-fa-hdwr-alab-alaskf-ykal-165-b1-ar-2",
+          "ar": "(بركة أسقفنا) ٢ ، الآب المكرم أنبا (...).",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "(إيريه بي إسمو إمبين إيبيسكوبوس) 2 : إنيوت إتطايوت أڤا (...).",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(بركة أسقفنا) ٢ ، الآب المكرم أنبا (...).",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲙ̀ⲡⲉⲛⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲧ ⲁⲃⲃⲁ (...).",
+      "speaker": null
+    }
+  ]
+}

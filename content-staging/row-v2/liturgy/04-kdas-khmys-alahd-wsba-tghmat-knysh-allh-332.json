@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وسبع طغمات كنيسة الله"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332-b1-arCo-1",
+          "arCo": "كيريى إليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332-b2-ar-1",
+          "ar": "يا رب إرحم",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332-b3-ar-1",
+          "ar": "نيم ريف شمشي ني ف ين نيم ني تيروإتخين تي بارثي نيا نيم أؤطو ف و إمبيك لاؤس تيرف إمبستوس آري إفمي ف تي إبشويس إنتيك ناي نان تيرو إ ف سوب .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332-b4-ar-1",
+          "ar": "وكل الخدام وكل الذين في البتولية وطهارة كل شعبك المؤمن أذكر يا رب أن ترحمنا كلنا معاً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "04-kdas-khmys-alahd-wsba-tghmat-knysh-allh-332-b5-ar-1",
+          "ar": "طغماتون توثيئوتيس إككليسياس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نيم ريف",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "شمشي",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ني",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ين نيم ني",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "تيروإتخين",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "تي",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "بارثي",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "نيا",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "أؤطو",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إمبيك",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "لاؤس",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "تيرف",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إمبستوس",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "آري",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إفمي",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "تي",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إبشويس",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "إنتيك",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "ناي نان",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "تيرو",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "سوب",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "وكل الخدام وكل الذين في البتولية وطهارة كل شعبك المؤمن أذكر يا رب أن ترحمنا كلنا معاً",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "طغماتون توثيئوتيس إككليسياس.",
+      "speaker": "الكاهن"
+    }
+  ]
+}

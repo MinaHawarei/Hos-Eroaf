@@ -1,0 +1,436 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الأرثوذكسيين الذين في المسكونة كلها من مشارقَ الشمس إلى مغاربها ومن الشمال إلى الجنوب كلُّ واحدٍ باسمه وكلُّ واحدة باسمها ياربُّ نيحهم و اغفر لهم. فإنه ليس أحد طاهرًا من"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61-b1-arCo-1",
+          "arCo": "كيريى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61-b1-ar-1",
+          "ar": "أخرستيانوس إن أورثوذكسوس إتخين تى إيكومينى تيرس يسجين نى ما إتشاى إنتيه إفرى شانيف ما إنهوتب نيم يسجين بيمهيت شا إفريس بى أواى بى أواى كاطا بيف ران نيم تى أوى تى أوى كاطابيسران ما إمطون نوؤو كونوؤو ايڤول جى إممون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-alnyrwz-alarthwthksyyn-althyn-fy-almskwnh-klha-m-61-b2-ar-1",
+          "ar": "الأرثوذكسيين الذي ن في المسكونة كلها من مشارق َ الشمس إلى مغاربها ومن الشمال إلى الجنوب كل ُّ واحد ٍ ب ا سمه وكل ُّ واحدة ب ا سمها ياربُّ نيحهم و اغفر لهم. فإ نه ليس أحد طاهر ً ا من",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أخرستيانوس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أورثوذكسوس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إتخين",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إيكومينى",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "تيرس",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "يسجين",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "نى",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ما",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إتشاى",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إنتيه",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إفرى",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "شانيف",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ما",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إنهوتب",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "نيم يسجين",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "بيمهيت",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "شا",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إفريس",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "أواى",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "أواى",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "كاطا",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "بيف ران نيم",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "أوى",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "أوى",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "كاطابيسران",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "ما",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "إمطون",
+      "speaker": null
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "نوؤو",
+      "speaker": null
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "كونوؤو",
+      "speaker": null
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "ايڤول",
+      "speaker": null
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "جى",
+      "speaker": null
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "إممون",
+      "speaker": null
+    },
+    {
+      "id": 38,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى",
+      "speaker": null
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "الأرثوذكسيين الذي",
+      "speaker": null
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "ن",
+      "speaker": null
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "في المسكونة",
+      "speaker": null
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "كلها",
+      "speaker": null
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "من مشارق",
+      "speaker": null
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": null
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "الشمس إلى",
+      "speaker": null
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "مغاربها ومن الشمال",
+      "speaker": null
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "إلى الجنوب كل",
+      "speaker": null
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "ُّ",
+      "speaker": null
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "واحد",
+      "speaker": null
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "ٍ",
+      "speaker": null
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "ب",
+      "speaker": null
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "سمه وكل",
+      "speaker": null
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "ُّ",
+      "speaker": null
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "واحدة ب",
+      "speaker": null
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "سمها",
+      "speaker": null
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "ياربُّ",
+      "speaker": null
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "نيحهم و اغفر لهم.",
+      "speaker": null
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": "فإ",
+      "speaker": null
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "نه ليس أحد طاهر",
+      "speaker": null
+    },
+    {
+      "id": 62,
+      "lang_type": "arabic",
+      "text": "ً",
+      "speaker": null
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": "ا من",
+      "speaker": null
+    }
+  ]
+}

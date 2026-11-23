@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s1726-19-36",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الانجيل من متى ص17:26 -19"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-alangyl-mn-mta-s1726-19-36-b1-co-1",
+          "co": "وفي أول يوم من الفطير. دنـا التلاميذ الي يسوع قائلينⲐ أيـن تريـد أن نعد لك الفصح لتأكله. اما هو فقال لهـمⲐ اذهبـوا الي هذه المدينة الـي فلان الرجل وقـولوا له المعـلم يقول أن زماني قد اقترب. وعندك أصنع الفصح مع تلاميذي . ففعل التلاميذ كما أمرهم يسوع وأعدوا الفصح.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "وفي أول يوم من الفطير. دنـا التلاميذ الي يسوع قائلينⲐ أيـن تريـد أن نعد لك الفصح لتأكله. اما هو فقال لهـمⲐ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "اذهبـوا الي هذه المدينة الـي فلان الرجل وقـولوا له المعـلم يقول أن زماني قد اقترب. وعندك أصنع الفصح مع تلاميذي . ففعل التلاميذ كما أمرهم يسوع وأعدوا الفصح.",
+      "speaker": null
+    }
+  ]
+}

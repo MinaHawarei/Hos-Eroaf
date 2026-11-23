@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "وسلامُ الله"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267-b1-co-1",
+          "co": "✝ وسلامُ الله يكونْ معكم يا شعبَ المسيح بأجمعكم و بِصوتِه الفَرِح يُسمِّعنا و يسمِّعكم القائل إدخلوا إلى فرحِ الفردوس بشفاعات مريم العذراء (ورئيس الملائكه ميخائيل.....)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "01-alashyh-w-tmgyd-alsydh-alat-wslam-allh-267-b2-co-1",
+          "co": "آكسيا تي آجيا ماريا تي بارثينوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "✝",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "وسلامُ الله يكونْ معكم يا شعبَ المسيح بأجمعكم و بِصوتِه الفَرِح يُسمِّعنا و يسمِّعكم القائل إدخلوا إلى فرحِ الفردوس بشفاعات مريم العذراء (ورئيس الملائكه ميخائيل.....)",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "آكسيا تي آجيا ماريا تي بارثينوس",
+      "speaker": null
+    }
+  ]
+}

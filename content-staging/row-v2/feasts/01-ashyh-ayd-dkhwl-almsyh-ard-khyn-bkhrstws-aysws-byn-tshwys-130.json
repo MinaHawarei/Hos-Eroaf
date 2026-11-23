@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "خين بخرستوس إيسوس بين تشويس"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b1-ar-1",
+          "ar": "طاس كيه فالاس إيمون طوكيريو اكلى ناتيه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b2-ar-1",
+          "ar": "احنوا رؤوسكم للرب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b3-ar-1",
+          "ar": "ايه نوبيون سو كيريه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b4-ar-1",
+          "ar": "أ مامك يا رب",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b5-ar-1",
+          "ar": "إ بروس خومين ثيه أو ميطا فوڤو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b6-ar-1",
+          "ar": "انصتوا بخوف الله",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "rows": [
+        {
+          "id": "01-ashyh-ayd-dkhwl-almsyh-ard-khyn-bkhrstws-aysws-byn-tshwys-130-b7-ar-1",
+          "ar": "بالمسيح يسوع ربنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "طاس كيه فالاس إيمون طوكيريو اكلى ناتيه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "احنوا رؤوسكم",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "للرب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ايه نوبيون سو كيريه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "مامك يا رب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "بروس خومين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ثيه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "أو ميطا فوڤو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "انصتوا بخوف الله",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "بالمسيح يسوع",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ربنا",
+      "speaker": "الشماس"
+    }
+  ]
+}

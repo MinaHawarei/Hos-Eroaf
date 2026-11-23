@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس قبطياً  (1 كو 15: 1-27)"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-b1-co-1",
+          "co": "ϯⲧⲁⲙⲟ ⲇⲉ ⲙ̀ⲙⲱⲧⲉⲛ ⲛⲁⲥ̀ⲛⲏⲟⲩ ⲉ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲫⲏⲉ̀ⲧⲁϥ ϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲙ̀ⲙⲟϥ ⲛⲱⲧⲉⲛ ⲫⲏⲉ̀ⲧⲉ ⲡⲉ ⲉⲧⲁ̀ⲣⲉⲧⲉⲛ ϭ ⲓⲧϥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-b1-ar-1",
+          "ar": "وأنا اعلمكم يا اخوتى ان الانجيل الذى بشرتكم به ، هو الذى قبلتموه",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "08-tgnyz-ahd-alshaanyn-baltryk-albwls-kbtya-1-kw-15-1-27-51-b1-ar-2",
+          "ar": "تي طاموذى إمموتين نا إسنيو إيبي إڤ أنجيليون : في إيطاف هي شيننوفي إمموف نوتين : في إيتيه بيه إت آريتين تشيتف",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "وأنا اعلمكم يا اخوتى ان الانجيل الذى بشرتكم به ، هو الذى قبلتموه",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تي طاموذى إمموتين نا إسنيو إيبي إڤ أنجيليون : في إيطاف هي شيننوفي إمموف نوتين : في إيتيه بيه إت آريتين تشيتف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ϯⲧⲁⲙⲟ ⲇⲉ ⲙ̀ⲙⲱⲧⲉⲛ ⲛⲁⲥ̀ⲛⲏⲟⲩ ⲉ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲫⲏⲉ̀ⲧⲁϥ ϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲙ̀ⲙⲟϥ ⲛⲱⲧⲉⲛ ⲫⲏⲉ̀ⲧⲉ ⲡⲉ ⲉⲧⲁ̀ⲣⲉⲧⲉⲛ ϭ ⲓⲧϥ",
+      "speaker": null
+    }
+  ]
+}

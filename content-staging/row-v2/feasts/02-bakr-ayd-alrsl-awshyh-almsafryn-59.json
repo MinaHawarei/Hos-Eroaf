@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alrsl-awshyh-almsafryn-59",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه المسافرين:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almsafryn-59-b1-arCo-1",
+          "arCo": "بالين أو مارين تيهو إى إفنوتىبى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى اووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almsafryn-59-b1-ar-1",
+          "ar": "، آرى إفميفئى إبشويس إن نينوتى نيم نين إسنيو إيطاف شى إى إبشيممو .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almsafryn-59-b2-ar-1",
+          "ar": "وأيضاً فل نسأل الله ضابط الكل أبا ربنا وإلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب آبا ئ نا وإخوتنا المسافرين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alrsl-awshyh-almsafryn-59-b3-ar-1",
+          "ar": "أوشية القرابين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "آرى إفميفئى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إبشويس إن نينوتى نيم نين إسنيو إيطاف شى إى إبشيممو",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "بالين أو مارين تيهو إى إفنوتىبى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى اووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين طبه إنتيك ميت آغاثوس بى ماى رومى",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "وأيضاً",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "فل",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "نسأل الله",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ضابط الكل أبا ربنا",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "وإلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "البشر أذكر يا رب",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "آبا",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ئ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "نا وإخوتنا المسافرين.",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "أوشية القرابين",
+      "speaker": "الكاهن"
+    }
+  ]
+}

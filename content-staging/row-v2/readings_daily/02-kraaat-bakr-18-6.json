@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-kraaat-bakr-18-6",
+  "family": "readings_daily",
+  "type": "prayer",
+  "titles": {
+    "ar": "18"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b2-ar-1",
+          "ar": "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b3-co-1",
+          "co": "أذكر يارب داود وكل دعته، كما أقسم للرب ونذر لإله يعقوب، كهنتك يلبسون العدل، وأبرارك يبتهجون من أجل داود عبدك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b4-co-1",
+          "co": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم إلى الأبد آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b5-ar-1",
+          "ar": "ان يلمسوه لان قوة كانت تخرج منه وتشفي الجميع. ورفع عينيه الى تلاميذه وقال طوباكم ايها المساكين لان لكم ملكوت الله.طوباكم ايها الجياع الان لانكم تشبعون طوباكم ايها الباكون الان لانكم ستضحكون.طوباكم اذا ابغضكم الناس واذا افرزوكم وعيروكم و اخرجوا اسمكم كشرير من اجل ابن الانسان. افرحوا في ذلك اليوم وتهللوا فهوذا اجركم عظيم في السماء لان اباءهم هكذا كانوا يفعلون بالانبياء.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b6-ar-1",
+          "ar": "عودة لباكر",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-kraaat-bakr-18-6-b7-ar-1",
+          "ar": "والمجد للـه دائماً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أذكر يارب داود وكل دعته، كما أقسم للرب ونذر لإله يعقوب، كهنتك يلبسون العدل، وأبرارك يبتهجون من أجل داود عبدك.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "مبارك الآتى بإسم الرب إله القوات ربنا و إلهنا ومخلصنا وملكنا كلنا ربنا يسوع المسيح ابن الله الحى الذى له المجد الدائم",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "إلى الأبد آمين",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ان يلمسوه لان قوة كانت تخرج منه وتشفي الجميع. ورفع عينيه الى تلاميذه وقال طوباكم ايها المساكين لان لكم ملكوت الله.طوباكم ايها الجياع الان لانكم تشبعون طوباكم ايها الباكون الان لانكم ستضحكون.طوباكم اذا ابغضكم الناس واذا افرزوكم وعيروكم و اخرجوا اسمكم كشرير من اجل ابن الانسان. افرحوا في ذلك اليوم وتهللوا فهوذا اجركم عظيم في السماء لان اباءهم هكذا كانوا يفعلون بالانبياء.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "عودة لباكر",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "والمجد للـه دائماً",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-alsaah-alsadsh-mn-algmah-al-albwls-kbtya-mn-ghlatyh-146-18-37",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "البولس قبطياً من غلاطية 14:6-18"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-albwls-kbtya-mn-ghlatyh-146-18-37-b1-co-1",
+          "co": "Ⲁⲛⲟⲕ ⲇⲉ ⲛ̀ⲛⲉⲥϣⲱⲡⲓ ⲛⲏⲓ ⲛ̀ⲧⲁϣⲟⲩϣⲟⲩ ⲙ̀ⲙⲟⲓ ⲉ̀ⲃⲏⲗ ϧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ:",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-albwls-kbtya-mn-ghlatyh-146-18-37-b1-ar-1",
+          "ar": "أما من جهتى فحاشا لى أن أفتخر إلا بصليب ربنا يسوع المسيح.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-alsaah-alsadsh-mn-algmah-al-albwls-kbtya-mn-ghlatyh-146-18-37-b1-ar-2",
+          "ar": "آنوك ذى : إن نيس شوبى نى : إنتا شوشو إمموى : إيفيل خين بى إستافروس إنتى بنشويس إيسوس بى إخريستوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أما من جهتى فحاشا لى أن أفتخر إلا بصليب ربنا يسوع المسيح.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "آنوك ذى : إن نيس شوبى نى : إنتا شوشو إمموى : إيفيل خين بى إستافروس إنتى بنشويس إيسوس بى إخريستوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲛⲟⲕ ⲇⲉ ⲛ̀ⲛⲉⲥϣⲱⲡⲓ ⲛⲏⲓ ⲛ̀ⲧⲁϣⲟⲩϣⲟⲩ ⲙ̀ⲙⲟⲓ ⲉ̀ⲃⲏⲗ ϧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲉⲛ̅ⲟ̅ⲥ Ⲓ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ:",
+      "speaker": null
+    }
+  ]
+}

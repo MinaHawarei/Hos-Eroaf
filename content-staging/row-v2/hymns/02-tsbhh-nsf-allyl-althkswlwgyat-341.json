@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-tsbhh-nsf-allyl-althkswlwgyat-341",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "الذكصولوجيات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-althkswlwgyat-341-b1-ar-1",
+          "ar": "الذكصولوجيات فى الأيام السنوى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-tsbhh-nsf-allyl-althkswlwgyat-341-b2-ar-1",
+          "ar": "ذكصولوجيات الأعياد و المناسبات",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الذكصولوجيات فى الأيام السنوى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ذكصولوجيات الأعياد و المناسبات",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-mn-algmah-trh-alsaah-althalthh-mn-ywm-algmah-alazy-75",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "طرح الساعة الثالثة من يوم الجمعة العظيمة من البصخة المقدسة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-trh-alsaah-althalthh-mn-ywm-algmah-alazy-75-b1-co-1",
+          "co": "أنا متحير مع هذا النبى ذو الصوت العظيم، إشعياء النبى، الذى سبق فنظر بالسر لآلام المخلص التى لله الكلمة، فقالⲐ من هو هذا الآتى من آدوم وثيابه حمراء من بوصار، لابساً حلة بهية هكذا، ولباسه من الدم الأحمر كمن يصعد من المعصرة ملطخ بدم عنقودها؟! حقاً بالحقيقة هو كلام هذا النبى الذى أظهر هذا قبل هذه الأيام. بالحقيقة هو كلمة الإله مخلصنا يسوع كالتدبير لبس الجسد القديم الذى",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-trh-alsaah-althalthh-mn-ywm-algmah-alazy-75-b2-co-1",
+          "co": "لأبينا آدم أبو الخليقة، وصارت اللاهوتية العلوية متحدة بالبشرية بغير إستحالة بما لا يدرك. هى الحلة التى لا تتغير المتحدة مع الإله الكلمة، وصب غضبه على العبرانيين وداسهم فى معصرة غضبه، ورحمته وبره أعطاها للأمم الذين صنعهم له شعباً جديداً. فأما إسرائيل فإن البلاد قد إستولت عليه إلى الإنقضاء.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-mn-algmah-trh-alsaah-althalthh-mn-ywm-algmah-alazy-75-b3-co-1",
+          "co": "(مرد بحرى) المسيح مخلصنا جاء وتألم عنا لكى بآلامه يخلصنا (مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم رحمته",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "أنا متحير مع هذا النبى ذو الصوت العظيم، إشعياء النبى، الذى سبق فنظر بالسر لآلام المخلص التى لله الكلمة، فقالⲐ من هو هذا الآتى من آدوم وثيابه حمراء من بوصار، لابساً حلة بهية هكذا، ولباسه من الدم الأحمر كمن يصعد من المعصرة ملطخ بدم عنقودها؟!",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "حقاً بالحقيقة هو كلام هذا النبى الذى أظهر هذا قبل هذه الأيام. بالحقيقة هو كلمة الإله مخلصنا يسوع كالتدبير لبس الجسد القديم الذى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "لأبينا آدم أبو الخليقة، وصارت اللاهوتية العلوية متحدة بالبشرية بغير إستحالة بما لا يدرك. هى الحلة التى لا تتغير المتحدة مع الإله الكلمة، وصب غضبه على العبرانيين وداسهم فى معصرة غضبه، ورحمته وبره أعطاها للأمم الذين صنعهم له شعباً جديداً. فأما إسرائيل فإن البلاد قد إستولت عليه إلى الإنقضاء.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "(مرد بحرى) المسيح مخلصنا جاء وتألم",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "عنا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "لكى بآلامه يخلصنا",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "(مرد قبلى) فلنمجده ونرفع اسمه لأنه صنع معنا رحمة كعظيم",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "رحمته",
+      "speaker": null
+    }
+  ]
+}

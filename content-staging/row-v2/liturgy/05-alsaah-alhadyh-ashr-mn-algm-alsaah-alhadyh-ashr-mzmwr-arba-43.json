@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-mzmwr-arba-43",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الحادية عشر -مزمور عربى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-mzmwr-arba-43-b1-co-1",
+          "co": "بسطت يدي إليك فإستجب لي يا رب عاجلا فقد فنيت روحي. لا تصرف وجهك عني. فأشابه الهابطين في الجب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-alsaah-alhadyh-ashr-mzmwr-arba-43-b2-co-1",
+          "co": "في يديك أستودع روحي و لقد فديتني أيها الرب إله الحق .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "بسطت يدي إليك فإستجب لي يا رب عاجلا فقد فنيت روحي. لا تصرف وجهك عني. فأشابه الهابطين في الجب.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "في يديك أستودع روحي و لقد فديتني أيها الرب إله الحق .",
+      "speaker": null
+    }
+  ]
+}

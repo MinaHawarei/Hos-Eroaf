@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "من سفر اللاويين لموسى النبى ص 23 : 5 - 15"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14-b1-co-1",
+          "co": "فى الشهر الأول فى الرابع عشر من وقت المساء  فصح للرب ، و فى الخامس عشر من الشهر عينه   عيد الفطير للرب ، سبعة أيام تأكلون فطيراً و اليوم الأول يدعى لكم مقدساً . عملاً ما من الشغل لا تعلموا ، سبعة أيام تقربون محرقاتكم لترفع للرب و اليوم السابع يدعى لكم مقدساً . عملاً من الشغل لا تعملوا لأنه مقدس للرب و مكرم ، و كلم الرب موسى قائلاً له Ⲑ كلِّم بنى إسرائيل و قل لهم إذا ما دخلتم الأرض التى أعطيكم إياها تحصدون حصديها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "05-alsaah-alhadyh-ashr-mn-algm-mn-sfr-allawyyn-lmwsa-alnba-s-23-5-15-14-b2-arCo-1",
+          "arCo": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "الشهر الأول",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "الرابع عشر من وقت المساء  فصح للرب ، و",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "فى",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "الخامس عشر من الشهر عينه   عيد الفطير للرب ، سبعة أيام تأكلون فطيراً و اليوم الأول يدعى لكم مقدساً . عملاً ما من الشغل لا تعلموا ، سبعة أيام تقربون محرقاتكم لترفع للرب و اليوم السابع يدعى لكم مقدساً . عملاً من الشغل لا تعملوا لأنه مقدس للرب و مكرم ، و كلم الرب موسى قائلاً له Ⲑ كلِّم بنى إسرائيل و قل لهم إذا ما دخلتم الأرض",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "التى",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "أعطيكم إياها تحصدون حصديها",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+      "speaker": "الكاهن"
+    }
+  ]
+}

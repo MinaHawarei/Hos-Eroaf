@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الثانية عشر-الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-b1-ar-1",
+          "ar": "ولما كان المساء  اتي رجل غني من الرامة أسمه يوسف و كان هذا أيضا ً تلميذاً ليسوع فهذا جاء الي بيلاطس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-b2-ar-1",
+          "ar": "إت آروهي ذي شوبي آف إي إنجي أو رومي إنراماؤ إيفول خين آري ماثياس: إي بيف ران بي يوسيف: فاي هوف ني آف إيرماثيتيس إن إيسوس. فاي آفئي ها بيلاتوس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-alsaah-althanyh-ashr-mn-alg-alsaah-althanyh-ashr-alangyl-kbta-31-b3-co-1",
+          "co": "Ⲉⲧⲁ̀ⲣⲟⲩϧⲓ ⲇⲉ ϯⲱⲡⲓ ⲁϥⲓ̀ ⲛ̀ϫⲉ ⲟⲩⲣⲱⲙⲓ ⲛ̀ⲣⲁⲙⲁⲟ ⲉⲃⲟⲗ'ⲉⲛ Ⲁⲣⲓⲙⲁϧⲉⲁϣ : ⲉⲡⲉϥⲣⲁⲛ ⲡⲉ Ⲓⲱϣⲍⲫ :ⲫⲁⲓ ϧⲱϥ ⲛⲉ ⲁϥⲉⲣⲙⲁϧⲍⲧⲍϣ ⲛ̀Ⲓⲍϣ? Ⲫⲁⲓ ⲁϥⲓ ϧⲁⲠⲓⲗⲁⲧⲟϣ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ولما كان المساء  اتي رجل غني من الرامة أسمه يوسف و كان هذا أيضا ً تلميذاً ليسوع فهذا جاء الي بيلاطس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إت آروهي ذي شوبي آف إي إنجي أو رومي إنراماؤ إيفول خين آري ماثياس: إي بيف ران بي يوسيف: فاي هوف ني آف إيرماثيتيس إن إيسوس. فاي آفئي ها بيلاتوس",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲧⲁ̀ⲣⲟⲩϧⲓ ⲇⲉ ϯⲱⲡⲓ ⲁϥⲓ̀ ⲛ̀ϫⲉ ⲟⲩⲣⲱⲙⲓ ⲛ̀ⲣⲁⲙⲁⲟ ⲉⲃⲟⲗ'ⲉⲛ Ⲁⲣⲓⲙⲁϧⲉⲁϣ : ⲉⲡⲉϥⲣⲁⲛ ⲡⲉ Ⲓⲱϣⲍⲫ :ⲫⲁⲓ ϧⲱϥ ⲛⲉ ⲁϥⲉⲣⲙⲁϧⲍⲧⲍϣ ⲛ̀Ⲓⲍϣ? Ⲫⲁⲓ ⲁϥⲓ ϧⲁⲠⲓⲗⲁⲧⲟϣ",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-lkan-ayd-alrsl-awshyh-alslam-177",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه السلام:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alslam-177-b1-arCo-1",
+          "arCo": "ون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إم بين تشويس اووه بننوتي اووه بينسوتير إيسوس بي إخرستوس تين تي هو اووه تين طوبه إنتيك ميت آغاثوس بي ما",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alslam-177-b1-ar-1",
+          "ar": "بالين ا ى رومي. آري إفميڤئي إبتشويس إنت ي هيريني إنتيه تيك أوى إمماڤاتس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-lkan-ayd-alrsl-awshyh-alslam-177-b2-ar-1",
+          "ar": "وأيضاً فلنسأل الله ضابط  الكل أبا ربنا وإلهنا  ومخلصنا يسوع المسيح  نسأل ونطلب من صلاحك  يا محب البشر أذكر يا رب سلام كنيستك الواحدة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بالين",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ى",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "رومي. آري",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إفميڤئي إبتشويس إنت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "هيريني إنتيه تيك أوى إمماڤاتس",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic_arabized",
+      "text": "ون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إم بين تشويس اووه بننوتي اووه بينسوتير إيسوس بي إخرستوس تين تي هو اووه تين طوبه إنتيك ميت آغاثوس بي ما",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وأيضاً فلنسأل الله ضابط  الكل أبا ربنا وإلهنا  ومخلصنا يسوع المسيح  نسأل ونطلب من صلاحك  يا محب البشر أذكر",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "يا رب سلام كنيستك",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "الواحدة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-rfa-bkhwr-bakr-alahad-w-gma-mrd-angyl-ahad-alswm-alkbyr-262",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد إنجيل أحاد الصوم الكبير"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-mrd-angyl-ahad-alswm-alkbyr-262-b1-co-1",
+          "co": "Ϫⲉ ⲡⲉⲛⲒⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟ̀ⲩⲓ̀: ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ: ⲙⲁⲣⲉⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉⲕⲙⲉⲧⲟ̀ⲩⲣⲟ: ϫⲉ ⲫⲱⲕ ⲡⲉ ⲡⲓⲱ̀ⲟ̀ⲩ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-mrd-angyl-ahad-alswm-alkbyr-262-b1-arCo-1",
+          "arCo": "أبانا الذى فى السموات، ليتقدس اسمك، ليأت ملكوتك، لأن لك المجد إلى الأبد آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-rfa-bkhwr-bakr-alahad-w-gma-mrd-angyl-ahad-alswm-alkbyr-262-b1-arCo-2",
+          "arCo": "چيه بينيوت إتخين نى فيؤوِّى: ماريف طوڤو إنچيه بيكران: مارس إي إنچيه تيك ميت أورو: چيه فوك بيه بي أوأو شا إيه نيه إينيه آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "أبانا الذى فى السموات، ليتقدس اسمك، ليأت ملكوتك، لأن لك المجد إلى الأبد آمين.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "چيه بينيوت إتخين نى فيؤوِّى: ماريف طوڤو إنچيه بيكران: مارس إي إنچيه تيك ميت أورو: چيه فوك بيه بي أوأو شا إيه نيه إينيه آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ⲡⲉⲛⲒⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟ̀ⲩⲓ̀: ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ: ⲙⲁⲣⲉⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉⲕⲙⲉⲧⲟ̀ⲩⲣⲟ: ϫⲉ ⲫⲱⲕ ⲡⲉ ⲡⲓⲱ̀ⲟ̀ⲩ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    }
+  ]
+}

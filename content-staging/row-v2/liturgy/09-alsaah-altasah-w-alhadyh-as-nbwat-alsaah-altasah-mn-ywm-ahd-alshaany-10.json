@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "نبوات الساعة التاسعة من يوم احد الشعانين من البصخة المقدسة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10-b1-co-1",
+          "co": "و كان بعد سبى إسرائيل و خراب أورشليم . أن أرميا جلس باكياً و ناح على أورشليم بهذا النوح و قال . كيف جلست وحدها المدينة الكثيرة الشعوب كيف صارت كأرملة العظيمة فى الأمم . رئيسة البلدان صارت تحت الجزية . تبكى فى الليل بكاء . و دموعها على خديها . ليس لها من معز من جميع محبيها . و كل أصدقائها أهانوها .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10-b1-ar-1",
+          "ar": "و صاروا لها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10-b2-ar-1",
+          "ar": "النبوات قبطيا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10-b3-ar-1",
+          "ar": "أعداء . قد سبيت اليهودية من المذلة و شدة العبودية . سكنت بين الأمم و لم تجد راحة . قد أدركها جميع مضطهديها بين المضايق . كل طرق صهيون نائحة لعدم الآتين إلى العيد . جميع أبوابها متهدمة . كهنتها متنهدون و عذاراها مسبية وهى مغشية بالمرارة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "09-alsaah-altasah-w-alhadyh-as-nbwat-alsaah-altasah-mn-ywm-ahd-alshaany-10-b4-arCo-1",
+          "arCo": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و صاروا لها",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "و كان بعد سبى إسرائيل و خراب أورشليم . أن أرميا جلس باكياً و ناح على أورشليم بهذا النوح و قال . كيف جلست وحدها المدينة الكثيرة الشعوب كيف صارت كأرملة العظيمة فى الأمم . رئيسة البلدان صارت تحت الجزية . تبكى فى الليل بكاء . و دموعها على خديها . ليس لها من معز من جميع محبيها . و كل أصدقائها أهانوها .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "النبوات قبطيا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أعداء . قد سبيت اليهودية من المذلة و شدة العبودية . سكنت بين الأمم و لم تجد راحة . قد أدركها جميع مضطهديها بين المضايق . كل طرق صهيون نائحة لعدم الآتين إلى العيد . جميع أبوابها متهدمة . كهنتها متنهدون و عذاراها مسبية وهى مغشية بالمرارة",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "مجداً للثالوث القدوس الهنا الى الأبد و إلى أبد الآباد كلها آمين",
+      "speaker": null
+    }
+  ]
+}

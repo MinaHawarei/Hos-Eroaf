@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "خين افران"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b1-co-1",
+          "co": "Ϧ ⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓⲠ̅ⲛ̅ⲁ ̅ⲉ̅ⲑ̅ⲩ Ϯⲧ̀ⲣⲓⲁⲥ ̅ⲉ̅ⲑ̅ⲩ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b1-arCo-1",
+          "arCo": "خين إفران إم إفيوت نيم إبشيري نيم بي إبنيڤما إثؤواب تي إترياس إثؤواب إن أوموسيوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b1-ar-1",
+          "ar": "بسم الآب والابن والروح القدس الثالوث المقدس المساوي .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b2-co-1",
+          "co": "Ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲃⲃⲁ Ϣⲉⲛⲟⲩ ϯ ⲡⲓⲁⲣϧⲏ ⲙⲁⲛⲇ̀ⲣⲓⲧⲏⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b2-co-2",
+          "co": "مستحق مستحق مستحق الأنبا شنودة رئيس المتوحدين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b2-ar-1",
+          "ar": "آكسيوس آكسيوس آكسيوس أڤا شينوتي بي أرشي مان إذريتيس .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b3-co-1",
+          "co": "Ⲁⲝⲓⲁ ⲁⲝⲓⲁ ⲁⲝⲓⲁ ϯⲁ̀ⲅⲓⲁ̀ Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b3-co-2",
+          "co": "مستحقة مستحقة مستحقة القديسة مريم العذراء.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "mdyh-llanba-shnwdh-ryys-almtwh-khyn-afran-9-b3-ar-1",
+          "ar": "آكسيا آكسيا آكسيا تي آجيا ماريا تي بارثينوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بسم الآب والابن والروح القدس الثالوث المقدس المساوي .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "خين إفران إم إفيوت نيم إبشيري نيم بي إبنيڤما إثؤواب تي إترياس إثؤواب إن أوموسيوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ϧ ⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓⲠ̅ⲛ̅ⲁ ̅ⲉ̅ⲑ̅ⲩ Ϯⲧ̀ⲣⲓⲁⲥ ̅ⲉ̅ⲑ̅ⲩ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "آكسيوس آكسيوس آكسيوس أڤا شينوتي بي أرشي مان إذريتيس .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲃⲃⲁ Ϣⲉⲛⲟⲩ ϯ ⲡⲓⲁⲣϧⲏ ⲙⲁⲛⲇ̀ⲣⲓⲧⲏⲥ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "مستحق مستحق مستحق الأنبا شنودة رئيس المتوحدين.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "آكسيا آكسيا آكسيا تي آجيا ماريا تي بارثينوس.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "Ⲁⲝⲓⲁ ⲁⲝⲓⲁ ⲁⲝⲓⲁ ϯⲁ̀ⲅⲓⲁ̀ Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "مستحقة مستحقة مستحقة القديسة مريم العذراء.",
+      "speaker": null
+    }
+  ]
+}

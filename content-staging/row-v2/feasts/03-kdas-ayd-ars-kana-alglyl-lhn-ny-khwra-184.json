@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "03-kdas-ayd-ars-kana-alglyl-lhn-ny-khwra-184",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن ني خورا"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "03-kdas-ayd-ars-kana-alglyl-lhn-ny-khwra-184-b1-co-1",
+          "co": "Ⲛⲓϧⲱⲣⲁ ⲧⲏⲣⲟⲩ ̀ ⲛⲧⲉ Ⲓⲉⲣⲓϧⲱ : ⲛⲉⲙ ̀ ⲡⲧⲱⲟⲩ ̀ ⲛⲧⲉ ⲛⲓϫⲱⲓⲧ ⲛⲉⲙ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ̀ ⲁⲙⲱⲓⲛⲓ ̀ ⲁⲛⲁⲩ ̀ ⲉⲧⲁⲓⲛⲓϣ ϯ ⲛ̀̀ ϣⲫⲏⲣⲓ : ⲑⲏ̀ ⲉⲧⲁⲥϣⲱⲡⲓ ϧⲉⲛ ̀ ⲡϩⲟⲡ ⲛ̀̀ Ⲧⲕⲁⲛⲁ ̀ ⲛⲧⲉ Ϯ ⲅⲁⲗⲓⲗⲉⲁ̀ .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-ars-kana-alglyl-lhn-ny-khwra-184-b1-ar-1",
+          "ar": "يا كل كور إريحا، وجبل الزيتون وأورشليم، (تعالوا انظروا ) 2 هذه الأُعجوبة العظيمة، التي صارت فى عرس قانا الجليل.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "03-kdas-ayd-ars-kana-alglyl-lhn-ny-khwra-184-b1-ar-2",
+          "ar": "ني خورا تيرو إنتى ني ريكو: نيم إبطؤو إنتى ني جويت ني يروساليم: (آمويني آنا ڤ)2 إيطاى نيشتي: إن إشفيري ثي إيطاس شوبي خين إبهوب إن إت كانا إنتى جاليليه آه.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "يا كل كور إريحا، وجبل الزيتون وأورشليم، (تعالوا انظروا ) 2 هذه الأُعجوبة العظيمة، التي صارت فى عرس قانا الجليل.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ني خورا تيرو إنتى ني ريكو: نيم إبطؤو إنتى ني جويت ني يروساليم: (آمويني آنا ڤ)2 إيطاى نيشتي: إن إشفيري ثي إيطاس شوبي خين إبهوب إن إت كانا إنتى جاليليه آه.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲛⲓϧⲱⲣⲁ ⲧⲏⲣⲟⲩ ̀ ⲛⲧⲉ Ⲓⲉⲣⲓϧⲱ : ⲛⲉⲙ ̀ ⲡⲧⲱⲟⲩ ̀ ⲛⲧⲉ ⲛⲓϫⲱⲓⲧ ⲛⲉⲙ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ : ̀ ⲁⲙⲱⲓⲛⲓ ̀ ⲁⲛⲁⲩ ̀ ⲉⲧⲁⲓⲛⲓϣ ϯ ⲛ̀̀ ϣⲫⲏⲣⲓ : ⲑⲏ̀ ⲉⲧⲁⲥϣⲱⲡⲓ ϧⲉⲛ ̀ ⲡϩⲟⲡ ⲛ̀̀ Ⲧⲕⲁⲛⲁ ̀ ⲛⲧⲉ Ϯ ⲅⲁⲗⲓⲗⲉⲁ̀ .",
+      "speaker": null
+    }
+  ]
+}

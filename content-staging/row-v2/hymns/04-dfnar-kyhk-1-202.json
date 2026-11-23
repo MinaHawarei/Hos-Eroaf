@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-dfnar-kyhk-1-202",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-dfnar-kyhk-1-202-b1-ar-1",
+          "ar": "+ وفي هذا اليوم المقدس، الذي هو السادس والعشرون من شهر كيهك. قد أكملت جهادها. القديسة بحق، يوليانة شهيدة المسيح. أطلبا من الرب عنا. أيتها القديسة أنسطاسية والقديسة يوليانة. ليصنع معنا رحمة. كعظيم رحمته. ويغفر لنا خطايانا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-dfnar-kyhk-1-202-b2-ar-1",
+          "ar": "عودة للتسبحة",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "+ وفي هذا اليوم المقدس، الذي هو السادس والعشرون من شهر كيهك. قد أكملت جهادها. القديسة بحق، يوليانة شهيدة المسيح. أطلبا من الرب عنا. أيتها القديسة أنسطاسية والقديسة يوليانة. ليصنع معنا رحمة. كعظيم رحمته. ويغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عودة للتسبحة",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alnyrwz-atfyh-antyf-kanyn-nwy-nan-aywl-80",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إتفيه إنتيف كانين نوڤي نان ايڤول."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-atfyh-antyf-kanyn-nwy-nan-aywl-80-b1-ar-1",
+          "ar": "كيريه ليسون",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-atfyh-antyf-kanyn-nwy-nan-aywl-80-b2-ar-1",
+          "ar": "يا ربُّ ارحَمْ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alnyrwz-atfyh-antyf-kanyn-nwy-nan-aywl-80-b3-ar-1",
+          "ar": "أورشليم السمائية ويغفر لنا خطايانا .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كيريه ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أورشليم السمائية",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ويغفر لنا خطايانا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    }
+  ]
+}

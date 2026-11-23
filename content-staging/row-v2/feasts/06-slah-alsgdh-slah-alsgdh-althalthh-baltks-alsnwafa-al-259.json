@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "صلاة السجدة الثالثة\u000b\u000b (بالطقس السنوى)\u000bفى الخورس الأول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259-b1-ar-1",
+          "ar": "إذا جاء عيد دخول المسيح أرض مصر أول أيام صوم الرسل تعتبر السجدة الثالثة عشية العيد و تصلى بالطقس الفرايحى و يقال فيها مردات العيد",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259-b2-co-1",
+          "co": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259-b2-ar-1",
+          "ar": "بالمسيح يسوع ربنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259-b2-ar-2",
+          "ar": "خين بخرستوس إيسوس بين تشويس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-slah-alsgdh-althalthh-baltks-alsnwafa-al-259-b3-co-1",
+          "co": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ أبانا الذى فى السموات ...",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إذا جاء عيد دخول المسيح أرض مصر أول أيام صوم الرسل تعتبر السجدة الثالثة عشية العيد و تصلى بالطقس الفرايحى و يقال فيها مردات العيد",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بالمسيح يسوع ربنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خين بخرستوس إيسوس بين تشويس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "”“ Ϧ ⲉⲛ Ⲡⲝⲥ ? Ⲓϩⲥ ? Ⲡⲉⲛϣⲟⲓⲥ",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات ...",
+      "speaker": null
+    }
+  ]
+}

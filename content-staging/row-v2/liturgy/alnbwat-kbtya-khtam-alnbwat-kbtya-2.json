@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ختام النبوات قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2-b1-co-1",
+          "co": "Ⲟⲩⲱ̀ⲟⲩ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ ⲉ̀ⲑⲟⲩⲁⲃ ⲡⲉⲛⲛⲟⲩϯ ϣⲁ ⲉ̀ⲛⲉϩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲛⲓⲉ̀ⲛⲉϩ ⲧⲏⲣⲟⲩ: ⲁ̀ⲙⲏⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2-b1-arCo-1",
+          "arCo": "أوؤو إن تي إترياس إثؤواب بينوتي : شا إينيه نيم شا إينيه إنتى ني إينيه تيرو آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2-b1-arCo-2",
+          "arCo": "إلى الأبد وإلى أبد الآبدين كلها، آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2-b1-ar-1",
+          "ar": "مجداً للثالوث المقدس الهنا ،",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alnbwat-kbtya-khtam-alnbwat-kbtya-2-b2-ar-1",
+          "ar": "ثم تُفسر النبوات عربياً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "مجداً للثالوث المقدس الهنا ،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "أوؤو إن تي إترياس إثؤواب بينوتي : شا إينيه نيم شا إينيه إنتى ني إينيه تيرو آمين.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "إلى الأبد وإلى أبد الآبدين كلها، آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱ̀ⲟⲩ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ ⲉ̀ⲑⲟⲩⲁⲃ ⲡⲉⲛⲛⲟⲩϯ ϣⲁ ⲉ̀ⲛⲉϩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲛⲓⲉ̀ⲛⲉϩ ⲧⲏⲣⲟⲩ: ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ثم تُفسر النبوات عربياً",
+      "speaker": null
+    }
+  ]
+}

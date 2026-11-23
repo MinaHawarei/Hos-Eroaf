@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-bakr-ayd-alsawd-althlath-tkdysat-67",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الثلاث تقديسات"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alsawd-althlath-tkdysat-67-b1-arCo-1",
+          "arCo": "المجد للآب والابن والروح القدس ، الآن وكل أوان وإلى دهر الدهور آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alsawd-althlath-tkdysat-67-b1-ar-1",
+          "ar": "قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا. قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا. قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-bakr-ayd-alsawd-althlath-tkdysat-67-b2-arCo-1",
+          "arCo": "بارك. آمين.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "02-bakr-ayd-alsawd-althlath-tkdysat-67-b2-ar-1",
+          "ar": "أيها الثالوث القدُّوس إرحمنا ، أيها الثالوث القدُّوس إرحمنا ، أيها الثالوث القدُّوس إرحمنا . يارب إغفر لنا خطايانا. يارب إغفر لنا آثامنا. يارب إغفر لنا زلاتنا. يارب إفتقد مرضى شعبك إشفهم من أجل أسمك القدوس. آباؤنا وإخوتنا الذين رقدوا يارب نيح نفوسهم. يا من هو بلا خطية يارب إرحمنا ، يا الذى بلا خطية يارب أعنا، واقبل طلباتنا إليك. لأن لك المجد والعزة والتقديس المثلث. يارب ارحم. يا رب ارحم. يارب إجعلنا مستحقين ان نقول بشكر: أبانا الذى....",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا. قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "قدُّوس الله ، قدُّوس القوى ، قدُّوس (الحى) الذى لا يموت ، الذى قام من الأموات وصَعِدَ إلى السموات. ارحمنا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "المجد للآب والابن والروح القدس ، الآن وكل أوان وإلى دهر الدهور آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أيها الثالوث القدُّوس",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إرحمنا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "، أيها الثالوث القدُّوس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إرحمنا",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "، أيها الثالوث القدُّوس",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إرحمنا",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إغفر",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إغفر",
+      "speaker": null
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "لنا آثامنا.",
+      "speaker": null
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إغفر",
+      "speaker": null
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "لنا زلاتنا.",
+      "speaker": null
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إفتقد",
+      "speaker": null
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "مرضى شعبك",
+      "speaker": null
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "إشفهم",
+      "speaker": null
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "من أجل أسمك القدوس. آباؤنا وإخوتنا الذين رقدوا",
+      "speaker": null
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "نيح نفوسهم. يا من هو بلا خطية",
+      "speaker": null
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إرحمنا",
+      "speaker": null
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "، يا الذى بلا خطية",
+      "speaker": null
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "أعنا، واقبل طلباتنا إليك. لأن لك المجد والعزة والتقديس المثلث.",
+      "speaker": null
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "ارحم. يا رب ارحم.",
+      "speaker": null
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "يارب",
+      "speaker": null
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "إجعلنا",
+      "speaker": null
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "مستحقين ان نقول بشكر: أبانا الذى....",
+      "speaker": null
+    },
+    {
+      "id": 36,
+      "lang_type": "coptic_arabized",
+      "text": "بارك. آمين.",
+      "speaker": null
+    }
+  ]
+}

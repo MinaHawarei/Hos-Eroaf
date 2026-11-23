@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-88",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b1-ar-1",
+          "ar": "آفتشي ساركس أووه آفئير رومي أووه آف إتسافون إيهان مويت إنتي بي أوجاي. إى آفئير خارزستي نان إمبي يسي بي إيفول إم إبشوي هيتين أوموؤو نيم او إبنيفما. آف أيتين ناف إن أو لاؤس",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b2-ar-1",
+          "ar": "تجسد و تأنس وعلمنا طرق الخلاص وأنعم علينا بالميلاد الذي من فوق بواسطة الماء والروح وج عل نا له شعباً",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b3-ar-1",
+          "ar": "آميــــــــن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b4-ar-1",
+          "ar": "أمين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b5-arCo-1",
+          "arCo": "رين شوبي إثؤواب هيتين بيك إبنيفما إثؤواب فاي إيطاف منري ني إيتي نوف إيتخين بي كوزموس آفتيف إممين إمموف إن سوتي خارون إيئفمو إت أوي إنئورو إيئهري إيجون فاي إ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b5-ar-1",
+          "ar": "إفثويت أ فئي ث ي طاف أموني إممون إيفول هيططف إنطوي إيفول هيتين نين نوفي",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-ykwl-alshab-88-b6-ar-1",
+          "ar": "مجتمعاً وصيرنا أطهاراً بروحك القدوس هذا الذي أحب خاصته الذين في العالم  وأسلم ذاته فداءاً عنا إلى الموت الذي تملك علينا هذا الذي كنا ممسكين به مبيعين من قبل",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "آفتشي ساركس أووه آفئير رومي أووه آف إتسافون إيهان مويت إنتي بي أوجاي. إى آفئير خارزستي نان إمبي يسي بي إيفول إم إبشوي هيتين أوموؤو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نيم او إبنيفما. آف أيتين ناف إن أو لاؤس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تجسد و تأنس وعلمنا طرق الخلاص وأنعم علينا بالميلاد الذي من فوق بواسطة الماء والروح وج",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "عل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نا له شعباً",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "آميــــــــن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "أمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إفثويت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "فئي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ث",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "طاف أموني إممون إيفول هيططف إنطوي إيفول هيتين نين نوفي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic_arabized",
+      "text": "رين شوبي إثؤواب هيتين بيك إبنيفما إثؤواب فاي إيطاف منري ني إيتي نوف إيتخين بي كوزموس آفتيف إممين إمموف إن سوتي خارون إيئفمو إت أوي إنئورو إيئهري إيجون فاي إ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "مجتمعاً وصيرنا أطهاراً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "بروحك القدوس هذا الذي أحب خاصته الذين في العالم  وأسلم ذاته فداءاً عنا إلى الموت الذي تملك علينا هذا الذي كنا ممسكين به مبيعين من قبل",
+      "speaker": "الشعب"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "raising_of_incense_vespers",
+  "title_ar": "رفع بخور عشية",
+  "service_type": "incense",
+  "orderSource": "library",
+  "entries": [
+    {
+      "position": 1,
+      "unit_id": "01-alsaah-althalthh-slah-alshkr-3",
+      "label_ar": "صلاة الشكر",
+      "orderSource": "library",
+      "status": "available",
+      "section": "opening"
+    },
+    {
+      "position": 2,
+      "unit_id": "01-ashyh-29-mn-kl-shhr-kbty-arbaa-alnakws-23",
+      "label_ar": "أرباع الناقوس",
+      "orderSource": "library",
+      "status": "available",
+      "section": "hymns"
+    },
+    {
+      "position": 3,
+      "unit_id": null,
+      "label_ar": "أوشية الراقدين",
+      "orderSource": "library",
+      "status": "available",
+      "section": "litanies",
+      "conditions": {
+        "type": "litany_departed"
+      }
+    },
+    {
+      "position": 4,
+      "unit_id": "01-ashyh-29-mn-kl-shhr-kbty-khtam-althkswlwgyat-113",
+      "label_ar": "الذكصولوجيات",
+      "orderSource": "library",
+      "status": "available",
+      "section": "doxologies"
+    },
+    {
+      "position": 5,
+      "unit_id": null,
+      "label_ar": "أوشية الإنجيل للعشية",
+      "orderSource": "library",
+      "status": "available",
+      "section": "gospel",
+      "conditions": {
+        "type": "litany_gospel"
+      }
+    },
+    {
+      "position": 6,
+      "unit_id": null,
+      "label_ar": "مزمور وإنجيل العشية",
+      "orderSource": "library",
+      "status": "available",
+      "section": "lectionary",
+      "conditions": {
+        "type": "lectionary_vespers"
+      }
+    },
+    {
+      "position": 7,
+      "unit_id": null,
+      "label_ar": "أواشي الختام الصغار",
+      "orderSource": "library",
+      "status": "missing",
+      "section": "closing_litanies",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
+    },
+    {
+      "position": 8,
+      "unit_id": "05-alnwm-bda-kanwn-alayman-48",
+      "label_ar": "قانون الإيمان",
+      "orderSource": "library",
+      "status": "available",
+      "section": "creed"
+    },
+    {
+      "position": 9,
+      "unit_id": null,
+      "label_ar": "ختام العشية والتحليل",
+      "orderSource": "library",
+      "status": "missing",
+      "section": "dismissal",
+      "missingReason": "No extracted unit ID was resolved by the sequence generator."
+    }
+  ]
+}

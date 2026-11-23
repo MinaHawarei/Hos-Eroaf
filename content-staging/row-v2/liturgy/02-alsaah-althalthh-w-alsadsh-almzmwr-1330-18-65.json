@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-1330-18-65",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور 13:30- 18"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-1330-18-65-b1-co-1",
+          "co": "Ϫⲉ ⲁⲓϣⲱⲧⲉⲙ ⲉ̀ⲡϯ̀ⲱϯ ⲛ̀ⲟⲩⲙⲍϯ ⲉⲩϯⲟⲡ ⲙ̀ⲡⲁⲕⲱⲧ; : 'ⲉⲛ ⲡϫ̀ⲓⲛ ϧ̀ⲣⲟⲩϧⲱⲟⲩ; ⲉⲩϣⲟⲡ ϧ̀ϧⲣⲍⲓ ϧ̀ϫⲱⲓ ⲁⲩϣⲟⲥⲛⲓ ⲉ̀ⲥⲓ ⲛ̀ⲧⲁⲍⲩⲝⲍ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-1330-18-65-b2-co-1",
+          "co": "لانى سمعت المذمة من كثيرين يسكنون حولي حين اجتمعوا على جميعا تامروا على اخذ نفسى هلليلويا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "02-alsaah-althalthh-w-alsadsh-almzmwr-1330-18-65-b3-co-1",
+          "co": "جى اى سوتيم اى ابشوش ان اوميش ايف شوب ام باكوتى خين اب جين اثرو ثووؤتى ايف سوب اى اهرى ايجوى اف سوتشنى اى تشى انطا ابسيشىⲐ الليلويا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ϫⲉ ⲁⲓϣⲱⲧⲉⲙ ⲉ̀ⲡϯ̀ⲱϯ ⲛ̀ⲟⲩⲙⲍϯ ⲉⲩϯⲟⲡ ⲙ̀ⲡⲁⲕⲱⲧ; : 'ⲉⲛ ⲡϫ̀ⲓⲛ ϧ̀ⲣⲟⲩϧⲱⲟⲩ; ⲉⲩϣⲟⲡ ϧ̀ϧⲣⲍⲓ ϧ̀ϫⲱⲓ ⲁⲩϣⲟⲥⲛⲓ ⲉ̀ⲥⲓ ⲛ̀ⲧⲁⲍⲩⲝⲍ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "لانى سمعت المذمة من كثيرين يسكنون حولي حين اجتمعوا على جميعا تامروا على اخذ نفسى هلليلويا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "جى اى سوتيم اى ابشوش ان اوميش ايف شوب ام باكوتى خين اب جين اثرو ثووؤتى ايف سوب اى اهرى ايجوى اف سوتشنى اى تشى انطا ابسيشىⲐ الليلويا",
+      "speaker": null
+    }
+  ]
+}

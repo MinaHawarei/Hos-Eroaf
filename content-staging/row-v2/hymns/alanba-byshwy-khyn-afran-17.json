@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "alanba-byshwy-khyn-afran-17",
+  "family": "hymns",
+  "type": "prayer",
+  "titles": {
+    "ar": "خين افران"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b1-co-1",
+          "co": "Ϧ ⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓⲠ̅ⲛ̅ⲁ ̅ⲉ̅ⲑ̅ⲩ Ϯⲧ̀ⲣⲓⲁⲥ ̅ⲉ̅ⲑ̅ⲩ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b1-arCo-1",
+          "arCo": "خين إفران إم إفيوت نيم إبشيري نيم بي إبنيڤما إثؤواب تي إترياس إثؤواب إن أوموسيوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b1-ar-1",
+          "ar": "بسم الآب والابن والروح القدس الثالوث المقدس المساوي .",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b2-co-1",
+          "co": "Ⲁⲝⲓⲁ ⲁⲝⲓⲁ ⲁⲝⲓⲁ ϯⲁ̀ⲅⲓⲁ̀ Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b2-co-2",
+          "co": "مستحقة مستحقة مستحقة القديسة مريم العذراء.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b2-ar-1",
+          "ar": "آكسيا آكسيا آكسيا تي آجيا ماريا تي بارثينوس.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b3-co-1",
+          "co": "Ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b3-co-2",
+          "co": "مستحق مستحق مستحق",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b3-arCo-1",
+          "arCo": "آكسيوس آكسيوس آكسيوس بنيوت إثؤواب أ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b3-ar-1",
+          "ar": "يا أبانا القديس الأنبا بيشوى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "alanba-byshwy-khyn-afran-17-b3-ar-2",
+          "ar": "ڤ ا بيشوى.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بسم الآب والابن والروح القدس الثالوث المقدس المساوي .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "خين إفران إم إفيوت نيم إبشيري نيم بي إبنيڤما إثؤواب تي إترياس إثؤواب إن أوموسيوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ϧ ⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ ⲛⲉⲙ ⲡⲓⲠ̅ⲛ̅ⲁ ̅ⲉ̅ⲑ̅ⲩ Ϯⲧ̀ⲣⲓⲁⲥ ̅ⲉ̅ⲑ̅ⲩ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "آكسيا آكسيا آكسيا تي آجيا ماريا تي بارثينوس.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲁⲝⲓⲁ ⲁⲝⲓⲁ ⲁⲝⲓⲁ ϯⲁ̀ⲅⲓⲁ̀ Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "مستحقة مستحقة مستحقة القديسة مريم العذراء.",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "يا أبانا القديس الأنبا بيشوى.",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ڤ ا بيشوى.",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "آكسيوس آكسيوس آكسيوس بنيوت إثؤواب أ",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "Ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲁⲝⲓⲟⲥ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "مستحق مستحق مستحق",
+      "speaker": null
+    }
+  ]
+}

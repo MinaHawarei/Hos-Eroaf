@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-mzmwr-116",
+  "family": "feasts",
+  "type": "reading",
+  "titles": {
+    "ar": "مزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-b1-co-1",
+          "co": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-mzmwr-116-b2-co-1",
+          "co": "أبصرَ البحرَ فهربَ والأُرْدُنّ رجع إلى الخلف. ما لكَ أيها البحرُ أنك هربتَ و أنت أيها الأُرْدُن قد رجعتَ إلى خلفٍ",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أبصرَ البحرَ فهربَ والأُرْدُنّ رجع إلى الخلف. ما لكَ أيها البحرُ أنك هربتَ و أنت أيها الأُرْدُن قد رجعتَ إلى خلفٍ",
+      "speaker": null
+    }
+  ]
+}

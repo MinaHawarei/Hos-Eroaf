@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "04-lkan-ayd-alghtas-ak-asmarwwt-3",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إك إسماروؤت"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ak-asmarwwt-3-b1-co-1",
+          "co": "̀ Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ̀ ⲁⲗⲏⲑⲱⲥ : ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ̀ ⲛⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕ ϭ ⲓⲱ̀ⲙⲥ ⲁⲕⲥⲱ ϯ ̀ ⲙⲙⲟⲛ . Ⲛⲁⲓ ⲛⲁⲛ.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-ak-asmarwwt-3-b1-co-2",
+          "co": "م ُ بارك بالحقيقة ، مع أبيك الصالح ، والروح القدس، لأنك اعتمدت و خلصتنا.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        },
+        {
+          "id": "04-lkan-ayd-alghtas-ak-asmarwwt-3-b1-co-3",
+          "co": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوسⲐ نيم بي إبنيڨما إثؤوابⲐ چيه أك تشي أومس أكسوتي إممون.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required",
+            "language-field-script-mismatch"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "04-lkan-ayd-alghtas-ak-asmarwwt-3-b2-ar-1",
+          "ar": "إبــــؤرو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "̀ Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ̀ ⲁⲗⲏⲑⲱⲥ : ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ̀ ⲛⲁ̀ⲅⲁⲑⲟⲥ : ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ̅ⲉ̅ⲑ̅ⲩ: ϫⲉ ⲁⲕ ϭ ⲓⲱ̀ⲙⲥ ⲁⲕⲥⲱ ϯ ̀ ⲙⲙⲟⲛ . Ⲛⲁⲓ ⲛⲁⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "م ُ بارك بالحقيقة ، مع أبيك الصالح ، والروح القدس، لأنك اعتمدت و خلصتنا.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "إك إسمارؤوت آليثوس نيم بيكيوت إن آغاثوسⲐ نيم بي إبنيڨما إثؤوابⲐ چيه أك تشي أومس أكسوتي إممون.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إبــــؤرو",
+      "speaker": null
+    }
+  ]
+}

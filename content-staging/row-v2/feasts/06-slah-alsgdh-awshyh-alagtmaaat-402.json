@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "06-slah-alsgdh-awshyh-alagtmaaat-402",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشية الاجتماعات"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-awshyh-alagtmaaat-402-b1-arCo-1",
+          "arCo": "بالين أون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إمبين  تشويس اووه بيننوتي اووه بينسوتير إيسوس بي إخرستوس تين تيهو اووه  تين طوبه إنتيك ميت آغاثوس بي ماي رومي آري إفميڤئي إبتشويس إننين  جين ثوؤوتي. إسمو إيروؤو",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "06-slah-alsgdh-awshyh-alagtmaaat-402-b2-ar-1",
+          "ar": "وأيــــــضاً فلنسأل الله  ضابط الكل أبا ربنا  وإلهنا ومخلصنا  يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب اجتماعاتنا باركها",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "بالين أون مارين تيهو إى إفنوتي بي باندوكراطور إفيوت إمبين  تشويس اووه بيننوتي اووه بينسوتير إيسوس بي إخرستوس تين تيهو اووه  تين طوبه إنتيك ميت آغاثوس بي ماي رومي آري إفميڤئي إبتشويس إننين  جين ثوؤوتي. إسمو إيروؤو",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وأيــــــضاً فلنسأل",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الله  ضابط الكل أبا ربنا  وإلهنا ومخلصنا  يسوع المسيح نسأل ونطلب من صلاحك",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يا محب البشر أذكر يا رب اجتماعاتنا باركها",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الخدمة المملوءة سراً. أعطيتني إصعاد جسدك بخبز وخمر."
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b1-ar-1",
+          "ar": "شيمشي إثميه إم ميستيريون آكتي ني أن إثميت آليم إبسيسي إنتي تيك ساركس خين أو أويك نيم أو إيرب.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b2-ar-1",
+          "ar": "بيستيف آومين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b3-ar-1",
+          "ar": "نؤمن",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b4-ar-1",
+          "ar": "إن إهري غارخين بي إيجوره إيتيك ناتيك إنخيتف خين بيك أو أوش إممين إمموك نيم تيك إكسوسيا إممافاتك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b5-ar-1",
+          "ar": "لأنك في الليلة التي أسلمت فيها ذاتك بإرادتك وسلطانك وحدك.",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "rows": [
+        {
+          "id": "kdas-almwmnyyn-alkhdmh-almmlwah-sra-aatytny-asaad-gsdk-110-b6-ar-1",
+          "ar": "يرفع يديه من على المجمرة، ويأخذ الخبز عليهما، ويرفع اللفافة من الصينية وهو يقول : أخذت خبزاً على يديك الطاهرتين اللتين بلا عيب ولا دنس الطوباويتين المحييتين",
+          "flags": [
+            "legacy-alignment-unresolved",
+            "pptx-row-rederivation-required"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "شيمشي إثميه إم ميستيريون آكتي ني أن إثميت آليم إبسيسي إنتي تيك ساركس خين أو أويك نيم أو إيرب.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بيستيف آومين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نؤمن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إن إهري غارخين بي إيجوره إيتيك ناتيك إنخيتف خين بيك أو أوش إممين إمموك نيم تيك إكسوسيا إممافاتك.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "لأنك في الليلة التي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "أسلمت فيها ذاتك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "بإرادتك وسلطانك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "وحدك.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "يرفع يديه من على المجمرة، ويأخذ الخبز عليهما، ويرفع اللفافة من الصينية وهو يقول",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "أخذت خبزاً على يديك الطاهرتين اللتين بلا عيب ولا دنس الطوباويتين المحييتين",
+      "speaker": "الكاهن"
+    }
+  ]
+}
