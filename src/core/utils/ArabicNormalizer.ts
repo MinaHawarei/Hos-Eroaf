@@ -14,9 +14,9 @@ export class ArabicNormalizer {
       return '';
     }
 
-    // 1. Remove Tashkeel (diacritics) and Tatweel (\u0640)
-    // Fatha, Fathatan, Damma, Dammatan, Kasra, Kasratan, Shadda, Sukun, Tatweel
-    let normalized = text.replace(/[\u064B-\u065F\u0670\u0640]/g, '');
+    // 1. Remove Tashkeel (Arabic Diacritics) and Tatweel
+    // Matches the exact PHP character class: [ًٌٍَُِّْـ]
+    let normalized = text.replace(/[ًٌٍَُِّْـ]/gu, '');
 
     // 2. Normalize Hamzas to plain Alif
     normalized = normalized.replace(/[إأٱآا]/g, 'ا');

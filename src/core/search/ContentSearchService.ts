@@ -1,0 +1,205 @@
+import { ArabicNormalizer } from '../utils/ArabicNormalizer';
+import { ReadingLineAssembler, ReadingItem } from '../presentation/ReadingLineAssembler';
+import { CopticDateService } from '../calendar/CopticDateService';
+
+export interface SearchResultItem {
+  source: 'liturgy' | 'lectionary' | 'synaxarium';
+  file: string;
+  label: string;
+  slide: Record<string, unknown>;
+}
+
+export interface SearchDataProvider {
+  getLiturgyFiles(): Array<{ filename: string; content: any }>;
+  getLectionaryFiles(): Array<{ filename: string; content: any }>;
+  getSynaxariumFiles(): Array<{ filename: string; content: any }>;
+}
+
+export class ContentSearchService {
+  private copticDateService: CopticDateService;
+
+  constructor(copticDateService?: CopticDateService) {
+    this.copticDateService = copticDateService ?? new CopticDateService();
+  }
+
+  public search(
+    query: string,
+    type: 'all' | 'liturgy' | 'lectionary' | 'synaxarium',
+    provider: SearchDataProvider,
+    limit = 60
+  ): SearchResultItem[] {
+    if (!query || query.trim().length < 2) return [];
+
+    const normalizedQuery = ArabicNormalizer.normalize(query);
+    if (!normalizedQuery) return [];
+
+    const results: SearchResultItem[] = [];
+
+    if (type === 'all' || type === 'liturgy') {
+      this.searchLiturgy(normalizedQuery, provider, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    if (type === 'all' || type === 'lectionary') {
+      this.searchLectionary(normalizedQuery, provider, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    if (type === 'all' || type === 'synaxarium') {
+      this.searchSynaxarium(normalizedQuery, provider, results, limit);
+      if (results.length >= limit) return results;
+    }
+
+    return results;
+  }
+
+  private searchLiturgy(
+    query: string,
+    provider: SearchDataProvider,
+    results: SearchResultItem[],
+    limit: number
+  ): void {
+    const files = provider.getLiturgyFiles();
+    for (const { filename, content } of files) {
+      if (results.length >= limit) return;
+      if (!content || !Array.isArray(content.content)) continue;
+
+      const title = content.title || filename;
+      const slug = content.code || filename.replace(/\.json$/, '');
+      const dayKey = filename.replace(/\.json$/, '');
+      const titleMatches = ArabicNormalizer.normalize(title).includes(query);
+
+      content.content.forEach((part: ReadingItem, idx: number) => {
+        if (results.length >= limit) return;
+        const lines = ReadingLineAssembler.buildLines(part);
+        if (lines.length === 0) return;
+        if (!titleMatches && !this.linesMatch(lines, query)) return;
+
+        const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
+        results.push({
+          source: 'liturgy',
+          file: filename,
+          label: `قداس — ${title}`,
+          slide: {
+            id: `global-liturgy-${slug}-part-${idx + 1}`,
+            day_key: dayKey,
+            section_code: slug,
+            section_name: title,
+            title,
+            intonation: null,
+            conclusion: null,
+            lines,
+            has_coptic: hasCoptic,
+          },
+        });
+      });
+    }
+  }
+
+  private searchLectionary(
+    query: string,
+    provider: SearchDataProvider,
+    results: SearchResultItem[],
+    limit: number
+  ): void {
+    const files = provider.getLectionaryFiles();
+    for (const { filename, content } of files) {
+      if (results.length >= limit) return;
+      if (!content) continue;
+
+      const copticDate = content.Day ?? '';
+      const dayKey = filename.replace(/\.json$/, '');
+
+      for (const [sectionKey, items] of Object.entries(content)) {
+        if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(items)) continue;
+
+        for (let idx = 0; idx < items.length; idx++) {
+          if (results.length >= limit) return;
+          const item = items[idx];
+          const lines = ReadingLineAssembler.buildLines(item);
+          if (lines.length === 0) continue;
+
+          const readingTitle = item.title_ar ?? sectionKey;
+          const titleMatches = ArabicNormalizer.normalize(readingTitle).includes(query);
+          if (!titleMatches && !this.linesMatch(lines, query)) continue;
+
+          const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
+
+          results.push({
+            source: 'lectionary',
+            file: filename,
+            label: `قطمارس — ${copticDate} — ${readingTitle}`,
+            slide: {
+              id: `lectionary-${dayKey}-${sectionKey}-${idx + 1}`,
+              day_key: dayKey,
+              section_code: sectionKey,
+              section_name: sectionKey,
+              title: readingTitle,
+              intonation: item.intonation ?? null,
+              conclusion: item.conclusion ?? null,
+              lines,
+              has_coptic: hasCoptic,
+            },
+          });
+        }
+      }
+    }
+  }
+
+  private searchSynaxarium(
+    query: string,
+    provider: SearchDataProvider,
+    results: SearchResultItem[],
+    limit: number
+  ): void {
+    const files = provider.getSynaxariumFiles();
+    for (const { filename, content } of files) {
+      if (results.length >= limit) return;
+      if (!content || !content.content) continue;
+
+      const textContent = content.content as string;
+      const normalizedContent = ArabicNormalizer.normalize(textContent);
+      if (!normalizedContent.includes(query)) continue;
+
+      const dayKey = filename.replace(/\.json$/, '');
+      const copticDate = content.coptic_date ?? '';
+      const formattedDate = this.copticDateService.formatSearchLabel(copticDate, 'verbal');
+
+      const textLines = textContent
+        .split('\n')
+        .map((s) => s.trim())
+        .filter((s) => s.length > 0);
+
+      const firstLine = textLines[0] ?? '';
+      const cleanTitle = firstLine.replace(/^[\d\s.\-–—]+/, '').replace(/^السنكسار[\s\-–—]*/, '').trim();
+
+      const lines = textLines.map((text, i) => ({
+        id: i,
+        lang_type: 'arabic' as const,
+        text,
+        speaker: null,
+      }));
+
+      results.push({
+        source: 'synaxarium',
+        file: filename,
+        label: `السنكسار — ${formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
+        slide: {
+          id: `synaxarium-${dayKey}`,
+          day_key: dayKey,
+          section_code: 'synaxarium',
+          section_name: 'السنكسار',
+          title: cleanTitle || 'السنكسار',
+          intonation: formattedDate,
+          conclusion: null,
+          lines,
+          has_coptic: false,
+        },
+      });
+    }
+  }
+
+  private linesMatch(lines: Array<{ text: string }>, query: string): boolean {
+    return lines.some((l) => ArabicNormalizer.normalize(l.text).includes(query));
+  }
+}

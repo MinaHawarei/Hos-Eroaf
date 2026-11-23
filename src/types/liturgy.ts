@@ -43,6 +43,31 @@ export interface AlternativeSection {
 
 export type LiturgySection = RegularSection | AlternativeSection;
 
+export interface LiturgyRequestData {
+  dayKey: number | string;
+  dayName: string;
+  season: string;
+  popename?: string;
+  patron?: string;
+  diocesan_bishop?: {
+    name?: string;
+    role?: string;
+    coRole?: string;
+    DefNoun?: string;
+  } | null;
+  visiting_bishops?: Array<{
+    name?: string;
+    role?: string;
+    coRole?: string;
+    DefNoun?: string;
+  }>;
+  bishoprole?: string;
+  bishopCoRole?: string;
+  DefNoun?: string;
+  bishopname?: string;
+  [key: string]: unknown;
+}
+
 // نوع خاص بالـ Slide اللي فيها alternatives (بعد تحويل الـ Controller)
 export interface SlideAlternativeSection {
     id: string;

@@ -5,44 +5,19 @@ import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
 import { ReadingLineAssembler, ReadingItem } from '../src/core/presentation/ReadingLineAssembler';
 import { ArabicNormalizer } from '../src/core/utils/ArabicNormalizer';
+import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
+import { LiturgyRequestData } from '../src/types/liturgy';
 
-export interface LiturgyRequestData {
-  dayKey: number | string;
-  dayName: string;
-  season: string;
-  popename?: string;
-  patron?: string;
-  diocesan_bishop?: {
-    name?: string;
-    role?: string;
-    coRole?: string;
-    DefNoun?: string;
-  } | null;
-  visiting_bishops?: Array<{
-    name?: string;
-    role?: string;
-    coRole?: string;
-    DefNoun?: string;
-  }>;
-  bishoprole?: string;
-  bishopCoRole?: string;
-  DefNoun?: string;
-  bishopname?: string;
-  [key: string]: unknown;
-}
+export type { SearchResultItem, LiturgyRequestData };
 
-export interface SearchResultItem {
-  source: string;
-  file: string;
-  label: string;
-  slide: Record<string, unknown>;
-}
+const ALLOWED_CATEGORIES = new Set(['liturgy', 'lectionary', 'synaxarium', 'hymns', 'readings', 'lyrics']);
 
 export class ContentManager {
   private contentDir: string;
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
   private copticDateService = new CopticDateService();
+  private searchService = new ContentSearchService(this.copticDateService);
 
   constructor(customContentDir?: string) {
     if (customContentDir) {
@@ -77,13 +52,22 @@ export class ContentManager {
   public ensureContentSeeded(): void {
     if (!fs.existsSync(this.contentDir)) {
       fs.mkdirSync(this.contentDir, { recursive: true });
-      if (fs.existsSync(this.bundledDir)) {
-        this.copyRecursiveSync(this.bundledDir, this.contentDir);
-      }
+    }
+
+    if (!fs.existsSync(this.bundledDir)) return;
+
+    // Content version check & safe sync
+    const userVersionFile = path.join(this.contentDir, 'content-version.json');
+    const bundledVersionFile = path.join(this.bundledDir, 'content-version.json');
+
+    this.safeSyncFiles(this.bundledDir, this.contentDir);
+
+    if (fs.existsSync(bundledVersionFile)) {
+      fs.copyFileSync(bundledVersionFile, userVersionFile);
     }
   }
 
-  private copyRecursiveSync(src: string, dest: string): void {
+  private safeSyncFiles(src: string, dest: string): void {
     if (!fs.existsSync(dest)) {
       fs.mkdirSync(dest, { recursive: true });
     }
@@ -91,16 +75,54 @@ export class ContentManager {
     for (const entry of entries) {
       const srcPath = path.join(src, entry.name);
       const destPath = path.join(dest, entry.name);
+
       if (entry.isDirectory()) {
-        this.copyRecursiveSync(srcPath, destPath);
+        this.safeSyncFiles(srcPath, destPath);
       } else {
-        fs.copyFileSync(srcPath, destPath);
+        if (!fs.existsSync(destPath)) {
+          // Seed new file
+          fs.copyFileSync(srcPath, destPath);
+        } else {
+          // Existing file: never overwrite user-modified content.
+          // Backup user version if content differs before applying any critical updates.
+          try {
+            const srcBuf = fs.readFileSync(srcPath);
+            const destBuf = fs.readFileSync(destPath);
+            if (!srcBuf.equals(destBuf)) {
+              const bakPath = `${destPath}.bak.${Date.now()}`;
+              if (!fs.existsSync(bakPath)) {
+                fs.copyFileSync(destPath, bakPath);
+              }
+            }
+          } catch {}
+        }
       }
     }
   }
 
-  private getFilePath(category: string, filename: string): string {
-    return path.join(this.contentDir, category, filename);
+  public resolveSecureFilePath(category: string, filename: string): string {
+    if (!ALLOWED_CATEGORIES.has(category)) {
+      throw new Error(`Unauthorized content category: "${category}"`);
+    }
+
+    if (!filename || typeof filename !== 'string') {
+      throw new Error('Invalid filename');
+    }
+
+    // Reject null bytes, directory traversal sequences, and path delimiters
+    if (filename.includes('\0') || filename.includes('..') || filename.includes('/') || filename.includes('\\')) {
+      throw new Error(`Path traversal or invalid characters detected in filename: "${filename}"`);
+    }
+
+    const resolvedDir = path.resolve(this.contentDir, category);
+    const resolvedPath = path.resolve(resolvedDir, filename);
+
+    // Verify resolved path stays strictly within the category folder inside userData
+    if (!resolvedPath.startsWith(resolvedDir + path.sep)) {
+      throw new Error('Access denied: path escaped content directory boundary');
+    }
+
+    return resolvedPath;
   }
 
   public listFiles(): Record<string, string[]> {
@@ -125,7 +147,7 @@ export class ContentManager {
 
   public readFile(category: string, filename: string): unknown {
     this.ensureContentSeeded();
-    const filePath = this.getFilePath(category, filename);
+    const filePath = this.resolveSecureFilePath(category, filename);
     if (!fs.existsSync(filePath)) {
       throw new Error(`File not found: ${category}/${filename}`);
     }
@@ -139,13 +161,13 @@ export class ContentManager {
     if (!safeName.endsWith('.json')) {
       safeName += '.json';
     }
-    const dir = path.join(this.contentDir, category);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
-    }
-    const filePath = path.join(dir, safeName);
+    const filePath = this.resolveSecureFilePath(category, safeName);
     if (fs.existsSync(filePath)) {
       throw new Error('A file with this name already exists.');
+    }
+    const dir = path.dirname(filePath);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
     }
     fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
     return true;
@@ -153,18 +175,18 @@ export class ContentManager {
 
   public saveFile(category: string, filename: string, content: unknown): boolean {
     this.ensureContentSeeded();
-    const dir = path.join(this.contentDir, category);
+    const filePath = this.resolveSecureFilePath(category, filename);
+    const dir = path.dirname(filePath);
     if (!fs.existsSync(dir)) {
       fs.mkdirSync(dir, { recursive: true });
     }
-    const filePath = path.join(dir, filename);
     fs.writeFileSync(filePath, JSON.stringify(content, null, 2), 'utf-8');
     return true;
   }
 
   public deleteFile(category: string, filename: string): boolean {
     this.ensureContentSeeded();
-    const filePath = this.getFilePath(category, filename);
+    const filePath = this.resolveSecureFilePath(category, filename);
     if (fs.existsSync(filePath)) {
       fs.unlinkSync(filePath);
       return true;
@@ -419,185 +441,32 @@ export class ContentManager {
 
   public search(query: string, type: 'all' | 'liturgy' | 'lectionary' | 'synaxarium' = 'all', limit = 60): SearchResultItem[] {
     this.ensureContentSeeded();
-    if (!query || query.trim().length < 2) return [];
-
-    const normalizedQuery = ArabicNormalizer.normalize(query);
-    if (!normalizedQuery) return [];
-
-    const results: SearchResultItem[] = [];
-
-    if (type === 'all' || type === 'liturgy') {
-      this.searchLiturgy(normalizedQuery, results, limit);
-      if (results.length >= limit) return results;
-    }
-
-    if (type === 'all' || type === 'lectionary') {
-      this.searchLectionary(normalizedQuery, results, limit);
-      if (results.length >= limit) return results;
-    }
-
-    if (type === 'all' || type === 'synaxarium') {
-      this.searchSynaxarium(normalizedQuery, results, limit);
-      if (results.length >= limit) return results;
-    }
-
-    return results;
+    return this.searchService.search(
+      query,
+      type,
+      {
+        getLiturgyFiles: () => this.readCategoryFiles('liturgy'),
+        getLectionaryFiles: () => this.readCategoryFiles('lectionary'),
+        getSynaxariumFiles: () => this.readCategoryFiles('lectionary/synaxarium'),
+      },
+      limit
+    );
   }
 
-  private searchLiturgy(query: string, results: SearchResultItem[], limit: number): void {
-    const dir = path.join(this.contentDir, 'liturgy');
-    if (!fs.existsSync(dir)) return;
-
+  private readCategoryFiles(subDir: string): Array<{ filename: string; content: any }> {
+    const dir = path.join(this.contentDir, subDir);
+    if (!fs.existsSync(dir)) return [];
     const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
+    const list: Array<{ filename: string; content: any }> = [];
     for (const filename of files) {
-      if (results.length >= limit) return;
       try {
         const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
-        const fileContent = JSON.parse(raw);
-        if (!fileContent || !Array.isArray(fileContent.content)) continue;
-
-        const title = fileContent.title || filename;
-        const slug = fileContent.code || path.basename(filename, '.json');
-        const dayKey = path.basename(filename, '.json');
-        const titleMatches = ArabicNormalizer.normalize(title).includes(query);
-
-        fileContent.content.forEach((part: ReadingItem, idx: number) => {
-          if (results.length >= limit) return;
-          const lines = ReadingLineAssembler.buildLines(part);
-          if (lines.length === 0) return;
-          if (!titleMatches && !this.linesMatch(lines, query)) return;
-
-          const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
-          results.push({
-            source: 'liturgy',
-            file: filename,
-            label: `قداس — ${title}`,
-            slide: {
-              id: `global-liturgy-${slug}-part-${idx + 1}`,
-              day_key: dayKey,
-              section_code: slug,
-              section_name: title,
-              title,
-              intonation: null,
-              conclusion: null,
-              lines,
-              has_coptic: hasCoptic,
-            },
-          });
-        });
-      } catch {}
-    }
-  }
-
-  private searchLectionary(query: string, results: SearchResultItem[], limit: number): void {
-    const dir = path.join(this.contentDir, 'lectionary');
-    if (!fs.existsSync(dir)) return;
-
-    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
-    for (const filename of files) {
-      if (results.length >= limit) return;
-      try {
-        const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
-        const fileContent = JSON.parse(raw);
-        if (!fileContent) continue;
-
-        const copticDate = fileContent.Day ?? '';
-        const dayKey = path.basename(filename, '.json');
-
-        for (const [sectionKey, items] of Object.entries(fileContent)) {
-          if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(items)) continue;
-
-          for (let idx = 0; idx < items.length; idx++) {
-            if (results.length >= limit) return;
-            const item = items[idx];
-            const lines = ReadingLineAssembler.buildLines(item);
-            if (lines.length === 0) continue;
-
-            const readingTitle = item.title_ar ?? sectionKey;
-            const titleMatches = ArabicNormalizer.normalize(readingTitle).includes(query);
-            if (!titleMatches && !this.linesMatch(lines, query)) continue;
-
-            const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
-
-            results.push({
-              source: 'lectionary',
-              file: filename,
-              label: `قطمارس — ${copticDate} — ${readingTitle}`,
-              slide: {
-                id: `lectionary-${dayKey}-${sectionKey}-${idx + 1}`,
-                day_key: dayKey,
-                section_code: sectionKey,
-                section_name: sectionKey,
-                title: readingTitle,
-                intonation: item.intonation ?? null,
-                conclusion: item.conclusion ?? null,
-                lines,
-                has_coptic: hasCoptic,
-              },
-            });
-          }
+        const content = JSON.parse(raw);
+        if (content) {
+          list.push({ filename, content });
         }
       } catch {}
     }
-  }
-
-  private searchSynaxarium(query: string, results: SearchResultItem[], limit: number): void {
-    const dir = path.join(this.contentDir, 'lectionary', 'synaxarium');
-    if (!fs.existsSync(dir)) return;
-
-    const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
-    for (const filename of files) {
-      if (results.length >= limit) return;
-      try {
-        const raw = fs.readFileSync(path.join(dir, filename), 'utf-8');
-        const data = JSON.parse(raw);
-        if (!data || !data.content) continue;
-
-        const content = data.content as string;
-        const normalizedContent = ArabicNormalizer.normalize(content);
-
-        if (!normalizedContent.includes(query)) continue;
-
-        const dayKey = path.basename(filename, '.json');
-        const copticDate = data.coptic_date ?? '';
-        const formattedDate = this.copticDateService.formatSearchLabel(copticDate, 'verbal');
-
-        const textLines = content
-          .split('\n')
-          .map((s) => s.trim())
-          .filter((s) => s.length > 0);
-
-        const firstLine = textLines[0] ?? '';
-        const cleanTitle = firstLine.replace(/^[\d\s.\-–—]+/, '').replace(/^السنكسار[\s\-–—]*/, '').trim();
-
-        const lines = textLines.map((text, i) => ({
-          id: i,
-          lang_type: 'arabic' as const,
-          text,
-          speaker: null,
-        }));
-
-        results.push({
-          source: 'synaxarium',
-          file: filename,
-          label: `السنكسار — ${formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
-          slide: {
-            id: `synaxarium-${dayKey}`,
-            day_key: dayKey,
-            section_code: 'synaxarium',
-            section_name: 'السنكسار',
-            title: 'السنكسار',
-            intonation: formattedDate,
-            conclusion: null,
-            lines,
-            has_coptic: false,
-          },
-        });
-      } catch {}
-    }
-  }
-
-  private linesMatch(lines: Array<{ text: string }>, query: string): boolean {
-    return lines.some((l) => ArabicNormalizer.normalize(l.text).includes(query));
+    return list;
   }
 }

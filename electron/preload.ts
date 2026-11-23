@@ -20,6 +20,10 @@ export interface ElectronAPI {
     getVersion: () => Promise<string>;
     getPath: (name: string) => Promise<string>;
   };
+  sync: {
+    broadcast: (data: unknown) => void;
+    onUpdate: (callback: (data: any) => void) => () => void;
+  };
 }
 
 const api: ElectronAPI = {
@@ -41,6 +45,16 @@ const api: ElectronAPI = {
   app: {
     getVersion: () => ipcRenderer.invoke('app:getVersion'),
     getPath: (name) => ipcRenderer.invoke('app:getPath', name),
+  },
+  sync: {
+    broadcast: (data: unknown) => ipcRenderer.send('sync:broadcast', data),
+    onUpdate: (callback: (data: any) => void) => {
+      const listener = (_e: Electron.IpcRendererEvent, data: any) => callback(data);
+      ipcRenderer.on('sync:state-update', listener);
+      return () => {
+        ipcRenderer.removeListener('sync:state-update', listener);
+      };
+    },
   },
 };
 

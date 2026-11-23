@@ -39,6 +39,10 @@ function createMainWindow() {
     },
   });
 
+  mainWindow.webContents.setWindowOpenHandler(() => {
+    return { action: 'deny' };
+  });
+
   if (VITE_DEV_SERVER_URL) {
     mainWindow.loadURL(VITE_DEV_SERVER_URL);
   } else {
@@ -78,6 +82,10 @@ function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
       contextIsolation: true,
       nodeIntegration: false,
     },
+  });
+
+  win.webContents.setWindowOpenHandler(() => {
+    return { action: 'deny' };
   });
 
   if (VITE_DEV_SERVER_URL) {
@@ -167,6 +175,16 @@ app.whenReady().then(() => {
 
   ipcMain.handle('app:getPath', (_event, name: string) => {
     return app.getPath(name as Parameters<typeof app.getPath>[0]);
+  });
+
+  // State synchronization relay across windows
+  ipcMain.on('sync:broadcast', (_event, data) => {
+    if (mirrorWindow && !mirrorWindow.isDestroyed()) {
+      mirrorWindow.webContents.send('sync:state-update', data);
+    }
+    if (chromaWindow && !chromaWindow.isDestroyed()) {
+      chromaWindow.webContents.send('sync:state-update', data);
+    }
   });
 
   createMainWindow();

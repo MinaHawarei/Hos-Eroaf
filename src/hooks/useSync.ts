@@ -55,6 +55,17 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         const channel = new BroadcastChannel(CHANNEL_NAME);
         channelRef.current = channel;
 
+        let unlistenIpc: (() => void) | undefined;
+        if (typeof window !== 'undefined' && window.electronAPI?.sync?.onUpdate) {
+            unlistenIpc = window.electronAPI.sync.onUpdate((msg: any) => {
+                if (msg?.type === 'SYNC_STATE') {
+                    setState(msg.payload);
+                } else if (msg?.type === 'CLOSE_MIRRORS') {
+                    window.close();
+                }
+            });
+        }
+
         if (mode === 'receiver') {
             channel.onmessage = (event) => {
                 if (event.data.type === 'SYNC_STATE') {
@@ -71,11 +82,20 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
                 if (event.data.type === 'MIRROR_READY') {
                     setMirrorCount(prev => prev + 1);
                     // Re-send last known state so the new mirror doesn't stay on the waiting screen
-                    if (lastPayloadRef.current && channelRef.current) {
-                        channelRef.current.postMessage({
-                            type: 'SYNC_STATE',
-                            payload: { ...lastPayloadRef.current, timestamp: Date.now() }
-                        });
+                    if (lastPayloadRef.current) {
+                        const fullPayload = { ...lastPayloadRef.current, timestamp: Date.now() };
+                        if (channelRef.current) {
+                            channelRef.current.postMessage({
+                                type: 'SYNC_STATE',
+                                payload: fullPayload
+                            });
+                        }
+                        if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
+                            window.electronAPI.sync.broadcast({
+                                type: 'SYNC_STATE',
+                                payload: fullPayload
+                            });
+                        }
                     }
                 } else if (event.data.type === 'MIRROR_CLOSED') {
                     setMirrorCount(prev => Math.max(0, prev - 1));
@@ -85,43 +105,60 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
 
         return () => {
             channel.close();
+            if (unlistenIpc) unlistenIpc();
         };
     }, [mode]);
 
     /** Broadcasts the current state to all connected mirrors/receivers */
     const broadcast = useCallback((payload: Omit<SyncState, 'timestamp'>) => {
-        if (mode === 'source' && channelRef.current) {
+        if (mode === 'source') {
             lastPayloadRef.current = payload;
-            channelRef.current.postMessage({ 
-                type: 'SYNC_STATE', 
-                payload: { ...payload, timestamp: Date.now() } 
-            });
+            const fullPayload = { ...payload, timestamp: Date.now() };
+            if (channelRef.current) {
+                channelRef.current.postMessage({ 
+                    type: 'SYNC_STATE', 
+                    payload: fullPayload 
+                });
+            }
+            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
+                window.electronAPI.sync.broadcast({
+                    type: 'SYNC_STATE',
+                    payload: fullPayload
+                });
+            }
         }
     }, [mode]);
 
     /** Commands all open mirror windows to safely close themselves */
     const closeMirrors = useCallback(() => {
-        if (mode === 'source' && channelRef.current) {
-            channelRef.current.postMessage({ type: 'CLOSE_MIRRORS' });
+        if (mode === 'source') {
+            if (channelRef.current) {
+                channelRef.current.postMessage({ type: 'CLOSE_MIRRORS' });
+            }
+            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
+                window.electronAPI.sync.broadcast({ type: 'CLOSE_MIRRORS' });
+            }
         }
     }, [mode]);
 
     /** 
      * Opens a new Mirror window. 
-     * Attempts to automatically detect and place the window on an external monitor
-     * using the Window Management API (getScreenDetails).
+     * Uses native Electron multi-window placement on external monitor when available.
      */
     const openMirrorWindow = useCallback(async () => {
+        if (typeof window !== 'undefined' && window.electronAPI?.window?.openMirror) {
+            await window.electronAPI.window.openMirror();
+            return null;
+        }
+
         let left = window.screen.width;
         let top = 0;
         let width = window.screen.availWidth;
         let height = window.screen.availHeight;
 
         try {
-            // Check for modern Window Management API support
             if ('getScreenDetails' in window) {
                 const screenDetails = await (window as any).getScreenDetails();
-                // Find a screen that is NOT the current screen (likely a projector/TV)
                 const externalScreen = screenDetails.screens.find(
                     (s: any) => s !== screenDetails.currentScreen
                 );
@@ -145,6 +182,11 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
      * Opens a new Chroma Key window for broadcast software (like OBS).
      */
     const openChromaWindow = useCallback(async () => {
+        if (typeof window !== 'undefined' && window.electronAPI?.window?.openChroma) {
+            await window.electronAPI.window.openChroma();
+            return null;
+        }
+
         let left = window.screen.width;
         let top = 0;
         let width = window.screen.availWidth;
