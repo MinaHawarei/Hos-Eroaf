@@ -21,6 +21,7 @@
 - Removed sequence/index IPC methods and loaders, `USE_CONTENT_STAGING`, rejected category entries, startup checks dependent on sequence content, and row migration/validation utilities. Staging-era audit reports were removed; archival directories were left untouched.
 - Protected initial worktree deletions under `resources/content/` remain untouched; code now refuses to seed from an empty bundled directory.
 - Archive tag: `archive/before-logic-port` at `fc9120d5`. Backup ref: `backup/pre-logic-port-worktree` at `fc9120d5`. The backup ref captures the starting commit only; it cannot capture the pre-existing deleted content files or untracked archive tree.
+- Reversion/cleanup commit: `957a61b3` (`restore legacy liturgical runtime`), based on migration baseline `846c4246`.
 
 ## UI parity differences
 
