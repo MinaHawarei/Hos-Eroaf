@@ -36,11 +36,11 @@ The restored dashboard retains the old labels/cards and current date/season/dayK
 
 ## Gates and remaining risks
 
-- `npm test`: 12 files, 51 tests passed.
-- `npm run lint`: passed (exit 0) with existing warnings.
-- `npx tsc -b`: passed.
-- `npm run build`: passed (Vite reports the existing large-chunk warning).
-- `npx electron-builder --dir`: passed.
+- `npm test`: latest run 12 files, 54 tests passed.
+- `npm run lint`: latest run passed (exit 0) with existing warnings.
+- `npx tsc -b`: latest run passed.
+- `npm run build`: latest run passed; Vite reports the existing large-chunk warning.
+- `npx electron-builder --dir`: latest run passed.
 - `npm run test:startup`: timed out after Vite compiled main/preload without an Electron startup marker; see `STARTUP_DEBUG_REPORT.md`.
 - Content identity, requested-file existence, old-install migration against actual content, exhaustive logic parity, and full UI parity are still blocked/incomplete; see `BLOCKERS.md`.
 

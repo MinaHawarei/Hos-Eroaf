@@ -1,6 +1,13 @@
 /**
  * Service for handling Coptic calendar date conversions and formatting
  */
+function phpString(value: unknown): string {
+  if (value === null || value === undefined || value === false) return '';
+  if (value === true) return '1';
+  if (Array.isArray(value) || (typeof value === 'object' && value !== null)) return 'Array';
+  return String(value);
+}
+
 export class CopticDateService {
   /**
    * Coptic month names in Arabic
@@ -83,7 +90,7 @@ export class CopticDateService {
   public format(date: string | { day: number; month: number; year?: number }, format: 'full' | 'day_month' | 'verbal' = 'day_month'): string {
     const parts = this.parseDate(date);
     if (!parts) {
-      return String(date);
+      return phpString(date);
     }
 
     const { day, month, year } = parts;
@@ -139,7 +146,7 @@ export class CopticDateService {
       const d = date as Record<string, unknown>;
       const day = Number(d.day ?? d[0] ?? 0);
       const month = Number(d.month ?? d[1] ?? 0);
-      const year = d.year !== undefined ? Number(d.year) : undefined;
+      const year = d.year !== undefined && d.year !== null ? Number(d.year) : undefined;
 
       if (day > 0 && month > 0) {
         return year !== undefined ? { day, month, year } : { day, month };
@@ -184,7 +191,7 @@ export class CopticDateService {
   public formatSearchLabel(date: unknown, format: 'short' | 'verbal' = 'verbal'): string {
     const parts = this.parseDate(date);
     if (!parts) {
-      return String(date || '');
+      return phpString(date);
     }
 
     const { day, month } = parts;

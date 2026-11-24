@@ -71,4 +71,34 @@ describe('legacy content reseeding', () => {
 
     expect(fs.readFileSync(path.join(userData, 'lectionary/001.json'), 'utf8')).toBe(existing);
   });
+
+  it('LiturgyVariableReplacementMatchesPhpScalarsAndAlternativeFallback', async () => {
+    const { ContentManager } = await import('../../electron/contentManager');
+    const userData = makeTempDir();
+    const bundled = makeTempDir();
+    const block = { speaker: '', text_ar: ['$popename|$patron|$flag|$cash|$enabled|$zero'] };
+    write(bundled, 'liturgy/مجدا و اكراما.json', JSON.stringify({ title: 'مجدا', content: [block] }));
+    write(bundled, 'liturgy/اسباتير اجيوس.json', JSON.stringify({ title: '0', style: 2, content: [block] }));
+    write(bundled, 'liturgy/اسباتير الكبيرة.json', JSON.stringify({ title: 'الثاني', style: 3, content: [block] }));
+
+    const liturgy = new ContentManager(userData, bundled).getLiturgy({
+      dayKey: 1,
+      dayName: 'الأحد',
+      season: 'annual',
+      popename: 'P',
+      patron: 'M',
+      flag: false,
+      cash: '$&',
+      enabled: true,
+      zero: 0,
+    }) as Record<string, any>;
+
+    expect(liturgy['1_magdan_w_ekraman'].content[0].text_ar[0]).toBe('P|M||$&|1|0');
+    expect(liturgy['2_esbatir_agious']).toMatchObject({
+      title: 'الثاني',
+      style: 3,
+      has_alternatives: true,
+      active_index: 0,
+    });
+  });
 });

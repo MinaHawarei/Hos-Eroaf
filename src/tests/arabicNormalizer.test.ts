@@ -32,5 +32,6 @@ describe('ArabicNormalizer', () => {
 
   it('handles empty or null string gracefully', () => {
     expect(ArabicNormalizer.normalize('')).toBe('');
+    expect(ArabicNormalizer.normalize('0')).toBe('');
   });
 });

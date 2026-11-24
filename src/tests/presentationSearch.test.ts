@@ -61,9 +61,23 @@ describe('PresentationSearch', () => {
     expect(first.slide).toHaveProperty('lines');
   });
 
-  it('searches liturgy specifically with scope "liturgy"', () => {
-    const results = searchService.search('الشكر', 'liturgy', provider, 10);
-    expect(results.length).toBeGreaterThan(0);
-    expect(results.every((r) => r.source === 'liturgy')).toBe(true);
+  it('searches liturgy lines only, matching the legacy service', () => {
+    const syntheticProvider: SearchDataProvider = {
+      getLiturgyFiles: () => [{
+        filename: 'annual.json',
+        content: {
+          title: 'صلاة الشكر',
+          code: 'annual',
+          content: [{ text_ar: ['مبارك أنت يا رب'] }],
+        },
+      }],
+      getLectionaryFiles: () => [],
+      getSynaxariumFiles: () => [],
+    };
+
+    expect(searchService.search('الشكر', 'liturgy', syntheticProvider, 10)).toEqual([]);
+    const results = searchService.search('مبارك', 'liturgy', syntheticProvider, 10);
+    expect(results).toHaveLength(1);
+    expect(results[0].source).toBe('liturgy');
   });
 });

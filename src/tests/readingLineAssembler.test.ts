@@ -49,4 +49,20 @@ describe('ReadingLineAssembler', () => {
     });
     expect(ReadingLineAssembler.readingHasCoptic(linesWithoutCoptic)).toBe(false);
   });
+
+  it('matches PHP empty and scalar string casting rules', () => {
+    const lines = ReadingLineAssembler.buildLines({
+      text_ar: ['0', ' ', 0, false, null, 12, true],
+      text_ar_co: [[], 'قبطي معرب'],
+      text_co: ['قبطي'],
+    });
+
+    expect(lines.map(({ lang_type, text }) => [lang_type, text])).toEqual([
+      ['coptic', 'قبطي'],
+      ['arabic', ' '],
+      ['coptic_arabized', 'قبطي معرب'],
+      ['arabic', '12'],
+      ['arabic', '1'],
+    ]);
+  });
 });

@@ -1,4 +1,3 @@
-import { ArabicNormalizer } from '../utils/ArabicNormalizer';
 import { ReadingLineAssembler, ReadingItem } from '../presentation/ReadingLineAssembler';
 import { CopticDateService } from '../calendar/CopticDateService';
 
@@ -30,7 +29,7 @@ export class ContentSearchService {
   ): SearchResultItem[] {
     if (!query || query.trim().length < 2) return [];
 
-    const normalizedQuery = ArabicNormalizer.normalize(query);
+    const normalizedQuery = this.normalizeArabic(query);
     if (!normalizedQuery) return [];
 
     const results: SearchResultItem[] = [];
@@ -67,13 +66,12 @@ export class ContentSearchService {
       const title = content.title || filename;
       const slug = content.code || filename.replace(/\.json$/, '');
       const dayKey = filename.replace(/\.json$/, '');
-      const titleMatches = ArabicNormalizer.normalize(title).includes(query);
 
       content.content.forEach((part: ReadingItem, idx: number) => {
         if (results.length >= limit) return;
         const lines = ReadingLineAssembler.buildLines(part);
         if (lines.length === 0) return;
-        if (!titleMatches && !this.linesMatch(lines, query)) return;
+        if (!this.linesMatch(lines, query)) return;
 
         const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
         results.push({
@@ -141,7 +139,7 @@ export class ContentSearchService {
       const dayKey = filename.replace(/\.json$/, '');
 
       for (const [sectionKey, rawItems] of Object.entries(content)) {
-        if (sectionKey === 'Day' || sectionKey === 'style' || !Array.isArray(rawItems)) continue;
+        if (['Day', 'style', 'seasonLabel', 'synaxarium'].includes(sectionKey) || !Array.isArray(rawItems)) continue;
 
         const items = this.normalizeLectionarySectionItems(rawItems);
         for (let idx = 0; idx < items.length; idx++) {
@@ -151,8 +149,7 @@ export class ContentSearchService {
           if (lines.length === 0) continue;
 
           const readingTitle = typeof item.title_ar === 'string' ? item.title_ar : String(sectionKey);
-          const titleMatches = ArabicNormalizer.normalize(readingTitle).includes(query);
-          if (!titleMatches && !this.linesMatch(lines, query)) continue;
+          if (!this.linesMatch(lines, query)) continue;
 
           const hasCoptic = ReadingLineAssembler.readingHasCoptic(lines);
 
@@ -189,7 +186,7 @@ export class ContentSearchService {
       if (!content || !content.content) continue;
 
       const textContent = content.content as string;
-      const normalizedContent = ArabicNormalizer.normalize(textContent);
+      const normalizedContent = this.normalizeArabic(textContent);
       if (!normalizedContent.includes(query)) continue;
 
       const dayKey = filename.replace(/\.json$/, '');
@@ -202,7 +199,11 @@ export class ContentSearchService {
         .filter((s) => s.length > 0);
 
       const firstLine = textLines[0] ?? '';
-      const cleanTitle = firstLine.replace(/^[\d\s.\-–—]+/, '').replace(/^السنكسار[\s\-–—]*/, '').trim();
+      const cleanTitle = firstLine
+        .replace(/^\d+[\s.\-–—]*/, '')
+        .replace(/^السنكسار[\s\-–—]*/, '')
+        .replace(/^اليوم[\s\d/\-–—]*/, '')
+        .trim();
 
       const lines = textLines.map((text, i) => ({
         id: i,
@@ -231,6 +232,17 @@ export class ContentSearchService {
   }
 
   private linesMatch(lines: Array<{ text: string }>, query: string): boolean {
-    return lines.some((l) => ArabicNormalizer.normalize(l.text).includes(query));
+    return lines.some((l) => this.normalizeArabic(l.text).includes(query));
+  }
+
+  private normalizeArabic(value: string): string {
+    return value
+      .replace(/\u0640|[\u064b-\u065f]|\u0670/gu, '')
+      .replace(/أ|إ|آ/gu, 'ا')
+      .replace(/ؤ/gu, 'و')
+      .replace(/ئ/gu, 'ي')
+      .replace(/ة/gu, 'ه')
+      .replace(/ى/gu, 'ي')
+      .toLocaleLowerCase('ar');
   }
 }

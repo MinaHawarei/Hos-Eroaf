@@ -10,6 +10,22 @@ import { LiturgyRequestData } from '../src/types/liturgy';
 
 const moduleDirname = path.dirname(fileURLToPath(import.meta.url));
 
+function phpEmpty(value: unknown): boolean {
+  if (value === null || value === undefined || value === false || value === 0 || value === 0n || value === '' || value === '0') return true;
+  if (Array.isArray(value)) return value.length === 0;
+  return typeof value === 'object' && Object.keys(value).length === 0;
+}
+
+function phpIsset(record: Record<string, unknown>, key: string | number): boolean {
+  return Object.prototype.hasOwnProperty.call(record, key) && record[key] !== null && record[key] !== undefined;
+}
+
+function phpScalarString(value: string | number | boolean): string {
+  if (value === true) return '1';
+  if (value === false) return '';
+  return String(value);
+}
+
 export type { SearchResultItem, LiturgyRequestData };
 
 export interface ContentManifest {
@@ -416,8 +432,8 @@ export class ContentManager {
       if (fs.existsSync(holyWeekFile)) {
         try {
           const allHolyWeek = JSON.parse(fs.readFileSync(holyWeekFile, 'utf-8'));
-          if (allHolyWeek[day]) data = allHolyWeek[day];
-          else if (allHolyWeek[dayKey]) data = allHolyWeek[dayKey];
+          if (allHolyWeek && phpIsset(allHolyWeek, day)) data = allHolyWeek[day];
+          else if (allHolyWeek && phpIsset(allHolyWeek, dayKey)) data = allHolyWeek[dayKey];
         } catch {}
       } else if (fs.existsSync(holyWeekDirFile)) {
         try {
@@ -426,7 +442,7 @@ export class ContentManager {
       }
     }
 
-    if (!data) {
+    if (phpEmpty(data)) {
       const p = path.join(this.contentDir, 'lectionary', `${dayKey}.json`);
       if (fs.existsSync(p)) {
         try {
@@ -435,7 +451,7 @@ export class ContentManager {
       }
     }
 
-    if (!data) {
+    if (phpEmpty(data)) {
       // Check synaxarium fallback
       const synPath = path.join(this.contentDir, 'lectionary', 'synaxarium', `${dayKey}.json`);
       if (fs.existsSync(synPath)) {
@@ -446,9 +462,9 @@ export class ContentManager {
       }
     }
 
-    if (!data) return null;
+    if (data === null || data === undefined || phpEmpty(data)) return null;
 
-    delete data.synaxarium;
+    if (data.synaxarium !== null && data.synaxarium !== undefined) delete data.synaxarium;
 
     // Load separate Synaxarium file if not in pentecost or holy_week
     if (season !== 'pentecost' && season !== 'holy_week') {
@@ -456,7 +472,7 @@ export class ContentManager {
       if (fs.existsSync(synPath)) {
         try {
           const synData = JSON.parse(fs.readFileSync(synPath, 'utf-8'));
-          if (synData) {
+          if (!phpEmpty(synData)) {
             const textContent = synData.content ?? '';
             const textAr = textContent
               .split('\n')
@@ -564,7 +580,7 @@ export class ContentManager {
           if (fs.existsSync(p)) {
             try {
               const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
-              if (fileContent) {
+              if (!phpEmpty(fileContent)) {
                 const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
                 const altData = {
                   label,
@@ -574,7 +590,7 @@ export class ContentManager {
                 };
                 alternativesArr.push(altData);
 
-                if (!mainTitle) {
+                if (phpEmpty(mainTitle)) {
                   mainTitle = altData.title;
                   mainStyle = altData.style;
                 }
@@ -605,7 +621,7 @@ export class ContentManager {
         if (fs.existsSync(p)) {
           try {
             const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
-            if (fileContent) {
+            if (!phpEmpty(fileContent)) {
               const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
               const slug = fileContent.code ?? configKey;
               const newKey = `${counter}_${slug}`;
@@ -640,8 +656,8 @@ export class ContentManager {
     if (typeof content === 'string') {
       let str = content;
       for (const [key, value] of Object.entries(variables)) {
-        if (value !== undefined && value !== null && typeof value !== 'object') {
-          str = str.replaceAll(`$${key}`, String(value));
+        if (value !== undefined && value !== null && ['string', 'number', 'boolean'].includes(typeof value)) {
+          str = str.replaceAll(`$${key}`, () => phpScalarString(value as string | number | boolean));
         }
       }
       return str;

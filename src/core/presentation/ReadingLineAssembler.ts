@@ -7,10 +7,27 @@ export interface ReadingLine {
 
 export interface ReadingItem {
   speaker?: string | null;
-  text_ar?: (string | null)[];
-  text_co?: (string | null)[];
-  text_ar_co?: (string | null)[];
+  text_ar?: unknown[];
+  text_co?: unknown[];
+  text_ar_co?: unknown[];
   [key: string]: unknown;
+}
+
+// PHP empty() treats false, 0, "0", null, and empty arrays as empty, but
+// preserves whitespace-only strings. JSON text can contain numeric values too.
+function isPhpEmpty(value: unknown): boolean {
+  if (value === null || value === undefined || value === false || value === 0 || value === 0n || value === '' || value === '0') {
+    return true;
+  }
+  if (Array.isArray(value)) return value.length === 0;
+  return typeof value === 'object' && value !== null && Object.keys(value).length === 0;
+}
+
+function toPhpString(value: unknown): string {
+  if (value === true) return '1';
+  if (value === false || value === null || value === undefined) return '';
+  if (Array.isArray(value) || (typeof value === 'object' && value !== null)) return 'Array';
+  return String(value);
 }
 
 /**
@@ -33,29 +50,29 @@ export class ReadingLineAssembler {
       const coText = textCo[i] ?? '';
       const arCoText = textArCo[i] ?? '';
 
-      if (arText && typeof arText === 'string' && arText.trim() !== '') {
+      if (!isPhpEmpty(arText)) {
         lines.push({
           id: lineOrder++,
           lang_type: 'arabic',
-          text: arText,
+          text: toPhpString(arText),
           speaker,
         });
       }
 
-      if (arCoText && typeof arCoText === 'string' && arCoText.trim() !== '') {
+      if (!isPhpEmpty(arCoText)) {
         lines.push({
           id: lineOrder++,
           lang_type: 'coptic_arabized',
-          text: arCoText,
+          text: toPhpString(arCoText),
           speaker,
         });
       }
 
-      if (coText && typeof coText === 'string' && coText.trim() !== '') {
+      if (!isPhpEmpty(coText)) {
         lines.push({
           id: lineOrder++,
           lang_type: 'coptic',
-          text: coText,
+          text: toPhpString(coText),
           speaker,
         });
       }

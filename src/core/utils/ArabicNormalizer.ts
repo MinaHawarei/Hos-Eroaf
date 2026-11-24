@@ -10,7 +10,8 @@
  */
 export class ArabicNormalizer {
   public static normalize(text: string): string {
-    if (!text) {
+    // PHP empty('0') is true, so the legacy normalizer also returns '' for "0".
+    if (!text || text === '0') {
       return '';
     }
 

@@ -17,6 +17,12 @@ describe('CopticDateService', () => {
     expect(res).toEqual({ day: 1, month: 1, year: 1740 });
   });
 
+  it('matches PHP isset for a null year and PHP string casts on invalid dates', () => {
+    expect(service.parseDate({ day: 1, month: 1, year: null })).toEqual({ day: 1, month: 1 });
+    expect(service.formatSearchLabel(0)).toBe('0');
+    expect(service.formatSearchLabel(false)).toBe('');
+  });
+
   it('formats verbal Coptic date', () => {
     const verbal = service.format({ day: 30, month: 10 }, 'verbal');
     expect(verbal).toBe('اليوم الثلاثون من شهر بؤونه');
