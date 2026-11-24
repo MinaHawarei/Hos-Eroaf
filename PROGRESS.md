@@ -3,7 +3,7 @@
 ## Current state — 2026-11-24
 
 - Active branch: `feature/port-old-logic`.
-- Latest completed batch: `d80ec03d` (`fix PHP behavior parity in legacy services`), following `957a61b3` (`restore legacy liturgical runtime`).
+- Latest completed batch: `8309e045` (`match legacy listening transcript scoring`), following `d80ec03d` (`fix PHP behavior parity in legacy services`) and `957a61b3` (`restore legacy liturgical runtime`).
 - Safety tag: `archive/before-logic-port` at the starting HEAD (`fc9120d5`). Backup ref: `backup/pre-logic-port-worktree` at that HEAD.
 - Starting worktree already had 13,964 tracked deletions under `resources/content/` and 21 untracked archive paths. Those directories have not been opened, searched, or modified. The backup ref therefore does not contain their working-tree state; keep the original workspace available for recovery.
 - Read the root reports, the rejected integration history, and the core old PHP resolver/content/config/controller paths. Full controller/service/frontend branch catalog and byte-identical content verification remain open.
