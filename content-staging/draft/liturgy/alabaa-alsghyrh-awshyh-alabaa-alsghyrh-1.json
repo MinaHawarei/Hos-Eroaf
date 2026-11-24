@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "alabaa-alsghyrh-awshyh-alabaa-alsghyrh-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الأباء الصغيرة:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "أرى أفميفئى إبشويس إم بين بطريارشيس إنيوت إتطايوت إن أرشى إيرفس بابا آفا (…..)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "أذكر يا رب بطريركنا الآب الم ك رم رئيس الكهنة البابا الأنبا (..)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أرى أفميفئى إبشويس إم بين بطريارشيس إنيوت إتطايوت إن أرشى إيرفس بابا آفا (…..)",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "أذكر يا رب بطريركنا الآب",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "الم",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ك",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "رم رئيس الكهنة البابا الأنبا (..)",
+      "speaker": null
+    }
+  ]
+}

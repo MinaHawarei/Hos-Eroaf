@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-ysgd-gmya-alshab-wykwlwn-301",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يسجد جميع الشعب ويقولون"
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "اووه بأى أويك مين إنتيف آيف إنسوما إفؤواب إنتاف."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "وهذا الخبز يجعله جسداً مقدساً له"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "تينهوس إيروك تين إزمو إيروك تين شمشي إمموك تين أوأوشت إمموك ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "نسبحك نباركك نخدمك يارب ونسجد لك"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "إبروس خومين آمين"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "ننصت آمين"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "اووه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "بأى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أويك مين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إنتيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "آيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "إنسوما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إفؤواب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إنتاف.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "وهذا الخبز يجعله جسداً",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "مقدساً له",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "تينهوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إيروك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "تين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إزمو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إيروك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "تين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "شمشي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إمموك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "تين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "أوأوشت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إمموك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "نسبحك نباركك نخدمك يارب ونسجد لك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic_arabized",
+      "text": "إبروس خومين آمين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic_arabized",
+      "text": "ننصت آمين",
+      "speaker": "الشماس"
+    }
+  ]
+}

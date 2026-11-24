@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-awshyh-alrakdyn-209",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "أوشيه الراقدين:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ب ه إنتيك ميت آغاثوس بى ماى رومى أرى إفميفئى إبتشويس إن نى إبسيشى إنتيه نيك إيفى أيك إيطاف إنكوت"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "بالين أون مارين تيهو إى إفنوتى بى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى أووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين ط"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب أنفُس عبيدك الذين رقدوا آبائنا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ب",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ه إنتيك ميت آغاثوس بى ماى رومى أرى إفميفئى إبتشويس إن نى إبسيشى إنتيه نيك إيفى أيك إيطاف إنكوت",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بالين أون مارين تيهو إى إفنوتى بى بانطوكراطور إفيوت إم بين شويس أووه بيننوتى أووه بين سوتير إيسوس بى إخرستوس تين تيهو أووه تين ط",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وأيضاً فلنسأل الله",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ضابط الكل أبا ربنا",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "البشر أذكر يا رب",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "أنفُس",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "عبيدك الذين رقدوا",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "آبائنا",
+      "speaker": null
+    }
+  ]
+}

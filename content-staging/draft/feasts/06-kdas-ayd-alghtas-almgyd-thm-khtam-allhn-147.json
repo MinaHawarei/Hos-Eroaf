@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-thm-khtam-allhn-147",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "ثم ختام اللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ثم ختام اللحن",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "تحلُّ علي هذا الشعب كله أمين يكون. الكاثوليكون الكاثوليكون."
+      ],
+      "text_co": [
+        "Ⲉⲩⲓ̀ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ."
+      ],
+      "text_ar_co": [
+        "إڤ إيه إي إيه إهري : إيچين باى لاؤس تيرف : چيه آمين إس إيشوبي. كاثوليكون كاثوليكون."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الكاثوليكون قبطياً"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تحلُّ علي هذا الشعب كله أمين يكون. الكاثوليكون الكاثوليكون.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إڤ إيه إي إيه إهري : إيچين باى لاؤس تيرف : چيه آمين إس إيشوبي. كاثوليكون كاثوليكون.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲩⲓ̀ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الكاثوليكون قبطياً",
+      "speaker": null
+    }
+  ]
+}

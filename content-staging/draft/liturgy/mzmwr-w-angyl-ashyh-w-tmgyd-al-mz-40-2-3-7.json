@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-40-2-3-7",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 40 : 2 ، 3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "4 مسرى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "لم يترك إنساناً يظلمهم، وبكت ملوكاً من أجلهم، قائلاً لا تمسوا مسحائي، ولا تسيئوا إلى أنبيائي."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "فى حضور الأسقف (فليرفعوه)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "4",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "مسرى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "لم يترك إنساناً يظلمهم، وبكت ملوكاً من أجلهم، قائلاً لا تمسوا مسحائي، ولا تسيئوا إلى أنبيائي.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

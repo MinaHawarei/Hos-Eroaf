@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-alahad-w-gmah-khtam-al-htha-alrba-llshhdaa-30",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "هذا الرُبع للشهداء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "بركة الشهداء المجاهدين، كل واحد وواحد باسمه .",
+        "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطا بيفران."
+      ],
+      "text_co": [
+        "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁ̀ⲑⲗⲟⲫⲟⲣⲟⲥ ̀ ⲙⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة الشهداء المجاهدين، كل واحد وواحد باسمه .",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطا بيفران.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁ̀ⲑⲗⲟⲫⲟⲣⲟⲥ ̀ ⲙⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ .",
+      "speaker": null
+    }
+  ]
+}

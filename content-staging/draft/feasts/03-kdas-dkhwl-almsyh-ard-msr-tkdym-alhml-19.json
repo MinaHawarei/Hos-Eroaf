@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-dkhwl-almsyh-ard-msr-tkdym-alhml-19",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "تقديم الحمل"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "لـــحن (أل القربان )"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "لـــحن (آبيناف شوبي)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لـــحن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(أل القربان )",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "لـــحن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(آبيناف شوبي)",
+      "speaker": "الكاهن"
+    }
+  ]
+}

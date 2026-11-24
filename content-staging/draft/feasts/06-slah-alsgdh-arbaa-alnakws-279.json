@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-slah-alsgdh-arbaa-alnakws-279",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "ارباع الناقوس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "ياربُ إرحَم"
+      ],
+      "text_co": [
+        "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ"
+      ],
+      "text_ar_co": [
+        "كيريى ليسون"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "ياربُ إرحَم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى ليسون",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲕ ⲩⲣⲓⲉ̀ ̀ ⲉⲗⲉⲍ̀ϣⲟⲛ",
+      "speaker": null
+    }
+  ]
+}

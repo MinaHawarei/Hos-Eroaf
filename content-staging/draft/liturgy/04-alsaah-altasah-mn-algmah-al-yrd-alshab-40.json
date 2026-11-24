@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-yrd-alshab-40",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرد الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "المجد للآب و الابن و الروح القدس.",
+        "ذوكساباترى كي إيوو كي أجيو إبنيڤماتى ."
+      ],
+      "text_co": [
+        "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ̀ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̅ⲛ̅ⲁⲧⲓ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المجد للآب و الابن و الروح القدس.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ذوكساباترى كي إيوو كي أجيو إبنيڤماتى .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ̀ ⲕⲉ ⲁ̀ⲅⲓⲱ̀ Ⲡ̅ⲛ̅ⲁⲧⲓ.",
+      "speaker": null
+    }
+  ]
+}

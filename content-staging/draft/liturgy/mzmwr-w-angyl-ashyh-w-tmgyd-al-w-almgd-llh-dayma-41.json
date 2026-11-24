@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-w-almgd-llh-dayma-41",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "له اسمعوا. و لما كان الصوت وجد يسوع وحده و اما هم فسكتوا و لم يخبروا احدا في تلك الايام بشيء مما ر أ وه"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "عودة لعشية"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "له اسمعوا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "و لما كان الصوت وجد يسوع وحده و اما هم فسكتوا و لم يخبروا احدا في تلك الايام بشيء مما",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ر",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "وه",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "عودة لعشية",
+      "speaker": null
+    }
+  ]
+}

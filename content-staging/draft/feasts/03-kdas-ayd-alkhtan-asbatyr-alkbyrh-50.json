@@ -1,0 +1,576 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-alkhtan-asbatyr-alkbyrh-50",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إسباتير الكبيرة"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "إس شوب نيماك إنچ يه ت ي أرش ي خين إب إيهو ؤ إنت يه تيك جوم خين إف أو أوين ي إنت يه ن ي إمب ي سي ّ و إنت يه هان"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين. إسباتير آجيوس إس يوس آجيوس . إن إبنيڤما آجيون آمين . إثؤواب إيڤول خين إثنيچيه خاجوف"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "واحد ٌ هو الآب القدوس واحد ٌ هو الابن القدوس واحد ٌ هو الروح القدس معك َ الر ي اسة في يوم قوت ِ ك َ في بهاء القديسين ، من البطن ِ قبل َ كوكب"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "أ طؤوي آنوك آى إ جڤوك آف أ ورك إنچ يه إبتشويس أ ووه إن نيف أوأوم إن إهثيف چيه إنثوك ب ي إف أ و ّ يب شا إين يه كاطا إت ط اكسيس إم ملشيس ي ديك. ( بنيوت أرشى إ ي ر ي ڤس )3 بابا أڤا (…)"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إثؤواب إن"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إس شوب نيماك إنچ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "أرش",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "خين إب إيهو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "ؤ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إنت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "تيك جوم خين إف أو أوين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إنت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "ن",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "إمب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "سي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "ّ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "و إنت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "هان",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic_arabized",
+      "text": "آمين.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic_arabized",
+      "text": "إسباتير آجيوس إس يوس آجيوس . إن إبنيڤما آجيون آمين .",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 25,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب إيڤول خين إثنيچيه خاجوف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "واحد",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "ٌ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "هو الآب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "القدوس واحد",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "ٌ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "هو",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "الابن القدوس واحد",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "ٌ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "هو الروح القدس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "معك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "الر",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "اسة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 40,
+      "lang_type": "arabic",
+      "text": "في",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "يوم قوت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "ك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "في بهاء",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "القديسين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "من",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "البطن",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "ِ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "قبل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "َ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "كوكب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 54,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "طؤوي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "آنوك آى",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "جڤوك آف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "ورك إنچ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 62,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": "إبتشويس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 64,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 65,
+      "lang_type": "arabic",
+      "text": "ووه إن نيف أوأوم إن إهثيف چيه إنثوك ب",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 66,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 67,
+      "lang_type": "arabic",
+      "text": "إف",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 68,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 69,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 70,
+      "lang_type": "arabic",
+      "text": "ّ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 71,
+      "lang_type": "arabic",
+      "text": "يب شا إين",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 72,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 73,
+      "lang_type": "arabic",
+      "text": "كاطا إت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 74,
+      "lang_type": "arabic",
+      "text": "ط",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 75,
+      "lang_type": "arabic",
+      "text": "اكسيس إم ملشيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 76,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 77,
+      "lang_type": "arabic",
+      "text": "ديك.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 78,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 79,
+      "lang_type": "arabic",
+      "text": "بنيوت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 80,
+      "lang_type": "arabic",
+      "text": "أرشى إ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 81,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 82,
+      "lang_type": "arabic",
+      "text": "ر",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 83,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 84,
+      "lang_type": "arabic",
+      "text": "ڤس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 85,
+      "lang_type": "arabic",
+      "text": ")3",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 86,
+      "lang_type": "arabic",
+      "text": "بابا أڤا (…)",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 87,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب إن",
+      "speaker": "الشماس"
+    }
+  ]
+}

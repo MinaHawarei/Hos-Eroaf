@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-alkdas-shhr-kyhk-mrd-alangyl-179",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مرد الإنجيل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأحد الأول ("
+      ],
+      "text_co": [
+        "أ بتشويس أو أورب ان غبرييل)"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأحد الثانى ("
+      ],
+      "text_co": [
+        "تين تي ني إمبي شيري تيسموس)"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأحد الثالث ("
+      ],
+      "text_co": [
+        "تين إتشيسي إمموخين أو إم إبشا)"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأحد الرابع ("
+      ],
+      "text_co": [
+        "إيليصافيت إسميسي إن أوشيري)"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الأحد الأول",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أ بتشويس أو أورب ان غبرييل)",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الأحد الثانى",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "تين تي ني إمبي شيري تيسموس)",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "الأحد الثالث",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "تين إتشيسي إمموخين أو إم إبشا)",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "الأحد الرابع",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "إيليصافيت إسميسي إن أوشيري)",
+      "speaker": null
+    }
+  ]
+}

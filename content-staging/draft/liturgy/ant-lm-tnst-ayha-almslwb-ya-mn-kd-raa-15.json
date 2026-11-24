@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ant-lm-tnst-ayha-almslwb-ya-mn-kd-raa-15",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "أيها المصلوب يا من         قد رأى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "أيها المصلوب يا من قد رأى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "كل من في العالم الناكر قدسه"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أيها المصلوب يا من",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "قد رأى",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كل من",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "في العالم الناكر قدسه",
+      "speaker": null
+    }
+  ]
+}

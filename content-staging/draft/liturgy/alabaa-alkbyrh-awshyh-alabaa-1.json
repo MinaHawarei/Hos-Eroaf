@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "alabaa-alkbyrh-awshyh-alabaa-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "اوشيه الأباء:"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "أووه بننوتي أووه بينسوتير إيسوس بي إخرستوس تين هو أووه تين طفه إنتيك ميت آغاثوس بي ماي رومي آري إفميفئي إبشويس إمبين بطريارشيس إنيوت إتطايوت إن آرشي إرفس بابا آ ف ا ( .. )."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "بالين أون مارين تيهو إي إفنوتي بي بانطوكراطور إفيوت إم بين شويس"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "وأيضاً فلنسأل الله ضابط الكل أبا ربنا و إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب بطريركنا الأب المكرم رئيس الكهنة البابا ( ..)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أووه بننوتي أووه بينسوتير إيسوس بي إخرستوس تين هو أووه تين طفه إنتيك ميت آغاثوس بي ماي رومي آري إفميفئي إبشويس إمبين بطريارشيس إنيوت إتطايوت إن آرشي إرفس بابا آ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ا (",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "..",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": ").",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "بالين أون مارين تيهو إي إفنوتي بي بانطوكراطور إفيوت إم بين شويس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "وأيضاً فلنسأل الله ضابط الكل أبا ربنا",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إلهنا ومخلصنا يسوع المسيح نسأل ونطلب من صلاحك يا محب البشر أذكر يا رب بطريركنا الأب المكرم رئيس الكهنة البابا (",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "..)",
+      "speaker": null
+    }
+  ]
+}

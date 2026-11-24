@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-ykwl-alkahn-39",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الكاهن"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲙⲁⲣⲉⲛⲡⲁ;ϧⲟ 'ⲱⲛⲧ ⲙ̀ⲡⲉⲕⲙϧⲟ Ⲡⲟϣ? : ⲙⲁⲕⲁ; ⲛⲍⲓ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ: Ⲉϥⲉ̀ⲓ̀ⲉ̀'ⲟⲩⲛ ⲙ̀ⲡⲉⲕⲙ̀ϧⲟ ⲛ̀ϫⲉ ⲡⲁⲁ̀ϭⲓⲱ̀ⲙⲁ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ ⲙⲁⲧⲁⲛ'ⲟⲓ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "فلتدن ُ وسيلتى قدامك يارب كقولك فهمنى. فلتدخل طلبتى إلى حضرتك. ككلمتك أحينى."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "مارين با تى هو خونت ام بيك ام ثو ابشويسⲐ ما كاتى نى كاتا بيك ساجىⲐ اف اى ايخون ام بيك امثو انجى با أكسيو ما كاطا بيك ساجى ماطان خوى."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲙⲁⲣⲉⲛⲡⲁ;ϧⲟ 'ⲱⲛⲧ ⲙ̀ⲡⲉⲕⲙϧⲟ Ⲡⲟϣ? : ⲙⲁⲕⲁ; ⲛⲍⲓ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ: Ⲉϥⲉ̀ⲓ̀ⲉ̀'ⲟⲩⲛ ⲙ̀ⲡⲉⲕⲙ̀ϧⲟ ⲛ̀ϫⲉ ⲡⲁⲁ̀ϭⲓⲱ̀ⲙⲁ ⲕⲁⲧⲁ ⲡⲉⲕϣⲁϫⲓ ⲙⲁⲧⲁⲛ'ⲟⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "فلتدن",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "ُ",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "وسيلتى قدامك يارب كقولك فهمنى.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "فلتدخل طلبتى إلى حضرتك. ككلمتك أحينى.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "مارين با تى هو خونت ام بيك ام ثو ابشويسⲐ ما كاتى نى كاتا بيك ساجىⲐ اف اى ايخون ام بيك امثو انجى با أكسيو ما كاطا بيك ساجى ماطان خوى.",
+      "speaker": null
+    }
+  ]
+}

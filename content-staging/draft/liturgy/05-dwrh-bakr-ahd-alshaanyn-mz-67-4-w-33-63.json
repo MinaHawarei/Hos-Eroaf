@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "05-dwrh-bakr-ahd-alshaanyn-mz-67-4-w-33-63",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 67: 4 و 33"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "وعجيب هو الله في قديسيه. إله اسرائيل هو يعطي قوة وعزاً لشعبه. الصديقون يفرحون ويتهللون أمام الله ويتنعمون بالسرور"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وعجيب هو الله في قديسيه. إله اسرائيل هو يعطي قوة وعزاً لشعبه. الصديقون يفرحون ويتهللون أمام الله ويتنعمون بالسرور",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-w-almgd-llh-dayma-46",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "يوضع فيه أحد قط فهناك وضع يسوع لسبب استعداد لليهود . لأن هذا القبر كان قريبا منهم."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "يوضع فيه أحد قط فهناك وضع يسوع لسبب",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "استعداد",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "لليهود . لأن هذا القبر كان قريبا منهم.",
+      "speaker": null
+    }
+  ]
+}

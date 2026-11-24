@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-ykwl-alshab-151",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "كيريى إليسون"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يا ربُّ ارحَمْ"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "نيم نيئتشوت إي ف ول نيماف إم إبساجي إنتي تي ميثمي خين أو سوؤتين . آري خاريزيستي إمموؤو إنتيك إككليسيا إيف أموني إمبيك أوهي خين هيريني."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إثؤواب"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "والذين يفصلون معه كلمة الحق باستقامة أنعم بهم على كنيستك المقدسة ليرعوا قطيعك بسلام"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نيئتشوت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "إي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ول",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "نيماف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إبساجي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "تي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ميثمي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "خين أو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "سوؤتين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": ". آري",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "خاريزيستي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "إمموؤو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إنتيك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "إككليسيا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إيف أموني",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "إمبيك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "أوهي خين هيريني.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 23,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "والذين يفصلون معه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "كلمة الحق باستقامة أنعم بهم على كنيستك المقدسة ليرعوا قطيعك بسلام",
+      "speaker": "الشعب"
+    }
+  ]
+}

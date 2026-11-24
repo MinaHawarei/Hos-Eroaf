@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-lkan-ayd-alghtas-antyh-atfyh-antyf-kanyn-nwy-nan-aywl-164",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "إنتيه إتفيه إنتيف كانين نوڤي نان ايڤول."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "كيريه ليسون"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يا ربُّ ارحَمْ"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "أورشليم السمائية ويغفر لنا خطايانا ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "كيريه ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "أورشليم السمائية",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ويغفر لنا خطايانا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    }
+  ]
+}

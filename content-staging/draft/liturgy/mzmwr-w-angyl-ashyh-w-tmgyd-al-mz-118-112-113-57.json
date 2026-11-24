@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mzmwr-w-angyl-ashyh-w-tmgyd-al-mz-118-112-113-57",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مز 118 : 112، 113"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "الأحد الثانى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "صرخت من كل قلبي، فارحمني واستجب لي، صرخت إليك فخلصني، واحفظ شهاداتك."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "فى حضور الأسقف (فليرفعوه)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الأحد الثانى",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "صرخت من كل قلبي، فارحمني واستجب لي، صرخت إليك فخلصني، واحفظ شهاداتك.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه)",
+      "speaker": null
+    }
+  ]
+}

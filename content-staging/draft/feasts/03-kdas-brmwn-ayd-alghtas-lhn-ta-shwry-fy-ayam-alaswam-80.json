@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-brmwn-ayd-alghtas-lhn-ta-shwry-fy-ayam-alaswam-80",
+  "family": "feasts",
+  "type": "hymn",
+  "titles": {
+    "ar": "لحن تى شوري (في أيام الأصوام )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "المجمرة الذهب هي العذراء ، وعنبرها هو مخلصنا ، ولدته وخلصنا ، وغفر لنا خطايانا.",
+        ": بيس آروماطا بيه بينسوتير : أسميسي إمموف أفصوتي إممون : أووه أف كانين نوڤي نان إيڤول."
+      ],
+      "text_co": [
+        "Ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ⲧⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲡⲉⲥⲁ̀ⲣⲱⲙⲁⲧⲁ ⲡⲉ ⲡⲉⲛ̅ⲥ̅ⲱ̅ⲣ: ⲁⲥⲙⲓⲥⲓ ̀ ⲙⲙⲟϥ ⲁϥⲥⲱ ϯ ̀ ⲙⲙⲟⲛ : ⲟⲩⲟϩ ⲁϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ ⲉⲃⲟⲗ ."
+      ],
+      "text_ar_co": [
+        "تي شوري إن نوب تيه تي بارثينوس"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "تين اواوشت"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "طاى شورى"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "المجمرة الذهب هي العذراء ، وعنبرها هو مخلصنا ، ولدته وخلصنا ، وغفر لنا خطايانا.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ": بيس آروماطا بيه بينسوتير : أسميسي إمموف أفصوتي إممون : أووه أف كانين نوڤي نان إيڤول.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "تي شوري إن نوب تيه تي بارثينوس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ϯ ϣⲟⲩⲣⲏ ̀ ⲛⲛⲟⲩⲃ ⲧⲉ ϯ Ⲡⲁⲣⲑⲉⲛⲟⲥ : ⲡⲉⲥⲁ̀ⲣⲱⲙⲁⲧⲁ ⲡⲉ ⲡⲉⲛ̅ⲥ̅ⲱ̅ⲣ: ⲁⲥⲙⲓⲥⲓ ̀ ⲙⲙⲟϥ ⲁϥⲥⲱ ϯ ̀ ⲙⲙⲟⲛ : ⲟⲩⲟϩ ⲁϥϧⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ̀ ⲉⲃⲟⲗ .",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "تين اواوشت",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "طاى شورى",
+      "speaker": null
+    }
+  ]
+}

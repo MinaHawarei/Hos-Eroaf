@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-swm-nynwa-alathnyn-205",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الإثنين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "إن كنت للآثام راصدًا يا رب. يا رب من يقدر أن يثبت أمامك لأن من عندك هو الاغتفار. توكلت نفسي على الرب."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "إن كنت للآثام راصدًا يا رب. يا رب من يقدر أن يثبت أمامك لأن من عندك هو الاغتفار. توكلت نفسي على الرب.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

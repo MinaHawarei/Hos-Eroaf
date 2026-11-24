@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-almzmwr-308",
+  "family": "readings_sundays",
+  "type": "reading",
+  "titles": {
+    "ar": "المزمور"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "انْظُرْ إِلَى تواضعي وَتَعَبِي وَاغْفِرْ جَمِيعَ خَطَايَايَ. احْفَظْ نَفْسِي وَلا تخزني فأَنِّي عَلَيْكَ تَوَكَّلْتُ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "انْظُرْ إِلَى تواضعي وَتَعَبِي وَاغْفِرْ جَمِيعَ خَطَايَايَ. احْفَظْ نَفْسِي وَلا تخزني فأَنِّي عَلَيْكَ تَوَكَّلْتُ.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

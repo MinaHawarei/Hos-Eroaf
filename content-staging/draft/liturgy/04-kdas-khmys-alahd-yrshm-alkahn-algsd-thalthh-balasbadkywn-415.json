@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-yrshm-alkahn-algsd-thalthh-balasbadkywn-415",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يرشم الكاهن الجسد ثالثة بالإسبادقيون"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "بي سوما نيم بي إسنوف إنتي إممانوئيل بيننوتي فاي بي خين أوميثي"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين."
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "جسد ودم عمانوئيل إلهنا هذا هو"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "بالحقيقة آمين"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "أميــــن تي نــــــاهيتي"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "حقـــــــــاً نؤمــــــن"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بي سوما نيم بي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إسنوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إنتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "إممانوئيل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بيننوتي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "فاي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "بي خين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "أوميثي",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "آمين.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "جسد ودم عمانوئيل إلهنا هذا هو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic_arabized",
+      "text": "بالحقيقة آمين",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "أميــــن تي نــــــاهيتي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "حقـــــــــاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "نؤمــــــن",
+      "speaker": "الشعب"
+    }
+  ]
+}

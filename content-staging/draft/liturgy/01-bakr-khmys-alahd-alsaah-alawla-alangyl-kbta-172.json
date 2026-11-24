@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-bakr-khmys-alahd-alsaah-alawla-alangyl-kbta-172",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "الساعة الأولى-الإنجيل قبطى"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲁϥⲓⲗⲉ ⲛϫⲉ ⲡⲓⲉ̀ϧⲟⲟⲧ ⲛ̀ⲧⲉ ⲛⲓⲁ ⲧϯⲉⲙⲍⲣ ⲫⲍ✝ⲉⲧⲉ ✝ϣϯⲉ ✝ⲉϯⲁⲧ ⲙ̀ⲡⲓⲡⲁϣⲝⲁ ✝ⲛ''ⲍⲧϥ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "وجاء يوم الفطير الذى ينبغى أن يذبح فيه الفصح"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "أفئى ذى إنچى بى إيهوؤ إنتى نى أتشيمير فى إيتى إسشى إشات إمبى باصخا إن إخيتف"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+        "أسجدوا للإنجيل المقدس",
+        "أوؤشت إم پى إڤ أنجيليون إثؤواب"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲁϥⲓⲗⲉ ⲛϫⲉ ⲡⲓⲉ̀ϧⲟⲟⲧ ⲛ̀ⲧⲉ ⲛⲓⲁ ⲧϯⲉⲙⲍⲣ ⲫⲍ✝ⲉⲧⲉ ✝ϣϯⲉ ✝ⲉϯⲁⲧ ⲙ̀ⲡⲓⲡⲁϣⲝⲁ ✝ⲛ''ⲍⲧϥ.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "وجاء يوم الفطير الذى ينبغى أن يذبح فيه الفصح",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أفئى ذى إنچى بى إيهوؤ إنتى نى أتشيمير فى إيتى إسشى إشات إمبى باصخا إن إخيتف",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "أسجدوا للإنجيل المقدس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+      "speaker": null
+    }
+  ]
+}

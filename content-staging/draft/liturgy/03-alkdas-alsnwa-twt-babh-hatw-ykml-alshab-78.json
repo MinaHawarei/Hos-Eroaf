@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-alkdas-alsnwa-twt-babh-hatw-ykml-alshab-78",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يُكمل الشعب"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "فى حضور الأسقف ( إمبين يوت )"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "خَلُصتَ حقاً ومع روحك (أيضاً)",
+        "س ـــو يه طو إبنيڤما ت ي سو و"
+      ],
+      "text_co": [
+        "Ⲥ ⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ : ⲕⲉ ⲧⲱ ̀ ⲡⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ"
+      ],
+      "text_ar_co": [
+        "تيس آمين ك"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "( إمبين يوت )",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "خَلُصتَ حقاً ومع روحك (أيضاً)",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "س ـــو يه طو إبنيڤما ت ي سو و",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "تيس آمين ك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲥ ⲱⲑⲓⲥ ̀ ⲁⲙⲏⲛ : ⲕⲉ ⲧⲱ ̀ ⲡⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ",
+      "speaker": "الكاهن"
+    }
+  ]
+}

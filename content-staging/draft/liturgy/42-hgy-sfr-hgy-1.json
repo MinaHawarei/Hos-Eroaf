@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "42-hgy-sfr-hgy-1",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "سفر حجي"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "1"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "2"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "1",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "2",
+      "speaker": null
+    }
+  ]
+}

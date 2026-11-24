@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-kndyl-gmah-khtam-alswm-alkds-almhya-almsawa-lk-alan-w-kl-awan-64",
+  "family": "readings_sundays",
+  "type": "prayer",
+  "titles": {
+    "ar": "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "تينو نيم إنسيو ..."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "القدس المُحيى المساوى لك. الآن و كل أوانٍ ..."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ثم يُطرح ( يُرتل ) المزمور باللغة القبطية و بعدها:"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "الليلويا"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "هلليلويا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "فى حضور الأسقف ("
+      ],
+      "text_co": [
+        "ماروتشاسف)"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "تينو نيم إنسيو ...",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "القدس المُحيى المساوى لك.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "الآن و كل أوانٍ ...",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ثم يُطرح ( يُرتل ) المزمور باللغة القبطية و بعدها:",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic_arabized",
+      "text": "الليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "فى حضور الأسقف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "ماروتشاسف)",
+      "speaker": "الشعب"
+    }
+  ]
+}

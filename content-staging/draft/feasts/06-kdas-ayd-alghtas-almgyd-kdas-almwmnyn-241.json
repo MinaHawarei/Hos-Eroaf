@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-kdas-ayd-alghtas-almgyd-kdas-almwmnyn-241",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "قداس المؤمنين"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "توزيع عيد الغطاس"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "عند دخول الأب الأسقف البيعة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "عودة للصلاة"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "توزيع عيد الغطاس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "عند دخول الأب الأسقف البيعة",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "عودة للصلاة",
+      "speaker": null
+    }
+  ]
+}

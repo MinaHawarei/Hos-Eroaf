@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-bakr-ayd-alslyb-3-161",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "3"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من مزامير ِ أبينا داود النبى بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "افْتَدَيْتَ قضيبَ مِيراثِكَ. جبلُ صهيون هذا الذي سكنتَ فيهِ. أمَّا اللهُ فهو مَلِكُنَا قبلَ الدهورِ. صنعتَ خلاصاً في وسَطِ الأرض."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ما يقال فى حضور الأسقف بعد المزمور (فليرفعوه فى كنيسة)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من مزامير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ِ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبينا داود النبى بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "افْتَدَيْتَ قضيبَ مِيراثِكَ. جبلُ صهيون هذا الذي سكنتَ فيهِ. أمَّا اللهُ فهو مَلِكُنَا قبلَ الدهورِ. صنعتَ خلاصاً في وسَطِ الأرض.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد المزمور",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

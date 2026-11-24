@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-alsaah-althanyh-ashr-mn-alg-aferetin-mpicwma-nte-ihc-tote-pilatoc-af-32",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "aferetin mpicwma `nte Ihc? tote Pilatoc afoua\\ ca\\ni ethif."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "و طلب جسد يسوع ، فأمر بيلاطس حينئذ ان يعطى الجسد."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "آف إيريتين إم بي سوما إنتي إيسوس توتي بيلاتوس آفؤواه ساهني إنييف."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+        "أسجدوا للإنجيل المقدس",
+        "أوؤشت إم پى إڤ أنجيليون إثؤواب"
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "و طلب جسد يسوع",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "فأمر بيلاطس حينئذ ان يعطى الجسد.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "آف إيريتين إم بي سوما إنتي إيسوس توتي بيلاتوس آفؤواه ساهني إنييف.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲱϣⲧ ̀ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉ̅ⲑ̅ⲩ.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "أسجدوا للإنجيل المقدس",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "أوؤشت إم پى إڤ أنجيليون إثؤواب",
+      "speaker": null
+    }
+  ]
+}

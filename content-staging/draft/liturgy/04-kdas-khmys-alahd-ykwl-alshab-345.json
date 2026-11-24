@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-kdas-khmys-alahd-ykwl-alshab-345",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أنيتوى إى إبشوى كاطا نوشى كاطا في إيتى فوك إنئهموت ما إبؤونوف إم إبهو إم إبكاهى مارو ثيخى إنجى نيف إثلوم مارو آشاى إنجى نيف أوطاه.سيف طوطف إى أو إجروج نيم أو أوسخ أووه أريئكو"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "أصعدها كمقدارها كنعمتك فرح وجه الأرض ليرو حرثها ولتكثر أثمارها أعدها للزرع والحصاد ودبر حياتنا كما"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "3"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "كيريى إليسون"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يا رب إرحم 3"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "نومين إم بين جين أونخ كاطابيتر نوفرى.إزمو إى بى إكلوم إنتى تى رومبى هيتين تيك ميت إخرستوس إثفى نى هيكى إنتى بيك لاؤس إثفى تى شيرا نيم بى أورفانوس نيم بى شيممو نيم بى ريم إنجويلى نيم إثفيتين تيرين خانيئيت إير هيلبيس إيروك أووه إتطبه إم بيكران ."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إثؤواب"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يليق بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و الغريب والضي ف ومن أجل نا كلنا نحن الذين نرجوك ونطلب إسمك القدوس لأن أعين"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "جى نين فال إن أؤون نيفين سى إير هيليبس إيروك جى إنثوك إت تى إنطو إخرى نوؤوخين أوسيو إينانيف.إريئوى نيمان كاطاتيك ميت أغاثوس.فيئيت تى إخرى إن ساركس نيفين.موه إن نينهيت إن راشى نيم أوأو نوف هينا آنون هون إرى إفروشى إنتوتين خين هوب"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "الكل تترجاك لأنك انت الذي تعطيهم طعامهم في حين حسن إصنع معنا حسب صلاحك يا معطياً طعاماً لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا الكفاف في كل"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أنيتوى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "إبشوى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "كاطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نوشى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "كاطا",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "في",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إيتى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "فوك",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إنئهموت",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "ما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "إبؤونوف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إبهو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "إبكاهى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "مارو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "ثيخى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "إنجى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "نيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "إثلوم",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "مارو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "آشاى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "إنجى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 24,
+      "lang_type": "arabic",
+      "text": "نيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "أوطاه.سيف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "طوطف",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "أو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "إجروج",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "نيم أو أوسخ أووه",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "أريئكو",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": "أصعدها كمقدارها",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 33,
+      "lang_type": "arabic",
+      "text": "كنعمتك فرح",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 34,
+      "lang_type": "arabic",
+      "text": "وجه الأرض",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 35,
+      "lang_type": "arabic",
+      "text": "ليرو حرثها ولتكثر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 36,
+      "lang_type": "arabic",
+      "text": "أثمارها أعدها",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 37,
+      "lang_type": "arabic",
+      "text": "للزرع والحصاد ودبر",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 38,
+      "lang_type": "arabic",
+      "text": "حياتنا كما",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 39,
+      "lang_type": "arabic",
+      "text": "3",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 40,
+      "lang_type": "coptic_arabized",
+      "text": "كيريى إليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 41,
+      "lang_type": "arabic",
+      "text": "يا رب إرحم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 42,
+      "lang_type": "arabic",
+      "text": "3",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 43,
+      "lang_type": "arabic",
+      "text": "نومين إم بين جين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 44,
+      "lang_type": "arabic",
+      "text": "أونخ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 45,
+      "lang_type": "arabic",
+      "text": "كاطابيتر",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 46,
+      "lang_type": "arabic",
+      "text": "نوفرى.إزمو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 47,
+      "lang_type": "arabic",
+      "text": "إى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 48,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 49,
+      "lang_type": "arabic",
+      "text": "إكلوم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 50,
+      "lang_type": "arabic",
+      "text": "إنتى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 51,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 52,
+      "lang_type": "arabic",
+      "text": "رومبى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 53,
+      "lang_type": "arabic",
+      "text": "هيتين تيك ميت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 54,
+      "lang_type": "arabic",
+      "text": "إخرستوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 55,
+      "lang_type": "arabic",
+      "text": "إثفى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 56,
+      "lang_type": "arabic",
+      "text": "نى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 57,
+      "lang_type": "arabic",
+      "text": "هيكى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 58,
+      "lang_type": "arabic",
+      "text": "إنتى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 59,
+      "lang_type": "arabic",
+      "text": "بيك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 60,
+      "lang_type": "arabic",
+      "text": "لاؤس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 61,
+      "lang_type": "arabic",
+      "text": "إثفى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 62,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 63,
+      "lang_type": "arabic",
+      "text": "شيرا نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 64,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 65,
+      "lang_type": "arabic",
+      "text": "أورفانوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 66,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 67,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 68,
+      "lang_type": "arabic",
+      "text": "شيممو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 69,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 70,
+      "lang_type": "arabic",
+      "text": "بى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 71,
+      "lang_type": "arabic",
+      "text": "ريم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 72,
+      "lang_type": "arabic",
+      "text": "إنجويلى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 73,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 74,
+      "lang_type": "arabic",
+      "text": "إثفيتين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 75,
+      "lang_type": "arabic",
+      "text": "تيرين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 76,
+      "lang_type": "arabic",
+      "text": "خانيئيت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 77,
+      "lang_type": "arabic",
+      "text": "إير",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 78,
+      "lang_type": "arabic",
+      "text": "هيلبيس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 79,
+      "lang_type": "arabic",
+      "text": "إيروك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 80,
+      "lang_type": "arabic",
+      "text": "أووه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 81,
+      "lang_type": "arabic",
+      "text": "إتطبه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 82,
+      "lang_type": "arabic",
+      "text": "إم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 83,
+      "lang_type": "arabic",
+      "text": "بيكران",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 84,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 85,
+      "lang_type": "coptic_arabized",
+      "text": "إثؤواب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 86,
+      "lang_type": "arabic",
+      "text": "يليق",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 87,
+      "lang_type": "arabic",
+      "text": "بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 88,
+      "lang_type": "arabic",
+      "text": "الغريب والضي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 89,
+      "lang_type": "arabic",
+      "text": "ف",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 90,
+      "lang_type": "arabic",
+      "text": "ومن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 91,
+      "lang_type": "arabic",
+      "text": "أجل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 92,
+      "lang_type": "arabic",
+      "text": "نا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 93,
+      "lang_type": "arabic",
+      "text": "كلنا نحن الذين نرجوك ونطلب إسمك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 94,
+      "lang_type": "arabic",
+      "text": "القدوس لأن أعين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 95,
+      "lang_type": "arabic",
+      "text": "جى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 96,
+      "lang_type": "arabic",
+      "text": "نين فال إن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 97,
+      "lang_type": "arabic",
+      "text": "أؤون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 98,
+      "lang_type": "arabic",
+      "text": "نيفين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 99,
+      "lang_type": "arabic",
+      "text": "سى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 100,
+      "lang_type": "arabic",
+      "text": "إير",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 101,
+      "lang_type": "arabic",
+      "text": "هيليبس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 102,
+      "lang_type": "arabic",
+      "text": "إيروك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 103,
+      "lang_type": "arabic",
+      "text": "جى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 104,
+      "lang_type": "arabic",
+      "text": "إنثوك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 105,
+      "lang_type": "arabic",
+      "text": "إت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 106,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 107,
+      "lang_type": "arabic",
+      "text": "إنطو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 108,
+      "lang_type": "arabic",
+      "text": "إخرى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 109,
+      "lang_type": "arabic",
+      "text": "نوؤوخين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 110,
+      "lang_type": "arabic",
+      "text": "أوسيو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 111,
+      "lang_type": "arabic",
+      "text": "إينانيف.إريئوى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 112,
+      "lang_type": "arabic",
+      "text": "نيمان",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 113,
+      "lang_type": "arabic",
+      "text": "كاطاتيك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 114,
+      "lang_type": "arabic",
+      "text": "ميت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 115,
+      "lang_type": "arabic",
+      "text": "أغاثوس.فيئيت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 116,
+      "lang_type": "arabic",
+      "text": "تى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 117,
+      "lang_type": "arabic",
+      "text": "إخرى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 118,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 119,
+      "lang_type": "arabic",
+      "text": "ساركس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 120,
+      "lang_type": "arabic",
+      "text": "نيفين.موه",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 121,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 122,
+      "lang_type": "arabic",
+      "text": "نينهيت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 123,
+      "lang_type": "arabic",
+      "text": "إن",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 124,
+      "lang_type": "arabic",
+      "text": "راشى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 125,
+      "lang_type": "arabic",
+      "text": "نيم",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 126,
+      "lang_type": "arabic",
+      "text": "أوأو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 127,
+      "lang_type": "arabic",
+      "text": "نوف هينا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 128,
+      "lang_type": "arabic",
+      "text": "آنون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 129,
+      "lang_type": "arabic",
+      "text": "هون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 130,
+      "lang_type": "arabic",
+      "text": "إرى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 131,
+      "lang_type": "arabic",
+      "text": "إفروشى",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 132,
+      "lang_type": "arabic",
+      "text": "إنتوتين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 133,
+      "lang_type": "arabic",
+      "text": "خين هوب",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 134,
+      "lang_type": "arabic",
+      "text": "الكل",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 135,
+      "lang_type": "arabic",
+      "text": "تترجاك لأنك انت الذي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 136,
+      "lang_type": "arabic",
+      "text": "تعطيهم طعامهم في حين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 137,
+      "lang_type": "arabic",
+      "text": "حسن إصنع معنا حسب صلاحك يا معطياً طعاماً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 138,
+      "lang_type": "arabic",
+      "text": "لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 139,
+      "lang_type": "arabic",
+      "text": "الكفاف في كل",
+      "speaker": "الشعب"
+    }
+  ]
+}

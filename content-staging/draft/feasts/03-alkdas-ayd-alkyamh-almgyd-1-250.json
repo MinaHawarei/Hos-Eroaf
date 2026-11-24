@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-alkdas-ayd-alkyamh-almgyd-1-250",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "1"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من مزامير ِ أبينا داود النبى بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "هَذَا هُوَ الْيَوْمُ الَّذِي صَنَعَهُ الرَّبُّ. فلنَفْرَحُ وَنَبْتَهِجُ فِيهِ. يَا رَبُّ خَلِّصْنا، يَا رَبُّ تُسهل طريقنا. الله الرب أضاء علينا."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ما يقال فى حضور الأسقف بعد مزمور القداس (فليرفعوه فى كنيسة)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من مزامير",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ِ",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "أبينا داود النبى بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic",
+      "text": "هَذَا هُوَ الْيَوْمُ الَّذِي صَنَعَهُ الرَّبُّ. فلنَفْرَحُ وَنَبْتَهِجُ فِيهِ. يَا رَبُّ خَلِّصْنا، يَا رَبُّ تُسهل طريقنا. الله الرب أضاء علينا.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ما يقال فى حضور الأسقف بعد مزمور القداس",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "(فليرفعوه فى كنيسة)",
+      "speaker": null
+    }
+  ]
+}

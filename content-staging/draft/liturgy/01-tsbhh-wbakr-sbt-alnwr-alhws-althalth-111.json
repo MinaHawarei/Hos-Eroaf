@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-alhws-althalth-111",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "الهوس الثالث"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "✠ و الكنيسة تردد نفس التسبحة هذه الليلة تعبيراً شكراً للرب الإله ، الذي كما أنقذ الثلاثة فتية من الموت فى الآتون ، أنقذنا نحن أيضاً من الموت الأبدى و خلصنا بقوته"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "تسبحة الثلاثة فتية القديسين و هم فى آتون النار"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲁⲙⲏⲛ ̅ⲁ̅ⲗ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ."
+      ],
+      "text_ar_co": [
+        "آمين. هلليلويا. يارب ارحم يارب ارحم يارب ارحم.",
+        "آمين. الليلويا. كيرياليسون كيرياليسون كيرياليسون"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "✠",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "و الكنيسة تردد نفس التسبحة هذه الليلة تعبيراً شكراً للرب الإله ، الذي كما أنقذ الثلاثة فتية من الموت فى الآتون ، أنقذنا نحن أيضاً من الموت الأبدى و خلصنا بقوته",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "تسبحة الثلاثة فتية القديسين و هم فى آتون النار",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "آمين. هلليلويا. يارب ارحم يارب ارحم يارب ارحم.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "آمين. الليلويا. كيرياليسون كيرياليسون كيرياليسون",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "Ⲁⲙⲏⲛ ̅ⲁ̅ⲗ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ.",
+      "speaker": null
+    }
+  ]
+}

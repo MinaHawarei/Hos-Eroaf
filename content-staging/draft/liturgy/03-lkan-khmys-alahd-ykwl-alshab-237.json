@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-khmys-alahd-ykwl-alshab-237",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يقول الشعب"
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "إ ي س و بان أجيوس باتير إيسو بان أجيوس إيوس إنتو بان أجيون إبنيفما"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "آمين"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "واحد هو الآب القدوس، واحد هو الإبن القدوس، واحد هو الروح القدس. آمين."
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [],
+      "text_co": [
+        "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ أبانا الذى فى السموات ..."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "س",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "و",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بان أجيوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "باتير",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "إيسو بان أجيوس إيوس",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "إنتو بان أجيون إبنيفما",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "آمين",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic_arabized",
+      "text": "واحد هو الآب القدوس، واحد هو الإبن القدوس، واحد هو الروح القدس. آمين.",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "اللهم اجعلنا مستحقين أن نقول بشكر Ⲑ",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "أبانا الذى فى السموات ...",
+      "speaker": "الشعب"
+    }
+  ]
+}

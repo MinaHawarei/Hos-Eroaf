@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-bakr-shhr-kyhk-althkswlwgyh-alkhamsh-aytafya-awba-azakh-94",
+  "family": "liturgy",
+  "type": "hymn",
+  "titles": {
+    "ar": "الذكصولوجية الخامسة (إيطافيى أوبى إزاخارياس /ولما وقعت القرعة على زكريا )"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "الختام (شوبى انثو/كونى انت)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نعظمك يا أم النور"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "باقى ذكصولوجيات"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "الختام",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(شوبى انثو/كونى انت)",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "نعظمك يا أم النور",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "باقى ذكصولوجيات",
+      "speaker": null
+    }
+  ]
+}

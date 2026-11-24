@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "05-kdas-sbt-alnwr-tkdym-alhml-19",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "تقديم الحمل"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "لـــحن (آبيناف شوبي)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "لـــحن",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "(آبيناف شوبي)",
+      "speaker": null
+    }
+  ]
+}

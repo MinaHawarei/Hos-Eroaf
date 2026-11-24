@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-bakr-ayd-alrsl-alahd-alawl-136",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "الاحد الاول"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا"
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "أحبُّوا الربَّ يا جميعَ قديسيه، لأنَّ الربَّ يحفظُ الأُمناء . ما أعظمَ جُودَك ياربُّ الذي ذَخَرتَهُ للذينَ يَخافونَك."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "من تراتيل مزامير أبينا داود النبى و الملك بركاته على جميعنا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "أحبُّوا الربَّ يا جميعَ قديسيه، لأنَّ الربَّ يحفظُ الأُمناء . ما أعظمَ جُودَك ياربُّ الذي ذَخَرتَهُ للذينَ يَخافونَك.",
+      "speaker": null
+    }
+  ]
+}

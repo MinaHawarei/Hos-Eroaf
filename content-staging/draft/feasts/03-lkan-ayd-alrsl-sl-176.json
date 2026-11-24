@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-ayd-alrsl-sl-176",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "صــــــلِّ"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "إشليل"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "إبي بروس إڤشي إسطاثيت يه"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "للصلاة قفوا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [],
+      "text_co": [],
+      "text_ar_co": [
+        "إيريني باسى"
+      ]
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "السلام للكل"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ي سو"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "كيطو إبنيڤما ت"
+      ]
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "ولروحِك ( أيضاً )"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "إن صوفيا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "إشليل",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إبي بروس إڤشي إسطاثيت",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "للصلاة قفوا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "إيريني باسى",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "السلام للكل",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ي",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "سو",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic_arabized",
+      "text": "كيطو إبنيڤما ت",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "ولروحِك",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "(",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": "أيضاً",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": ")",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "إن صوفيا",
+      "speaker": "الكاهن"
+    }
+  ]
+}

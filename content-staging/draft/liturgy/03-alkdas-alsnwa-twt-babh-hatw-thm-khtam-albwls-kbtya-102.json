@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-alkdas-alsnwa-twt-babh-hatw-thm-khtam-albwls-kbtya-102",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "ثم ختام البولس قبطياً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲛⲉⲙⲱⲧⲉⲛ ⲛⲉⲙ ⲧ̀ϩⲓⲣⲏⲛⲏ ⲉⲩⲥⲟⲡ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ."
+      ],
+      "text_ar_co": [
+        "النعمة معكم و السلام معاً، آمين يكون",
+        "بي إهموت غار نيَموتين نيم إت هيريني إڤسوب : چيه آمين إس إى شوبي"
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "لحن بى إهموت غار الصغير (بي إهموت غار إمبين تشويس)"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ألحان حضور الأسقف"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic_arabized",
+      "text": "النعمة معكم و السلام معاً، آمين يكون",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "بي إهموت غار نيَموتين نيم إت هيريني إڤسوب : چيه آمين إس إى شوبي",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲛⲉⲙⲱⲧⲉⲛ ⲛⲉⲙ ⲧ̀ϩⲓⲣⲏⲛⲏ ⲉⲩⲥⲟⲡ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "لحن بى إهموت غار الصغير",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "(بي إهموت غار إمبين تشويس)",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "ألحان حضور الأسقف",
+      "speaker": null
+    }
+  ]
+}

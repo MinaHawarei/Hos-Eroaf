@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-kdas-ayd-ars-kana-alglyl-rba-llsydh-alathraa-24",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "رُبع للسيدة العذراء"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "بركة والدة الإله مريم، أم يسوع المسيح.",
+        "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس."
+      ],
+      "text_co": [
+        "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "بركة والدة الإله مريم، أم يسوع المسيح.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ.",
+      "speaker": null
+    }
+  ]
+}

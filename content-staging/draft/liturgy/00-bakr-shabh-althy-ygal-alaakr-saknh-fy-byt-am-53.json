@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "00-bakr-shabh-althy-ygal-alaakr-saknh-fy-byt-am-53",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "شعبه. الذي يجعل العاقرَ ساكنة في بيت، أم أولادٍ فرحة."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "هلليلويا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "انجيل باكر"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "مزامير باكر"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "هلليلويا",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "انجيل باكر",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "مزامير باكر",
+      "speaker": null
+    }
+  ]
+}

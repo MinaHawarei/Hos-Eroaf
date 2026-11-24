@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-llh-fy-alaaaly-wala-alard-alslam-wfy-aln-38",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "لله في الأعالي وعلى الأرض السلام وفي الناس المسرَّة."
+  },
+  "speaker": "الشماس",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "إمموس : چي أوؤو"
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "إم إفنوتي خين ني إتتشوسي نيم أو هيريني هيچين بي كاهي نيم أوتيماتي خين ني رومي."
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "بروس إڤك ص استي ه إيبرتيس تيلي َّ : ك يه آ غابيس كيه طون آ جيون أ سبا ز مون طون آبوسطولون."
+      ],
+      "text_co": [],
+      "text_ar_co": [
+        "اس إيرينيس"
+      ]
+    },
+    {
+      "speaker": "الشماس",
+      "text_ar": [
+        "صلوا من أجل السلام الكامل ، والمحبة والق ُ بلة الطاهرة الرسولية ."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "إمموس",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "چي",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "أوؤو",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic_arabized",
+      "text": "إم إفنوتي خين ني إتتشوسي نيم أو هيريني هيچين بي كاهي نيم أوتيماتي خين ني رومي.",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "بروس إڤك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 6,
+      "lang_type": "arabic",
+      "text": "ص",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 7,
+      "lang_type": "arabic",
+      "text": "استي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 8,
+      "lang_type": "arabic",
+      "text": "ه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 9,
+      "lang_type": "arabic",
+      "text": "إيبرتيس تيلي",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 10,
+      "lang_type": "arabic",
+      "text": "َّ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 11,
+      "lang_type": "arabic",
+      "text": ":",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 12,
+      "lang_type": "arabic",
+      "text": "ك",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 13,
+      "lang_type": "arabic",
+      "text": "يه",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 14,
+      "lang_type": "arabic",
+      "text": "آ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 15,
+      "lang_type": "arabic",
+      "text": "غابيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 16,
+      "lang_type": "arabic",
+      "text": "كيه طون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 17,
+      "lang_type": "arabic",
+      "text": "آ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 18,
+      "lang_type": "arabic",
+      "text": "جيون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 19,
+      "lang_type": "arabic",
+      "text": "أ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 20,
+      "lang_type": "arabic",
+      "text": "سبا",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 21,
+      "lang_type": "arabic",
+      "text": "ز",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 22,
+      "lang_type": "arabic",
+      "text": "مون طون",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 23,
+      "lang_type": "arabic",
+      "text": "آبوسطولون.",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 24,
+      "lang_type": "coptic_arabized",
+      "text": "اس إيرينيس",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 25,
+      "lang_type": "arabic",
+      "text": "صلوا من أجل السلام",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 26,
+      "lang_type": "arabic",
+      "text": "الكامل",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 27,
+      "lang_type": "arabic",
+      "text": "،",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 28,
+      "lang_type": "arabic",
+      "text": "والمحبة والق",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 29,
+      "lang_type": "arabic",
+      "text": "ُ",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 30,
+      "lang_type": "arabic",
+      "text": "بلة",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 31,
+      "lang_type": "arabic",
+      "text": "الطاهرة الرسولية",
+      "speaker": "الشماس"
+    },
+    {
+      "id": 32,
+      "lang_type": "arabic",
+      "text": ".",
+      "speaker": "الشماس"
+    }
+  ]
+}

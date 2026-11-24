@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-alsaah-altasah-mn-algmah-al-mkdmh-albwls-29",
+  "family": "liturgy",
+  "type": "reading",
+  "titles": {
+    "ar": "مقدمة البولس"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "رسالة معلمنا بولس الرسول ،",
+        "تى إيبيستولى إنتى بينساخ باڤلوس :"
+      ],
+      "text_co": [
+        "Ϯⲉ̀ⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲥⲁϧ Ⲡⲁⲩⲗⲟⲥ: ⲉ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ⲉ̀ⲑⲟⲩⲁⲃ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ."
+      ],
+      "text_ar_co": [
+        "بركته المقدسة لتكن معنا آمين.",
+        "إيرى بيف إزمو إثؤواب شوبى نيمان آمين."
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "رسالة معلمنا بولس الرسول ،",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "تى إيبيستولى إنتى بينساخ باڤلوس :",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic_arabized",
+      "text": "بركته المقدسة لتكن معنا آمين.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "coptic_arabized",
+      "text": "إيرى بيف إزمو إثؤواب شوبى نيمان آمين.",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "coptic",
+      "text": "Ϯⲉ̀ⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲥⲁϧ Ⲡⲁⲩⲗⲟⲥ: ⲉ̀ⲣⲉ ⲡⲉϥⲥ̀ⲙⲟⲩ ⲉ̀ⲑⲟⲩⲁⲃ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲏⲛ.",
+      "speaker": null
+    }
+  ]
+}

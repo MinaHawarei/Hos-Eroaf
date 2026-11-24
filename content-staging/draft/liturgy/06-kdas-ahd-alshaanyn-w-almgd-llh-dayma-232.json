@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "06-kdas-ahd-alshaanyn-w-almgd-llh-dayma-232",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "و المجد للـه دائماً"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "له Ⲑ أما تسمع ما يقوله هؤلاء ؟‍‍‍ ! فقال لهم يسوعُⲐ نعم ، أما قرأتم قط في الكتبِ أنه من أفواه الأطفال و الرضعان هيأت سُبحاً ، ثم تركهم و خرج خارج المدينة إلى بيت عنيا و بات هناك."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "له Ⲑ أما تسمع ما يقوله هؤلاء ؟‍‍‍ ! فقال لهم يسوعُⲐ نعم ، أما قرأتم قط في الكتبِ أنه من أفواه الأطفال و الرضعان هيأت سُبحاً ، ثم تركهم و خرج",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "خارج",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "المدينة إلى بيت عنيا و بات هناك.",
+      "speaker": null
+    }
+  ]
+}

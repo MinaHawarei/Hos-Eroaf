@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "02-rfa-bkhwr-bakr-alahad-w-gma-ygawbh-almrtlwn-ballhn-186",
+  "family": "readings_sundays",
+  "type": "hymn",
+  "titles": {
+    "ar": "يجاوبه المرتلون باللحن"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "أمين، يارب ارحم، يارب ارحم، يارب ارحم."
+      ],
+      "text_co": [
+        "Ⲁⲙⲏⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ."
+      ],
+      "text_ar_co": [
+        "آمين: كيريى ليسون: كيريى ليسون: كيريى ليسون."
+      ]
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نبوات و طلبة جمعة ختام الصوم"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "نبوات و طلبة الاثنين الأول"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "أمين، يارب ارحم، يارب ارحم، يارب ارحم.",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic_arabized",
+      "text": "آمين: كيريى ليسون: كيريى ليسون: كيريى ليسون.",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "Ⲁⲙⲏⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "نبوات و طلبة جمعة ختام الصوم",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "نبوات و طلبة الاثنين الأول",
+      "speaker": null
+    }
+  ]
+}

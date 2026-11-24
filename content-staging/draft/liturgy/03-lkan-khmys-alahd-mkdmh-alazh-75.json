@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "03-lkan-khmys-alahd-mkdmh-alazh-75",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "مقدمة العظة"
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": true,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "Ⲟⲩⲕⲁⲧⲍⲝⲍϣⲓϣ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉϧ?ⲩ? ⲁⲃⲃⲁ Ϯⲉⲛⲟⲩ; ⲡⲓⲁⲣⲝⲍⲙⲁⲛⲇ̀ⲣⲓⲧⲓϣ ⲉ̀ⲣⲉ ⲡⲉϥϣ̀ⲙⲟⲩ ⲉ̀ϧⲟⲩⲁⲃ ϯⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲍⲛ ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [],
+      "text_co": [
+        "عظة لأبينا القديس أنبا شنودة رئيس المتوحدين بركته المقدسة تكون معنا آمين ."
+      ],
+      "text_ar_co": []
+    },
+    {
+      "speaker": null,
+      "text_ar": [
+        "ﭭ ـ"
+      ],
+      "text_co": [
+        "اوكاتى ش يسيس انتيه بينيوت اثؤواب أ ا شنوتى بى أ رشى مان إذ ريتيس. ايرى بيف اسمو اثؤاب شوبى نيمان امين."
+      ],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "coptic",
+      "text": "Ⲟⲩⲕⲁⲧⲍⲝⲍϣⲓϣ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉϧ?ⲩ? ⲁⲃⲃⲁ Ϯⲉⲛⲟⲩ; ⲡⲓⲁⲣⲝⲍⲙⲁⲛⲇ̀ⲣⲓⲧⲓϣ",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "coptic",
+      "text": "ⲉ̀ⲣⲉ ⲡⲉϥϣ̀ⲙⲟⲩ ⲉ̀ϧⲟⲩⲁⲃ ϯⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲁ̀ⲙⲍⲛ .",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "coptic",
+      "text": "عظة لأبينا القديس أنبا شنودة رئيس المتوحدين بركته المقدسة تكون معنا آمين .",
+      "speaker": null
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "ﭭ",
+      "speaker": null
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "ـ",
+      "speaker": null
+    },
+    {
+      "id": 5,
+      "lang_type": "coptic",
+      "text": "اوكاتى",
+      "speaker": null
+    },
+    {
+      "id": 6,
+      "lang_type": "coptic",
+      "text": "ش",
+      "speaker": null
+    },
+    {
+      "id": 7,
+      "lang_type": "coptic",
+      "text": "يسيس انتيه بينيوت اثؤواب",
+      "speaker": null
+    },
+    {
+      "id": 8,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 9,
+      "lang_type": "coptic",
+      "text": "ا شنوتى بى",
+      "speaker": null
+    },
+    {
+      "id": 10,
+      "lang_type": "coptic",
+      "text": "أ",
+      "speaker": null
+    },
+    {
+      "id": 11,
+      "lang_type": "coptic",
+      "text": "رشى مان",
+      "speaker": null
+    },
+    {
+      "id": 12,
+      "lang_type": "coptic",
+      "text": "إذ",
+      "speaker": null
+    },
+    {
+      "id": 13,
+      "lang_type": "coptic",
+      "text": "ريتيس.",
+      "speaker": null
+    },
+    {
+      "id": 14,
+      "lang_type": "coptic",
+      "text": "ايرى بيف اسمو اثؤاب شوبى نيمان امين.",
+      "speaker": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kdas-almwmnyyn-yda-alkahn-ydh-ala-hafh-alkas-wymr-basba-104",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "يضع الكاهن يده على حافة الكأس ويمر بإصبعه على حافتها ويقول"
+  },
+  "speaker": "الكاهن",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "باى ريتي أون بي كي أفوت مينينسا بيذيب ن ون أفئوطف إيفول خين أو إرب نيم أو موؤو."
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الكاهن",
+      "text_ar": [
+        "وهكذا أيضاً الكأس بعد العشاء مزجها من خمر وماء"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "باى ريتي أون بي كي أفوت مينينسا بيذيب",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ن",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ون أفئوطف إيفول خين أو إرب نيم أو موؤو.",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "وهكذا أيضاً الكأس",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 4,
+      "lang_type": "arabic",
+      "text": "بعد العشاء مزجها",
+      "speaker": "الكاهن"
+    },
+    {
+      "id": 5,
+      "lang_type": "arabic",
+      "text": "من خمر وماء",
+      "speaker": "الكاهن"
+    }
+  ]
+}

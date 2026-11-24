@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "04-lkan-ayd-alghtas-nyfyn-ansyw-nyfyn-antyn-ayrw-hwww-hyn-hw-149",
+  "family": "feasts",
+  "type": "prayer",
+  "titles": {
+    "ar": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون."
+  },
+  "speaker": "الشعب",
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "شيء كل حين نزداد في كل عمل صالح"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "كيريه ليسون"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    },
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "يا ربُّ ارحَمْ"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "شيء كل حين",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "نزداد في كل عمل صالح",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "كيريه ليسون",
+      "speaker": "الشعب"
+    },
+    {
+      "id": 3,
+      "lang_type": "arabic",
+      "text": "يا ربُّ ارحَمْ",
+      "speaker": "الشعب"
+    }
+  ]
+}

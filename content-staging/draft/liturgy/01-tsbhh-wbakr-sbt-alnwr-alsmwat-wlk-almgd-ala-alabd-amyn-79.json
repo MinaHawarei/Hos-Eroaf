@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "01-tsbhh-wbakr-sbt-alnwr-alsmwat-wlk-almgd-ala-alabd-amyn-79",
+  "family": "liturgy",
+  "type": "prayer",
+  "titles": {
+    "ar": "السموات ولك المجد إلى الأبد آمين."
+  },
+  "speaker": null,
+  "style": 1,
+  "intonation": null,
+  "conclusion": null,
+  "has_coptic": false,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "والسبح لله دائم ً ا"
+      ],
+      "text_co": [],
+      "text_ar_co": []
+    }
+  ],
+  "lines": [
+    {
+      "id": 0,
+      "lang_type": "arabic",
+      "text": "والسبح لله دائم",
+      "speaker": null
+    },
+    {
+      "id": 1,
+      "lang_type": "arabic",
+      "text": "ً",
+      "speaker": null
+    },
+    {
+      "id": 2,
+      "lang_type": "arabic",
+      "text": "ا",
+      "speaker": null
+    }
+  ]
+}
