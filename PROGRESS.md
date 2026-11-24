@@ -16,8 +16,9 @@
 - Added synthetic userData seeding tests for stale rejected files, updated bundled files, preserved user edits, and an empty-bundle no-op.
 - Reworked the startup smoke to validate Electron preload/legacy IPC without index or sequence data; its current invocation times out before Electron emits a marker (see `STARTUP_DEBUG_REPORT.md`).
 - Applied focused PHP compatibility fixes for `empty()`/scalar casts, null `isset()` handling, PHP `intdiv()` truncation, Arabic normalization of `"0"`, and legacy line-only search matching. Added synthetic branch tests, including search title false-positive rejection.
+- Matched legacy listening transcript scoring: PHP-empty `"0"`, UTF-8 byte Levenshtein with a Unicode character-count denominator; catalog now records the search ordering/limit and listening thresholds/state transitions.
 - Wrote `LOGIC_CATALOG.md` and `UI_DIFF_REPORT.md` with explicit remaining coverage gaps.
-- Latest follow-up gates: `npm test` 12 files / 54 tests pass; lint exits 0 with existing warnings; `npx tsc -b` passes. Production build/package gate is running again for the follow-up. Earlier `npm run build` and `npx electron-builder --dir` passed; the package contains only the configured `resources/content` path, whose tracked files are missing from this checkout due to pre-existing deletions. Startup smoke remains timed out.
+- Latest follow-up gates: `npm test` 13 files / 56 tests pass; lint exits 0 with existing warnings; `npx tsc -b` and `npm run build` pass. `npx electron-builder --dir` passed after the prior code batch; this latest change is TypeScript-only. The package contains only the configured `resources/content` path, whose tracked files are missing from this checkout due to pre-existing deletions. Startup smoke remains timed out.
 
 ## Next actions
 

@@ -36,7 +36,7 @@ The restored dashboard retains the old labels/cards and current date/season/dayK
 
 ## Gates and remaining risks
 
-- `npm test`: latest run 12 files, 54 tests passed.
+- `npm test`: latest run 13 files, 56 tests passed.
 - `npm run lint`: latest run passed (exit 0) with existing warnings.
 - `npx tsc -b`: latest run passed.
 - `npm run build`: latest run passed; Vite reports the existing large-chunk warning.

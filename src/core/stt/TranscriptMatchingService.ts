@@ -13,7 +13,7 @@ export interface MatchResult {
 
 export class TranscriptMatchingService {
   public findBestMatch(transcript: string, lines: MatchableLine[]): MatchResult {
-    if (!transcript) {
+    if (!transcript || transcript === '0') {
       return { lineId: null, mode: 'arabic', confidence: 0 };
     }
 
@@ -47,15 +47,17 @@ export class TranscriptMatchingService {
   private calculateSimilarity(source: string, target: string): number {
     if (source === target) return 1.0;
 
-    const lev = this.levenshtein(source, target);
-    const maxLen = Math.max(source.length, target.length);
+    // PHP's levenshtein() compares UTF-8 bytes, while mb_strlen() counts
+    // characters for the denominator. Keep that legacy scoring behavior.
+    const lev = this.levenshtein(new TextEncoder().encode(source), new TextEncoder().encode(target));
+    const maxLen = Math.max(Array.from(source).length, Array.from(target).length);
 
     if (maxLen === 0) return 0;
 
     return 1 - lev / maxLen;
   }
 
-  private levenshtein(a: string, b: string): number {
+  private levenshtein(a: Uint8Array, b: Uint8Array): number {
     const an = a.length;
     const bn = b.length;
     if (an === 0) return bn;
@@ -67,7 +69,7 @@ export class TranscriptMatchingService {
 
     for (let i = 1; i <= bn; ++i) {
       for (let j = 1; j <= an; ++j) {
-        if (b.charAt(i - 1) === a.charAt(j - 1)) {
+        if (b[i - 1] === a[j - 1]) {
           matrix[i][j] = matrix[i - 1][j - 1];
         } else {
           matrix[i][j] = Math.min(
