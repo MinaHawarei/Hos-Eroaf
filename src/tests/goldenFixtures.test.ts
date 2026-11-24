@@ -20,14 +20,10 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     getLiturgyFiles: () => {
       const dir = path.join(contentDir, 'liturgy');
       if (!fs.existsSync(dir)) return [];
-      return fs.readdirSync(dir)
-        .filter(f => f.endsWith('.json'))
-        .sort()
-        .map(filename => ({
-          filename,
-          content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
-        }))
-        .filter(item => !item.content.schemaVersion); // Test against legacy PHP fixture dataset
+      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
+        filename,
+        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
+      }));
     },
     getLectionaryFiles: () => {
       const dir = path.join(contentDir, 'lectionary');
@@ -86,7 +82,7 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     }
   });
 
-  it('matches Gregorian to Coptic conversion (leap years and non-leap years)', () => {
+  it('matches Gregorian to Coptic conversion (leap years and non-leap years) against PHP', () => {
     for (const [dateStr, expected] of Object.entries(golden.calendar)) {
       const [year, month, day] = dateStr.split('-').map(Number);
       const [cDay, cMonth, cYear] = readingResolver.gregorianToCoptic(new Date(year, month - 1, day));
@@ -119,5 +115,5 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
         expect(results[i].label).toBe(queryCase.results[i].label);
       }
     }
-  }, 20000);
+  });
 });

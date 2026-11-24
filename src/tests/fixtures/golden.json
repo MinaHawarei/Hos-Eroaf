@@ -147,37 +147,37 @@
     ],
     "coptic_dates": [
         {
-            "date": "1/1",
+            "date": "1\/1",
             "format": "day_month",
             "formatted": "1 توت",
             "searchLabel": "اليوم الأول من شهر توت"
         },
         {
-            "date": "1/1",
+            "date": "1\/1",
             "format": "verbal",
             "formatted": "اليوم الأول من شهر توت",
             "searchLabel": "اليوم الأول من شهر توت"
         },
         {
-            "date": "30/10",
+            "date": "30\/10",
             "format": "verbal",
             "formatted": "اليوم الثلاثون من شهر بؤونه",
             "searchLabel": "اليوم الثلاثون من شهر بؤونه"
         },
         {
-            "date": "5/13",
+            "date": "5\/13",
             "format": "short",
             "formatted": "5 نسئ",
             "searchLabel": "5 نسئ"
         },
         {
-            "date": "17/12",
+            "date": "17\/12",
             "format": "verbal",
             "formatted": "اليوم السابع عشر من شهر مسرى",
             "searchLabel": "اليوم السابع عشر من شهر مسرى"
         },
         {
-            "date": "2/1/1740",
+            "date": "2\/1\/1740",
             "format": "full",
             "formatted": "2 توت 1740",
             "searchLabel": "اليوم الثاني من شهر توت"
@@ -233,32 +233,32 @@
     },
     "calendar": {
         "2024-02-28": {
-            "copticDay": 20,
-            "copticMonth": 6,
-            "copticYear": 1740
-        },
-        "2024-02-29": {
             "copticDay": 21,
             "copticMonth": 6,
             "copticYear": 1740
         },
-        "2024-03-01": {
+        "2024-02-29": {
             "copticDay": 22,
             "copticMonth": 6,
             "copticYear": 1740
         },
-        "2023-09-11": {
-            "copticDay": 6,
-            "copticMonth": 13,
-            "copticYear": 1739
+        "2024-03-01": {
+            "copticDay": 23,
+            "copticMonth": 6,
+            "copticYear": 1740
         },
-        "2023-09-12": {
+        "2023-09-11": {
             "copticDay": 1,
             "copticMonth": 1,
             "copticYear": 1740
         },
+        "2023-09-12": {
+            "copticDay": 2,
+            "copticMonth": 1,
+            "copticYear": 1740
+        },
         "2024-09-10": {
-            "copticDay": 5,
+            "copticDay": 6,
             "copticMonth": 13,
             "copticYear": 1740
         },

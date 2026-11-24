@@ -19,7 +19,6 @@ import {
 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { useForm } from '@/lib/router';
-import AppearanceTabs from '@/components/AppearanceTabs';
 import { GitHubSyncService, SyncProgress } from '@/services/GitHubSyncService';
 import { settingsManager } from '@/services/settingsService';
 import { DEFAULT_PATRONS_LIST } from '@/core/settings/defaultChurchConfig';
@@ -399,15 +398,7 @@ export default function Settings(props: Partial<Props>) {
                         Display Settings
                     </h2>
 
-                    <div className="space-y-6">
-                        <div className="space-y-3 pb-4 border-b border-border">
-                            <label className="text-sm font-medium text-foreground flex items-center gap-2">
-                                <Monitor className="h-4 w-4 text-muted-foreground" />
-                                Appearance / Theme
-                            </label>
-                            <AppearanceTabs />
-                        </div>
-
+                    <div className="space-y-4">
                         <div className="space-y-3">
                             <div className="flex items-center justify-between">
                                 <label className="text-sm font-medium text-foreground flex items-center gap-2">

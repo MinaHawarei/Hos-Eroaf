@@ -2,19 +2,6 @@ import { describe, it, expect } from 'vitest';
 import { ReadingLineAssembler } from '../core/presentation/ReadingLineAssembler';
 
 describe('ReadingLineAssembler', () => {
-  it('keeps languages attached to their source row', () => {
-    const result = ReadingLineAssembler.buildLines({
-      rows: [
-        { id: 'r1', co: 'Ⲁ', arCo: 'ألفا', ar: 'ألف' },
-        { id: 'r2', co: 'Ⲃ', arCo: 'بيتا', ar: 'باء' },
-      ],
-    });
-    expect(result.map((line) => line.text)).toEqual(['ألف', 'ألفا', 'Ⲁ', 'باء', 'بيتا', 'Ⲃ']);
-    expect(result.map((line) => line.lang_type)).toEqual([
-      'arabic', 'coptic_arabized', 'coptic', 'arabic', 'coptic_arabized', 'coptic',
-    ]);
-  });
-
   it('builds interleaved lines from reading payload', () => {
     const reading = {
       speaker: 'الكاهن',

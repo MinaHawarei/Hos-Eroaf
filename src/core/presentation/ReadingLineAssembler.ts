@@ -10,7 +10,6 @@ export interface ReadingItem {
   text_ar?: (string | null)[];
   text_co?: (string | null)[];
   text_ar_co?: (string | null)[];
-  rows?: Array<{ id: string; ar?: string; arCo?: string; co?: string; role?: string }>;
   [key: string]: unknown;
 }
 
@@ -22,15 +21,6 @@ export class ReadingLineAssembler {
     const lines: ReadingLine[] = [];
     let lineOrder = 0;
     const speaker = reading.speaker ?? null;
-
-    if (Array.isArray(reading.rows)) {
-      for (const row of reading.rows) {
-        if (row.ar?.trim()) lines.push({ id: lineOrder++, lang_type: 'arabic', text: row.ar, speaker: row.role ?? speaker });
-        if (row.arCo?.trim()) lines.push({ id: lineOrder++, lang_type: 'coptic_arabized', text: row.arCo, speaker: row.role ?? speaker });
-        if (row.co?.trim()) lines.push({ id: lineOrder++, lang_type: 'coptic', text: row.co, speaker: row.role ?? speaker });
-      }
-      return lines;
-    }
 
     const textAr = reading.text_ar ?? [];
     const textCo = reading.text_co ?? [];
@@ -75,6 +65,6 @@ export class ReadingLineAssembler {
   }
 
   public static readingHasCoptic(lines: ReadingLine[]): boolean {
-    return lines.some((line) => line.lang_type === 'coptic_arabized' || line.lang_type === 'coptic');
+    return lines.some((line) => line.lang_type === 'coptic_arabized');
   }
 }

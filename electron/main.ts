@@ -143,37 +143,11 @@ app.whenReady().then(async () => {
     return contentManager.search(query, type);
   });
 
-  ipcMain.handle('content:getNavigationIndex', () => {
-    const index = contentManager.getNavigationIndex();
-    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] navigation index', index ? 'loaded' : 'missing');
-    return index;
-  });
-
-  ipcMain.handle('content:getUnitById', (_event, unitId: string) => {
-    const unit = contentManager.getUnitById(unitId);
-    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] unit', unitId, unit ? 'loaded' : 'missing');
-    return unit;
-  });
-
-  ipcMain.handle('content:getSequence', (_event, sequenceId: string) => {
-    const sequence = contentManager.getSequence(sequenceId);
-    if (process.env.HOS_CONTENT_DIAGNOSTICS === '1') console.info('[content] sequence', sequenceId, sequence ? 'loaded' : 'missing');
-    return sequence;
-  });
-
   ipcMain.handle('content:diagnostic', (_event, message: string, details?: unknown) => {
     if (process.env.HOS_CONTENT_DIAGNOSTICS !== '1') return;
     const record = JSON.stringify({ at: new Date().toISOString(), layer: 'renderer', message: String(message).slice(0, 1000), details });
     const logPath = path.join(app.getPath('userData'), 'content-diagnostics.log');
     fs.appendFileSync(logPath, `${record}\n`, 'utf-8');
-  });
-
-  ipcMain.handle('content:listSequences', () => {
-    return contentManager.listSequences();
-  });
-
-  ipcMain.handle('content:getPlaceholdersReport', () => {
-    return contentManager.getPlaceholdersReport();
   });
 
   ipcMain.handle('window:openMirror', () => {
@@ -237,34 +211,21 @@ app.whenReady().then(async () => {
       if (!VITE_DEV_SERVER_URL) throw new Error('VITE_DEV_SERVER_URL was not injected by Vite');
       const response = await fetch(VITE_DEV_SERVER_URL);
       if (!response.ok) throw new Error(`Vite server returned HTTP ${response.status} at ${VITE_DEV_SERVER_URL}`);
-      const index = contentManager.getNavigationIndex();
-      if (!index || !index.families) throw new Error('Navigation index missing after content seeding');
-      const sequence = contentManager.getSequence('liturgy_st_basil') as { entries?: Array<{ unit_id?: string | null }> } | null;
-      const firstUnitId = sequence?.entries?.find((entry) => entry.unit_id)?.unit_id;
-      if (!firstUnitId || !contentManager.getUnitById(firstUnitId)) throw new Error('Bundled liturgy sequence unit could not be read');
       let preloadApi = false;
       if (process.env.DISPLAY || process.env.WAYLAND_DISPLAY) {
         const smokeWindow = new BrowserWindow({
           show: false,
           webPreferences: { preload: preloadPath, contextIsolation: true, nodeIntegration: false, sandbox: false },
         });
-        smokeWindow.webContents.on('preload-error', (_event, failedPath, error) => {
-          console.error(`Preload failed (${failedPath})`, error);
-        });
         await smokeWindow.loadURL(VITE_DEV_SERVER_URL);
-        const rendererResult = await smokeWindow.webContents.executeJavaScript(`(async () => {
-          if (!window.electronAPI?.content) throw new Error('preload did not expose electronAPI.content');
-          const navigation = await window.electronAPI.content.getNavigationIndex();
-          const loadedSequence = await window.electronAPI.content.getSequence('liturgy_st_basil');
-          return { families: Object.keys(navigation?.families || {}).length, sequence: loadedSequence?.id };
-        })()`);
+        const exposed = await smokeWindow.webContents.executeJavaScript(
+          'Boolean(window.electronAPI?.content?.listFiles && window.electronAPI?.content?.getLectionary)',
+        );
         smokeWindow.destroy();
-        if (rendererResult.families === 0 || rendererResult.sequence !== 'liturgy_st_basil') {
-          throw new Error(`Preload/IPC smoke returned invalid data: ${JSON.stringify(rendererResult)}`);
-        }
+        if (!exposed) throw new Error('Preload did not expose the legacy content API');
         preloadApi = true;
       }
-      console.info(`STARTUP_SMOKE_OK ${JSON.stringify({ devServer: VITE_DEV_SERVER_URL, preloadPath, families: Object.keys(index.families).length, sequence: 'liturgy_st_basil', preloadApi })}`);
+      console.info(`STARTUP_SMOKE_OK ${JSON.stringify({ devServer: VITE_DEV_SERVER_URL, preloadPath, preloadApi })}`);
       app.quit();
       return;
     } catch (error) {

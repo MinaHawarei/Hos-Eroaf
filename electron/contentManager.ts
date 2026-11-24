@@ -12,41 +12,6 @@ const moduleDirname = path.dirname(fileURLToPath(import.meta.url));
 
 export type { SearchResultItem, LiturgyRequestData };
 
-function validateRowUnitContent(content: unknown): void {
-  if (!content || typeof content !== 'object' || (content as { schemaVersion?: unknown }).schemaVersion !== '2.0.0') return;
-  const unit = content as { id?: unknown; family?: unknown; type?: unknown; titles?: unknown; content?: unknown };
-  if (typeof unit.id !== 'string' || typeof unit.family !== 'string' || typeof unit.type !== 'string'
-      || !unit.titles || !Array.isArray(unit.content)) {
-    throw new Error('Invalid row-schema unit metadata.');
-  }
-  for (const [blockIndex, block] of unit.content.entries()) {
-    if (!block || typeof block !== 'object' || !Array.isArray((block as { rows?: unknown }).rows)) {
-      throw new Error(`Row-schema content block ${blockIndex + 1} must contain rows.`);
-    }
-    for (const [rowIndex, row] of (block as { rows: unknown[] }).rows.entries()) {
-      if (!row || typeof row !== 'object' || typeof (row as { id?: unknown }).id !== 'string') {
-        throw new Error(`Invalid row id in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
-      }
-      const item = row as Record<string, unknown>;
-      const flags = Array.isArray(item.flags) ? item.flags.filter((flag): flag is string => typeof flag === 'string') : [];
-      const languages = ['co', 'arCo', 'ar'];
-      if (!languages.some((language) => typeof item[language] === 'string' && item[language].length > 0)) {
-        throw new Error(`Empty row in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
-      }
-      for (const language of languages) {
-        if (item[language] !== undefined && typeof item[language] !== 'string') {
-          throw new Error(`Invalid ${language} value in block ${blockIndex + 1}, row ${rowIndex + 1}.`);
-        }
-      }
-      const hasArabicInCoptic = typeof item.co === 'string' && /[\u0600-\u06FF]/u.test(item.co);
-      const hasCopticInArabic = ['ar', 'arCo'].some((language) => typeof item[language] === 'string' && /[\u2C80-\u2CFF\u03E2-\u03EF]/u.test(item[language] as string));
-      if ((hasArabicInCoptic || hasCopticInArabic) && !flags.includes('language-field-script-mismatch')) {
-        throw new Error(`Script mismatch in block ${blockIndex + 1}, row ${rowIndex + 1} needs a quality flag.`);
-      }
-    }
-  }
-}
-
 export interface ContentManifest {
   version: string;
   files: Record<string, { bundledHash: string; userModified: boolean }>;
@@ -57,14 +22,6 @@ const ALLOWED_CATEGORIES = new Set([
   'lectionary',
   'synaxarium',
   'hymns',
-  'feasts',
-  'readings',
-  'readings_daily',
-  'readings_sundays',
-  'agpeya',
-  'movable',
-  'services',
-  'sequences',
 ]);
 
 export class ContentManager {
@@ -74,24 +31,12 @@ export class ContentManager {
   private copticDateService = new CopticDateService();
   private searchService = new ContentSearchService(this.copticDateService);
 
-  private manifest: ContentManifest = { version: '1.0.0', files: {} };
+  private manifest: ContentManifest = { version: '2.0.0', files: {} };
 
   constructor(customContentDir?: string, customBundledDir?: string) {
     if (customContentDir) {
       this.contentDir = customContentDir;
       this.bundledDir = customBundledDir ?? customContentDir;
-      this.loadManifest();
-      return;
-    }
-
-    const useStaging = process.env.USE_CONTENT_STAGING === '1' || process.env.USE_CONTENT_STAGING === 'true';
-    if (useStaging) {
-      const rowStagingDir = path.join(process.cwd(), 'content-staging', 'row-v2');
-      const stagingDir = fs.existsSync(path.join(rowStagingDir, 'navigation_index.json'))
-        ? rowStagingDir
-        : path.join(process.cwd(), 'content-staging');
-      this.contentDir = stagingDir;
-      this.bundledDir = stagingDir;
       this.loadManifest();
       return;
     }
@@ -130,7 +75,7 @@ export class ContentManager {
       try {
         this.manifest = JSON.parse(fs.readFileSync(p, 'utf-8'));
       } catch {
-        this.manifest = { version: '1.0.0', files: {} };
+        this.manifest = { version: '2.0.0', files: {} };
       }
     }
   }
@@ -174,9 +119,10 @@ export class ContentManager {
       fs.mkdirSync(this.contentDir, { recursive: true });
     }
 
-    if (!fs.existsSync(this.bundledDir)) return;
+    if (!fs.existsSync(this.bundledDir) || !this.hasBundledContent()) return;
 
     this.loadManifest();
+    this.manifest.version = '2.0.0';
     this.removeObsoleteUnmodifiedFiles();
     this.safeSyncFiles(this.bundledDir, this.contentDir, '');
     this.saveManifest();
@@ -188,6 +134,19 @@ export class ContentManager {
         fs.copyFileSync(bundledVersionFile, userVersionFile);
       } catch {}
     }
+  }
+
+  private hasBundledContent(): boolean {
+    const containsJson = (dir: string): boolean => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.name.startsWith('.') || entry.name === 'content-manifest.json') continue;
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory() && containsJson(full)) return true;
+        if (entry.isFile() && entry.name.endsWith('.json')) return true;
+      }
+      return false;
+    };
+    return containsJson(this.bundledDir);
   }
 
   private removeObsoleteUnmodifiedFiles(): void {
@@ -242,8 +201,8 @@ export class ContentManager {
           const userHash = this.computeHash(destPath);
           const manifestEntry = this.manifest.files[relKey];
 
-          if (!manifestEntry || userHash === manifestEntry.bundledHash) {
-            // User did not modify it. If bundled changed, safely update it!
+          if (manifestEntry && userHash === manifestEntry.bundledHash) {
+            // A matching prior bundled hash proves the file was not user-edited.
             if (userHash !== bundledHash) {
               const temp = path.join(path.dirname(destPath), `.${entry.name}.update.${Date.now()}`);
               fs.copyFileSync(srcPath, temp);
@@ -251,10 +210,10 @@ export class ContentManager {
             }
             this.manifest.files[relKey] = { bundledHash, userModified: false };
           } else {
-            // userHash !== previous bundledHash: user customized this file.
+            // Without a matching prior hash, preserve the file and flag it for review.
             // Keep user version and flag it as user-modified!
             this.manifest.files[relKey] = {
-              bundledHash: manifestEntry.bundledHash,
+              bundledHash: manifestEntry?.bundledHash ?? '',
               userModified: true,
             };
           }
@@ -338,14 +297,6 @@ export class ContentManager {
       'lectionary',
       'synaxarium',
       'hymns',
-      'feasts',
-      'readings',
-      'readings_daily',
-      'readings_sundays',
-      'agpeya',
-      'movable',
-      'services',
-      'sequences',
     ];
     const result: Record<string, Array<{ name: string; userModified: boolean }>> = {};
 
@@ -369,112 +320,6 @@ export class ContentManager {
     }
 
     return result;
-  }
-
-  public getNavigationIndex(): Record<string, unknown> | null {
-    const candidates = [
-      path.join(this.contentDir, 'navigation_index.json'),
-      path.join(this.bundledDir, 'navigation_index.json'),
-      path.join(process.cwd(), 'content-staging', 'row-v2', 'navigation_index.json'),
-      path.join(process.cwd(), 'content-staging', 'navigation_index.json'),
-    ];
-    for (const p of candidates) {
-      if (fs.existsSync(p)) {
-        try {
-          return JSON.parse(fs.readFileSync(p, 'utf-8'));
-        } catch {}
-      }
-    }
-    return null;
-  }
-
-  public getUnitById(unitId: string): Record<string, unknown> | null {
-    if (!unitId || typeof unitId !== 'string' || unitId.includes('..') || unitId.includes('/') || unitId.includes('\\')) {
-      return null;
-    }
-    const filename = unitId.endsWith('.json') ? unitId : `${unitId}.json`;
-    const searchDirs = [
-      this.contentDir,
-      this.bundledDir,
-      path.join(process.cwd(), 'content-staging', 'row-v2'),
-      path.join(process.cwd(), 'content-staging'),
-    ];
-    const subDirs = [
-      'liturgy',
-      'lectionary',
-      'synaxarium',
-      'hymns',
-      'feasts',
-      'readings',
-      'readings_daily',
-      'readings_sundays',
-      'agpeya',
-      'movable',
-      'services',
-      '',
-    ];
-    for (const base of searchDirs) {
-      for (const sub of subDirs) {
-        const full = path.join(base, sub, filename);
-        if (fs.existsSync(full)) {
-          try {
-            return JSON.parse(fs.readFileSync(full, 'utf-8'));
-          } catch {}
-        }
-      }
-    }
-    return null;
-  }
-
-  public getSequence(sequenceId: string): Record<string, unknown> | null {
-    if (!sequenceId || typeof sequenceId !== 'string' || sequenceId.includes('..') || sequenceId.includes('/') || sequenceId.includes('\\')) {
-      return null;
-    }
-    const fname = sequenceId.endsWith('.json') ? sequenceId : `${sequenceId}.json`;
-    const candidates = [
-      path.join(this.contentDir, 'sequences', fname),
-      path.join(this.bundledDir, 'sequences', fname),
-      path.join(process.cwd(), 'content-staging', 'sequences', fname),
-      path.join(this.contentDir, fname),
-    ];
-    for (const p of candidates) {
-      if (fs.existsSync(p)) {
-        try {
-          return JSON.parse(fs.readFileSync(p, 'utf-8'));
-        } catch {}
-      }
-    }
-    return null;
-  }
-
-  public listSequences(): string[] {
-    const dir = path.join(this.contentDir, 'sequences');
-    const stagingSeq = path.join(process.cwd(), 'content-staging', 'sequences');
-    const targetDir = fs.existsSync(dir) ? dir : (fs.existsSync(stagingSeq) ? stagingSeq : null);
-    if (!targetDir) return [];
-    try {
-      return fs.readdirSync(targetDir)
-        .filter((f) => f.endsWith('.json') && f !== 'placeholders.json' && !f.startsWith('.'))
-        .map((f) => f.replace(/\.json$/, ''));
-    } catch {
-      return [];
-    }
-  }
-
-  public getPlaceholdersReport(): Record<string, unknown> | null {
-    const candidates = [
-      path.join(this.contentDir, 'sequences', 'placeholders.json'),
-      path.join(this.bundledDir, 'sequences', 'placeholders.json'),
-      path.join(process.cwd(), 'content-staging', 'sequences', 'placeholders.json'),
-    ];
-    for (const p of candidates) {
-      if (fs.existsSync(p)) {
-        try {
-          return JSON.parse(fs.readFileSync(p, 'utf-8'));
-        } catch {}
-      }
-    }
-    return null;
   }
 
   public readFile(category: string, filename: string): unknown {
@@ -501,11 +346,9 @@ export class ContentManager {
     // Validate JSON before saving
     let jsonString: string;
     if (typeof content === 'string') {
-      const parsed = JSON.parse(content);
-      validateRowUnitContent(parsed);
+      JSON.parse(content);
       jsonString = content;
     } else {
-      validateRowUnitContent(content);
       jsonString = JSON.stringify(content, null, 2);
     }
 
@@ -528,11 +371,9 @@ export class ContentManager {
     // Validate JSON before saving
     let jsonString: string;
     if (typeof content === 'string') {
-      const parsed = JSON.parse(content);
-      validateRowUnitContent(parsed);
+      JSON.parse(content);
       jsonString = content;
     } else {
-      validateRowUnitContent(content);
       jsonString = JSON.stringify(content, null, 2);
     }
 

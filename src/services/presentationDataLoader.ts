@@ -1,6 +1,6 @@
 import { ReadingLineAssembler, ReadingItem } from '@/core/presentation/ReadingLineAssembler';
 import { settingsManager } from '@/services/settingsService';
-import { LiturgySection, LiturgicalUnitJSON } from '@/types';
+import { LiturgySection } from '@/types';
 
 export interface PresentationData {
   dayKey: string;
@@ -230,106 +230,4 @@ export async function loadLiturgyPresentation(
     slides,
     defaultBaseFontSize: 28,
   };
-}
-
-export function loadPresentationFromUnit(
-  unit: LiturgicalUnitJSON,
-  dayKey = ''
-): PresentationData {
-  const title = unit.titles?.ar || unit.id;
-  const lines = unit.lines && unit.lines.length > 0
-    ? unit.lines
-    : (unit.content || []).flatMap((c) => ReadingLineAssembler.buildLines(c as ReadingItem));
-  const hasCoptic = unit.has_coptic ?? (unit.lines
-    ? unit.lines.some((l) => l.lang_type === 'coptic' || l.lang_type === 'arabic_coptic' || l.lang_type === 'coptic_arabized')
-    : ReadingLineAssembler.readingHasCoptic(lines as any));
-
-  const reading = {
-    id: 1,
-    title_ar: title,
-    intonation: unit.intonation ?? null,
-    conclusion: unit.conclusion ?? null,
-    has_coptic: hasCoptic,
-    lines,
-    style: unit.style ?? 1,
-  };
-
-  const section: LiturgySection = {
-    id: unit.id,
-    code: unit.id,
-    name_ar: title,
-    has_alternatives: false,
-    readings: [reading],
-  } as LiturgySection;
-
-  const slides = [
-    {
-      id: `slide-${unit.id}`,
-      day_key: dayKey,
-      section_code: unit.id,
-      section_name: title,
-      title,
-      intonation: unit.intonation ?? null,
-      conclusion: unit.conclusion ?? null,
-      lines,
-      has_coptic: hasCoptic,
-    },
-  ];
-
-  return {
-    dayKey,
-    copticDate: '',
-    seasonLabel: unit.family || '',
-    sections: [section],
-    slides,
-    defaultBaseFontSize: 28,
-  };
-}
-
-export async function loadUnitPresentation(
-  unitId: string,
-  dayKey = ''
-): Promise<PresentationData | null> {
-  if (typeof window !== 'undefined' && (window as any).electronAPI?.content?.getUnitById) {
-    const unit = await (window as any).electronAPI.content.getUnitById(unitId);
-    if (unit) {
-      return loadPresentationFromUnit(unit as LiturgicalUnitJSON, dayKey);
-    }
-  }
-  return null;
-}
-
-export async function loadSequencePresentation(
-  sequenceId: string
-): Promise<PresentationData | null> {
-  if (typeof window !== 'undefined' && (window as any).electronAPI?.content?.getSequence) {
-    const seq: any = await (window as any).electronAPI.content.getSequence(sequenceId);
-    if (!seq) return null;
-
-    const sections: LiturgySection[] = [];
-    const slides: any[] = [];
-
-    for (const entry of seq.entries || []) {
-      if (entry.status === 'missing' || !entry.unit_id) {
-        // Skip missing slots gracefully: placeholders NEVER reach the UI as blank slides
-        continue;
-      }
-      const unit = await (window as any).electronAPI.content.getUnitById(entry.unit_id);
-      if (unit) {
-        const pres = loadPresentationFromUnit(unit as LiturgicalUnitJSON);
-        sections.push(...pres.sections);
-        slides.push(...pres.slides);
-      }
-    }
-
-    return {
-      dayKey: sequenceId,
-      copticDate: '',
-      seasonLabel: seq.title_ar || sequenceId,
-      sections,
-      slides,
-      defaultBaseFontSize: 28,
-    };
-  }
-  return null;
 }
