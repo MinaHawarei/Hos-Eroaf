@@ -30,3 +30,14 @@
 كل ملف يوم فيه parts بالمفاتيح: vespers_psalm, vespers_gospel, prophecy, matins_psalm, matins_gospel, pauline, catholic, praxis, liturgy_psalm, liturgy_gospel.
 كل قراءة: title_ar, reference, intonation (مقدمة القراءة زي "فصل من..."), conclusion (الخاتمة زي "والحب..."), tune, text_ar (الآيات مرقمة), text_co, text_ar_co, source.
 ملفات السنكسار فيها entries فيها title_ar و html و text_ar و storyId.
+
+## محتوى القداس (الليتورجيا)
+- الإعدادات في `src/core/liturgy/configs/` (annual + pentecost)، وخدمة الإعداد في `LiturgyConfigService.ts`.
+- ملفات النصوص في `resources/content/liturgy/*.json` (69 ملف) — كل ملف فيه خانة `source`:
+  - من الـ staging: `{repo, path, unit_id, unit_title}` بتشاور للـ unit الأصلي في content-staging.
+  - من الويب: `{site, url}` (St-Takla.org أو athanasiusdeacons.net كاحتياطي معتمد).
+- مفيش أي نص ليتورجي متولد. أي جزء المصدر مفيهوش نصه بيفضل ظاهر كـ«[ناقص]» ومبلغ عنه.
+- القيرلسي: 41 صفحة (كيرلسي 001-041) من فهرس St-Takla + ملف «الأنافورا كاملة بالترتيب» كبديل رابع في خانة مستحق وعدل.
+- صيام الميلاد والرسل ويونان على إعداد السنوي؛ الصوم الكبير والخماسين ليهم إعداداتهم؛ أسبوع الآلام مش داخل في القداسات (قسم مستقل «دلال أسبوع الآلام»).
+- العمود القبطي في صفحات St-Takla بخط قديم مش قابل للنسخ، فخانات text_co/text_ar_co فاضية في الملفات دي؛ صفحات athanasiusdeacons بتدي قبطي بحروف عربية في text_ar_co.
+- الفحص: `contentReferences.test.ts` (كل ملف مذكور في الإعدادات موجود)، `liturgyConfig.test.ts` (golden per-season)، `liturgyContent.test.ts` (سلامة schema لكل ملفات الليتورجيا).

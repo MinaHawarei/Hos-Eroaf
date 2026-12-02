@@ -30,4 +30,21 @@ describe('LiturgyConfigService', () => {
     expect(config.katany_khoros).toBe('كاطاني خوروس');
     expect(config.bikhristos_aftonf).toBe('بخريستوس افطونف');
   });
+
+  it('uses the annual Esbasmos/fractions outside Great Lent, Holy Week and Pentecost', () => {
+    const lent = service.getConfig('great_lent', 'الأحد');
+    expect(lent.esbasmos_adam).toBe('اسبسمس ادام للصوم الكبير');
+    for (const season of ['annual', 'nativity_fast', 'jonah_fast', 'apostles_fast']) {
+      const config = service.getConfig(season, 'الأحد');
+      expect(config.esbasmos_adam).toBe('اسبسمس ادام سنوي');
+      expect(config.asbasmos_wates).toBe('اسبسمس واطس سنوي');
+      expect(Array.isArray(config.el_qisma)).toBe(true);
+    }
+  });
+
+  it('never points to a Cyril alternative that is a copy of Basil', () => {
+    const config = service.getConfig('annual', 'الأحد');
+    const files = JSON.stringify(config);
+    expect(files).not.toContain('مستحق و عادل - كيرلسي');
+  });
 });

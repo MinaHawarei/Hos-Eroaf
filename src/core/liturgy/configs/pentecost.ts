@@ -61,11 +61,12 @@ export const pentecostConfig: LiturgyConfigFile = {
   ],
   khatemat_alsoalh: 'قبلو بعضكم بعضا',
   falnaqif_hasanan: 'فلنقف حسنا',
-  be_shafaat_waledat_alelaah: 'بشفاعات والدة الإله ',
+  be_shafaat_waledat_alelaah: 'بشفاعات والدة الإله',
   mostahiq_w_adeel: [
     { file: 'مستحق و عادل', label: 'باسيلي' },
     { file: 'محبة الله الآب', label: 'غريغوري' },
-    { file: 'مستحق و عادل - كيرلسي', label: 'كيرلسي' },
+    { file: 'كيرلسي 006 - مستحق وعادل', label: 'كيرلسي' },
+    { file: 'كيرلسي - الأنافورا كاملة بالترتيب', label: 'كيرلسي كامل بالترتيب' },
   ],
   alaazy_yakif_amamh: [
     { file: 'الذي يقف أمامه الملائكة', label: 'باسيلي' },
@@ -106,9 +107,10 @@ export const pentecostConfig: LiturgyConfigFile = {
   el_magmaa: [
     { file: 'المجمع الباسيلي', label: 'باسيلي' },
     { file: 'المجمع الغريغوري', label: 'غريغوري' },
+    { file: 'كيرلسي 012 - مجمع القديسين', label: 'كيرلسي' },
   ],
   marad_alqareouan: 'مرد القارئون',
-  traheam: 'التراحيم',
+  traheam: 'تراحيم',
   barakathom_al_mpkadasa: 'مرد بركاتهم المقدسة',
   intro_qisma: [
     { file: 'مقدمة القسمة باسيلي', label: 'باسيلي' },

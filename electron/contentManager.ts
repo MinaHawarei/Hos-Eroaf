@@ -594,12 +594,14 @@ export class ContentManager {
         const alternativesArr: Array<Record<string, unknown>> = [];
         let mainTitle = '';
         let mainStyle = 1;
+        const missingAlts: string[] = [];
 
         for (const altConfig of entry) {
           const fileName = altConfig.file;
           const label = altConfig.label;
           const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
 
+          if (!fs.existsSync(p)) missingAlts.push(String(fileName));
           if (fs.existsSync(p)) {
             try {
               const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
@@ -622,6 +624,13 @@ export class ContentManager {
           }
         }
 
+        if (missingAlts.length > 0) {
+          console.warn(`[liturgy] missing content file(s) for "${configKey}": ${missingAlts.join(', ')}`);
+        }
+        if (alternativesArr.length === 0 && missingAlts.length > 0) {
+          combinedData[`${counter}_${configKey}`] = this.missingPlaceholder(configKey, missingAlts);
+          counter++;
+        }
         if (alternativesArr.length > 0) {
           const newKey = `${counter}_${configKey}`;
           combinedData[newKey] = {
@@ -658,11 +667,29 @@ export class ContentManager {
               counter++;
             }
           } catch {}
+        } else {
+          console.warn(`[liturgy] missing content file for "${configKey}": ${fileName}`);
+          combinedData[`${counter}_${configKey}`] = this.missingPlaceholder(configKey, [String(fileName)]);
+          counter++;
         }
       }
     }
 
     return Object.keys(combinedData).length > 0 ? combinedData : null;
+  }
+
+  /**
+   * Visible marker for a configured part whose content file does not exist.
+   * It carries no liturgical text, only a notice, so a gap is never silent.
+   */
+  private missingPlaceholder(configKey: string, files: string[]): Record<string, unknown> {
+    return {
+      title: `[ناقص] ${configKey}`,
+      style: 1,
+      has_alternatives: false,
+      missing: true,
+      content: [{ speaker: null, text_ar: [`[ناقص: الملف غير موجود — ${files.join(' / ')}]`], text_ar_co: [], text_co: [] }],
+    };
   }
 
   private replaceVariables(content: unknown, variables: Record<string, unknown>): unknown {

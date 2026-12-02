@@ -33,7 +33,7 @@ export const annualConfig: LiturgyConfigFile = {
   mohaier_abenshoais: 'محير ابنشويس',
   agyous: 'اجيوس',
   oshait_al_angeal: 'اوشية الانجيل',
-  maro_etshasf: 'مارo اتشاسف',
+  maro_etshasf: 'مارو اتشاسف',
   liturgy_psalm: { type: 'lectionary' },
   liturgy_gospel: { type: 'lectionary' },
   marad_alangel: 'مرد إنجيل أحاد وسبوت الصوم الكبير',
@@ -55,11 +55,12 @@ export const annualConfig: LiturgyConfigFile = {
   esbasmos_adam: 'اسبسمس ادام للصوم الكبير',
   khatemat_alsoalh: 'قبلو بعضكم بعضا',
   falnaqif_hasanan: 'فلنقف حسنا',
-  be_shafaat_waledat_alelaah: 'بشفاعات والدة الإله ',
+  be_shafaat_waledat_alelaah: 'بشفاعات والدة الإله',
   mostahiq_w_adeel: [
     { file: 'مستحق و عادل', label: 'باسيلي' },
     { file: 'محبة الله الآب', label: 'غريغوري' },
-    { file: 'مستحق و عادل - كيرلسي', label: 'كيرلسي' },
+    { file: 'كيرلسي 006 - مستحق وعادل', label: 'كيرلسي' },
+    { file: 'كيرلسي - الأنافورا كاملة بالترتيب', label: 'كيرلسي كامل بالترتيب' },
   ],
   alaazy_yakif_amamh: [
     { file: 'الذي يقف أمامه الملائكة', label: 'باسيلي' },
@@ -103,9 +104,10 @@ export const annualConfig: LiturgyConfigFile = {
   el_magmaa: [
     { file: 'المجمع الباسيلي', label: 'باسيلي' },
     { file: 'المجمع الغريغوري', label: 'غريغوري' },
+    { file: 'كيرلسي 012 - مجمع القديسين', label: 'كيرلسي' },
   ],
   marad_alqareouan: 'مرد القارئون',
-  traheam: 'التراحيم',
+  traheam: 'تراحيم',
   barakathom_al_mpkadasa: 'مرد بركاتهم المقدسة',
   intro_qisma: [
     { file: 'مقدمة القسمة باسيلي', label: 'باسيلي' },
@@ -118,3 +120,21 @@ export const annualConfig: LiturgyConfigFile = {
   alqodsat_llqediseen: 'القدسات للقديسين',
   alaatraaf: 'الاعتراف',
 };
+
+/**
+ * Parts whose Great Lent version is the default in `annualConfig` (kept in the
+ * original key order). Outside Great Lent / Holy Week / Pentecost the service
+ * swaps these keys for the annual versions below. Source: content-staging/liturgy
+ * (Esbasmos Adam/Wates "السنوى", annual fractions 14, 15, 16, 18).
+ */
+export const annualSeasonVariants: LiturgyConfigFile = {
+  esbasmos_adam: 'اسبسمس ادام سنوي',
+  asbasmos_wates: 'اسبسمس واطس سنوي',
+  el_qisma: [
+    { file: 'قسمة للآب سنوي 1', label: 'قسمة للآب سنوي (أيها الرب إلهنا العظيم)' },
+    { file: 'قسمة للآب سنوي 2', label: 'قسمة للآب سنوي (اللهم والد النور)' },
+    { file: 'قسمة للإبن سنوي 1', label: 'قسمة للإبن سنوي (أنت هو كلمة الآب)' },
+    { file: 'قسمة للإبن سنوي 2', label: 'قسمة للإبن سنوي (أيها الكائن الذي كان)' },
+  ],
+};
+

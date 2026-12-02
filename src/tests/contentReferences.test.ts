@@ -5,12 +5,8 @@ import { annualConfig } from '../core/liturgy/configs/annual';
 import { pentecostConfig } from '../core/liturgy/configs/pentecost';
 
 const contentDir = path.join(process.cwd(), 'resources', 'content');
-const documentedMissingLiturgyFiles = new Set([
-  'ابينشويس ايسوس', 'اخرسيتوس الصغيرة', 'اخرسيتوس الكبيرة', 'التراحيم', 'اونيم ناي',
-  'بخريستوس افطونف', 'بخريستوس بينوتي', 'بشفاعات والدة الإله ', 'تين اناسطاسين',
-  'شيري تيف انسطاسيس', 'طوليثوس', 'طون سينا', 'قسمة الخماسين', 'قسمة القيامة',
-  'كاطاني خوروس', 'ليبون افكاف', 'مارo اتشاسف', 'مارين هوس', 'محير باتشويس',
-  'مرد المزمور', 'مرد انجيل الخماسين', 'يا كل الصفوف',
+const documentedMissingLiturgyFiles = new Set<string>([
+  // لا ملفات ناقصة حالياً — كل الملفات المشار إليها في الإعدادات موجودة.
 ]);
 
 function configuredLiturgyFiles(): Set<string> {

@@ -1,4 +1,9 @@
-import { annualConfig, LiturgyConfigFile } from './configs/annual';
+import {
+  annualConfig,
+  annualSeasonVariants,
+  GREAT_LENT_GOSPEL_RESPONSE_KEY,
+  LiturgyConfigFile,
+} from './configs/annual';
 import { pentecostConfig } from './configs/pentecost';
 
 export class LiturgyConfigService {
@@ -17,6 +22,14 @@ export class LiturgyConfigService {
       fileConfigs = { ...pentecostConfig };
     } else {
       fileConfigs = { ...annualConfig };
+    }
+
+    // The annual config carries the Great Lent defaults for a few parts. Only Great Lent
+    // and Holy Week keep them; other annual-based seasons get the annual versions
+    // (verified files from content-staging). The Lent-only gospel response rule is
+    // unverified and is left exactly as before.
+    if (season !== 'pentecost' && season !== 'great_lent' && season !== 'holy_week') {
+      Object.assign(fileConfigs, annualSeasonVariants);
     }
 
     const isGreatLentSunday = season === 'great_lent' && dayName === 'الأحد';
