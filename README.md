@@ -1,33 +1,32 @@
-# React + TypeScript + Vite
+# محتوى القراءات (القطمارس) لتطبيق حس إيرواف
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## المصدر
+- المشروع: katameros-api — https://github.com/pierresaid/katameros-api — رخصة MIT (تسمح بالاستخدام والنسخ مع ذكر المصدر)
+- الـ API الحي: https://api.katameros.app
+- نص الإنجيل: الترجمة الفان دايك بالتشكيل (bibleId 11) — ملكية عامة (public domain)
+- كل ملف JSON اتبنى حرفياً من رد الـ API المكتوب في خانة source_url جواه. مفيش أي محتوى متولد أو معاد صياغته.
+- عشان تتحقق من أي يوم: افتح اللينك المكتوب في source_url بتاع الملف وقارن.
 
-Currently, two official plugins are available:
+## التغطية
+| المجلد | المحتوى | العدد |
+|---|---|---|
+| days/<شهر>/<يوم>.json | قراءات الأيام العادية (أيام الأسبوع) لكل يوم قبطي | 366 |
+| sundays/<شهر>/<n>.json | قراءات الأحد رقم n من كل شهر قبطي | 57 |
+| great_lent/week-<w>/day-<d>.json | الصوم الكبير: أسابيع 1-7 كل الأيام + أسبوع الاستعداد (week-99) | 51 |
+| pentecost/week-<w>/day-<d>.json | الخماسين المقدسة: 50 يوم من عيد القيامة | 50 |
+| jonah_fast/day-<1..3>.json | صوم يونان (3 أيام) | 3 |
+| holy_week/*.json | أسبوع الآلام: أحد الشعانين حتى سبت النور | 7 |
+| synaxarium/<شهر>/<يوم>.json | السنكسار العربي لكل يوم | 366 |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- اليوم day-0 = الأحد، day-1 = الاتنين ... day-6 = السبت.
+- أيام الصوم/الخماسين مبنية على حسابات 2026 (أثنين الصوم 16 فبراير 2026، القيامة 5 أبريل 2026). المحتوى نفسه ثابت لكل سنة، بس تواريخ التحقق في source_url بتتغير.
 
-## React Compiler
+## الفجوات المعروفة
+1. مفيش نص قبطي (text_co فاضية في كل حتة): المصدر مفيهوش إنجيل قبطي للترجمة دي. الخانات موجودة فاضية جاهزة لو حبيت تضيف بعدين.
+2. نبوة دانيال إصحاح 14 (بل والتنين) مش موجودة في الفان دايك، فجزء من نبوة جمعة الأسبوع الرابع من الصوم ناقص من المصدر نفسه.
+3. شهور 3 و7 و10 مفيهومش أحد خامس في السنين 1742-1744، فمفيش ملف sundays/<m>/5.json ليهم — الـ resolver لازم يعمل fallback حسب قاعدة طوبة/أمشير.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
-# Hos-Eroaf
+## شكل الملف
+كل ملف يوم فيه parts بالمفاتيح: vespers_psalm, vespers_gospel, prophecy, matins_psalm, matins_gospel, pauline, catholic, praxis, liturgy_psalm, liturgy_gospel.
+كل قراءة: title_ar, reference, intonation (مقدمة القراءة زي "فصل من..."), conclusion (الخاتمة زي "والحب..."), tune, text_ar (الآيات مرقمة), text_co, text_ar_co, source.
+ملفات السنكسار فيها entries فيها title_ar و html و text_ar و storyId.

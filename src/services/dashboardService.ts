@@ -1,4 +1,4 @@
-import { ReadingResolverService } from '@/core/readings/ReadingResolverService';
+import { ReadingResolverService, LectionaryRoute } from '@/core/readings/ReadingResolverService';
 
 const resolver = new ReadingResolverService();
 
@@ -20,7 +20,14 @@ export interface DashboardData {
   dayName: string;
   season: string;
   seasonLabel: string;
+  /**
+   * Lectionary route key ("day-4-15", "sunday-4-2", "gl-3-5", "pent-0-0",
+   * "hw-good_friday", "jonah-2"). Used directly as the presentation dayKey.
+   */
   dayKey: string;
+  /** Numeric Coptic day-of-year index (kept for anything that still needs it). */
+  copticDayIndex: number;
+  lectionaryRoute: LectionaryRoute;
 }
 
 export function getDashboardDataForDate(dateParam?: string | null): DashboardData {
@@ -38,10 +45,12 @@ export function getDashboardDataForDate(dateParam?: string | null): DashboardDat
   }
 
   const dayData = resolver.resolveForDate(targetDate);
-  const dayName = ARABIC_DAYS[date.getDay()];
-  const monthName = ARABIC_MONTHS[date.getMonth()];
-  const gregorianDate = `${dayName} ${date.getDate()} ${monthName} ${date.getFullYear()}`;
-  const gregorianDateISO = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+  // Use targetDate (not date) so after 6 PM the displayed day name and date
+  // match the readings of the liturgical day being shown.
+  const dayName = ARABIC_DAYS[targetDate.getDay()];
+  const monthName = ARABIC_MONTHS[targetDate.getMonth()];
+  const gregorianDate = `${dayName} ${targetDate.getDate()} ${monthName} ${targetDate.getFullYear()}`;
+  const gregorianDateISO = `${targetDate.getFullYear()}-${String(targetDate.getMonth() + 1).padStart(2, '0')}-${String(targetDate.getDate()).padStart(2, '0')}`;
 
   return {
     copticDate: {
@@ -55,6 +64,8 @@ export function getDashboardDataForDate(dateParam?: string | null): DashboardDat
     dayName,
     season: dayData.season,
     seasonLabel: dayData.seasonLabel,
-    dayKey: String(dayData.copticDayIndex),
+    dayKey: dayData.lectionaryRoute.routeKey,
+    copticDayIndex: dayData.copticDayIndex,
+    lectionaryRoute: dayData.lectionaryRoute,
   };
 }

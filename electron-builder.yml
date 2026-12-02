@@ -1,0 +1,22 @@
+# electron-builder config for Hos-Eroaf (React + Vite + Electron)
+# NOTE: verify "main" and the output paths against package.json before first build.
+appId: com.hoseroaf.app
+productName: Hos Eroaf
+directories:
+  output: release
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+# Bundle the lectionary/liturgy content inside the app resources.
+# contentManager looks for <resources>/content and <appPath>/resources/content.
+extraResources:
+  - from: resources/content
+    to: content
+asar: true
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage

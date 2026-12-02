@@ -1,0 +1,19 @@
+Starter-kit leftovers safe to delete (verified: referenced only by each other, never by HosLayout/pages):
+  src/layouts/AppLayout.tsx
+  src/layouts/app/AppHeaderLayout.tsx
+  src/layouts/app/AppSidebarLayout.tsx
+  src/components/AppShell.tsx
+  src/components/AppSidebar.tsx
+  src/components/AppSidebarHeader.tsx
+  src/components/AppHeader.tsx
+  src/components/AppContent.tsx
+  src/components/NavMain.tsx
+  src/components/NavFooter.tsx
+  src/components/NavUser.tsx
+  src/components/AppLogo.tsx
+  src/components/AppLogoIcon.tsx
+  src/components/InputError.tsx
+  src/components/AlertError.tsx
+  src/hooks/use-mobile.tsx
+DO NOT delete (still used): Breadcrumbs.tsx (HosLayout, ContentManager), Heading.tsx (SettingsLayout), AppearanceTabs.tsx (settings).
+Caveat: src/types/ui.ts mentions AppShell types; if the build complains after deletion, drop the AppShell type import from src/types/ui.ts too.
