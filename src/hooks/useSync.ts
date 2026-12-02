@@ -221,7 +221,10 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         }
 
         const features = `width=${width},height=${height},top=${top},left=${left},menubar=no,toolbar=no,location=no,status=no,scrollbars=no,resizable=yes`;
-        const mirrorUrl = '/presentation/mirror';
+        // HashRouter reads location.hash — a path-only URL ('/presentation/mirror')
+        // opens the app at route '/' (the whole dashboard) instead of the
+        // presentation-only mirror screen. Build the URL with the hash route.
+        const mirrorUrl = `${window.location.origin}${window.location.pathname}#/presentation/mirror`;
         return window.open(mirrorUrl, `hos-erof-mirror-${Date.now()}`, features);
     }, []);
 
@@ -257,7 +260,7 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         }
 
         const features = `width=${width},height=${height},top=${top},left=${left},menubar=no,toolbar=no,location=no,status=no,scrollbars=no,resizable=yes`;
-        const chromaUrl = '/presentation/croma';
+        const chromaUrl = `${window.location.origin}${window.location.pathname}#/presentation/croma`;
         return window.open(chromaUrl, `hos-erof-chroma-${Date.now()}`, features);
     }, []);
 

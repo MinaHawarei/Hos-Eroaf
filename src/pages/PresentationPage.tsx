@@ -4,7 +4,8 @@ import { loadLectionaryPresentation, loadLiturgyPresentation, PresentationData }
 import { Head, router } from '@/lib/router';
 import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
-import { SplitViewReader, SplitViewReaderRef } from '@/components/SplitViewReader';
+import { SplitViewReader, SplitViewReaderRef, Line } from '@/components/SplitViewReader';
+import { paginateSlideLines } from '@/utils/paginateSlideLines';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
 import { SearchOverlay } from '@/components/SearchOverlay';
 import { Button } from '@/components/ui/button';
@@ -52,6 +53,8 @@ interface Slide {
     title?: string;
     /** Array of text lines to be rendered */
     lines?: any[];
+    /** Column width ratios used when this slide was measured — the render must use the same ones */
+    columnRatios?: number[];
     /** Whether Coptic script is present in the lines */
     has_coptic?: boolean;
     /** Whether this slide has alternative content versions (e.g., Seasonal variations) */
@@ -189,6 +192,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const [highlightQuery, setHighlightQuery] = useState<string | undefined>(undefined);
     const [isSplitting, setIsSplitting] = useState(true);
     const [splitInfo, setSplitInfo] = useState<SplitResult | null>(null);
+    // Pages for every deck slide (and each alternative), computed up front at
+    // presentation preparation time so no slide re-paginates lazily mid-show.
+    const [slidePages, setSlidePages] = useState<Record<string, Line[][]>>({});
     const [altPreferences, setAltPreferences] = useState<Record<string, number>>({});
 
     // ✅ State for tracking updated sections
@@ -311,6 +317,11 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         });
     }, [currentSections]);
 
+    // Token identifying the latest split run; a stale async run must not
+    // overwrite the deck of a newer run (the re-split after the real slot
+    // measurement races the first split that used the height fallback).
+    const splitRunIdRef = useRef(0);
+
     const processAndSplitSlides = useCallback(async () => {
         if (!slidesProp || slidesProp.length === 0) {
             setDeck([]);
@@ -318,11 +329,19 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             return;
         }
 
+        const runId = ++splitRunIdRef.current;
         setIsSplitting(true);
 
         try {
+            // Must match the real reader content width: main has px-10 (40px)
+            // below md and md:px-16 (64px) at md+, and the reader itself adds
+            // px-8 (32px) / md:px-10 (40px) — total horizontal padding is
+            // 144px / 208px. The old value (innerWidth - 64) measured a width
+            // wider than the reader, so slides that 'fit' here overflowed the
+            // reader and got re-paginated lazily when they appeared on screen.
+            const horizontalPadding = typeof window !== 'undefined' && window.innerWidth >= 768 ? 208 : 144;
             const containerWidth = typeof window !== 'undefined'
-                ? Math.max(280, window.innerWidth - 64)
+                ? Math.max(280, window.innerWidth - horizontalPadding)
                 : 960;
 
             const paginator = new TextPaginator(
@@ -385,9 +404,39 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 result.totalSplitSlides = chromaSplit.length;
             }
 
+            // Pre-paginate every slide (and every alternative) with the exact
+            // reader pipeline, so the show never paginates lazily mid-show.
+            const prePages: Record<string, Line[][]> = {};
+            for (const slide of result.slides) {
+                if (slide.has_alternatives && slide.alternatives) {
+                    slide.alternatives.forEach((alt, altIdx) => {
+                        if (alt?.lines && alt.lines.length > 0) {
+                            prePages[`${slide.id}::${altIdx}`] = paginateSlideLines(
+                                alt.lines,
+                                alt.has_coptic ?? false,
+                                availableHeight,
+                                effectiveFontSize,
+                                containerWidth
+                            );
+                        }
+                    });
+                } else if (slide.lines && slide.lines.length > 0) {
+                    prePages[slide.id] = paginateSlideLines(
+                        slide.lines,
+                        slide.has_coptic ?? false,
+                        availableHeight,
+                        effectiveFontSize,
+                        containerWidth,
+                        slide.columnRatios
+                    );
+                }
+            }
+            paginator.cleanup();
+            if (runId !== splitRunIdRef.current) return; // a newer split superseded this one
+
+            setSlidePages(prePages);
             setDeck(result.slides);
             setSplitInfo(result);
-            paginator.cleanup();
 
             // Log segmentation results for debugging/optimisation
             if (result.totalSplitSlides > result.totalOriginalSlides) {
@@ -397,10 +446,14 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 );
             }
         } catch (error) {
-            console.error('خطأ في تقسيم الشرائح:', error);
-            setDeck(slidesProp);
+            if (runId === splitRunIdRef.current) {
+                console.error('خطأ في تقسيم الشرائح:', error);
+                setDeck(slidesProp);
+            }
         } finally {
-            setIsSplitting(false);
+            if (runId === splitRunIdRef.current) {
+                setIsSplitting(false);
+            }
         }
     }, [slidesProp, effectiveFontSize, presentationMode]);
 
@@ -408,13 +461,32 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         processAndSplitSlides();
     }, [processAndSplitSlides]);
 
-    // One-time re-split after the first real ResizeObserver measurement
-    const hasInitialMeasure = useRef(false);
+    // Re-split once webfonts finish loading: the Coptic font (CS New
+    // Athanasius, font-display: swap) is wider/narrower than the fallback
+    // serif, so rows measured before it loads get wrong wrap points (measured
+    // two lines where the render fits one) and every page under-fills. The
+    // run token inside processAndSplitSlides makes this extra pass safe.
     useEffect(() => {
-        if (readerSlotHeight > 200 && !hasInitialMeasure.current) {
-            hasInitialMeasure.current = true;
-            processAndSplitSlides();
-        }
+        if (typeof document === 'undefined' || !document.fonts?.ready) return;
+        let cancelled = false;
+        document.fonts.ready.then(() => {
+            if (!cancelled) processAndSplitSlides();
+        });
+        return () => { cancelled = true; };
+    }, [processAndSplitSlides]);
+
+    // Re-split whenever the measured slot height changes materially. The old
+    // one-shot effect fired at mount (initial state 400 > 200) before the
+    // ResizeObserver ever measured, so the deck stayed split for the
+    // innerHeight*0.75 fallback (810px at 1080p) instead of the real slot
+    // height (970px) — every page left ~160px unused at the bottom.
+    const lastSplitHeightRef = useRef(0);
+    useEffect(() => {
+        if (!readerSlotHeight || readerSlotHeight <= 0) return;
+        if (!readerSlotRef.current) return; // slot not mounted yet; the callback ref will retrigger
+        if (Math.abs(readerSlotHeight - lastSplitHeightRef.current) < 8) return;
+        lastSplitHeightRef.current = readerSlotHeight;
+        processAndSplitSlides();
     }, [readerSlotHeight, processAndSplitSlides]);
 
     // Restore slide index after deck rebuild (fixes zoom reset bug)
@@ -448,11 +520,16 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         settingsManager.saveSettings({ zoomScale });
     }, [zoomScale]);
 
-    useLayoutEffect(() => {
-        const el = readerSlotRef.current;
-        if (!el || typeof ResizeObserver === 'undefined') {
-            return;
-        }
+    // Callback ref on the reader slot: fires exactly when the element mounts
+    // or unmounts (the slot only renders once loading/splitting finishes), so
+    // unlike a mount-time effect it never misses the element. Measures the
+    // slot and keeps a ResizeObserver on it.
+    const slotObserverRef = useRef<ResizeObserver | null>(null);
+    const slotCallbackRef = useCallback((el: HTMLDivElement | null) => {
+        (readerSlotRef as React.MutableRefObject<HTMLDivElement | null>).current = el;
+        slotObserverRef.current?.disconnect();
+        slotObserverRef.current = null;
+        if (!el || typeof ResizeObserver === 'undefined') return;
         const ro = new ResizeObserver((entries) => {
             const h = entries[0]?.contentRect.height;
             if (h && h > 0) {
@@ -460,8 +537,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             }
         });
         ro.observe(el);
-        setReaderSlotHeight(Math.floor(el.getBoundingClientRect().height) || 400);
-        return () => ro.disconnect();
+        slotObserverRef.current = ro;
+        const h = Math.floor(el.getBoundingClientRect().height);
+        if (h > 0) setReaderSlotHeight(h);
     }, []);
 
     const resetScrollPositions = useCallback(() => {
@@ -817,7 +895,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                      * SplitViewReader receives effectiveReaderHeight, which accounts for the header.
                      */}
                     <div
-                        ref={readerSlotRef}
+                        ref={slotCallbackRef}
                         style={{ transition: 'opacity 0.15s ease' }}
                         className="flex min-h-0 w-full flex-1 flex-col justify-center overflow-hidden"
                     >
@@ -840,6 +918,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                         ref={readerRef}
                                         lines={activeAlt?.lines ?? []}
                                         hasCoptic={activeAlt?.has_coptic ?? false}
+                                        precomputedPages={slidePages[`${currentSlide.id}::${activeIdx}`] ?? null}
                                         justified={true}
                                         className="flex min-h-0 w-full min-w-0 flex-1 flex-col justify-center"
                                         maxContentHeight={effectiveReaderHeight}
@@ -866,6 +945,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 ref={readerRef}
                                 lines={currentSlide.lines ?? []}
                                 hasCoptic={currentSlide.has_coptic ?? false}
+                                columnRatios={currentSlide.columnRatios ?? null}
+                                precomputedPages={slidePages[currentSlide.id] ?? null}
                                 justified={true}
                                 className="flex min-h-0 w-full min-w-0 flex-1 flex-col justify-center"
                                 maxContentHeight={effectiveReaderHeight}

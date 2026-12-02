@@ -1,5 +1,6 @@
 import { TextPaginator } from './TextPaginator';
 import { computeSlidePages, groupIntoIntegratedRows, flattenIntegratedRows } from './computeSlidePages';
+import { calculateDynamicRatios } from './dynamicRatios';
 import {
     resolveMultiColumnMode,
     paginationTolerancePx,
@@ -17,6 +18,8 @@ interface Line {
 }
 
 interface Slide {
+    /** Column width ratios used when this slide was measured — the render must use the same ones */
+    columnRatios?: number[];
     id: string;
     section_code: string;
     section_name: string;
@@ -125,7 +128,21 @@ async function splitSingleSlide(
     };
 
     // Use the core pagination orchestrator to get the page breaks
-    // computeSlidePages now automatically groups lines into integrated rows
+    // computeSlidePages now automatically groups lines into integrated rows.
+    // Column ratios come from the slide's original lines — the same input
+    // SplitViewReader's render uses — so a slide measured as fitting really
+    // fits on screen (otherwise the Coptic column wraps in measurement only
+    // and slides get cut early, leaving large empty areas).
+    const combinedAr = slide.lines.filter(l => l.lang_type === 'arabic').map(l => l.text ?? '').join(' ');
+    const combinedCopAr = slide.lines.filter(l => l.lang_type === 'coptic_arabized').map(l => l.text ?? '').join(' ');
+    const combinedCop = slide.lines.filter(l => l.lang_type === 'coptic').map(l => l.text ?? '').join(' ');
+    let ratiosOverride: number[] | undefined;
+    if (columnMode === 'triple' && combinedCop.trim().length > 0) {
+        ratiosOverride = calculateDynamicRatios([combinedAr, combinedCopAr, combinedCop]);
+    } else if (columnMode === 'dual' || columnMode === 'triple') {
+        const r = calculateDynamicRatios([combinedAr, combinedCopAr]);
+        ratiosOverride = r.length >= 2 ? [r[0], r[1]] : [0.5, 0.5];
+    }
     const pages = computeSlidePages(
         slide.lines,
         columnMode,
@@ -133,12 +150,13 @@ async function splitSingleSlide(
         tolerance,
         fontSizePx,
         measureAdapter,
-        splitLongParagraph
+        splitLongParagraph,
+        ratiosOverride
     );
 
-    // If it all fits on one page, keep it as is
+    // If it all fits on one page, keep it as is (with the ratios it was measured with)
     if (pages.length <= 1) {
-        return [slide];
+        return [{ ...slide, columnRatios: ratiosOverride }];
     }
 
     const splitSlides: Slide[] = [];
@@ -151,6 +169,7 @@ async function splitSingleSlide(
 
         const newSlide: Slide = {
             ...slide,
+            columnRatios: ratiosOverride,
             id: newSlideId,
             lines: pageLines,
             // Append part numbering to the title (e.g., "The Prayer (2/3)")

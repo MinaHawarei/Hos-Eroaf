@@ -5,6 +5,15 @@ export type LiturgyConfigItem =
 
 export type LiturgyConfigFile = Record<string, LiturgyConfigItem>;
 
+/**
+ * The annual (سنوي) liturgy config: the default for ordinary days and for the
+ * Nativity/Apostles fasts. Season-specific parts live in their own configs
+ * below; LiturgyConfigService picks and adjusts per season and weekday.
+ *
+ * Occasion sources (approved):
+ * - athanasiusdeacons.net pagedata.aspx?id=2737 «مردات القداس الباسيلى»
+ * - st-takla.org Deacon's Service (Maradat series)
+ */
 export const annualConfig: LiturgyConfigFile = {
   magdan_w_ekraman: 'مجدا و اكراما',
   aliloia_fay_be: 'الليلويا فاي بي',
@@ -16,7 +25,6 @@ export const annualConfig: LiturgyConfigFile = {
   Salat_AlShoakr: 'صلاة الشكر - حضور الاسقف',
   sotis_amin: 'سوتيس امين',
   ne_saviv: 'ني صافيف',
-  naiv_santy: 'نيف سنتي',
   tahlil_alkhodam: 'تحليل الخدام',
   te_shory: 'تي شوري',
   hetaniat: [
@@ -29,14 +37,16 @@ export const annualConfig: LiturgyConfigFile = {
   marad_praxis: 'اري باميفي',
   praxis: { type: 'lectionary' },
   synaxarium: { type: 'lectionary' },
-  mi_ghalo: 'لحن ميغالو',
   mohaier_abenshoais: 'محير ابنشويس',
   agyous: 'اجيوس',
   oshait_al_angeal: 'اوشية الانجيل',
   maro_etshasf: 'مارو اتشاسف',
   liturgy_psalm: { type: 'lectionary' },
   liturgy_gospel: { type: 'lectionary' },
-  marad_alangel: 'مرد إنجيل أحاد وسبوت الصوم الكبير',
+  // The annual gospel response (طوباهم بالحقيقة / أونياتو خين أو ميثمي).
+  // Source: st-takla.org Deacon's Service, Maradat-073 (مرد الإنجيل السنوي);
+  // athanasiusdeacons 2737 «مرد الإنجيل» shows the same annual text.
+  marad_alangel: 'مرد انجيل سنوي',
   thalath_awashy_kobar: 'الثلاث أواشي الكبار',
   osheait_alsalam: 'اوشية السلام',
   osheait_alabaa: 'اوشية الاباء',
@@ -52,7 +62,7 @@ export const annualConfig: LiturgyConfigFile = {
     { file: 'يا رئيس الحياة وملك الدهور', label: 'صلاة صلح للاب للبطريرك ساويرس' },
     { file: 'يا إله المحبة', label: 'صلاة صلح ليوحنا المثلث الطوبي' },
   ],
-  esbasmos_adam: 'اسبسمس ادام للصوم الكبير',
+  esbasmos_adam: 'اسبسمس ادام سنوي',
   khatemat_alsoalh: 'قبلو بعضكم بعضا',
   falnaqif_hasanan: 'فلنقف حسنا',
   be_shafaat_waledat_alelaah: 'بشفاعات والدة الإله',
@@ -68,10 +78,7 @@ export const annualConfig: LiturgyConfigFile = {
     { file: 'أنت الذي يقوم أمامك', label: 'كيرلسي' },
   ],
   alsharobeam_yasgedon_lak: 'الشاروبيم يسجدون لك',
-  asbasmos_wates: [
-    { file: 'اسبسمس واطس الصوم الكبير', label: 'اسبسمس واطس' },
-    { file: 'اسبسمس واطس ثانى للصوم الكبير', label: 'اسبسمس واطس ثاني' },
-  ],
+  asbasmos_wates: 'اسبسمس واطس سنوي',
   agioas_agioas: [
     { file: 'اجيوس اجيوس اجيوس', label: 'باسيلي' },
     { file: 'اجيوس اجيوس اجيوس - غريغوري', label: 'غريغوري' },
@@ -113,8 +120,10 @@ export const annualConfig: LiturgyConfigFile = {
     { file: 'مقدمة القسمة باسيلي', label: 'باسيلي' },
   ],
   el_qisma: [
-    { file: 'قسمة للآب في الصوم الكبير المقدس', label: 'قسمة للآب في الصوم الكبير المقدس' },
-    { file: 'قسمة للإبن في أيام صوم الأربعين المقدس', label: 'قسمة للإبن في أيام صوم الأربعين المقدس' },
+    { file: 'قسمة للآب سنوي 1', label: 'قسمة للآب سنوي (أيها الرب إلهنا العظيم)' },
+    { file: 'قسمة للآب سنوي 2', label: 'قسمة للآب سنوي (اللهم والد النور)' },
+    { file: 'قسمة للإبن سنوي 1', label: 'قسمة للإبن سنوي (أنت هو كلمة الآب)' },
+    { file: 'قسمة للإبن سنوي 2', label: 'قسمة للإبن سنوي (أيها الكائن الذي كان)' },
   ],
   salat_khodoaa_llab: 'صلاة خضوع للاب',
   alqodsat_llqediseen: 'القدسات للقديسين',
@@ -122,23 +131,46 @@ export const annualConfig: LiturgyConfigFile = {
 };
 
 /**
- * Parts whose Great Lent version is the default in `annualConfig` (kept in the
- * original key order). Outside Great Lent / Holy Week / Pentecost the service
- * swaps these keys for the annual versions below. Source: content-staging/liturgy
- * (Esbasmos Adam/Wates "السنوى", annual fractions 14, 15, 16, 18).
+ * Great Lent config (أيام الصوم الكبير). Also the base for Jonah's fast —
+ * per St-Takla, Ritual Questions 94: «كل ما يُقال في أيام الصوم الكبير يُقال
+ * في أيام صوم يونان» (except doxologies, which are outside this config) — and
+ * kept as the Holy Week base, as before (Holy Week specifics are still open
+ * liturgical questions).
+ *
+ * Lent-specific parts and their sources:
+ * - naiv_santy «نيف سنتي»: said after سوتيس آمين on fast days —
+ *   st-takla.org Maradat-217 «هذه تقال بعد سوتيس آمين في أيام الصوم».
+ * - mi_ghalo «لحن ميغالو»: Great Lent Sundays after the Synaxarium —
+ *   st-takla.org Maradat-220 «لحن آحاد الصوم المقدس وجمعة ختام الصوم بعد
+ *   السنكسار» (kept here for Sundays; the service removes it on other days).
+ * - marad_alangel: Sat/Sun response «أبانا الذي» (Maradat-222); weekdays get
+ *   «تي هيريني» (Maradat-223) — the service swaps by weekday.
+ * - esbasmos_adam / asbasmos_wates / el_qisma: Lent versions
+ *   (content-staging/liturgy «الصوم الكبير» files).
  */
-export const annualSeasonVariants: LiturgyConfigFile = {
-  // The annual gospel response (طوباهم بالحقيقة / أونياتو خين أو ميثمي) replaces the
-  // Great Lent Sat/Sun response outside Great Lent and Holy Week.
-  // Source: st-takla.org Deacon's Service, Maradat-073 (مرد الإنجيل السنوي).
-  marad_alangel: 'مرد انجيل سنوي',
-  esbasmos_adam: 'اسبسمس ادام سنوي',
-  asbasmos_wates: 'اسبسمس واطس سنوي',
+export const greatLentConfig: LiturgyConfigFile = {
+  ...annualConfig,
+  naiv_santy: 'نيف سنتي',
+  mi_ghalo: 'لحن ميغالو',
+  marad_alangel: 'مرد إنجيل أحاد وسبوت الصوم الكبير',
+  esbasmos_adam: 'اسبسمس ادام للصوم الكبير',
+  asbasmos_wates: [
+    { file: 'اسبسمس واطس الصوم الكبير', label: 'اسبسمس واطس' },
+    { file: 'اسبسمس واطس ثانى للصوم الكبير', label: 'اسبسمس واطس ثاني' },
+  ],
   el_qisma: [
-    { file: 'قسمة للآب سنوي 1', label: 'قسمة للآب سنوي (أيها الرب إلهنا العظيم)' },
-    { file: 'قسمة للآب سنوي 2', label: 'قسمة للآب سنوي (اللهم والد النور)' },
-    { file: 'قسمة للإبن سنوي 1', label: 'قسمة للإبن سنوي (أنت هو كلمة الآب)' },
-    { file: 'قسمة للإبن سنوي 2', label: 'قسمة للإبن سنوي (أيها الكائن الذي كان)' },
+    { file: 'قسمة للآب في الصوم الكبير المقدس', label: 'قسمة للآب في الصوم الكبير المقدس' },
+    { file: 'قسمة للإبن في أيام صوم الأربعين المقدس', label: 'قسمة للإبن في أيام صوم الأربعين المقدس' },
   ],
 };
 
+// Rebuild in canonical key order: spread+override appends new keys at the end,
+// but slide order follows key order — نيف سنتي must stay after ني صافيف and
+// ميغالو after السنكسار.
+const lentOrdered: LiturgyConfigFile = {};
+for (const key of Object.keys(annualConfig)) {
+  lentOrdered[key] = greatLentConfig[key];
+  if (key === 'ne_saviv') lentOrdered.naiv_santy = greatLentConfig.naiv_santy;
+  if (key === 'synaxarium') lentOrdered.mi_ghalo = greatLentConfig.mi_ghalo;
+}
+export const greatLentConfigOrdered: LiturgyConfigFile = lentOrdered;

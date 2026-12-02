@@ -1,3200 +1,3195 @@
 {
-  "normalizer": {
-    "tashkeel": {
-      "input": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ",
-      "output": "بسم الله الرحمٰن الرحيم"
-    },
-    "tatweel": {
-      "input": "الـــلّٰـــه",
-      "output": "اللٰه"
-    },
-    "hamzas": {
-      "input": "إبراهيم وأحمد وآدم ومؤمن ورئيس",
-      "output": "ابراهيم واحمد وادم ومومن ورييس"
-    },
-    "ya_alif_maqsura": {
-      "input": "موسى وعيسى وفي وعلى والهدى",
-      "output": "موسي وعيسي وفي وعلي والهدي"
-    },
-    "ta_marbuta": {
-      "input": "صلاة الكنيسة والخدمة المقدسة",
-      "output": "صلاه الكنيسه والخدمه المقدسه"
-    },
-    "whitespace": {
-      "input": "   قداس   القديس    باسيلوس   ",
-      "output": "قداس القديس باسيلوس"
-    },
-    "mixed_coptic_arabic": {
-      "input": "أجيوس Agios o Theos قدوس الله",
-      "output": "اجيوس Agios o Theos قدوس الله"
-    }
+ "normalizer": {
+  "tashkeel": {
+   "input": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ",
+   "output": "بسم الله الرحمٰن الرحيم"
   },
-  "assembler": [
-    {
-      "input": {
-        "speaker": "الكاهن",
-        "text_ar": [
-          "صلوا من أجل السلام",
-          "يا رب ارحم"
-        ],
-        "text_ar_co": [
-          "إشليل إيجن تي هيريني",
-          "كيرياليصون"
-        ],
-        "text_co": [
-          "Agioc",
-          "Kurie elehcon"
-        ]
-      },
-      "output": [
-        {
-          "id": 0,
-          "lang_type": "arabic",
-          "text": "صلوا من أجل السلام",
-          "speaker": "الكاهن"
-        },
-        {
-          "id": 1,
-          "lang_type": "coptic_arabized",
-          "text": "إشليل إيجن تي هيريني",
-          "speaker": "الكاهن"
-        },
-        {
-          "id": 2,
-          "lang_type": "coptic",
-          "text": "Agioc",
-          "speaker": "الكاهن"
-        },
-        {
-          "id": 3,
-          "lang_type": "arabic",
-          "text": "يا رب ارحم",
-          "speaker": "الكاهن"
-        },
-        {
-          "id": 4,
-          "lang_type": "coptic_arabized",
-          "text": "كيرياليصون",
-          "speaker": "الكاهن"
-        },
-        {
-          "id": 5,
-          "lang_type": "coptic",
-          "text": "Kurie elehcon",
-          "speaker": "الكاهن"
-        }
-      ]
-    },
-    {
-      "input": {
-        "speaker": "الشماس",
-        "text_ar": [
-          "قفوا بخوف الله"
-        ],
-        "text_ar_co": [],
-        "text_co": []
-      },
-      "output": [
-        {
-          "id": 0,
-          "lang_type": "arabic",
-          "text": "قفوا بخوف الله",
-          "speaker": "الشماس"
-        }
-      ]
-    },
-    {
-      "input": {
-        "speaker": null,
-        "text_ar": [
-          "آمين",
-          null,
-          "هلليلويا"
-        ],
-        "text_ar_co": [
-          "Amyn",
-          "Al-leloya"
-        ],
-        "text_co": []
-      },
-      "output": [
-        {
-          "id": 0,
-          "lang_type": "arabic",
-          "text": "آمين",
-          "speaker": null
-        },
-        {
-          "id": 1,
-          "lang_type": "coptic_arabized",
-          "text": "Amyn",
-          "speaker": null
-        },
-        {
-          "id": 2,
-          "lang_type": "coptic_arabized",
-          "text": "Al-leloya",
-          "speaker": null
-        },
-        {
-          "id": 3,
-          "lang_type": "arabic",
-          "text": "هلليلويا",
-          "speaker": null
-        }
-      ]
-    }
-  ],
-  "coptic_dates": [
-    {
-      "date": "1/1",
-      "format": "day_month",
-      "formatted": "1 توت",
-      "searchLabel": "اليوم الأول من شهر توت"
-    },
-    {
-      "date": "1/1",
-      "format": "verbal",
-      "formatted": "اليوم الأول من شهر توت",
-      "searchLabel": "اليوم الأول من شهر توت"
-    },
-    {
-      "date": "30/10",
-      "format": "verbal",
-      "formatted": "اليوم الثلاثون من شهر بؤونه",
-      "searchLabel": "اليوم الثلاثون من شهر بؤونه"
-    },
-    {
-      "date": "5/13",
-      "format": "short",
-      "formatted": "5 نسئ",
-      "searchLabel": "5 نسئ"
-    },
-    {
-      "date": "17/12",
-      "format": "verbal",
-      "formatted": "اليوم السابع عشر من شهر مسرى",
-      "searchLabel": "اليوم السابع عشر من شهر مسرى"
-    },
-    {
-      "date": "2/1/1740",
-      "format": "full",
-      "formatted": "2 توت 1740",
-      "searchLabel": "اليوم الثاني من شهر توت"
-    }
-  ],
-  "day_words": {
-    "1": "الأول",
-    "2": "الثاني",
-    "3": "الثالث",
-    "4": "الرابع",
-    "5": "الخامس",
-    "6": "السادس",
-    "7": "السابع",
-    "8": "الثامن",
-    "9": "التاسع",
-    "10": "العاشر",
-    "11": "الحادي عشر",
-    "12": "الثاني عشر",
-    "13": "الثالث عشر",
-    "14": "الرابع عشر",
-    "15": "الخامس عشر",
-    "16": "السادس عشر",
-    "17": "السابع عشر",
-    "18": "الثامن عشر",
-    "19": "التاسع عشر",
-    "20": "العشرون",
-    "21": "الحادي والعشرون",
-    "22": "الثاني والعشرون",
-    "23": "الثالث والعشرون",
-    "24": "الرابع والعشرون",
-    "25": "الخامس والعشرون",
-    "26": "السادس والعشرون",
-    "27": "السابع والعشرون",
-    "28": "الثامن والعشرون",
-    "29": "التاسع والعشرون",
-    "30": "الثلاثون",
-    "31": "الحادي والثلاثون"
+  "tatweel": {
+   "input": "الـــلّٰـــه",
+   "output": "اللٰه"
   },
-  "month_names": {
-    "1": "توت",
-    "2": "بابه",
-    "3": "هاتور",
-    "4": "كيهك",
-    "5": "طوبه",
-    "6": "أمشير",
-    "7": "برمهات",
-    "8": "برموده",
-    "9": "بشنس",
-    "10": "بؤونه",
-    "11": "إبؤيب",
-    "12": "مسرى",
-    "13": "نسئ"
+  "hamzas": {
+   "input": "إبراهيم وأحمد وآدم ومؤمن ورئيس",
+   "output": "ابراهيم واحمد وادم ومومن ورييس"
   },
-  "calendar": {
-    "2024-02-28": {
-      "copticDay": 21,
-      "copticMonth": 6,
-      "copticYear": 1740
-    },
-    "2024-02-29": {
-      "copticDay": 22,
-      "copticMonth": 6,
-      "copticYear": 1740
-    },
-    "2024-03-01": {
-      "copticDay": 23,
-      "copticMonth": 6,
-      "copticYear": 1740
-    },
-    "2023-09-11": {
-      "copticDay": 1,
-      "copticMonth": 1,
-      "copticYear": 1740
-    },
-    "2023-09-12": {
-      "copticDay": 2,
-      "copticMonth": 1,
-      "copticYear": 1740
-    },
-    "2024-09-10": {
-      "copticDay": 6,
-      "copticMonth": 13,
-      "copticYear": 1740
-    },
-    "2024-09-11": {
-      "copticDay": 1,
-      "copticMonth": 1,
-      "copticYear": 1741
-    },
-    "2025-01-07": {
-      "copticDay": 29,
-      "copticMonth": 4,
-      "copticYear": 1741
-    },
-    "2025-04-20": {
-      "copticDay": 12,
-      "copticMonth": 8,
-      "copticYear": 1741
-    },
-    "2025-05-04": {
-      "copticDay": 26,
-      "copticMonth": 8,
-      "copticYear": 1741
-    },
-    "2026-01-07": {
-      "copticDay": 29,
-      "copticMonth": 4,
-      "copticYear": 1742
-    },
-    "2026-04-12": {
-      "copticDay": 4,
-      "copticMonth": 8,
-      "copticYear": 1742
-    }
+  "ya_alif_maqsura": {
+   "input": "موسى وعيسى وفي وعلى والهدى",
+   "output": "موسي وعيسي وفي وعلي والهدي"
   },
-  "liturgy_configs": [
+  "ta_marbuta": {
+   "input": "صلاة الكنيسة والخدمة المقدسة",
+   "output": "صلاه الكنيسه والخدمه المقدسه"
+  },
+  "whitespace": {
+   "input": "   قداس   القديس    باسيلوس   ",
+   "output": "قداس القديس باسيلوس"
+  },
+  "mixed_coptic_arabic": {
+   "input": "أجيوس Agios o Theos قدوس الله",
+   "output": "اجيوس Agios o Theos قدوس الله"
+  }
+ },
+ "assembler": [
+  {
+   "input": {
+    "speaker": "الكاهن",
+    "text_ar": [
+     "صلوا من أجل السلام",
+     "يا رب ارحم"
+    ],
+    "text_ar_co": [
+     "إشليل إيجن تي هيريني",
+     "كيرياليصون"
+    ],
+    "text_co": [
+     "Agioc",
+     "Kurie elehcon"
+    ]
+   },
+   "output": [
     {
-      "season": "annual",
-      "dayName": "الأحد",
-      "config": {
-        "magdan_w_ekraman": "مجدا و اكراما",
-        "aliloia_fay_be": "الليلويا فاي بي",
-        "kean_evran": "رشومات الحمل",
-        "esbatir_agious": [
-          {
-            "file": "اسباتير اجيوس",
-            "label": "اسباتير اجيوس"
-          },
-          {
-            "file": "اسباتير الكبيرة",
-            "label": "اسباتير الكبيرة"
-          }
-        ],
-        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
-        "sotis_amin": "سوتيس امين",
-        "ne_saviv": "ني صافيف",
-        "naiv_santy": "نيف سنتي",
-        "tahlil_alkhodam": "تحليل الخدام",
-        "te_shory": "تي شوري",
-        "hetaniat": [
-          {
-            "file": "الهيتنيات",
-            "label": "الهيتنيات"
-          },
-          {
-            "file": "الهيتنيات مجمعة",
-            "label": "الهيتنيات مجمعة"
-          }
-        ],
-        "be_ehmot_ghar": "بي اهموت غار الصغير",
-        "pauline": {
-          "type": "lectionary"
-        },
-        "catholic": {
-          "type": "lectionary"
-        },
-        "marad_praxis": "اري باميفي",
-        "praxis": {
-          "type": "lectionary"
-        },
-        "synaxarium": {
-          "type": "lectionary"
-        },
-        "mi_ghalo": "لحن ميغالو",
-        "mohaier_abenshoais": "محير ابنشويس",
-        "agyous": "اجيوس",
-        "oshait_al_angeal": "اوشية الانجيل",
-        "maro_etshasf": "مارو اتشاسف",
-        "liturgy_psalm": {
-          "type": "lectionary"
-        },
-        "liturgy_gospel": {
-          "type": "lectionary"
-        },
-        "marad_alangel": "مرد انجيل سنوي",
-        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
-        "osheait_alsalam": "اوشية السلام",
-        "osheait_alabaa": "اوشية الاباء",
-        "osheait_alagtmaat": "اوشية الاجتماعات",
-        "an_sofia": "ان صوفيا",
-        "kanon_al_eman": "قانون الايمان",
-        "into_alsoalh": "الثلاث أواشي الكبار",
-        "salat_alsoalh": [
-          {
-            "file": "يا الله العظيم الابدي",
-            "label": "صلاة الصلح باسيلي"
-          },
-          {
-            "file": "عال فوق كل قوة",
-            "label": "صلاة الصلح اخري"
-          },
-          {
-            "file": "ايها الكائن",
-            "label": "صلاة صلح للابن(القداس الغريغوري)"
-          },
-          {
-            "file": "ايها المسيح الهنا",
-            "label": "صلاة صلح للابن للبطريرك ساويرس"
-          },
-          {
-            "file": "يا رئيس الحياة وملك الدهور",
-            "label": "صلاة صلح للاب للبطريرك ساويرس"
-          },
-          {
-            "file": "يا إله المحبة",
-            "label": "صلاة صلح ليوحنا المثلث الطوبي"
-          }
-        ],
-        "esbasmos_adam": "اسبسمس ادام سنوي",
-        "khatemat_alsoalh": "قبلو بعضكم بعضا",
-        "falnaqif_hasanan": "فلنقف حسنا",
-        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
-        "mostahiq_w_adeel": [
-          {
-            "file": "مستحق و عادل",
-            "label": "باسيلي"
-          },
-          {
-            "file": "محبة الله الآب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 006 - مستحق وعادل",
-            "label": "كيرلسي"
-          },
-          {
-            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
-            "label": "كيرلسي كامل بالترتيب"
-          }
-        ],
-        "alaazy_yakif_amamh": [
-          {
-            "file": "الذي يقف أمامه الملائكة",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أيها الكائن السيد الرب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "أنت الذي يقوم أمامك",
-            "label": "كيرلسي"
-          }
-        ],
-        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
-        "asbasmos_wates": "اسبسمس واطس سنوي",
-        "agioas_agioas": [
-          {
-            "file": "اجيوس اجيوس اجيوس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - غريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - كيرلسي",
-            "label": "كيرلسي"
-          }
-        ],
-        "tagasad_w_tanas": [
-          {
-            "file": "تجسد و تأنس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أتيت إلى الذبح مثل حمل",
-            "label": "غريغوري"
-          }
-        ],
-        "alrshomat": [
-          {
-            "file": "الرشومات",
-            "label": "باسيلي"
-          },
-          {
-            "file": "الرشومات-غريغوري",
-            "label": "غريغوري"
-          }
-        ],
-        "amen_amen_amen": "امين امين امين",
-        "ffima_nahno_aidan": [
-          {
-            "file": "ففيما نحن أيضا نصنع",
-            "label": "باسيلي"
-          },
-          {
-            "file": "فإذا يا سيدنا",
-            "label": "غريغوري"
-          }
-        ],
-        "altalba_alawla": [
-          {
-            "file": "نعم نسألك أيها المسيح",
-            "label": "الطلبة الاولي"
-          },
-          {
-            "file": "لكي يكونا لنا",
-            "label": "كيرلسي"
-          }
-        ],
-        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
-        "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
-        "althlath_awashy_alsoghar": [
-          {
-            "file": "اوشية اهوية السماء",
-            "label": "اهوية السماء"
-          },
-          {
-            "file": "الاواشي الصغار",
-            "label": "الثلاث اواشي معا"
-          }
-        ],
-        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
-        "el_magmaa": [
-          {
-            "file": "المجمع الباسيلي",
-            "label": "باسيلي"
-          },
-          {
-            "file": "المجمع الغريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 012 - مجمع القديسين",
-            "label": "كيرلسي"
-          }
-        ],
-        "marad_alqareouan": "مرد القارئون",
-        "traheam": "تراحيم",
-        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
-        "intro_qisma": [
-          {
-            "file": "مقدمة القسمة باسيلي",
-            "label": "باسيلي"
-          }
-        ],
-        "el_qisma": [
-          {
-            "file": "قسمة للآب سنوي 1",
-            "label": "قسمة للآب سنوي (أيها الرب إلهنا العظيم)"
-          },
-          {
-            "file": "قسمة للآب سنوي 2",
-            "label": "قسمة للآب سنوي (اللهم والد النور)"
-          },
-          {
-            "file": "قسمة للإبن سنوي 1",
-            "label": "قسمة للإبن سنوي (أنت هو كلمة الآب)"
-          },
-          {
-            "file": "قسمة للإبن سنوي 2",
-            "label": "قسمة للإبن سنوي (أيها الكائن الذي كان)"
-          }
-        ],
-        "salat_khodoaa_llab": "صلاة خضوع للاب",
-        "alqodsat_llqediseen": "القدسات للقديسين",
-        "alaatraaf": "الاعتراف"
-      }
+     "id": 0,
+     "lang_type": "arabic",
+     "text": "صلوا من أجل السلام",
+     "speaker": "الكاهن"
     },
     {
-      "season": "great_lent",
-      "dayName": "الأحد",
-      "config": {
-        "magdan_w_ekraman": "مجدا و اكراما",
-        "aliloia_fay_be": "الليلويا جي افمفئي",
-        "kean_evran": "رشومات الحمل",
-        "esbatir_agious": [
-          {
-            "file": "اسباتير اجيوس",
-            "label": "اسباتير اجيوس"
-          },
-          {
-            "file": "اسباتير الكبيرة",
-            "label": "اسباتير الكبيرة"
-          }
-        ],
-        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
-        "sotis_amin": "سوتيس امين",
-        "ne_saviv": "ني صافيف",
-        "naiv_santy": "نيف سنتي",
-        "tahlil_alkhodam": "تحليل الخدام",
-        "te_shory": "تي شوري",
-        "hetaniat": [
-          {
-            "file": "الهيتنيات",
-            "label": "الهيتنيات"
-          },
-          {
-            "file": "الهيتنيات مجمعة",
-            "label": "الهيتنيات مجمعة"
-          }
-        ],
-        "be_ehmot_ghar": "بي اهموت غار الصغير",
-        "pauline": {
-          "type": "lectionary"
-        },
-        "catholic": {
-          "type": "lectionary"
-        },
-        "marad_praxis": "اري باميفي",
-        "praxis": {
-          "type": "lectionary"
-        },
-        "synaxarium": {
-          "type": "lectionary"
-        },
-        "mi_ghalo": "لحن ميغالو",
-        "mohaier_abenshoais": "محير ابنشويس",
-        "agyous": "اجيوس",
-        "oshait_al_angeal": "اوشية الانجيل",
-        "maro_etshasf": "مارو اتشاسف",
-        "liturgy_psalm": {
-          "type": "lectionary"
-        },
-        "liturgy_gospel": {
-          "type": "lectionary"
-        },
-        "marad_alangel": "مرد إنجيل أحاد وسبوت الصوم الكبير",
-        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
-        "osheait_alsalam": "اوشية السلام",
-        "osheait_alabaa": "اوشية الاباء",
-        "osheait_alagtmaat": "اوشية الاجتماعات",
-        "an_sofia": "ان صوفيا",
-        "kanon_al_eman": "قانون الايمان",
-        "into_alsoalh": "الثلاث أواشي الكبار",
-        "salat_alsoalh": [
-          {
-            "file": "يا الله العظيم الابدي",
-            "label": "صلاة الصلح باسيلي"
-          },
-          {
-            "file": "عال فوق كل قوة",
-            "label": "صلاة الصلح اخري"
-          },
-          {
-            "file": "ايها الكائن",
-            "label": "صلاة صلح للابن(القداس الغريغوري)"
-          },
-          {
-            "file": "ايها المسيح الهنا",
-            "label": "صلاة صلح للابن للبطريرك ساويرس"
-          },
-          {
-            "file": "يا رئيس الحياة وملك الدهور",
-            "label": "صلاة صلح للاب للبطريرك ساويرس"
-          },
-          {
-            "file": "يا إله المحبة",
-            "label": "صلاة صلح ليوحنا المثلث الطوبي"
-          }
-        ],
-        "esbasmos_adam": "اسبسمس ادام للصوم الكبير",
-        "khatemat_alsoalh": "قبلو بعضكم بعضا",
-        "falnaqif_hasanan": "فلنقف حسنا",
-        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
-        "mostahiq_w_adeel": [
-          {
-            "file": "مستحق و عادل",
-            "label": "باسيلي"
-          },
-          {
-            "file": "محبة الله الآب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 006 - مستحق وعادل",
-            "label": "كيرلسي"
-          },
-          {
-            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
-            "label": "كيرلسي كامل بالترتيب"
-          }
-        ],
-        "alaazy_yakif_amamh": [
-          {
-            "file": "الذي يقف أمامه الملائكة",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أيها الكائن السيد الرب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "أنت الذي يقوم أمامك",
-            "label": "كيرلسي"
-          }
-        ],
-        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
-        "asbasmos_wates": [
-          {
-            "file": "اسبسمس واطس الصوم الكبير",
-            "label": "اسبسمس واطس"
-          },
-          {
-            "file": "اسبسمس واطس ثانى للصوم الكبير",
-            "label": "اسبسمس واطس ثاني"
-          }
-        ],
-        "agioas_agioas": [
-          {
-            "file": "اجيوس اجيوس اجيوس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - غريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - كيرلسي",
-            "label": "كيرلسي"
-          }
-        ],
-        "tagasad_w_tanas": [
-          {
-            "file": "تجسد و تأنس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أتيت إلى الذبح مثل حمل",
-            "label": "غريغوري"
-          }
-        ],
-        "alrshomat": [
-          {
-            "file": "الرشومات",
-            "label": "باسيلي"
-          },
-          {
-            "file": "الرشومات-غريغوري",
-            "label": "غريغوري"
-          }
-        ],
-        "amen_amen_amen": "امين امين امين",
-        "ffima_nahno_aidan": [
-          {
-            "file": "ففيما نحن أيضا نصنع",
-            "label": "باسيلي"
-          },
-          {
-            "file": "فإذا يا سيدنا",
-            "label": "غريغوري"
-          }
-        ],
-        "altalba_alawla": [
-          {
-            "file": "نعم نسألك أيها المسيح",
-            "label": "الطلبة الاولي"
-          },
-          {
-            "file": "لكي يكونا لنا",
-            "label": "كيرلسي"
-          }
-        ],
-        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
-        "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
-        "althlath_awashy_alsoghar": [
-          {
-            "file": "اوشية اهوية السماء",
-            "label": "اهوية السماء"
-          },
-          {
-            "file": "الاواشي الصغار",
-            "label": "الثلاث اواشي معا"
-          }
-        ],
-        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
-        "el_magmaa": [
-          {
-            "file": "المجمع الباسيلي",
-            "label": "باسيلي"
-          },
-          {
-            "file": "المجمع الغريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 012 - مجمع القديسين",
-            "label": "كيرلسي"
-          }
-        ],
-        "marad_alqareouan": "مرد القارئون",
-        "traheam": "تراحيم",
-        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
-        "intro_qisma": [
-          {
-            "file": "مقدمة القسمة باسيلي",
-            "label": "باسيلي"
-          }
-        ],
-        "el_qisma": [
-          {
-            "file": "قسمة للآب في الصوم الكبير المقدس",
-            "label": "قسمة للآب في الصوم الكبير المقدس"
-          },
-          {
-            "file": "قسمة للإبن في أيام صوم الأربعين المقدس",
-            "label": "قسمة للإبن في أيام صوم الأربعين المقدس"
-          }
-        ],
-        "salat_khodoaa_llab": "صلاة خضوع للاب",
-        "alqodsat_llqediseen": "القدسات للقديسين",
-        "alaatraaf": "الاعتراف"
-      }
+     "id": 1,
+     "lang_type": "coptic_arabized",
+     "text": "إشليل إيجن تي هيريني",
+     "speaker": "الكاهن"
     },
     {
-      "season": "great_lent",
-      "dayName": "الأربعاء",
-      "config": {
-        "magdan_w_ekraman": "مجدا و اكراما",
-        "aliloia_fay_be": "الليلويا جي افمفئي",
-        "kean_evran": "رشومات الحمل",
-        "esbatir_agious": [
-          {
-            "file": "اسباتير اجيوس",
-            "label": "اسباتير اجيوس"
-          },
-          {
-            "file": "اسباتير الكبيرة",
-            "label": "اسباتير الكبيرة"
-          }
-        ],
-        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
-        "sotis_amin": "سوتيس امين",
-        "ne_saviv": "ني صافيف",
-        "naiv_santy": "نيف سنتي",
-        "tahlil_alkhodam": "تحليل الخدام",
-        "te_shory": "تي شوري",
-        "hetaniat": [
-          {
-            "file": "الهيتنيات",
-            "label": "الهيتنيات"
-          },
-          {
-            "file": "الهيتنيات مجمعة",
-            "label": "الهيتنيات مجمعة"
-          }
-        ],
-        "be_ehmot_ghar": "بي اهموت غار الصغير",
-        "pauline": {
-          "type": "lectionary"
-        },
-        "catholic": {
-          "type": "lectionary"
-        },
-        "marad_praxis": "اري باميفي",
-        "praxis": {
-          "type": "lectionary"
-        },
-        "synaxarium": {
-          "type": "lectionary"
-        },
-        "mi_ghalo": "لحن ميغالو",
-        "mohaier_abenshoais": "محير ابنشويس",
-        "agyous": "اجيوس",
-        "oshait_al_angeal": "اوشية الانجيل",
-        "maro_etshasf": "مارو اتشاسف",
-        "liturgy_psalm": {
-          "type": "lectionary"
-        },
-        "liturgy_gospel": {
-          "type": "lectionary"
-        },
-        "marad_alangel": "مرد إنجيل أحاد وسبوت الصوم الكبير",
-        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
-        "osheait_alsalam": "اوشية السلام",
-        "osheait_alabaa": "اوشية الاباء",
-        "osheait_alagtmaat": "اوشية الاجتماعات",
-        "an_sofia": "ان صوفيا",
-        "kanon_al_eman": "قانون الايمان",
-        "into_alsoalh": "الثلاث أواشي الكبار",
-        "salat_alsoalh": [
-          {
-            "file": "يا الله العظيم الابدي",
-            "label": "صلاة الصلح باسيلي"
-          },
-          {
-            "file": "عال فوق كل قوة",
-            "label": "صلاة الصلح اخري"
-          },
-          {
-            "file": "ايها الكائن",
-            "label": "صلاة صلح للابن(القداس الغريغوري)"
-          },
-          {
-            "file": "ايها المسيح الهنا",
-            "label": "صلاة صلح للابن للبطريرك ساويرس"
-          },
-          {
-            "file": "يا رئيس الحياة وملك الدهور",
-            "label": "صلاة صلح للاب للبطريرك ساويرس"
-          },
-          {
-            "file": "يا إله المحبة",
-            "label": "صلاة صلح ليوحنا المثلث الطوبي"
-          }
-        ],
-        "esbasmos_adam": "اسبسمس ادام للصوم الكبير",
-        "khatemat_alsoalh": "قبلو بعضكم بعضا",
-        "falnaqif_hasanan": "فلنقف حسنا",
-        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
-        "mostahiq_w_adeel": [
-          {
-            "file": "مستحق و عادل",
-            "label": "باسيلي"
-          },
-          {
-            "file": "محبة الله الآب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 006 - مستحق وعادل",
-            "label": "كيرلسي"
-          },
-          {
-            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
-            "label": "كيرلسي كامل بالترتيب"
-          }
-        ],
-        "alaazy_yakif_amamh": [
-          {
-            "file": "الذي يقف أمامه الملائكة",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أيها الكائن السيد الرب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "أنت الذي يقوم أمامك",
-            "label": "كيرلسي"
-          }
-        ],
-        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
-        "asbasmos_wates": [
-          {
-            "file": "اسبسمس واطس الصوم الكبير",
-            "label": "اسبسمس واطس"
-          },
-          {
-            "file": "اسبسمس واطس ثانى للصوم الكبير",
-            "label": "اسبسمس واطس ثاني"
-          }
-        ],
-        "agioas_agioas": [
-          {
-            "file": "اجيوس اجيوس اجيوس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - غريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - كيرلسي",
-            "label": "كيرلسي"
-          }
-        ],
-        "tagasad_w_tanas": [
-          {
-            "file": "تجسد و تأنس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أتيت إلى الذبح مثل حمل",
-            "label": "غريغوري"
-          }
-        ],
-        "alrshomat": [
-          {
-            "file": "الرشومات",
-            "label": "باسيلي"
-          },
-          {
-            "file": "الرشومات-غريغوري",
-            "label": "غريغوري"
-          }
-        ],
-        "amen_amen_amen": "امين امين امين",
-        "ffima_nahno_aidan": [
-          {
-            "file": "ففيما نحن أيضا نصنع",
-            "label": "باسيلي"
-          },
-          {
-            "file": "فإذا يا سيدنا",
-            "label": "غريغوري"
-          }
-        ],
-        "altalba_alawla": [
-          {
-            "file": "نعم نسألك أيها المسيح",
-            "label": "الطلبة الاولي"
-          },
-          {
-            "file": "لكي يكونا لنا",
-            "label": "كيرلسي"
-          }
-        ],
-        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
-        "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
-        "althlath_awashy_alsoghar": [
-          {
-            "file": "اوشية اهوية السماء",
-            "label": "اهوية السماء"
-          },
-          {
-            "file": "الاواشي الصغار",
-            "label": "الثلاث اواشي معا"
-          }
-        ],
-        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
-        "el_magmaa": [
-          {
-            "file": "المجمع الباسيلي",
-            "label": "باسيلي"
-          },
-          {
-            "file": "المجمع الغريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 012 - مجمع القديسين",
-            "label": "كيرلسي"
-          }
-        ],
-        "marad_alqareouan": "مرد القارئون",
-        "traheam": "تراحيم",
-        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
-        "intro_qisma": [
-          {
-            "file": "مقدمة القسمة باسيلي",
-            "label": "باسيلي"
-          }
-        ],
-        "el_qisma": [
-          {
-            "file": "قسمة للآب في الصوم الكبير المقدس",
-            "label": "قسمة للآب في الصوم الكبير المقدس"
-          },
-          {
-            "file": "قسمة للإبن في أيام صوم الأربعين المقدس",
-            "label": "قسمة للإبن في أيام صوم الأربعين المقدس"
-          }
-        ],
-        "salat_khodoaa_llab": "صلاة خضوع للاب",
-        "alqodsat_llqediseen": "القدسات للقديسين",
-        "alaatraaf": "الاعتراف"
-      }
+     "id": 2,
+     "lang_type": "coptic",
+     "text": "Agioc",
+     "speaker": "الكاهن"
     },
     {
-      "season": "pentecost",
-      "dayName": "الأحد",
-      "config": {
-        "magdan_w_ekraman": "مجدا و اكراما",
-        "aliloia_fay_be": "الليلويا فاي بي",
-        "kean_evran": "رشومات الحمل",
-        "esbatir_agious": [
-          {
-            "file": "اسباتير اجيوس",
-            "label": "اسباتير اجيوس"
-          },
-          {
-            "file": "اسباتير الكبيرة",
-            "label": "اسباتير الكبيرة"
-          }
-        ],
-        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
-        "sotis_amin": "سوتيس امين",
-        "ne_saviv": "ني صافيف",
-        "tahlil_alkhodam": "تحليل الخدام",
-        "te_shory": "تي شوري",
-        "hetaniat": [
-          {
-            "file": "الهيتنيات",
-            "label": "الهيتنيات"
-          },
-          {
-            "file": "الهيتنيات مجمعة",
-            "label": "الهيتنيات مجمعة"
-          }
-        ],
-        "be_ehmot_ghar": "بي اهموت غار الصغير",
-        "pauline": {
-          "type": "lectionary"
-        },
-        "catholic": {
-          "type": "lectionary"
-        },
-        "marad_praxis": "شيري تيف انسطاسيس",
-        "praxis": {
-          "type": "lectionary"
-        },
-        "katany_khoros": "كاطاني خوروس",
-        "oanem_nay": "اونيم ناي",
-        "yakol_alsefof": "يا كل الصفوف",
-        "ekhristos_alfabira": "اخرسيتوس الكبيرة",
-        "ekhristos_alsaghira": "اخرسيتوس الصغيرة",
-        "toan_sina": "طون سينا",
-        "toalisos": "طوليثوس",
-        "tain_anastasin": "تين اناسطاسين",
-        "bikhristos_aftonf": "بخريستوس افطونف",
-        "mohaier_batshoais": "محير باتشويس",
-        "agyous": "اجيوس",
-        "oshait_al_angeal": "اوشية الانجيل",
-        "maro_etshasf": "مارو اتشاسف",
-        "marad_almazmor": "مرد المزمور",
-        "liturgy_psalm": {
-          "type": "lectionary"
-        },
-        "liturgy_gospel": {
-          "type": "lectionary"
-        },
-        "marad_alangel": "مرد انجيل الخماسين",
-        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
-        "osheait_alsalam": "اوشية السلام",
-        "osheait_alabaa": "اوشية الاباء",
-        "osheait_alagtmaat": "اوشية الاجتماعات",
-        "an_sofia": "ان صوفيا",
-        "kanon_al_eman": "قانون الايمان",
-        "into_alsoalh": "الثلاث أواشي الكبار",
-        "salat_alsoalh": [
-          {
-            "file": "يا الله العظيم الابدي",
-            "label": "صلاة الصلح باسيلي"
-          },
-          {
-            "file": "عال فوق كل قوة",
-            "label": "صلاة الصلح اخري"
-          },
-          {
-            "file": "ايها الكائن",
-            "label": "صلاة صلح للابن(القداس الغريغوري)"
-          },
-          {
-            "file": "ايها المسيح الهنا",
-            "label": "صلاة صلح للابن للبطريرك ساويرس"
-          },
-          {
-            "file": "يا رئيس الحياة وملك الدهور",
-            "label": "صلاة صلح للاب للبطريرك ساويرس"
-          },
-          {
-            "file": "يا إله المحبة",
-            "label": "صلاة صلح ليوحنا المثلث الطوبي"
-          }
-        ],
-        "esbasmos_adam": [
-          {
-            "file": "بخريستوس بينوتي",
-            "label": "اسبسمس ادام"
-          },
-          {
-            "file": "مارين هوس",
-            "label": "اسبسمس ادام الثاني"
-          },
-          {
-            "file": "ابينشويس ايسوس",
-            "label": "اسبسمس ادام الثالث"
-          }
-        ],
-        "khatemat_alsoalh": "قبلو بعضكم بعضا",
-        "falnaqif_hasanan": "فلنقف حسنا",
-        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
-        "mostahiq_w_adeel": [
-          {
-            "file": "مستحق و عادل",
-            "label": "باسيلي"
-          },
-          {
-            "file": "محبة الله الآب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 006 - مستحق وعادل",
-            "label": "كيرلسي"
-          },
-          {
-            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
-            "label": "كيرلسي كامل بالترتيب"
-          }
-        ],
-        "alaazy_yakif_amamh": [
-          {
-            "file": "الذي يقف أمامه الملائكة",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أيها الكائن السيد الرب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "أنت الذي يقوم أمامك",
-            "label": "كيرلسي"
-          }
-        ],
-        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
-        "asbasmos_wates": "ليبون افكاف",
-        "agioas_agioas": [
-          {
-            "file": "اجيوس اجيوس اجيوس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - غريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - كيرلسي",
-            "label": "كيرلسي"
-          }
-        ],
-        "tagasad_w_tanas": [
-          {
-            "file": "تجسد و تأنس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أتيت إلى الذبح مثل حمل",
-            "label": "غريغوري"
-          }
-        ],
-        "alrshomat": [
-          {
-            "file": "الرشومات",
-            "label": "باسيلي"
-          },
-          {
-            "file": "الرشومات-غريغوري",
-            "label": "غريغوري"
-          }
-        ],
-        "amen_amen_amen": "امين امين امين",
-        "ffima_nahno_aidan": [
-          {
-            "file": "ففيما نحن أيضا نصنع",
-            "label": "باسيلي"
-          },
-          {
-            "file": "فإذا يا سيدنا",
-            "label": "غريغوري"
-          }
-        ],
-        "altalba_alawla": [
-          {
-            "file": "نعم نسألك أيها المسيح",
-            "label": "الطلبة الاولي"
-          },
-          {
-            "file": "لكي يكونا لنا",
-            "label": "كيرلسي"
-          }
-        ],
-        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
-        "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
-        "althlath_awashy_alsoghar": [
-          {
-            "file": "اوشية اهوية السماء",
-            "label": "اهوية السماء"
-          },
-          {
-            "file": "الاواشي الصغار",
-            "label": "الثلاث اواشي معا"
-          }
-        ],
-        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
-        "el_magmaa": [
-          {
-            "file": "المجمع الباسيلي",
-            "label": "باسيلي"
-          },
-          {
-            "file": "المجمع الغريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 012 - مجمع القديسين",
-            "label": "كيرلسي"
-          }
-        ],
-        "marad_alqareouan": "مرد القارئون",
-        "traheam": "تراحيم",
-        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
-        "intro_qisma": [
-          {
-            "file": "مقدمة القسمة باسيلي",
-            "label": "باسيلي"
-          }
-        ],
-        "el_qisma": [
-          {
-            "file": "قسمة القيامة",
-            "label": "قسمة القيامة"
-          },
-          {
-            "file": "قسمة الخماسين",
-            "label": "قسمة الخماسين"
-          }
-        ],
-        "salat_khodoaa_llab": "صلاة خضوع للاب",
-        "alqodsat_llqediseen": "القدسات للقديسين",
-        "alaatraaf": "الاعتراف"
-      }
+     "id": 3,
+     "lang_type": "arabic",
+     "text": "يا رب ارحم",
+     "speaker": "الكاهن"
     },
     {
-      "season": "nativity_fast",
-      "dayName": "الثلاثاء",
-      "config": {
-        "magdan_w_ekraman": "مجدا و اكراما",
-        "aliloia_fay_be": "الليلويا إي إ",
-        "kean_evran": "رشومات الحمل",
-        "esbatir_agious": [
-          {
-            "file": "اسباتير اجيوس",
-            "label": "اسباتير اجيوس"
-          },
-          {
-            "file": "اسباتير الكبيرة",
-            "label": "اسباتير الكبيرة"
-          }
-        ],
-        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
-        "sotis_amin": "سوتيس امين",
-        "ne_saviv": "ني صافيف",
-        "naiv_santy": "نيف سنتي",
-        "tahlil_alkhodam": "تحليل الخدام",
-        "te_shory": "تي شوري",
-        "hetaniat": [
-          {
-            "file": "الهيتنيات",
-            "label": "الهيتنيات"
-          },
-          {
-            "file": "الهيتنيات مجمعة",
-            "label": "الهيتنيات مجمعة"
-          }
-        ],
-        "be_ehmot_ghar": "بي اهموت غار الصغير",
-        "pauline": {
-          "type": "lectionary"
-        },
-        "catholic": {
-          "type": "lectionary"
-        },
-        "marad_praxis": "اري باميفي",
-        "praxis": {
-          "type": "lectionary"
-        },
-        "synaxarium": {
-          "type": "lectionary"
-        },
-        "mi_ghalo": "لحن ميغالو",
-        "mohaier_abenshoais": "محير ابنشويس",
-        "agyous": "اجيوس",
-        "oshait_al_angeal": "اوشية الانجيل",
-        "maro_etshasf": "مارو اتشاسف",
-        "liturgy_psalm": {
-          "type": "lectionary"
-        },
-        "liturgy_gospel": {
-          "type": "lectionary"
-        },
-        "marad_alangel": "مرد انجيل سنوي",
-        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
-        "osheait_alsalam": "اوشية السلام",
-        "osheait_alabaa": "اوشية الاباء",
-        "osheait_alagtmaat": "اوشية الاجتماعات",
-        "an_sofia": "ان صوفيا",
-        "kanon_al_eman": "قانون الايمان",
-        "into_alsoalh": "الثلاث أواشي الكبار",
-        "salat_alsoalh": [
-          {
-            "file": "يا الله العظيم الابدي",
-            "label": "صلاة الصلح باسيلي"
-          },
-          {
-            "file": "عال فوق كل قوة",
-            "label": "صلاة الصلح اخري"
-          },
-          {
-            "file": "ايها الكائن",
-            "label": "صلاة صلح للابن(القداس الغريغوري)"
-          },
-          {
-            "file": "ايها المسيح الهنا",
-            "label": "صلاة صلح للابن للبطريرك ساويرس"
-          },
-          {
-            "file": "يا رئيس الحياة وملك الدهور",
-            "label": "صلاة صلح للاب للبطريرك ساويرس"
-          },
-          {
-            "file": "يا إله المحبة",
-            "label": "صلاة صلح ليوحنا المثلث الطوبي"
-          }
-        ],
-        "esbasmos_adam": "اسبسمس ادام سنوي",
-        "khatemat_alsoalh": "قبلو بعضكم بعضا",
-        "falnaqif_hasanan": "فلنقف حسنا",
-        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
-        "mostahiq_w_adeel": [
-          {
-            "file": "مستحق و عادل",
-            "label": "باسيلي"
-          },
-          {
-            "file": "محبة الله الآب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 006 - مستحق وعادل",
-            "label": "كيرلسي"
-          },
-          {
-            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
-            "label": "كيرلسي كامل بالترتيب"
-          }
-        ],
-        "alaazy_yakif_amamh": [
-          {
-            "file": "الذي يقف أمامه الملائكة",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أيها الكائن السيد الرب",
-            "label": "غريغوري"
-          },
-          {
-            "file": "أنت الذي يقوم أمامك",
-            "label": "كيرلسي"
-          }
-        ],
-        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
-        "asbasmos_wates": "اسبسمس واطس سنوي",
-        "agioas_agioas": [
-          {
-            "file": "اجيوس اجيوس اجيوس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - غريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "اجيوس اجيوس اجيوس - كيرلسي",
-            "label": "كيرلسي"
-          }
-        ],
-        "tagasad_w_tanas": [
-          {
-            "file": "تجسد و تأنس",
-            "label": "باسيلي"
-          },
-          {
-            "file": "أتيت إلى الذبح مثل حمل",
-            "label": "غريغوري"
-          }
-        ],
-        "alrshomat": [
-          {
-            "file": "الرشومات",
-            "label": "باسيلي"
-          },
-          {
-            "file": "الرشومات-غريغوري",
-            "label": "غريغوري"
-          }
-        ],
-        "amen_amen_amen": "امين امين امين",
-        "ffima_nahno_aidan": [
-          {
-            "file": "ففيما نحن أيضا نصنع",
-            "label": "باسيلي"
-          },
-          {
-            "file": "فإذا يا سيدنا",
-            "label": "غريغوري"
-          }
-        ],
-        "altalba_alawla": [
-          {
-            "file": "نعم نسألك أيها المسيح",
-            "label": "الطلبة الاولي"
-          },
-          {
-            "file": "لكي يكونا لنا",
-            "label": "كيرلسي"
-          }
-        ],
-        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
-        "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
-        "althlath_awashy_alsoghar": [
-          {
-            "file": "اوشية اهوية السماء",
-            "label": "اهوية السماء"
-          },
-          {
-            "file": "الاواشي الصغار",
-            "label": "الثلاث اواشي معا"
-          }
-        ],
-        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
-        "el_magmaa": [
-          {
-            "file": "المجمع الباسيلي",
-            "label": "باسيلي"
-          },
-          {
-            "file": "المجمع الغريغوري",
-            "label": "غريغوري"
-          },
-          {
-            "file": "كيرلسي 012 - مجمع القديسين",
-            "label": "كيرلسي"
-          }
-        ],
-        "marad_alqareouan": "مرد القارئون",
-        "traheam": "تراحيم",
-        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
-        "intro_qisma": [
-          {
-            "file": "مقدمة القسمة باسيلي",
-            "label": "باسيلي"
-          }
-        ],
-        "el_qisma": [
-          {
-            "file": "قسمة للآب سنوي 1",
-            "label": "قسمة للآب سنوي (أيها الرب إلهنا العظيم)"
-          },
-          {
-            "file": "قسمة للآب سنوي 2",
-            "label": "قسمة للآب سنوي (اللهم والد النور)"
-          },
-          {
-            "file": "قسمة للإبن سنوي 1",
-            "label": "قسمة للإبن سنوي (أنت هو كلمة الآب)"
-          },
-          {
-            "file": "قسمة للإبن سنوي 2",
-            "label": "قسمة للإبن سنوي (أيها الكائن الذي كان)"
-          }
-        ],
-        "salat_khodoaa_llab": "صلاة خضوع للاب",
-        "alqodsat_llqediseen": "القدسات للقديسين",
-        "alaatraaf": "الاعتراف"
-      }
+     "id": 4,
+     "lang_type": "coptic_arabized",
+     "text": "كيرياليصون",
+     "speaker": "الكاهن"
+    },
+    {
+     "id": 5,
+     "lang_type": "coptic",
+     "text": "Kurie elehcon",
+     "speaker": "الكاهن"
     }
-  ],
-  "search_queries": [
+   ]
+  },
+  {
+   "input": {
+    "speaker": "الشماس",
+    "text_ar": [
+     "قفوا بخوف الله"
+    ],
+    "text_ar_co": [],
+    "text_co": []
+   },
+   "output": [
     {
-      "query": "راعي",
-      "type": "lectionary",
-      "limit": 3,
-      "results": [
-        {
-          "source": "lectionary",
-          "file": "001.json",
-          "label": "قطمارس — 1 توت — من مزامير أبينا داود النبي (مز 23)",
-          "slide": {
-            "id": "global-lectionary-001-vespers_psalm-1",
-            "day_key": "001",
-            "section_code": "vespers_psalm",
-            "section_name": "من مزامير أبينا داود النبي (مز 23)",
-            "title": "من مزامير أبينا داود النبي (مز 23)",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
-                "speaker": null
-              },
-              {
-                "id": 1,
-                "lang_type": "arabic",
-                "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
-                "speaker": null
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
-                "speaker": null
-              },
-              {
-                "id": 3,
-                "lang_type": "arabic",
-                "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
-                "speaker": null
-              }
-            ],
-            "has_coptic": false
-          }
-        },
-        {
-          "source": "lectionary",
-          "file": "001.json",
-          "label": "قطمارس — 1 توت — انجيل عشية",
-          "slide": {
-            "id": "global-lectionary-001-vespers_gospel-1",
-            "day_key": "001",
-            "section_code": "vespers_gospel",
-            "section_name": "انجيل عشية",
-            "title": "انجيل عشية",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
-                "speaker": null
-              },
-              {
-                "id": 1,
-                "lang_type": "arabic",
-                "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
-                "speaker": null
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
-                "speaker": null
-              },
-              {
-                "id": 3,
-                "lang_type": "arabic",
-                "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
-                "speaker": null
-              }
-            ],
-            "has_coptic": false
-          }
-        },
-        {
-          "source": "lectionary",
-          "file": "001.json",
-          "label": "قطمارس — 1 توت — مزمور باكر",
-          "slide": {
-            "id": "global-lectionary-001-matins_psalm-1",
-            "day_key": "001",
-            "section_code": "matins_psalm",
-            "section_name": "مزمور باكر",
-            "title": "مزمور باكر",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
-                "speaker": null
-              },
-              {
-                "id": 1,
-                "lang_type": "arabic",
-                "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
-                "speaker": null
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
-                "speaker": null
-              },
-              {
-                "id": 3,
-                "lang_type": "arabic",
-                "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
-                "speaker": null
-              }
-            ],
-            "has_coptic": false
-          }
-        }
-      ]
-    },
-    {
-      "query": "صل",
-      "type": "liturgy",
-      "limit": 3,
-      "results": [
-        {
-          "source": "liturgy",
-          "file": "أتيت إلى الذبح مثل حمل.json",
-          "label": "قداس — أتيت إلى الذبح مثل حمل",
-          "slide": {
-            "id": "global-liturgy-atait_ela_alzabh-part-1",
-            "day_key": "أتيت إلى الذبح مثل حمل",
-            "section_code": "atait_ela_alzabh",
-            "section_name": "أتيت إلى الذبح مثل حمل",
-            "title": "أتيت إلى الذبح مثل حمل",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "أتيت إلى الذبح مثل حمل حتى إلى الصليب أظهرت",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 1,
-                "lang_type": "coptic_arabized",
-                "text": "آكئي إى إبخوخيل إفريتي إن أو إيسو أو شا إى إخري إى أو إستافروس آكئوأونه إيفول",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "عظم إهتمامك بي قتلت خطيئتي بقبرك. أصعدت باكورتي إلى السماء. أظهرت لي إعلان مجيئك هذا الذي تأتي فيه لتدين الأحياء والأموات. وتعطي كل واحد كأعماله.",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 3,
-                "lang_type": "coptic_arabized",
-                "text": "إنتيك نيشتي إمميت فاي روؤوش خاروي آكخوتيب إمبا نوفي خين بيك إمهاف. آك أولى إنتا أبارشي إى إبشوى إى إتفي أب أوأونه ني إيفول إن إتباروسيا إنتي بيك جينئي. ثاى إيت أكينو إنخيتس إيتهياب إى أني إيتئونخ نيم نيئثموؤوت. أووه إيتي إمبي أواى بي أواطي كاطا نيف إهفيئوي.",
-                "speaker": "الكاهن"
-              }
-            ],
-            "has_coptic": true
-          }
-        },
-        {
-          "source": "liturgy",
-          "file": "أصعدها كمقدارها كنعمتك.json",
-          "label": "قداس — أصعدها كمقدارها كنعمتك",
-          "slide": {
-            "id": "global-liturgy-aseadha_k_meqdriha-part-2",
-            "day_key": "أصعدها كمقدارها كنعمتك",
-            "section_code": "aseadha_k_meqdriha",
-            "section_name": "أصعدها كمقدارها كنعمتك",
-            "title": "أصعدها كمقدارها كنعمتك",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "أصعدها كمقدارها كنعمتك فرح وجه الأرض ليرو حرثها ولتكثر أثمارها أعدها للزرع والحصاد ودبر حياتنا كما",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 1,
-                "lang_type": "coptic_arabized",
-                "text": "أنيتوى إى إبشوى كاطا نوشى كاطا في إيتى فوك إنئهموت ما إبؤونوف إم إبهو إم إبكاهى مارو ثيخى إنجى نيف إثلوم مارو آشاى إنجى نيف أوطاه. سيف طوطف إى أو إجروج نيم أو أوسخ أووه أريئكو",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "يليق بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و الغريب والضيف ومن أجلنا كلنا نحن الذين نرجوك ونطلب إسمك القدوس لأن أعين",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 3,
-                "lang_type": "coptic_arabized",
-                "text": "نومين إم بين جين أونخ كاطابيتر نوفرى. إزمو إى بى إكلوم إنتى تى رومبى هيتين تيك ميت إخرستوس إثفى نى هيكى إنتى بيك لاؤس إثفى تى شيرا نيم بى أورفانوس نيم بى شيممو نيم بى ريم إنجويلى نيم إثفيتين تيرين خانيئيت إير هيلبيس إيروك أووه إتطبه إم بيكران إثؤواب.",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 4,
-                "lang_type": "arabic",
-                "text": "الكل تترجاك لأنك انت الذي تعطيهم طعامهم في حين حسن إصنع معنا حسب صلاحك يا معطياً طعاماً لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا الكفاف في كل",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 5,
-                "lang_type": "coptic_arabized",
-                "text": "جى نين فال إن أؤون نيفين سى إير هيليبس إيروك جى إنثوك إت تى إنطو إخرى نوؤوخين أوسيو إينانيف. إريئوى نيمان كاطاتيك ميت أغاثوس. فيئيت تى إخرى إن ساركس نيفين. موه إن نينهيت إن راشى نيم أوأو نوف هينا آنون هون إرى إفروشى إنتوتين خين هوب",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 6,
-                "lang_type": "arabic",
-                "text": "شيء كل حين نزداد في كل عمل صالح",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 7,
-                "lang_type": "coptic_arabized",
-                "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون.",
-                "speaker": "الكاهن"
-              }
-            ],
-            "has_coptic": true
-          }
-        },
-        {
-          "source": "liturgy",
-          "file": "أصعدها كمقدارها كنعمتك.json",
-          "label": "قداس — أصعدها كمقدارها كنعمتك",
-          "slide": {
-            "id": "global-liturgy-aseadha_k_meqdriha-part-5",
-            "day_key": "أصعدها كمقدارها كنعمتك",
-            "section_code": "aseadha_k_meqdriha",
-            "section_name": "أصعدها كمقدارها كنعمتك",
-            "title": "أصعدها كمقدارها كنعمتك",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "صلوا من أجل هذه القرابين المقدسة الكريمة و تقدماتنا والذين قدموها",
-                "speaker": "الشماس"
-              },
-              {
-                "id": 1,
-                "lang_type": "coptic_arabized",
-                "text": "إبروس إيفئكساستي إيبرتون آجيون تيمون ذورون طوطون كي ثيسيون إيمون كي إبروس فيرون طون.",
-                "speaker": "الشماس"
-              }
-            ],
-            "has_coptic": true
-          }
-        }
-      ]
-    },
-    {
-      "query": "مارمينا",
-      "type": "synaxarium",
-      "limit": 3,
-      "results": [
-        {
-          "source": "synaxarium",
-          "file": "075.json",
-          "label": "السنكسار — اليوم الخامس عشر من شهر هاتور — استشهاد القديس مارمينا العجايبى",
-          "slide": {
-            "id": "global-synaxarium-075",
-            "day_key": "075",
-            "section_code": "synaxarium",
-            "section_name": "السنكسار",
-            "title": "استشهاد القديس مارمينا العجايبى",
-            "intonation": "اليوم الخامس عشر من شهر هاتور",
-            "conclusion": null,
-            "lines": [
-              {
-                "text": "1. استشهاد القديس مارمينا العجايبى",
-                "class": ""
-              },
-              {
-                "text": "في مثل هذا اليوم استشهد القديس",
-                "class": ""
-              },
-              {
-                "text": "مينا الملقب بالآمين المبارك، كان والده اوذكسيوس من أهالي نقيوس وواليا عليها،",
-                "class": ""
-              },
-              {
-                "text": "فحسده أخوه وسعي به عند الملك ، فنقله إلى أفريقيا وولاه عليها ففرح به أهلها لأنه",
-                "class": ""
-              },
-              {
-                "text": "كان رحوما خائفا من الله ،",
-                "class": ""
-              },
-              {
-                "text": "أما أمه إذ لم يكن لها ولد ،",
-                "class": ""
-              },
-              {
-                "text": "وذهبت في أحد الأيام إلى الكنيسة في عيد السيدة البتول والدة الإله الكائنة باتريب",
-                "class": ""
-              },
-              {
-                "text": "، ونظرت الأولاد في الكنيسة بملابسهم النظيفة مع والديهم فأنها تنهدت وبكت أمام",
-                "class": ""
-              },
-              {
-                "text": "صورة السيدة العذراء متوسلة بها إلى ابنها الحبيب إن يرزقها ولدا ، فخرج صوت من",
-                "class": ""
-              },
-              {
-                "text": "الصورة قائلا \"امين\" ، ففرحت بما سمعت وتحققت إن الرب قد استجاب صلاتها ، ولما عادت",
-                "class": ""
-              },
-              {
-                "text": "إلى منزلها وأخبرت زوجها بذلك ، قال له \"فلتكن إرادة الله\" ، وقد رزقهما الله هذا",
-                "class": ""
-              },
-              {
-                "text": "القديس فأسمياه مينا كالصوت الذي سمعته والدته ، ولما نشا علماه الكتابة وهذباه",
-                "class": ""
-              },
-              {
-                "text": "بالآداب المسيحية ، ولما بلغ من العمر إحدى عشرة سنة توفي والده بشيخوخة صالحة ، ثم",
-                "class": ""
-              },
-              {
-                "text": "والدته بعد ثلاث سنوات ، فكرس هذا القديس حياته للصوم والصلاة والسلوك المستقيم ،",
-                "class": ""
-              },
-              {
-                "text": "حتى انه من حب الجميع له ولأبيه ، أقاموه مكان أبيه، ومع هذا فانه لم يتخل عن",
-                "class": ""
-              },
-              {
-                "text": "عبادته ، ولما ارتد دقلديانوس واصدر أوامره بعبادة الأوثان ، واستشهد كثيرون علي",
-                "class": ""
-              },
-              {
-                "text": "اسم السيد المسيح ، ترك هذا القديس ولايته ومضي إلى البرية حيث أقام هناك أياما",
-                "class": ""
-              },
-              {
-                "text": "كثيرة يتعبد لله من كل قلبه ، وذات يوم رأي السماء مفتوحة والشهداء يكللون بأكاليل",
-                "class": ""
-              },
-              {
-                "text": "حسنة، وسمع صوتا يقول \"من تعب علي اسم المسيح ينال هذه الأكاليل\" ، فعاد إلى",
-                "class": ""
-              },
-              {
-                "text": "المدينة التي كان واليا عليها واعترف باسم المسيح ، فلاطفوه أولا لعلمهم بشرف اصله",
-                "class": ""
-              },
-              {
-                "text": "وجنسه ، ووعدوه بعطايا ثمينة ، ثم توعدوه ، وإذ لم ينثن عن رأيه أمر القائد بتعذيبه",
-                "class": ""
-              },
-              {
-                "text": "، ولما عجز عن تحويله عن إيمانه بالمسيح ، أرسله إلى أخيه عساه يتمكن من التأثير",
-                "class": ""
-              },
-              {
-                "text": "عليه ، ولكنه فشل ايضا ، وأخيرا أمر بقطع رأسه بحد السيف وطرح الجسد في النار ،",
-                "class": ""
-              },
-              {
-                "text": "وتذرية رماده في الرياح ، فلبث الجسد فيها ثلاثة ايام وثلاث ليال لم ينله فساد ،",
-                "class": ""
-              },
-              {
-                "text": "فتقدمت أخته وبذلت أموالا كثيرة للجند حتى آخذت الجسد ، ووضعته في فرد ( جوال ) خوص",
-                "class": ""
-              },
-              {
-                "text": "وعزمت علي التوجه إلى الإسكندرية كما أوصاها أخوها ، فركبت ومعها جسد أخيها إحدى",
-                "class": ""
-              },
-              {
-                "text": "المراكب إلى الإسكندرية ، وقد حدث أثناء سيرهم إن طلعت عليهم وحوش بحرية لافتراس",
-                "class": ""
-              },
-              {
-                "text": "ركاب المركب ، ففزعوا وصرخوا ، فصلت آخت القديس إلى الله واستشفعت بأخيها ، وبينما",
-                "class": ""
-              },
-              {
-                "text": "كان الركاب في فزع واضطراب خرجت نار من الجسد إلى وجوه تلك الوحوش ، فغطست لوقتها",
-                "class": ""
-              },
-              {
-                "text": "في الماء ، ولما عادت إلى الظهور ثانية لحقتها النار ايضا ، فغطست ولم تعد بعد ،",
-                "class": ""
-              },
-              {
-                "text": "ولما وصلت المركب إلى مدينة الإسكندرية ، خرج اغلب الشعب مع الاب البطريرك وحملوا",
-                "class": ""
-              },
-              {
-                "text": "الجسد الطاهر بكل إكرام واحترام ، وادخلوه المدينة باحتفال مهيب وأودعوه في الكنيسة",
-                "class": ""
-              },
-              {
-                "text": "بعدما كفنوه بأكفان غالية ، ولما انقضي زمان الاضطهاد ، ظهر ملاك الرب للقديس",
-                "class": ""
-              },
-              {
-                "text": "المكرم البطريرك أثناسيوس الرسولي ، واعلمه بأمر الرب إن يحمل جسد القديس مينا علي",
-                "class": ""
-              },
-              {
-                "text": "جمل ويخرجه من المدينة، ولا يدع أحدا يقوده بل يتبعه من بعيد ، حتى يقف في المكان",
-                "class": ""
-              },
-              {
-                "text": "الذي يريده الرب فساروا وراء الجمل حتى وصلوا إلى مكان يسمي بحيرة بياض بجهة مريوط",
-                "class": ""
-              },
-              {
-                "text": "، وحينئذ سمعوا صوتا يقول “ هذا هو المكان الذي أراد الرب إن يكون فيه جسد حبيبه",
-                "class": ""
-              },
-              {
-                "text": "مينا ، فأنزلوه ووضعوه في تابوت وجعلوه في بستان جميل وجرت منه عجائب كثيرة ،",
-                "class": ""
-              },
-              {
-                "text": "و حدث بعد ذلك إن ثار أهالي الخمس",
-                "class": ""
-              },
-              {
-                "text": "المدن علي البلاد المجاورة للإسكندرية، فتأهب الأهالي للقاء هؤلاء البربر ، واختار",
-                "class": ""
-              },
-              {
-                "text": "الوالي إن يأخذ معه جسد القديس مينا ليكون له منجيا وحصنا منيعا ، أخذه خفية وببركة",
-                "class": ""
-              },
-              {
-                "text": "هذا القديس تغلب علي البربر ، وعاد ظافرا منصورا ، وقد صمم الوالي علي عدم إرجاع",
-                "class": ""
-              },
-              {
-                "text": "جسد القديس إلى مكانه الأصلي وأراد أخذه إلى الإسكندرية ، وفيما هم سائرون مروا في",
-                "class": ""
-              },
-              {
-                "text": "طريقهم علي بحيرة بياض مكانه الأصلي ، فبرك الجمل الحامل له ولم يبرح مكانه رغم",
-                "class": ""
-              },
-              {
-                "text": "الضرب الكثير ، فنقلوه علي جمل ثان فلم يتحرك من مكانه ايضا ، فتحقق إن هذا أمر",
-                "class": ""
-              },
-              {
-                "text": "الرب ، ثم صنع تابوتا من الخشب الذي لا يسوس ووضع فيه التابوت الفضة ووضعه في مكانه",
-                "class": ""
-              },
-              {
-                "text": "، وتبارك منه وسافر إلى مدينته ، ولما أراد الرب إظهار جسده المقدس كان في البرية",
-                "class": ""
-              },
-              {
-                "text": "راعي غنم قد غطس منه يوما ما خروف اجرب في بركة ماء كانت بجانب المكان الذي به جسد",
-                "class": ""
-              },
-              {
-                "text": "القديس ، ثم خرج وتمرغ في تراب ذلك المكان فبرئ في الحال ، فلما عاين الراعي هذه",
-                "class": ""
-              },
-              {
-                "text": "الأعجوبة بهت وصار يأخذ من تراب ذلك المكان ويسكب علي الماء ويلطخ به كل خروف اجرب",
-                "class": ""
-              },
-              {
-                "text": "، أو به عاهة فيبرا في الحال ، وشاع هذا الأمر في كل الأقاليم حتى سمع به ملك",
-                "class": ""
-              },
-              {
-                "text": "القسطنطينية ، وكانت له ابنة وحيدة مصابة بمرض الجذام ، فأرسلها أبوها إلى هناك ،",
-                "class": ""
-              },
-              {
-                "text": "واستعلمت من الراعي عما تفعل ، فأخذت من التراب وبللته بالماء ولطخت جسمها ونامت",
-                "class": ""
-              },
-              {
-                "text": "تلك الليلة في ذلك المكان ، فرأت في نومها القديس مينا وهو يقول لهه \"قومي باكرا",
-                "class": ""
-              },
-              {
-                "text": "واحفري في هذا المكان فتجدي جسدي\" ، ولما استيقظت وجدت نفسها قد شفيت ، ولما حفرت",
-                "class": ""
-              },
-              {
-                "text": "في المكان وجدت الجسد المقدس فأرسلت إلى والدها وأعلمته بالأمر ففرح كثيرا وشكر",
-                "class": ""
-              },
-              {
-                "text": "الله ومجد اسمه ، وأرسل المال والرجال وبني في ذلك الموضع كنيسة ، كرست في اليوم",
-                "class": ""
-              },
-              {
-                "text": "الخامس عشر من شهر بؤونة ،",
-                "class": ""
-              },
-              {
-                "text": "و لما ملك أركاديوس وانوريوس أمرا",
-                "class": ""
-              },
-              {
-                "text": "إن تبني هناك مدينة وكانت الجماهير تتقاطر إلى تلك الكنيسة يتشفعون بالقديس",
-                "class": ""
-              },
-              {
-                "text": "الطوباوي مينا ، وقد شرفه الله بالآيات والعجائب التي كانت تظهر من جسده الطاهر ،",
-                "class": ""
-              },
-              {
-                "text": "ومع دخول العرب مصر اعتدي البعض علي المدينة وتهدمت الكنيسة ولم تبق إلا آثارها ،",
-                "class": ""
-              },
-              {
-                "text": "و عندما ارتقي غبطة البطريرك",
-                "class": ""
-              },
-              {
-                "text": "المتنيح البابا الانبا كيرلس السادس كرسي الكرازة المرقسية ، اهتم بإقامة دير كبير",
-                "class": ""
-              },
-              {
-                "text": "في تلك المنطقة باسم القديس مار مينا ، انفق عليه مبالغ طائلة ، وبالدير كنيستان",
-                "class": ""
-              },
-              {
-                "text": "يزورهما شعب الكرازة المرقسية للتبرك والصلاة ، كما اشتري ايضا مائة فدان وأقام",
-                "class": ""
-              },
-              {
-                "text": "سورا لاحاطتها ، وقد رسم عددا من الأباء الرهبان الذين نالوا قسطا وافرا من الثقافة",
-                "class": ""
-              },
-              {
-                "text": "العلمية والدينية .",
-                "class": ""
-              },
-              {
-                "text": "شفاعة القديس مار مينا ، البابا الانبا كيرلس السادس ، تكون",
-                "class": ""
-              },
-              {
-                "text": "معنا ولربنا المجد دائما ابديا امين .",
-                "class": ""
-              },
-              {
-                "text": "2. نياحة القديس يوحنا الربان",
-                "class": ""
-              },
-              {
-                "text": "تذكار نياحة القديس يوحنا الربان . صلواته تكون معنا ولربنا",
-                "class": ""
-              },
-              {
-                "text": "المجد دائما إبديا امين",
-                "class": ""
-              }
-            ],
-            "has_coptic": false
-          }
-        },
-        {
-          "source": "synaxarium",
-          "file": "206.json",
-          "label": "السنكسار — اليوم السادس والعشرون من شهر برمهات — نياحة القديسة براكسيا العذراء",
-          "slide": {
-            "id": "global-synaxarium-206",
-            "day_key": "206",
-            "section_code": "synaxarium",
-            "section_name": "السنكسار",
-            "title": "نياحة القديسة براكسيا العذراء",
-            "intonation": "اليوم السادس والعشرون من شهر برمهات",
-            "conclusion": null,
-            "lines": [
-              {
-                "text": "1. نياحة القديسة براكسيا العذراء",
-                "class": ""
-              },
-              {
-                "text": "فى مثل هذا اليوم تنيحت القديسة الطوباوية براكسية العذراء وهذه",
-                "class": ""
-              },
-              {
-                "text": "كانت ابنة لوالدين من عظماء مدينة رومية ومن عائلة الملك أنوريوس . وعند نياحة",
-                "class": ""
-              },
-              {
-                "text": "والدها أوصى الملك بها واتفق أن أتت والدتها الى مصر لتحصيل أجرة الأملاك والبساتين",
-                "class": ""
-              },
-              {
-                "text": "التى تركها لها زوجها فأحضرت ابنتها معها وكان عمرها وقتئذ تسع سنين ونزلتا بأحد",
-                "class": ""
-              },
-              {
-                "text": "أديرة العذارى . وكانت راهبات ذلك على غاية النسك والتقشف فلا يأكلن المأكولات",
-                "class": ""
-              },
-              {
-                "text": "الدسمة ولا زيتا ولا فاكهة ، ولا يذقن خمرا ، وينمن على الأرض فأحبت هذه الصبية",
-                "class": ""
-              },
-              {
-                "text": "الدير واستأنست بالخادمة التى فيه . فقالت لها الخادمة : \" عاهدينى أنك لا تتركين",
-                "class": ""
-              },
-              {
-                "text": "هذا الدير \" فعاهدتها على ذلك ولما أنهت والدتها عملها الذي كانت قد أتت لا جله",
-                "class": ""
-              },
-              {
-                "text": "امتنعت ابنتها عن العودة معها قائلة \" أنى قد نذرت نفسي للمسيح ولا حاجة بي الى هذا",
-                "class": ""
-              },
-              {
-                "text": "العالم ، لان عريسى الحقيقي هو السيد المسيح ، . فلما عرفت والدتها ذلك منها وزعت",
-                "class": ""
-              },
-              {
-                "text": "كل مالها على المساكين وأقامت معها في الدير عدة سنين ثم تنيحت بسلام. وسمع أنوريوس",
-                "class": ""
-              },
-              {
-                "text": "هذا الخبر فأرسل يطلبها . فأجابته قائلة بأنها نذرت نفسها للسيد المسيح ولا تقدر أن",
-                "class": ""
-              },
-              {
-                "text": "تخلف نذرها فتعجب الملك من تقواها على صغر سنها وتركها أما هي فسارت سيرة فاضلة",
-                "class": ""
-              },
-              {
-                "text": "وتعبدت تعبدا زائدا فكانت تصوم يومين يومين ثم ثلاثة فأربعة فأسبوعا وفي صوم",
-                "class": ""
-              },
-              {
-                "text": "الأربعين لم تكن تأكل شيئا مطبوخا . فحسدها الشيطان وضربها في رجلها ضربة آلمتها",
-                "class": ""
-              },
-              {
-                "text": "زمانا طويلا إلى أن تحنن الرب عليها وشفاها وقد أنعم الرب عليها بموهبة شفاء المرضى",
-                "class": ""
-              },
-              {
-                "text": ". وكانت محبوبة من الأخوات والآم الرئيسة لطاعتها العظيمة لهن .",
-                "class": ""
-              },
-              {
-                "text": "وفى إحدى الليالي رأت",
-                "class": ""
-              },
-              {
-                "text": "الرئيسة أكاليل معدة . فسألت لمن هذه ؟ فقيل لها : \" لابنتك بركسية \" وهى ستجيء",
-                "class": ""
-              },
-              {
-                "text": "الينا بعد قليل \" وقصت الام الرؤيا علي الأخوات وأوصتهن ألا يعلمن براكسية بها .",
-                "class": ""
-              },
-              {
-                "text": "ولما حانت أيامها لتترك هذا العالم اعترتها حمى بسيطة فاجتمع عندها الام والأخوات",
-                "class": ""
-              },
-              {
-                "text": "والخادمة وطلبن منها أن تذكرهن أمام العرش الإلهي ثم تنيحت بسلام .",
-                "class": ""
-              },
-              {
-                "text": "ثم تنيحت بعدها الخادمة",
-                "class": ""
-              },
-              {
-                "text": "صديقتها وبعدها بقليل مرضت الأم فجمعت الأخوات وقالت لهن \" تدبرن في من تقمنها",
-                "class": ""
-              },
-              {
-                "text": "عليكن لاني ذاهبة إلى الرب \" وفي صباح اليوم التالي افتقدنها فوجدن أنها قد تنيحت .",
-                "class": ""
-              },
-              {
-                "text": "صلا’ الجميع تكون معنا . آمين ..",
-                "class": ""
-              },
-              {
-                "text": "2. نياحة البابا بطرس السادس ال104",
-                "class": ""
-              },
-              {
-                "text": "فى مثل هذا اليوم تعيد الكنيسة تذكار نياحة البابا بطرس السادس",
-                "class": ""
-              },
-              {
-                "text": "البطريرك 104 في سنة 1442 ش ( 2 أبريل سنة 1726 م ) وكان هذا الأب الطوباوى والملاك",
-                "class": ""
-              },
-              {
-                "text": "الروحانى ابنا لأبوين مسيحيين طاهرين من المدينة المحبة لله أسيوط . فربياه أحسن",
-                "class": ""
-              },
-              {
-                "text": "تربية وثقفاه بالعلوم والآداب الكنسية حتى برع فيها . وكان اسمه مرجان ولكنه اشتهر",
-                "class": ""
-              },
-              {
-                "text": "باسم بطرس الاسيوطى فيما بعد",
-                "class": ""
-              },
-              {
-                "text": "وكانت نعمة الله حالة عليه من صغره فلما بلغ أشده زهد العالم",
-                "class": ""
-              },
-              {
-                "text": "وكل ما فيه واشتاق إلى سيرة الرهبنة . فمضى إلى دير القديس العظيم أنطونيوس بالعربة",
-                "class": ""
-              },
-              {
-                "text": "فمكث فيه وترهب ولبس الزي الرهباني وأجهد نفسه في العبادة ولما نجح في الفضيلة",
-                "class": ""
-              },
-              {
-                "text": "والحياة النسكية والطهارة والتواضع اختاره الآباء الرهبان قسا . فأخذوه رغم أرادته",
-                "class": ""
-              },
-              {
-                "text": "وقاموا به إلى مصر ورسم قسا علي دير القديس العظيم أنبا بولا أول السواح . هو وكهنة",
-                "class": ""
-              },
-              {
-                "text": "آخرون من يد البابا يؤنس الطوخي البطريرك ( 103 ) في بيعة السيدة العذراء بحارة",
-                "class": ""
-              },
-              {
-                "text": "الروم فزاد في الفضيلة وشاع ذكره بين الناس",
-                "class": ""
-              },
-              {
-                "text": "ولما تنيح البابا يؤنس المذكور وخلا الكرسى بعده مدة شهرين وستة",
-                "class": ""
-              },
-              {
-                "text": "أيام لبثوا يبحثون عمن يصلح لهذه الرتبة الجليلة فاختاروا بعض الكهنة والرهبان",
-                "class": ""
-              },
-              {
-                "text": "وكتبوا أسماءهم في وريقات وضعوها علي المذبح وأقاموا القداس . وفي ثالث يوم وقعت",
-                "class": ""
-              },
-              {
-                "text": "القرعة على هذا الأب بعد الطلبة والتضرع إلى الله أن يقيم لهم المختار من عنده .",
-                "class": ""
-              },
-              {
-                "text": "فتحققوا بذلك أنه مختار من الله . ورسم بطريركا علي الكرسى المرقسى في يوم الأحد 17",
-                "class": ""
-              },
-              {
-                "text": "مسرى سنة 1434 ش ( 21 أغسطس سنة 1718 م ) في بيعة القديس مرقوريوس أبى سيفين بمصر",
-                "class": ""
-              },
-              {
-                "text": "القديمة وكان فرح عظيم بإقامته . وحضر رسامته الشعب المسيحي وبعض من الإفرنج والروم",
-                "class": ""
-              },
-              {
-                "text": "والأرمن وطائفة من العسكر.",
-                "class": ""
-              },
-              {
-                "text": "ثم بعد ذلك مضى إلى بلاد الوجه البحري وافتقد الكنائس ووصل",
-                "class": ""
-              },
-              {
-                "text": "الإسكندرية لزيارة بيعة مار مرقس الانجيلى لها في 11 برمودة سنة 1438 ش واهتم هناك",
-                "class": ""
-              },
-              {
-                "text": "بإصلاحات معمارية داخل الكنيسة وقبل الرأس المقدسة الطاهرة . ولما أراد الرجوع علم",
-                "class": ""
-              },
-              {
-                "text": "أن جماعة بالإسكندرية تكلموا علي الرأس المقدسة فأخفاها في الدير من ذلك الوقت . ثم",
-                "class": ""
-              },
-              {
-                "text": "قدم قنديلا من الفضة هدية وأسرجه علي قبر البشير . كما أحاطه بحجاب له طاقات تطل",
-                "class": ""
-              },
-              {
-                "text": "علي الداخل ومضى آلي الوجهين البحري والقبلي وفرح به أهل كوره مصر",
-                "class": ""
-              },
-              {
-                "text": "وفى أيام هذا البابا حضر جماعة من الكهنة والشمامسة من قبل",
-                "class": ""
-              },
-              {
-                "text": "سلطان أثيوبيا ومعهم هدايا فاخرة مع مرسوم من الملك يطلب مطرانا فتشاور في الآمر مع",
-                "class": ""
-              },
-              {
-                "text": "المعلم لطف الله أبو يوسف كبير الأراخنة في القاهرة وباقي أراخنة الشعب علي أبينا",
-                "class": ""
-              },
-              {
-                "text": "المكرم خرستوذلو أسقف القدس الشريف فامسكوه ورسموه مطرانا لانه كان خبيرا كاملا",
-                "class": ""
-              },
-              {
-                "text": "ومعلما عالما وحبرا فاضلا فمضوا به فرحين مسرورين . ودعى خرستوذلو الثالث وتولى هذه",
-                "class": ""
-              },
-              {
-                "text": "الابرشية من سنة 1720 م إلى 1742 م ورسم الأنبا اثناسيوس اسقفا علي أورشليم وقد",
-                "class": ""
-              },
-              {
-                "text": "شيدت في مدة رئاسة هذا البابا كنائس كثيرة وكرست بيده المباركة ومن بينها كنيسة دير",
-                "class": ""
-              },
-              {
-                "text": "العدوية علي البحر جهة المعادى التى جددها المعلم مرقورة الشهير بديك أبيض وكنيسة",
-                "class": ""
-              },
-              {
-                "text": "الملاك ميخائيل القبلي بجهة بابلون وكنيسة مارمينا العجايبى بفم الخليج بمصر عمرهما",
-                "class": ""
-              },
-              {
-                "text": "الثرى الشهير والارخن الكبير المعلم لطف الله يوسف من جيبه الخاص . وبسبب هذا",
-                "class": ""
-              },
-              {
-                "text": "التجديد غرمه الوزير أربعين كيسا من المال دفعها له من ماله كما قام هذا المحسن",
-                "class": ""
-              },
-              {
-                "text": "الكريم أثناء نظارته علي دير القديس أنطونيوس ببناء كنيسة آبائنا الرسل وكرسها مع",
-                "class": ""
-              },
-              {
-                "text": "كنيسة أنبا مرقس بالدير المذكور لأنه كان مملوءا غيرة واهتماما بشئون أمته وكنيسته",
-                "class": ""
-              },
-              {
-                "text": "القبطية وقام أيضا بتحمل مصاريف حفلة إقامة تنصيب البطريرك علي نفقته الخاصة",
-                "class": ""
-              },
-              {
-                "text": "وانقضت أياما هذا البابا",
-                "class": ""
-              },
-              {
-                "text": "في هدوء واطمئنان وكان يعمل علي تنفيذ القوانين الكنسية فأبطل الطلاق لآي سبب ومضى",
-                "class": ""
-              },
-              {
-                "text": "لهذا الغرض إلى الوالى ابن ايواز وباحث علماء الإسلام فكتبوا له فتاوى وفرمانا من",
-                "class": ""
-              },
-              {
-                "text": "الوزير بأن عدم الطلاق لا يسرى إلا علي الدين المسيحي دون غيره وانه ليس لأحد أن",
-                "class": ""
-              },
-              {
-                "text": "يعارضه في أحكامه فأمر الكهنة أن لا يعقدوا زواجا إلا علي يده في قلايته بعدما",
-                "class": ""
-              },
-              {
-                "text": "اعترضه رجل ابن قسيس كان طلق امرأته وتزوج غيرها بدون علمه فأمر بإحضاره فيفصل",
-                "class": ""
-              },
-              {
-                "text": "بينهما فأبى ولم يحضر فحرمه هو وزوجته وأبيه القمص فمات هذا الرجل بعد أن تهرأ فمه",
-                "class": ""
-              },
-              {
-                "text": "وذاب لسانه وسقطت أسنانه . أما أباه فاستغفر وأخذ الحل من البابا ومات",
-                "class": ""
-              },
-              {
-                "text": "رعى هذا البابا رعية",
-                "class": ""
-              },
-              {
-                "text": "المسيح رعاية صالحة . ولما أكمل سعيه مرض قليلا وتنيح فى يوم 26 برمهات سنة 1442 ش",
-                "class": ""
-              },
-              {
-                "text": "في الصوم الكبير ووضع جسده في مقبرة الآباء البطاركة ببيعة مرقوريوس أبى سيفين بمصر",
-                "class": ""
-              },
-              {
-                "text": "القديمة . وأقام علي الكرسى مدة 7 سنين و7 أشهر و 11 يوما . وكان عمره ستة وأربعين",
-                "class": ""
-              },
-              {
-                "text": "سنة تقريبا وعاصر السلطان احمد الثالث العثماني وخلا الكرسى بعده تسعة أشهر واحد",
-                "class": ""
-              },
-              {
-                "text": "عشر يوما.",
-                "class": ""
-              },
-              {
-                "text": "وفئ سنة نياحة هذا",
-                "class": ""
-              },
-              {
-                "text": "البابا وقع وباء الطاعون فى البلاد مع قحط شديد وتنيح قسوس كثيرون وأساقفة ووقع",
-                "class": ""
-              },
-              {
-                "text": "الموت علي الناس من الإسكندرية إلى أسوان واضطر الناس إلى ترك الزرع حتى صاروا",
-                "class": ""
-              },
-              {
-                "text": "يدفنون في الحصر من قلة الأكفان . وفي تلك السنة تلفت زراعة القمح في وادي النيل",
-                "class": ""
-              },
-              {
-                "text": "ولم يسد حاجة البلاد ووقع القحط والغلاء . لطف الله بعباده ونفعنا ببركات وصلوات",
-                "class": ""
-              },
-              {
-                "text": "المثلث الرحمة البابا البطريرك بطرس الاسيوطى . ولربنا المجد دائما . آمين",
-                "class": ""
-              }
-            ],
-            "has_coptic": false
-          }
-        },
-        {
-          "source": "synaxarium",
-          "file": "285.json",
-          "label": "السنكسار — اليوم الخامس عشر من شهر بؤونه — تذكار كنيسة مارمينا بمريوط",
-          "slide": {
-            "id": "global-synaxarium-285",
-            "day_key": "285",
-            "section_code": "synaxarium",
-            "section_name": "السنكسار",
-            "title": "تذكار كنيسة مارمينا بمريوط",
-            "intonation": "اليوم الخامس عشر من شهر بؤونه",
-            "conclusion": null,
-            "lines": [
-              {
-                "text": "1. تذكار كنيسة مارمينا بمريوط",
-                "class": ""
-              },
-              {
-                "text": "في مثل هذا اليوم تذكار ظهور جسد القديس الجليل والشهيد العظيم",
-                "class": ""
-              },
-              {
-                "text": "ما رمينا وتكريس كنيسته بمريوط وذلك أنه لما كان جسد هذا القديس مخفي وأراد الرب",
-                "class": ""
-              },
-              {
-                "text": "إظهاره حدث أنه كان في تلك الجهة راعي غنم وفي أحد الأيام غطس خروف أجرب من خرافه",
-                "class": ""
-              },
-              {
-                "text": "في بركة ماء كانت بجانب المكان الذي به جسد القديس ثم خرج من الماء وتمرغ في تراب",
-                "class": ""
-              },
-              {
-                "text": "ذلك المكان فبريء في الحال فلما عاين الراعي هذه الأعجوبة بهت وصار يأخذ تراب ذلك",
-                "class": ""
-              },
-              {
-                "text": "المكان ويسكب عليه من ماء هذه البركة ويلطخ به كل خروف أجرب أو به عاهة فيبرأ في",
-                "class": ""
-              },
-              {
-                "text": "الحال وشاع هذا الآمر في كل الأقاليم حتى سمع به ملك القسطنطينية وكان له ابنة",
-                "class": ""
-              },
-              {
-                "text": "وحيدة مصابة بالبرص فأرسلها أبوها إلى هناك واستعلمت من الراعي عن كيفية التخلص من",
-                "class": ""
-              },
-              {
-                "text": "مرضها فعرفها فأخذت من التراب وبللته بالماء وتوارت ثم لطخت جسمها ونامت تلك الليلة",
-                "class": ""
-              },
-              {
-                "text": "في ذلك المكان فرأت في الحلم القديس مينا وهو يقول لها \" قومي باكرا واحفري في هذا",
-                "class": ""
-              },
-              {
-                "text": "المكان فتجدي جسدي \" واستيقظت من نومها فوجدت نفسها قد شفيت ولما حفرت في المكان",
-                "class": ""
-              },
-              {
-                "text": "وجدت الجسد المقدس فأرسلت إلى والدها وأعلمته بهذا الآمر ففرح كثيرا وشكر الله ومجد",
-                "class": ""
-              },
-              {
-                "text": "اسمه . وأرسل المال والرجال وبني في ذلك الموضع كنيسة كرست في مثل هذا اليوم .",
-                "class": ""
-              },
-              {
-                "text": "ولما تملك أركاديوس وأنوريوس أمرا أن تبني هناك مدينة سميت",
-                "class": ""
-              },
-              {
-                "text": "مريوط وكانت الجماهير تتقاطر إلى تلك الكنيسة يستشفعون بالقديس الطوباوي مار مينا",
-                "class": ""
-              },
-              {
-                "text": "وقد شرفه الله بعمل الآيات والعجائب التي كانت تظهر من جسده الطاهر حتى احتل",
-                "class": ""
-              },
-              {
-                "text": "المسلمون المدينة وهدمت الكنيسة .",
-                "class": ""
-              },
-              {
-                "text": "أما تاريخ حياة هذا القديس فهو مذكور تحت اليوم الخامس عشر من",
-                "class": ""
-              },
-              {
-                "text": "شهر هاتور شفاعته تكون معنا ولربنا المجد دائما . آمين",
-                "class": ""
-              },
-              {
-                "text": "2. استلام رفات مار مرقس بروما",
-                "class": ""
-              },
-              {
-                "text": "في مثل هذ1 اليوم من سنة 1684 للشهداء الأطهار الموافق السبت 22",
-                "class": ""
-              },
-              {
-                "text": "من شهر يونيو سنة 1968 م وفي السنة العاشرة لحبرية البابا كيرلس السادس وهو البابا",
-                "class": ""
-              },
-              {
-                "text": "المائة والسادس عشر في سلسلة باباوات الكرازة المرقسية تسلم الوفد الرسمي الموفد من",
-                "class": ""
-              },
-              {
-                "text": "قبل البابا كيرلس السادس رفات القديس العظيم مار مرقس الرسول كاروز الديار المصرية",
-                "class": ""
-              },
-              {
-                "text": "والبطريرك الأول للكرازة المرقسية من يد البابا بولس السادس بابا روما في القصر",
-                "class": ""
-              },
-              {
-                "text": "البابوي بمدينة الفاتيكان",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "وكان الوفد مؤلفا من عشرة من المطارنة والأساقفة بينهم سبعة من",
-                "class": ""
-              },
-              {
-                "text": "الأقباط وثلاثة من المطارنة الأثيوبيين وثلاثة من الأراخنه . أما المطارنة",
-                "class": ""
-              },
-              {
-                "text": "والأساقفة فهم علي التوالي بحسب أقدمية الرسامة : الأنبا مرقس مطران أبو تيج وطهطا",
-                "class": ""
-              },
-              {
-                "text": "وطما وتوابعها رئيس الوفد ، الأنبا ميخائيل مطران أسيوط وتوابعها والأنبا أنطونيوس",
-                "class": ""
-              },
-              {
-                "text": "مطران سوهاج والمنشاة وتوابعهما ، والأنبا بطرس مطران أخميم وساقلته وتوابعهما",
-                "class": ""
-              },
-              {
-                "text": "والأنبا يوأنس مطران تيجراي وتوابعها بأثيوبيا والأنبا لوكاس مطران أروسي وتوابعها",
-                "class": ""
-              },
-              {
-                "text": "بأثيوبيا والأنبا بطرس مطران جوندار وتوابعها بأثيوبيا والأنبا دوماديوس أسقف",
-                "class": ""
-              },
-              {
-                "text": "الجيزة وتوابعها ، والأنبا غريغوريوس أسقف عام للدراسات اللاهوتية العليا والثقافة",
-                "class": ""
-              },
-              {
-                "text": "القبطية والبحث العلمي والأنبا بولس أسقف حلوان وتوابعها",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "وأما الأراخنه المدنيون بحسب ترتيب الحروف الأبجدية فهم الأستاذ",
-                "class": ""
-              },
-              {
-                "text": "إدوارد ميخائيل الأمين العام للجنة الملية لأوقاف البطريركية والأستاذ فرح إندراوس",
-                "class": ""
-              },
-              {
-                "text": "الأمين العام لهيئة الأوقاف القبطية والأستاذ المستشار فريد الفرعوني وكيل المجلس",
-                "class": ""
-              },
-              {
-                "text": "الملي بالإسكندرية .",
-                "class": ""
-              },
-              {
-                "text": "وقد غادر الوفد البابوي السكندري القاهرة بعد ظهر يوم الخميس 23",
-                "class": ""
-              },
-              {
-                "text": "بؤونة سنة 1684 ش الموافق 20 يونيو سنة 1968 م في طائرة خاصة يرافقه فيها نحو 90 من",
-                "class": ""
-              },
-              {
-                "text": "اراخنه القبط بينهم سبعة من الكهنة",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "وكان في استقبالهم بمطار روما بعض المطارنة والكهنة موفدين من",
-                "class": ""
-              },
-              {
-                "text": "قبل البابا بولس السادس وسفير جمهورية مصر العربية لدي الفاتيكان",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "وتحددت الساعة الثانية عشرة من صباح يوم السبت 15 بؤونة الموافق",
-                "class": ""
-              },
-              {
-                "text": "22 يونيو لمقابلة الوفد البابوي السكندري لبابا روما وتسلم رفات مار مرقس الرسول",
-                "class": ""
-              },
-              {
-                "text": "وقبيل الموعد المحدد بوقت كاف تحرك الركب المؤلف من الوفد البابوي السكندري وأعضاء",
-                "class": ""
-              },
-              {
-                "text": "البعثة الرومانية الكاثوليكية برياسة الكاردينال دوفال كاردينال الجزائر ومعه",
-                "class": ""
-              },
-              {
-                "text": "المطران فيلبرا اندز أمين عام لجنة العمل علي اتحاد المسيحيين والمطران أوليفوتي",
-                "class": ""
-              },
-              {
-                "text": "مطران البندقية ( فينيسيا ) وثلاثة من الكهنة في موكب رسمي وقد أقلتهم سيارات",
-                "class": ""
-              },
-              {
-                "text": "الفاتيكان الفاخرة تتقدمها الدراجات البخارية إلى القصر البابوي بمدينة الفاتيكان",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "وفي الساعة عشرة تماما دخل الوفد البابوي السكندري يتقدمه",
-                "class": ""
-              },
-              {
-                "text": "الأنبا مرقس مطران أبو تبج وطنطا رئيس الوفد يتبعه المطارنة والأساقفة بحسب ترتيب",
-                "class": ""
-              },
-              {
-                "text": "الرسامة ثم الأراخنه ، وكان البابا بولس السادس عند مدخل مكتبه الخاص واقفا يستقبل",
-                "class": ""
-              },
-              {
-                "text": "رئيس وأعضاء الوفد الواحد بعد الأخر ثم جلس علي عرشه وجلس أعضاء الوفد وبدأ البابا",
-                "class": ""
-              },
-              {
-                "text": "بولس السادس يتكلم وهو جالس يحيي الوفد ومشيدا بالبابا كيرلس السادس وبكنيسة",
-                "class": ""
-              },
-              {
-                "text": "الإسكندرية ويهنئ بافتتاح الكاتدرائية المرقسية الجديدة وباستلام رفات مار مرقس",
-                "class": ""
-              },
-              {
-                "text": "الرسول ورد الأنبا مرقس رئيس الوفد بكلمة قصيرة قال فيها أنه يحمل إليه تحيات أخيه",
-                "class": ""
-              },
-              {
-                "text": "بابا الإسكندرية ثم سلمه خطابا من البابا كيرلس السادس يوجه فيه الشكر إليه ويفيده",
-                "class": ""
-              },
-              {
-                "text": "بأسماء أعضاء الوفد الرسمي الذين انتدبهم نيابة عنه لاستلام رفات مار مرقس الرسول",
-                "class": ""
-              },
-              {
-                "text": "ثم نهض البابا بولس ونهض أعضاء الوفد معه وحمل بابا روما ورئيس الوفد السكندري معا",
-                "class": ""
-              },
-              {
-                "text": "الصندوق الحاوي لرفات مار مرقس وسار الكل اثنين اثنين في موكب رسمي وانتقلوا من",
-                "class": ""
-              },
-              {
-                "text": "مكتب البابا إلى قاعة كبيرة كانت قد أعدت لاستقبال الأقباط المرافقين للوفد الرسمي",
-                "class": ""
-              },
-              {
-                "text": "ليشهدوا اللحظة المقدسة السعيدة ووضع صندوق الرفات علي مائدة خاصة ثم تقدم الحبر",
-                "class": ""
-              },
-              {
-                "text": "الروماني وسجد أمام الصندوق وقبله وفعل كذلك الوفد البابوي السكندري وتلاه بقيه",
-                "class": ""
-              },
-              {
-                "text": "أعضاء الوفد وفي أثناء أداء هذه التحية الإكرامية لرفات مار مرقس الرسول كان الكهنة",
-                "class": ""
-              },
-              {
-                "text": "القبط ينشدون الألحان الكنسية المناسبة وقد استحوذت السعادة علي قلوب الجميع مصريين",
-                "class": ""
-              },
-              {
-                "text": "وأجانب ومرت تلك اللحظات رهيبة وسعيدة وكان الموقف كله مثيرا وقد خيم علي القاعة جو",
-                "class": ""
-              },
-              {
-                "text": "عميق من الروحانية والتقوى والقداسة والورع",
-                "class": ""
-              },
-              {
-                "text": "ثم جلس بابا روما علي عرشه وحينئذ نهض الأنبا غريغوريوس وألقي",
-                "class": ""
-              },
-              {
-                "text": "نيابة عن الوفد خطابا باللغة الإنجليزية نقل فيه تحية البابا كيرلس السادس إلى",
-                "class": ""
-              },
-              {
-                "text": "البابا بولس السادس معبرا عن سعادة مسيحيي مصر وأثيوبيا بعودة رفات مار مرقس الرسول",
-                "class": ""
-              },
-              {
-                "text": "بعد أحد عشر قرنا ظل فيها جسد مار مرقس غريبا عن البلد الذي مات فيه شهيدا.",
-                "class": ""
-              },
-              {
-                "text": "ورد بابا روما في خطاب رسمي باللغة الفرنسية كان يقرأه وهو جالس",
-                "class": ""
-              },
-              {
-                "text": "علي عرشه أشاد فيه بتاريخ كنيسة الإسكندرية ونضالها الطويل الرائد في ميدان العقيدة",
-                "class": ""
-              },
-              {
-                "text": "وأشاد أيضا بأبطالها وعلمائها من أمثال أثناسيوس الرسولي وكيرلس عمود الإيمان",
-                "class": ""
-              },
-              {
-                "text": "وبنتينوس واكليمنضس راجيا أن يكون حفل اليوم علامة محبة ورابطة تربط بين كنيسة",
-                "class": ""
-              },
-              {
-                "text": "الإسكندرية وكنيسة روما وطلب البابا الروماني في خطابه إلى رئيس وأعضاء البعثة",
-                "class": ""
-              },
-              {
-                "text": "البابوية الرومانية أن يحملوا تحياته ومحبته وتقديره إلى البابا كيرلس السادس",
-                "class": ""
-              },
-              {
-                "text": "وأكليروس كنيسة الإسكندرية ومصر وشعبها",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "بعد ذلك نهض البابا بولس والأنبا مرقس رئيس الوفد ليتبادلا",
-                "class": ""
-              },
-              {
-                "text": "الهدايا التذكارية فقدم الأنبا مرقس هدايا البابا كيرلس السادس وهي أربع كالآتي",
-                "class": ""
-              },
-              {
-                "text": ":",
-                "class": ""
-              },
-              {
-                "text": "1 –",
-                "class": ""
-              },
-              {
-                "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
-                "class": ""
-              },
-              {
-                "text": "ويحمل كتاب العهد الجديد باللغة القبطية البحيرية مجلد بجلد فاخر بلون بني ممتاز",
-                "class": ""
-              },
-              {
-                "text": "وكتب عليه الإهداء باللغتين القبطية والإنجليزية من البابا كيرلس إلى البابا بولس",
-                "class": ""
-              },
-              {
-                "text": "السادس مع الإشارة إلى تاريخ اليوم وهو السبت 22 يونيو 1968 الموافق 15 بؤونة 1684ش",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "2 –",
-                "class": ""
-              },
-              {
-                "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
-                "class": ""
-              },
-              {
-                "text": "ويشتمل علي قطعة نسيج أثرية ثمينة من القرن الخامس والسادس الميلادي عثر عليها في",
-                "class": ""
-              },
-              {
-                "text": "بلدة الشيخ عبادة بمحافظة المنيا وقد كانت هذه القطعة ضمن محفوظات المعهد العالي",
-                "class": ""
-              },
-              {
-                "text": "للدراسات القبطية بالقاهرة قدمها للبابا كيرلس السادس مساهمة وتعبيرا عن السرور",
-                "class": ""
-              },
-              {
-                "text": "العام بعودة رفات مار مرقس .",
-                "class": ""
-              },
-              {
-                "text": "3 –",
-                "class": ""
-              },
-              {
-                "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
-                "class": ""
-              },
-              {
-                "text": "ويحمل اسطوانات القداس الباسيلي وألحانه كاملة التي أصدرها قسم الموسيقي والألحان",
-                "class": ""
-              },
-              {
-                "text": "بالمعهد العالي للدراسات القبطية .",
-                "class": ""
-              },
-              {
-                "text": "4 -",
-                "class": ""
-              },
-              {
-                "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
-                "class": ""
-              },
-              {
-                "text": "ويحمل سجادة ممتازة طولها متران و30 سنتيمترا من صنع فلاحي قرية الحرانية بمصر تحت",
-                "class": ""
-              },
-              {
-                "text": "أشراف الفنان الدكتور رمسيس ويصا واصف الأستاذ بالمعهد العالي للدراسات القبطية وقد",
-                "class": ""
-              },
-              {
-                "text": "سجل علي هذه السجادة رسوم عدة تمثل قصة يوسف الصديق كاملة .",
-                "class": ""
-              },
-              {
-                "text": "وقد أعجب بابا روما بهذه الهدايا الثمينة كل الإعجاب وشكر بابا",
-                "class": ""
-              },
-              {
-                "text": "الإسكندرية شكرا جزيلا وقال أنه سيحتفظ بهذا كله في الفاتيكان ذخيرة لكل الأجيال .",
-                "class": ""
-              },
-              {
-                "text": "ثم وزع البابا بولس السادس بيده هدية تذكارية لكل أعضاء الوفد البابوي السكندري",
-                "class": ""
-              },
-              {
-                "text": "عبارة عن صليب رسم عليه المسيح مصلوبا ويقف علي جانبي الصليب القديس بطرس الرسل علي",
-                "class": ""
-              },
-              {
-                "text": "يمين المسيح والقديس بولس الرسول علي يساره ومن خلف الصليب نقش اسم بولس السادس",
-                "class": ""
-              },
-              {
-                "text": "الحبر الأعظم . كما أهدي البابا لجميع الكهنة والمرافقين مداليات تذكارية نقشت",
-                "class": ""
-              },
-              {
-                "text": "عليها صورتا مار بطرس ومار بولس الرسولين من جهة وعلي الوجه الآخر نقش صورة بولس",
-                "class": ""
-              },
-              {
-                "text": "السادس الحبر الروماني ثم قدم البابا الروماني للأنبا مرقس رئيس الوفد البابوي",
-                "class": ""
-              },
-              {
-                "text": "السكندري وثيقة رسمية بتاريخ 28 مايو سنة 1968 م تشهد بصحة الرفات وأنها بالحقيقة",
-                "class": ""
-              },
-              {
-                "text": "رفات مار مرقس الرسول وأنها استخرجت من مكانها الأصلي بكل وقار وقد وقع عليها أسقف",
-                "class": ""
-              },
-              {
-                "text": "بورفير حارس ذخيرة الكرسي الرسولي ووكيل عام الفاتيكان وكانت الساعة قد صارت الأولي",
-                "class": ""
-              },
-              {
-                "text": "بعد الظهر وبذلك أنتهي الحفل الرسمي لتسليم رفات القديس مرقس وعاد الوفد إلى فندق",
-                "class": ""
-              },
-              {
-                "text": "ميكل أنجلو ( الملاك ميخائيل ) بروما",
-                "class": ""
-              },
-              {
-                "text": ".",
-                "class": ""
-              },
-              {
-                "text": "بركة مار مرقس الرسول تشمل الجميع ولربنا المجد دائما .",
-                "class": ""
-              }
-            ],
-            "has_coptic": false
-          }
-        }
-      ]
-    },
-    {
-      "query": "قدوس",
-      "type": "all",
-      "limit": 3,
-      "results": [
-        {
-          "source": "liturgy",
-          "file": "ellison emas.json",
-          "label": "قداس — اليسون إيماس",
-          "slide": {
-            "id": "global-liturgy-ellison_emas-part-1",
-            "day_key": "ellison emas",
-            "section_code": "ellison_emas",
-            "section_name": "اليسون إيماس",
-            "title": "اليسون إيماس",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "رحمنا يا الله الأب ضابط الكل",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 1,
-                "lang_type": "coptic_arabized",
-                "text": "إليسون إيماس أوثيؤس أو باتير أو بانطو كراطور",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "أيها الثالوث القدوس ارحمنا",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 3,
-                "lang_type": "coptic_arabized",
-                "text": "بان أجيا إترياس إيليسون إيماس",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 4,
-                "lang_type": "arabic",
-                "text": "أيها الرب إله القوات كن معنا",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 5,
-                "lang_type": "coptic_arabized",
-                "text": "إبشويس إفنوتي إنتي نيجوم شوبي نيمان",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 6,
-                "lang_type": "arabic",
-                "text": "لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 7,
-                "lang_type": "coptic_arabized",
-                "text": "جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إيقيل إيروك.",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 8,
-                "lang_type": "arabic",
-                "text": "إجعلنا مستحقين أن نقول بشكر:",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 9,
-                "lang_type": "coptic_arabized",
-                "text": "آريتين إن أم إبشا إنجوس خين أو شبئهمون جي :",
-                "speaker": "الكاهن"
-              }
-            ],
-            "has_coptic": true
-          }
-        },
-        {
-          "source": "liturgy",
-          "file": "أصعدها كمقدارها كنعمتك.json",
-          "label": "قداس — أصعدها كمقدارها كنعمتك",
-          "slide": {
-            "id": "global-liturgy-aseadha_k_meqdriha-part-2",
-            "day_key": "أصعدها كمقدارها كنعمتك",
-            "section_code": "aseadha_k_meqdriha",
-            "section_name": "أصعدها كمقدارها كنعمتك",
-            "title": "أصعدها كمقدارها كنعمتك",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "أصعدها كمقدارها كنعمتك فرح وجه الأرض ليرو حرثها ولتكثر أثمارها أعدها للزرع والحصاد ودبر حياتنا كما",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 1,
-                "lang_type": "coptic_arabized",
-                "text": "أنيتوى إى إبشوى كاطا نوشى كاطا في إيتى فوك إنئهموت ما إبؤونوف إم إبهو إم إبكاهى مارو ثيخى إنجى نيف إثلوم مارو آشاى إنجى نيف أوطاه. سيف طوطف إى أو إجروج نيم أو أوسخ أووه أريئكو",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "يليق بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و الغريب والضيف ومن أجلنا كلنا نحن الذين نرجوك ونطلب إسمك القدوس لأن أعين",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 3,
-                "lang_type": "coptic_arabized",
-                "text": "نومين إم بين جين أونخ كاطابيتر نوفرى. إزمو إى بى إكلوم إنتى تى رومبى هيتين تيك ميت إخرستوس إثفى نى هيكى إنتى بيك لاؤس إثفى تى شيرا نيم بى أورفانوس نيم بى شيممو نيم بى ريم إنجويلى نيم إثفيتين تيرين خانيئيت إير هيلبيس إيروك أووه إتطبه إم بيكران إثؤواب.",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 4,
-                "lang_type": "arabic",
-                "text": "الكل تترجاك لأنك انت الذي تعطيهم طعامهم في حين حسن إصنع معنا حسب صلاحك يا معطياً طعاماً لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا الكفاف في كل",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 5,
-                "lang_type": "coptic_arabized",
-                "text": "جى نين فال إن أؤون نيفين سى إير هيليبس إيروك جى إنثوك إت تى إنطو إخرى نوؤوخين أوسيو إينانيف. إريئوى نيمان كاطاتيك ميت أغاثوس. فيئيت تى إخرى إن ساركس نيفين. موه إن نينهيت إن راشى نيم أوأو نوف هينا آنون هون إرى إفروشى إنتوتين خين هوب",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 6,
-                "lang_type": "arabic",
-                "text": "شيء كل حين نزداد في كل عمل صالح",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 7,
-                "lang_type": "coptic_arabized",
-                "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون.",
-                "speaker": "الكاهن"
-              }
-            ],
-            "has_coptic": true
-          }
-        },
-        {
-          "source": "liturgy",
-          "file": "اجيوس اجيوس اجيوس - غريغوري.json",
-          "label": "قداس — اجيوس اجيوس اجيوس",
-          "slide": {
-            "id": "global-liturgy-agioas_agioas-part-1",
-            "day_key": "اجيوس اجيوس اجيوس - غريغوري",
-            "section_code": "agioas_agioas",
-            "section_name": "اجيوس اجيوس اجيوس",
-            "title": "اجيوس اجيوس اجيوس",
-            "intonation": null,
-            "conclusion": null,
-            "lines": [
-              {
-                "id": 0,
-                "lang_type": "arabic",
-                "text": "(قدوس)3",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 1,
-                "lang_type": "arabic",
-                "text": "قدوس قدوس أنت أيها الرب وقدوس في كل شيء، وبالأكثر مختار هو نور جوهريتك، وغير موصوفة هي قوة حكمتك وليس شيء من النطق يستطيع أن يحد عمق محبتك للبشر، خلقتني إنساناً كمحب للبشر، ولم تكن أنت محتاجاً إلى عبوديتي بل أنا المحتاج إلى ربوبيتك، من أجل تعطفاتك الجزيلة كونتي إذ لم أكن أقمت السماء لي سقفاً،",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 2,
-                "lang_type": "arabic",
-                "text": "وثبت لي الأرض لأمشي عليها من أجلي ألجمت البحر، من أجلي أظهرت طبيعة الحيوان، أخضعت كل شئ تحت قدمي لم تدعني معوزاً شيئاً من أعمال كرامتك أنت الذي جبلتني ووضعت يدك علي، ورسمت في صورة سلطانك ووضعت في موهبة النطق، وفتحت لي الفردوس لأتنعم وأعطيتني علم معرفتك اظهرت لي شجرة الحياة وعرفتني شوكة الموت. غرس واحد نهيتني ان آكل منه هذا الذي قلت لا تأكل منه وحده فأكلت بإرادتي وتركت عني ناموسك برأيي وتكاسلت عن وصاياك",
-                "speaker": "الكاهن"
-              },
-              {
-                "id": 3,
-                "lang_type": "arabic",
-                "text": "أنا أختطفت لي قضية الموت",
-                "speaker": "الكاهن"
-              }
-            ],
-            "has_coptic": false
-          }
-        }
-      ]
+     "id": 0,
+     "lang_type": "arabic",
+     "text": "قفوا بخوف الله",
+     "speaker": "الشماس"
     }
-  ]
+   ]
+  },
+  {
+   "input": {
+    "speaker": null,
+    "text_ar": [
+     "آمين",
+     null,
+     "هلليلويا"
+    ],
+    "text_ar_co": [
+     "Amyn",
+     "Al-leloya"
+    ],
+    "text_co": []
+   },
+   "output": [
+    {
+     "id": 0,
+     "lang_type": "arabic",
+     "text": "آمين",
+     "speaker": null
+    },
+    {
+     "id": 1,
+     "lang_type": "coptic_arabized",
+     "text": "Amyn",
+     "speaker": null
+    },
+    {
+     "id": 2,
+     "lang_type": "coptic_arabized",
+     "text": "Al-leloya",
+     "speaker": null
+    },
+    {
+     "id": 3,
+     "lang_type": "arabic",
+     "text": "هلليلويا",
+     "speaker": null
+    }
+   ]
+  }
+ ],
+ "coptic_dates": [
+  {
+   "date": "1/1",
+   "format": "day_month",
+   "formatted": "1 توت",
+   "searchLabel": "اليوم الأول من شهر توت"
+  },
+  {
+   "date": "1/1",
+   "format": "verbal",
+   "formatted": "اليوم الأول من شهر توت",
+   "searchLabel": "اليوم الأول من شهر توت"
+  },
+  {
+   "date": "30/10",
+   "format": "verbal",
+   "formatted": "اليوم الثلاثون من شهر بؤونه",
+   "searchLabel": "اليوم الثلاثون من شهر بؤونه"
+  },
+  {
+   "date": "5/13",
+   "format": "short",
+   "formatted": "5 نسئ",
+   "searchLabel": "5 نسئ"
+  },
+  {
+   "date": "17/12",
+   "format": "verbal",
+   "formatted": "اليوم السابع عشر من شهر مسرى",
+   "searchLabel": "اليوم السابع عشر من شهر مسرى"
+  },
+  {
+   "date": "2/1/1740",
+   "format": "full",
+   "formatted": "2 توت 1740",
+   "searchLabel": "اليوم الثاني من شهر توت"
+  }
+ ],
+ "day_words": {
+  "1": "الأول",
+  "2": "الثاني",
+  "3": "الثالث",
+  "4": "الرابع",
+  "5": "الخامس",
+  "6": "السادس",
+  "7": "السابع",
+  "8": "الثامن",
+  "9": "التاسع",
+  "10": "العاشر",
+  "11": "الحادي عشر",
+  "12": "الثاني عشر",
+  "13": "الثالث عشر",
+  "14": "الرابع عشر",
+  "15": "الخامس عشر",
+  "16": "السادس عشر",
+  "17": "السابع عشر",
+  "18": "الثامن عشر",
+  "19": "التاسع عشر",
+  "20": "العشرون",
+  "21": "الحادي والعشرون",
+  "22": "الثاني والعشرون",
+  "23": "الثالث والعشرون",
+  "24": "الرابع والعشرون",
+  "25": "الخامس والعشرون",
+  "26": "السادس والعشرون",
+  "27": "السابع والعشرون",
+  "28": "الثامن والعشرون",
+  "29": "التاسع والعشرون",
+  "30": "الثلاثون",
+  "31": "الحادي والثلاثون"
+ },
+ "month_names": {
+  "1": "توت",
+  "2": "بابه",
+  "3": "هاتور",
+  "4": "كيهك",
+  "5": "طوبه",
+  "6": "أمشير",
+  "7": "برمهات",
+  "8": "برموده",
+  "9": "بشنس",
+  "10": "بؤونه",
+  "11": "إبؤيب",
+  "12": "مسرى",
+  "13": "نسئ"
+ },
+ "calendar": {
+  "2024-02-28": {
+   "copticDay": 21,
+   "copticMonth": 6,
+   "copticYear": 1740
+  },
+  "2024-02-29": {
+   "copticDay": 22,
+   "copticMonth": 6,
+   "copticYear": 1740
+  },
+  "2024-03-01": {
+   "copticDay": 23,
+   "copticMonth": 6,
+   "copticYear": 1740
+  },
+  "2023-09-11": {
+   "copticDay": 1,
+   "copticMonth": 1,
+   "copticYear": 1740
+  },
+  "2023-09-12": {
+   "copticDay": 2,
+   "copticMonth": 1,
+   "copticYear": 1740
+  },
+  "2024-09-10": {
+   "copticDay": 6,
+   "copticMonth": 13,
+   "copticYear": 1740
+  },
+  "2024-09-11": {
+   "copticDay": 1,
+   "copticMonth": 1,
+   "copticYear": 1741
+  },
+  "2025-01-07": {
+   "copticDay": 29,
+   "copticMonth": 4,
+   "copticYear": 1741
+  },
+  "2025-04-20": {
+   "copticDay": 12,
+   "copticMonth": 8,
+   "copticYear": 1741
+  },
+  "2025-05-04": {
+   "copticDay": 26,
+   "copticMonth": 8,
+   "copticYear": 1741
+  },
+  "2026-01-07": {
+   "copticDay": 29,
+   "copticMonth": 4,
+   "copticYear": 1742
+  },
+  "2026-04-12": {
+   "copticDay": 4,
+   "copticMonth": 8,
+   "copticYear": 1742
+  }
+ },
+ "liturgy_configs": [
+  {
+   "season": "annual",
+   "dayName": "الأحد",
+   "config": {
+    "magdan_w_ekraman": "مجدا و اكراما",
+    "aliloia_fay_be": "الليلويا فاي بي",
+    "kean_evran": "رشومات الحمل",
+    "esbatir_agious": [
+     {
+      "file": "اسباتير اجيوس",
+      "label": "اسباتير اجيوس"
+     },
+     {
+      "file": "اسباتير الكبيرة",
+      "label": "اسباتير الكبيرة"
+     }
+    ],
+    "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+    "sotis_amin": "سوتيس امين",
+    "ne_saviv": "ني صافيف",
+    "tahlil_alkhodam": "تحليل الخدام",
+    "te_shory": "تي شوري",
+    "hetaniat": [
+     {
+      "file": "الهيتنيات",
+      "label": "الهيتنيات"
+     },
+     {
+      "file": "الهيتنيات مجمعة",
+      "label": "الهيتنيات مجمعة"
+     }
+    ],
+    "be_ehmot_ghar": "بي اهموت غار الصغير",
+    "pauline": {
+     "type": "lectionary"
+    },
+    "catholic": {
+     "type": "lectionary"
+    },
+    "marad_praxis": "اري باميفي",
+    "praxis": {
+     "type": "lectionary"
+    },
+    "synaxarium": {
+     "type": "lectionary"
+    },
+    "mohaier_abenshoais": "محير ابنشويس",
+    "agyous": "اجيوس",
+    "oshait_al_angeal": "اوشية الانجيل",
+    "maro_etshasf": "مارو اتشاسف",
+    "liturgy_psalm": {
+     "type": "lectionary"
+    },
+    "liturgy_gospel": {
+     "type": "lectionary"
+    },
+    "marad_alangel": "مرد انجيل سنوي",
+    "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+    "osheait_alsalam": "اوشية السلام",
+    "osheait_alabaa": "اوشية الاباء",
+    "osheait_alagtmaat": "اوشية الاجتماعات",
+    "an_sofia": "ان صوفيا",
+    "kanon_al_eman": "قانون الايمان",
+    "into_alsoalh": "الثلاث أواشي الكبار",
+    "salat_alsoalh": [
+     {
+      "file": "يا الله العظيم الابدي",
+      "label": "صلاة الصلح باسيلي"
+     },
+     {
+      "file": "عال فوق كل قوة",
+      "label": "صلاة الصلح اخري"
+     },
+     {
+      "file": "ايها الكائن",
+      "label": "صلاة صلح للابن(القداس الغريغوري)"
+     },
+     {
+      "file": "ايها المسيح الهنا",
+      "label": "صلاة صلح للابن للبطريرك ساويرس"
+     },
+     {
+      "file": "يا رئيس الحياة وملك الدهور",
+      "label": "صلاة صلح للاب للبطريرك ساويرس"
+     },
+     {
+      "file": "يا إله المحبة",
+      "label": "صلاة صلح ليوحنا المثلث الطوبي"
+     }
+    ],
+    "esbasmos_adam": "اسبسمس ادام سنوي",
+    "khatemat_alsoalh": "قبلو بعضكم بعضا",
+    "falnaqif_hasanan": "فلنقف حسنا",
+    "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+    "mostahiq_w_adeel": [
+     {
+      "file": "مستحق و عادل",
+      "label": "باسيلي"
+     },
+     {
+      "file": "محبة الله الآب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 006 - مستحق وعادل",
+      "label": "كيرلسي"
+     },
+     {
+      "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+      "label": "كيرلسي كامل بالترتيب"
+     }
+    ],
+    "alaazy_yakif_amamh": [
+     {
+      "file": "الذي يقف أمامه الملائكة",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أيها الكائن السيد الرب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "أنت الذي يقوم أمامك",
+      "label": "كيرلسي"
+     }
+    ],
+    "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+    "asbasmos_wates": "اسبسمس واطس سنوي",
+    "agioas_agioas": [
+     {
+      "file": "اجيوس اجيوس اجيوس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - غريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - كيرلسي",
+      "label": "كيرلسي"
+     }
+    ],
+    "tagasad_w_tanas": [
+     {
+      "file": "تجسد و تأنس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أتيت إلى الذبح مثل حمل",
+      "label": "غريغوري"
+     }
+    ],
+    "alrshomat": [
+     {
+      "file": "الرشومات",
+      "label": "باسيلي"
+     },
+     {
+      "file": "الرشومات-غريغوري",
+      "label": "غريغوري"
+     }
+    ],
+    "amen_amen_amen": "امين امين امين",
+    "ffima_nahno_aidan": [
+     {
+      "file": "ففيما نحن أيضا نصنع",
+      "label": "باسيلي"
+     },
+     {
+      "file": "فإذا يا سيدنا",
+      "label": "غريغوري"
+     }
+    ],
+    "altalba_alawla": [
+     {
+      "file": "نعم نسألك أيها المسيح",
+      "label": "الطلبة الاولي"
+     },
+     {
+      "file": "لكي يكونا لنا",
+      "label": "كيرلسي"
+     }
+    ],
+    "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+    "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
+    "althlath_awashy_alsoghar": [
+     {
+      "file": "اوشية اهوية السماء",
+      "label": "اهوية السماء"
+     },
+     {
+      "file": "الاواشي الصغار",
+      "label": "الثلاث اواشي معا"
+     }
+    ],
+    "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+    "el_magmaa": [
+     {
+      "file": "المجمع الباسيلي",
+      "label": "باسيلي"
+     },
+     {
+      "file": "المجمع الغريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 012 - مجمع القديسين",
+      "label": "كيرلسي"
+     }
+    ],
+    "marad_alqareouan": "مرد القارئون",
+    "traheam": "تراحيم",
+    "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+    "intro_qisma": [
+     {
+      "file": "مقدمة القسمة باسيلي",
+      "label": "باسيلي"
+     }
+    ],
+    "el_qisma": [
+     {
+      "file": "قسمة للآب سنوي 1",
+      "label": "قسمة للآب سنوي (أيها الرب إلهنا العظيم)"
+     },
+     {
+      "file": "قسمة للآب سنوي 2",
+      "label": "قسمة للآب سنوي (اللهم والد النور)"
+     },
+     {
+      "file": "قسمة للإبن سنوي 1",
+      "label": "قسمة للإبن سنوي (أنت هو كلمة الآب)"
+     },
+     {
+      "file": "قسمة للإبن سنوي 2",
+      "label": "قسمة للإبن سنوي (أيها الكائن الذي كان)"
+     }
+    ],
+    "salat_khodoaa_llab": "صلاة خضوع للاب",
+    "alqodsat_llqediseen": "القدسات للقديسين",
+    "alaatraaf": "الاعتراف"
+   }
+  },
+  {
+   "season": "great_lent",
+   "dayName": "الأحد",
+   "config": {
+    "magdan_w_ekraman": "مجدا و اكراما",
+    "aliloia_fay_be": "الليلويا فاي بي",
+    "kean_evran": "رشومات الحمل",
+    "esbatir_agious": [
+     {
+      "file": "اسباتير اجيوس",
+      "label": "اسباتير اجيوس"
+     },
+     {
+      "file": "اسباتير الكبيرة",
+      "label": "اسباتير الكبيرة"
+     }
+    ],
+    "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+    "sotis_amin": "سوتيس امين",
+    "ne_saviv": "ني صافيف",
+    "naiv_santy": "نيف سنتي",
+    "tahlil_alkhodam": "تحليل الخدام",
+    "te_shory": "تي شوري",
+    "hetaniat": [
+     {
+      "file": "الهيتنيات",
+      "label": "الهيتنيات"
+     },
+     {
+      "file": "الهيتنيات مجمعة",
+      "label": "الهيتنيات مجمعة"
+     }
+    ],
+    "be_ehmot_ghar": "بي اهموت غار الصغير",
+    "pauline": {
+     "type": "lectionary"
+    },
+    "catholic": {
+     "type": "lectionary"
+    },
+    "marad_praxis": "اري باميفي",
+    "praxis": {
+     "type": "lectionary"
+    },
+    "synaxarium": {
+     "type": "lectionary"
+    },
+    "mi_ghalo": "لحن ميغالو",
+    "mohaier_abenshoais": "محير ابنشويس",
+    "agyous": "اجيوس",
+    "oshait_al_angeal": "اوشية الانجيل",
+    "maro_etshasf": "مارو اتشاسف",
+    "liturgy_psalm": {
+     "type": "lectionary"
+    },
+    "liturgy_gospel": {
+     "type": "lectionary"
+    },
+    "marad_alangel": "مرد إنجيل أحاد وسبوت الصوم الكبير",
+    "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+    "osheait_alsalam": "اوشية السلام",
+    "osheait_alabaa": "اوشية الاباء",
+    "osheait_alagtmaat": "اوشية الاجتماعات",
+    "an_sofia": "ان صوفيا",
+    "kanon_al_eman": "قانون الايمان",
+    "into_alsoalh": "الثلاث أواشي الكبار",
+    "salat_alsoalh": [
+     {
+      "file": "يا الله العظيم الابدي",
+      "label": "صلاة الصلح باسيلي"
+     },
+     {
+      "file": "عال فوق كل قوة",
+      "label": "صلاة الصلح اخري"
+     },
+     {
+      "file": "ايها الكائن",
+      "label": "صلاة صلح للابن(القداس الغريغوري)"
+     },
+     {
+      "file": "ايها المسيح الهنا",
+      "label": "صلاة صلح للابن للبطريرك ساويرس"
+     },
+     {
+      "file": "يا رئيس الحياة وملك الدهور",
+      "label": "صلاة صلح للاب للبطريرك ساويرس"
+     },
+     {
+      "file": "يا إله المحبة",
+      "label": "صلاة صلح ليوحنا المثلث الطوبي"
+     }
+    ],
+    "esbasmos_adam": "اسبسمس ادام للصوم الكبير",
+    "khatemat_alsoalh": "قبلو بعضكم بعضا",
+    "falnaqif_hasanan": "فلنقف حسنا",
+    "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+    "mostahiq_w_adeel": [
+     {
+      "file": "مستحق و عادل",
+      "label": "باسيلي"
+     },
+     {
+      "file": "محبة الله الآب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 006 - مستحق وعادل",
+      "label": "كيرلسي"
+     },
+     {
+      "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+      "label": "كيرلسي كامل بالترتيب"
+     }
+    ],
+    "alaazy_yakif_amamh": [
+     {
+      "file": "الذي يقف أمامه الملائكة",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أيها الكائن السيد الرب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "أنت الذي يقوم أمامك",
+      "label": "كيرلسي"
+     }
+    ],
+    "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+    "asbasmos_wates": [
+     {
+      "file": "اسبسمس واطس الصوم الكبير",
+      "label": "اسبسمس واطس"
+     },
+     {
+      "file": "اسبسمس واطس ثانى للصوم الكبير",
+      "label": "اسبسمس واطس ثاني"
+     }
+    ],
+    "agioas_agioas": [
+     {
+      "file": "اجيوس اجيوس اجيوس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - غريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - كيرلسي",
+      "label": "كيرلسي"
+     }
+    ],
+    "tagasad_w_tanas": [
+     {
+      "file": "تجسد و تأنس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أتيت إلى الذبح مثل حمل",
+      "label": "غريغوري"
+     }
+    ],
+    "alrshomat": [
+     {
+      "file": "الرشومات",
+      "label": "باسيلي"
+     },
+     {
+      "file": "الرشومات-غريغوري",
+      "label": "غريغوري"
+     }
+    ],
+    "amen_amen_amen": "امين امين امين",
+    "ffima_nahno_aidan": [
+     {
+      "file": "ففيما نحن أيضا نصنع",
+      "label": "باسيلي"
+     },
+     {
+      "file": "فإذا يا سيدنا",
+      "label": "غريغوري"
+     }
+    ],
+    "altalba_alawla": [
+     {
+      "file": "نعم نسألك أيها المسيح",
+      "label": "الطلبة الاولي"
+     },
+     {
+      "file": "لكي يكونا لنا",
+      "label": "كيرلسي"
+     }
+    ],
+    "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+    "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
+    "althlath_awashy_alsoghar": [
+     {
+      "file": "اوشية اهوية السماء",
+      "label": "اهوية السماء"
+     },
+     {
+      "file": "الاواشي الصغار",
+      "label": "الثلاث اواشي معا"
+     }
+    ],
+    "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+    "el_magmaa": [
+     {
+      "file": "المجمع الباسيلي",
+      "label": "باسيلي"
+     },
+     {
+      "file": "المجمع الغريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 012 - مجمع القديسين",
+      "label": "كيرلسي"
+     }
+    ],
+    "marad_alqareouan": "مرد القارئون",
+    "traheam": "تراحيم",
+    "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+    "intro_qisma": [
+     {
+      "file": "مقدمة القسمة باسيلي",
+      "label": "باسيلي"
+     }
+    ],
+    "el_qisma": [
+     {
+      "file": "قسمة للآب في الصوم الكبير المقدس",
+      "label": "قسمة للآب في الصوم الكبير المقدس"
+     },
+     {
+      "file": "قسمة للإبن في أيام صوم الأربعين المقدس",
+      "label": "قسمة للإبن في أيام صوم الأربعين المقدس"
+     }
+    ],
+    "salat_khodoaa_llab": "صلاة خضوع للاب",
+    "alqodsat_llqediseen": "القدسات للقديسين",
+    "alaatraaf": "الاعتراف"
+   }
+  },
+  {
+   "season": "great_lent",
+   "dayName": "الأربعاء",
+   "config": {
+    "magdan_w_ekraman": "مجدا و اكراما",
+    "aliloia_fay_be": "الليلويا جي افمفئي",
+    "kean_evran": "رشومات الحمل",
+    "esbatir_agious": [
+     {
+      "file": "اسباتير اجيوس",
+      "label": "اسباتير اجيوس"
+     },
+     {
+      "file": "اسباتير الكبيرة",
+      "label": "اسباتير الكبيرة"
+     }
+    ],
+    "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+    "sotis_amin": "سوتيس امين",
+    "ne_saviv": "ني صافيف",
+    "naiv_santy": "نيف سنتي",
+    "tahlil_alkhodam": "تحليل الخدام",
+    "te_shory": "تي شوري",
+    "hetaniat": [
+     {
+      "file": "الهيتنيات",
+      "label": "الهيتنيات"
+     },
+     {
+      "file": "الهيتنيات مجمعة",
+      "label": "الهيتنيات مجمعة"
+     }
+    ],
+    "be_ehmot_ghar": "بي اهموت غار الصغير",
+    "pauline": {
+     "type": "lectionary"
+    },
+    "catholic": {
+     "type": "lectionary"
+    },
+    "marad_praxis": "مرد ابركسيس ايام الصوم",
+    "praxis": {
+     "type": "lectionary"
+    },
+    "synaxarium": {
+     "type": "lectionary"
+    },
+    "mohaier_abenshoais": "محير ابنشويس",
+    "agyous": "اجيوس",
+    "oshait_al_angeal": "اوشية الانجيل",
+    "maro_etshasf": "مارو اتشاسف",
+    "liturgy_psalm": {
+     "type": "lectionary"
+    },
+    "liturgy_gospel": {
+     "type": "lectionary"
+    },
+    "marad_alangel": "مرد انجيل ايام الصوم",
+    "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+    "osheait_alsalam": "اوشية السلام",
+    "osheait_alabaa": "اوشية الاباء",
+    "osheait_alagtmaat": "اوشية الاجتماعات",
+    "an_sofia": "ان صوفيا",
+    "kanon_al_eman": "قانون الايمان",
+    "into_alsoalh": "الثلاث أواشي الكبار",
+    "salat_alsoalh": [
+     {
+      "file": "يا الله العظيم الابدي",
+      "label": "صلاة الصلح باسيلي"
+     },
+     {
+      "file": "عال فوق كل قوة",
+      "label": "صلاة الصلح اخري"
+     },
+     {
+      "file": "ايها الكائن",
+      "label": "صلاة صلح للابن(القداس الغريغوري)"
+     },
+     {
+      "file": "ايها المسيح الهنا",
+      "label": "صلاة صلح للابن للبطريرك ساويرس"
+     },
+     {
+      "file": "يا رئيس الحياة وملك الدهور",
+      "label": "صلاة صلح للاب للبطريرك ساويرس"
+     },
+     {
+      "file": "يا إله المحبة",
+      "label": "صلاة صلح ليوحنا المثلث الطوبي"
+     }
+    ],
+    "esbasmos_adam": "اسبسمس ادام للصوم الكبير",
+    "khatemat_alsoalh": "قبلو بعضكم بعضا",
+    "falnaqif_hasanan": "فلنقف حسنا",
+    "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+    "mostahiq_w_adeel": [
+     {
+      "file": "مستحق و عادل",
+      "label": "باسيلي"
+     },
+     {
+      "file": "محبة الله الآب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 006 - مستحق وعادل",
+      "label": "كيرلسي"
+     },
+     {
+      "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+      "label": "كيرلسي كامل بالترتيب"
+     }
+    ],
+    "alaazy_yakif_amamh": [
+     {
+      "file": "الذي يقف أمامه الملائكة",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أيها الكائن السيد الرب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "أنت الذي يقوم أمامك",
+      "label": "كيرلسي"
+     }
+    ],
+    "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+    "asbasmos_wates": [
+     {
+      "file": "اسبسمس واطس الصوم الكبير",
+      "label": "اسبسمس واطس"
+     },
+     {
+      "file": "اسبسمس واطس ثانى للصوم الكبير",
+      "label": "اسبسمس واطس ثاني"
+     }
+    ],
+    "agioas_agioas": [
+     {
+      "file": "اجيوس اجيوس اجيوس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - غريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - كيرلسي",
+      "label": "كيرلسي"
+     }
+    ],
+    "tagasad_w_tanas": [
+     {
+      "file": "تجسد و تأنس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أتيت إلى الذبح مثل حمل",
+      "label": "غريغوري"
+     }
+    ],
+    "alrshomat": [
+     {
+      "file": "الرشومات",
+      "label": "باسيلي"
+     },
+     {
+      "file": "الرشومات-غريغوري",
+      "label": "غريغوري"
+     }
+    ],
+    "amen_amen_amen": "امين امين امين",
+    "ffima_nahno_aidan": [
+     {
+      "file": "ففيما نحن أيضا نصنع",
+      "label": "باسيلي"
+     },
+     {
+      "file": "فإذا يا سيدنا",
+      "label": "غريغوري"
+     }
+    ],
+    "altalba_alawla": [
+     {
+      "file": "نعم نسألك أيها المسيح",
+      "label": "الطلبة الاولي"
+     },
+     {
+      "file": "لكي يكونا لنا",
+      "label": "كيرلسي"
+     }
+    ],
+    "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+    "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
+    "althlath_awashy_alsoghar": [
+     {
+      "file": "اوشية اهوية السماء",
+      "label": "اهوية السماء"
+     },
+     {
+      "file": "الاواشي الصغار",
+      "label": "الثلاث اواشي معا"
+     }
+    ],
+    "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+    "el_magmaa": [
+     {
+      "file": "المجمع الباسيلي",
+      "label": "باسيلي"
+     },
+     {
+      "file": "المجمع الغريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 012 - مجمع القديسين",
+      "label": "كيرلسي"
+     }
+    ],
+    "marad_alqareouan": "مرد القارئون",
+    "traheam": "تراحيم",
+    "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+    "intro_qisma": [
+     {
+      "file": "مقدمة القسمة باسيلي",
+      "label": "باسيلي"
+     }
+    ],
+    "el_qisma": [
+     {
+      "file": "قسمة للآب في الصوم الكبير المقدس",
+      "label": "قسمة للآب في الصوم الكبير المقدس"
+     },
+     {
+      "file": "قسمة للإبن في أيام صوم الأربعين المقدس",
+      "label": "قسمة للإبن في أيام صوم الأربعين المقدس"
+     }
+    ],
+    "salat_khodoaa_llab": "صلاة خضوع للاب",
+    "alqodsat_llqediseen": "القدسات للقديسين",
+    "alaatraaf": "الاعتراف"
+   }
+  },
+  {
+   "season": "pentecost",
+   "dayName": "الأحد",
+   "config": {
+    "magdan_w_ekraman": "مجدا و اكراما",
+    "aliloia_fay_be": "الليلويا فاي بي",
+    "kean_evran": "رشومات الحمل",
+    "esbatir_agious": [
+     {
+      "file": "اسباتير اجيوس",
+      "label": "اسباتير اجيوس"
+     },
+     {
+      "file": "اسباتير الكبيرة",
+      "label": "اسباتير الكبيرة"
+     }
+    ],
+    "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+    "sotis_amin": "سوتيس امين",
+    "ne_saviv": "ني صافيف",
+    "tahlil_alkhodam": "تحليل الخدام",
+    "te_shory": "تي شوري",
+    "hetaniat": [
+     {
+      "file": "الهيتنيات",
+      "label": "الهيتنيات"
+     },
+     {
+      "file": "الهيتنيات مجمعة",
+      "label": "الهيتنيات مجمعة"
+     }
+    ],
+    "be_ehmot_ghar": "بي اهموت غار الصغير",
+    "pauline": {
+     "type": "lectionary"
+    },
+    "catholic": {
+     "type": "lectionary"
+    },
+    "marad_praxis": "شيري تيف انسطاسيس",
+    "praxis": {
+     "type": "lectionary"
+    },
+    "katany_khoros": "كاطاني خوروس",
+    "oanem_nay": "اونيم ناي",
+    "yakol_alsefof": "يا كل الصفوف",
+    "ekhristos_alfabira": "اخرسيتوس الكبيرة",
+    "ekhristos_alsaghira": "اخرسيتوس الصغيرة",
+    "toan_sina": "طون سينا",
+    "toalisos": "طوليثوس",
+    "tain_anastasin": "تين اناسطاسين",
+    "bikhristos_aftonf": "بخريستوس افطونف",
+    "mohaier_batshoais": "محير باتشويس",
+    "agyous": "اجيوس",
+    "oshait_al_angeal": "اوشية الانجيل",
+    "maro_etshasf": "مارو اتشاسف",
+    "marad_almazmor": "مرد المزمور",
+    "liturgy_psalm": {
+     "type": "lectionary"
+    },
+    "liturgy_gospel": {
+     "type": "lectionary"
+    },
+    "marad_alangel": "مرد انجيل الخماسين",
+    "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+    "osheait_alsalam": "اوشية السلام",
+    "osheait_alabaa": "اوشية الاباء",
+    "osheait_alagtmaat": "اوشية الاجتماعات",
+    "an_sofia": "ان صوفيا",
+    "kanon_al_eman": "قانون الايمان",
+    "into_alsoalh": "الثلاث أواشي الكبار",
+    "salat_alsoalh": [
+     {
+      "file": "يا الله العظيم الابدي",
+      "label": "صلاة الصلح باسيلي"
+     },
+     {
+      "file": "عال فوق كل قوة",
+      "label": "صلاة الصلح اخري"
+     },
+     {
+      "file": "ايها الكائن",
+      "label": "صلاة صلح للابن(القداس الغريغوري)"
+     },
+     {
+      "file": "ايها المسيح الهنا",
+      "label": "صلاة صلح للابن للبطريرك ساويرس"
+     },
+     {
+      "file": "يا رئيس الحياة وملك الدهور",
+      "label": "صلاة صلح للاب للبطريرك ساويرس"
+     },
+     {
+      "file": "يا إله المحبة",
+      "label": "صلاة صلح ليوحنا المثلث الطوبي"
+     }
+    ],
+    "esbasmos_adam": [
+     {
+      "file": "بخريستوس بينوتي",
+      "label": "اسبسمس ادام"
+     },
+     {
+      "file": "مارين هوس",
+      "label": "اسبسمس ادام الثاني"
+     },
+     {
+      "file": "ابينشويس ايسوس",
+      "label": "اسبسمس ادام الثالث"
+     }
+    ],
+    "khatemat_alsoalh": "قبلو بعضكم بعضا",
+    "falnaqif_hasanan": "فلنقف حسنا",
+    "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+    "mostahiq_w_adeel": [
+     {
+      "file": "مستحق و عادل",
+      "label": "باسيلي"
+     },
+     {
+      "file": "محبة الله الآب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 006 - مستحق وعادل",
+      "label": "كيرلسي"
+     },
+     {
+      "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+      "label": "كيرلسي كامل بالترتيب"
+     }
+    ],
+    "alaazy_yakif_amamh": [
+     {
+      "file": "الذي يقف أمامه الملائكة",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أيها الكائن السيد الرب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "أنت الذي يقوم أمامك",
+      "label": "كيرلسي"
+     }
+    ],
+    "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+    "asbasmos_wates": "ليبون افكاف",
+    "agioas_agioas": [
+     {
+      "file": "اجيوس اجيوس اجيوس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - غريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - كيرلسي",
+      "label": "كيرلسي"
+     }
+    ],
+    "tagasad_w_tanas": [
+     {
+      "file": "تجسد و تأنس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أتيت إلى الذبح مثل حمل",
+      "label": "غريغوري"
+     }
+    ],
+    "alrshomat": [
+     {
+      "file": "الرشومات",
+      "label": "باسيلي"
+     },
+     {
+      "file": "الرشومات-غريغوري",
+      "label": "غريغوري"
+     }
+    ],
+    "amen_amen_amen": "امين امين امين",
+    "ffima_nahno_aidan": [
+     {
+      "file": "ففيما نحن أيضا نصنع",
+      "label": "باسيلي"
+     },
+     {
+      "file": "فإذا يا سيدنا",
+      "label": "غريغوري"
+     }
+    ],
+    "altalba_alawla": [
+     {
+      "file": "نعم نسألك أيها المسيح",
+      "label": "الطلبة الاولي"
+     },
+     {
+      "file": "لكي يكونا لنا",
+      "label": "كيرلسي"
+     }
+    ],
+    "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+    "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
+    "althlath_awashy_alsoghar": [
+     {
+      "file": "اوشية اهوية السماء",
+      "label": "اهوية السماء"
+     },
+     {
+      "file": "الاواشي الصغار",
+      "label": "الثلاث اواشي معا"
+     }
+    ],
+    "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+    "el_magmaa": [
+     {
+      "file": "المجمع الباسيلي",
+      "label": "باسيلي"
+     },
+     {
+      "file": "المجمع الغريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 012 - مجمع القديسين",
+      "label": "كيرلسي"
+     }
+    ],
+    "marad_alqareouan": "مرد القارئون",
+    "traheam": "تراحيم",
+    "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+    "intro_qisma": [
+     {
+      "file": "مقدمة القسمة باسيلي",
+      "label": "باسيلي"
+     }
+    ],
+    "el_qisma": [
+     {
+      "file": "قسمة القيامة",
+      "label": "قسمة القيامة"
+     },
+     {
+      "file": "قسمة الخماسين",
+      "label": "قسمة الخماسين"
+     }
+    ],
+    "salat_khodoaa_llab": "صلاة خضوع للاب",
+    "alqodsat_llqediseen": "القدسات للقديسين",
+    "alaatraaf": "الاعتراف"
+   }
+  },
+  {
+   "season": "nativity_fast",
+   "dayName": "الثلاثاء",
+   "config": {
+    "magdan_w_ekraman": "مجدا و اكراما",
+    "aliloia_fay_be": "الليلويا جي افمفئي",
+    "kean_evran": "رشومات الحمل",
+    "esbatir_agious": [
+     {
+      "file": "اسباتير اجيوس",
+      "label": "اسباتير اجيوس"
+     },
+     {
+      "file": "اسباتير الكبيرة",
+      "label": "اسباتير الكبيرة"
+     }
+    ],
+    "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+    "sotis_amin": "سوتيس امين",
+    "ne_saviv": "ني صافيف",
+    "tahlil_alkhodam": "تحليل الخدام",
+    "te_shory": "تي شوري",
+    "hetaniat": [
+     {
+      "file": "الهيتنيات",
+      "label": "الهيتنيات"
+     },
+     {
+      "file": "الهيتنيات مجمعة",
+      "label": "الهيتنيات مجمعة"
+     }
+    ],
+    "be_ehmot_ghar": "بي اهموت غار الصغير",
+    "pauline": {
+     "type": "lectionary"
+    },
+    "catholic": {
+     "type": "lectionary"
+    },
+    "marad_praxis": "اري باميفي",
+    "praxis": {
+     "type": "lectionary"
+    },
+    "synaxarium": {
+     "type": "lectionary"
+    },
+    "mohaier_abenshoais": "محير ابنشويس",
+    "agyous": "اجيوس",
+    "oshait_al_angeal": "اوشية الانجيل",
+    "maro_etshasf": "مارو اتشاسف",
+    "liturgy_psalm": {
+     "type": "lectionary"
+    },
+    "liturgy_gospel": {
+     "type": "lectionary"
+    },
+    "marad_alangel": "مرد انجيل سنوي",
+    "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+    "osheait_alsalam": "اوشية السلام",
+    "osheait_alabaa": "اوشية الاباء",
+    "osheait_alagtmaat": "اوشية الاجتماعات",
+    "an_sofia": "ان صوفيا",
+    "kanon_al_eman": "قانون الايمان",
+    "into_alsoalh": "الثلاث أواشي الكبار",
+    "salat_alsoalh": [
+     {
+      "file": "يا الله العظيم الابدي",
+      "label": "صلاة الصلح باسيلي"
+     },
+     {
+      "file": "عال فوق كل قوة",
+      "label": "صلاة الصلح اخري"
+     },
+     {
+      "file": "ايها الكائن",
+      "label": "صلاة صلح للابن(القداس الغريغوري)"
+     },
+     {
+      "file": "ايها المسيح الهنا",
+      "label": "صلاة صلح للابن للبطريرك ساويرس"
+     },
+     {
+      "file": "يا رئيس الحياة وملك الدهور",
+      "label": "صلاة صلح للاب للبطريرك ساويرس"
+     },
+     {
+      "file": "يا إله المحبة",
+      "label": "صلاة صلح ليوحنا المثلث الطوبي"
+     }
+    ],
+    "esbasmos_adam": "اسبسمس ادام سنوي",
+    "khatemat_alsoalh": "قبلو بعضكم بعضا",
+    "falnaqif_hasanan": "فلنقف حسنا",
+    "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+    "mostahiq_w_adeel": [
+     {
+      "file": "مستحق و عادل",
+      "label": "باسيلي"
+     },
+     {
+      "file": "محبة الله الآب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 006 - مستحق وعادل",
+      "label": "كيرلسي"
+     },
+     {
+      "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+      "label": "كيرلسي كامل بالترتيب"
+     }
+    ],
+    "alaazy_yakif_amamh": [
+     {
+      "file": "الذي يقف أمامه الملائكة",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أيها الكائن السيد الرب",
+      "label": "غريغوري"
+     },
+     {
+      "file": "أنت الذي يقوم أمامك",
+      "label": "كيرلسي"
+     }
+    ],
+    "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+    "asbasmos_wates": "اسبسمس واطس سنوي",
+    "agioas_agioas": [
+     {
+      "file": "اجيوس اجيوس اجيوس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - غريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "اجيوس اجيوس اجيوس - كيرلسي",
+      "label": "كيرلسي"
+     }
+    ],
+    "tagasad_w_tanas": [
+     {
+      "file": "تجسد و تأنس",
+      "label": "باسيلي"
+     },
+     {
+      "file": "أتيت إلى الذبح مثل حمل",
+      "label": "غريغوري"
+     }
+    ],
+    "alrshomat": [
+     {
+      "file": "الرشومات",
+      "label": "باسيلي"
+     },
+     {
+      "file": "الرشومات-غريغوري",
+      "label": "غريغوري"
+     }
+    ],
+    "amen_amen_amen": "امين امين امين",
+    "ffima_nahno_aidan": [
+     {
+      "file": "ففيما نحن أيضا نصنع",
+      "label": "باسيلي"
+     },
+     {
+      "file": "فإذا يا سيدنا",
+      "label": "غريغوري"
+     }
+    ],
+    "altalba_alawla": [
+     {
+      "file": "نعم نسألك أيها المسيح",
+      "label": "الطلبة الاولي"
+     },
+     {
+      "file": "لكي يكونا لنا",
+      "label": "كيرلسي"
+     }
+    ],
+    "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+    "erhamna_thoma_erhamna": "ارحمنا ثم اررحمنا",
+    "althlath_awashy_alsoghar": [
+     {
+      "file": "اوشية اهوية السماء",
+      "label": "اهوية السماء"
+     },
+     {
+      "file": "الاواشي الصغار",
+      "label": "الثلاث اواشي معا"
+     }
+    ],
+    "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+    "el_magmaa": [
+     {
+      "file": "المجمع الباسيلي",
+      "label": "باسيلي"
+     },
+     {
+      "file": "المجمع الغريغوري",
+      "label": "غريغوري"
+     },
+     {
+      "file": "كيرلسي 012 - مجمع القديسين",
+      "label": "كيرلسي"
+     }
+    ],
+    "marad_alqareouan": "مرد القارئون",
+    "traheam": "تراحيم",
+    "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+    "intro_qisma": [
+     {
+      "file": "مقدمة القسمة باسيلي",
+      "label": "باسيلي"
+     }
+    ],
+    "el_qisma": [
+     {
+      "file": "قسمة للآب سنوي 1",
+      "label": "قسمة للآب سنوي (أيها الرب إلهنا العظيم)"
+     },
+     {
+      "file": "قسمة للآب سنوي 2",
+      "label": "قسمة للآب سنوي (اللهم والد النور)"
+     },
+     {
+      "file": "قسمة للإبن سنوي 1",
+      "label": "قسمة للإبن سنوي (أنت هو كلمة الآب)"
+     },
+     {
+      "file": "قسمة للإبن سنوي 2",
+      "label": "قسمة للإبن سنوي (أيها الكائن الذي كان)"
+     }
+    ],
+    "salat_khodoaa_llab": "صلاة خضوع للاب",
+    "alqodsat_llqediseen": "القدسات للقديسين",
+    "alaatraaf": "الاعتراف"
+   }
+  }
+ ],
+ "search_queries": [
+  {
+   "query": "راعي",
+   "type": "lectionary",
+   "limit": 3,
+   "results": [
+    {
+     "source": "lectionary",
+     "file": "001.json",
+     "label": "قطمارس — 1 توت — من مزامير أبينا داود النبي (مز 23)",
+     "slide": {
+      "id": "global-lectionary-001-vespers_psalm-1",
+      "day_key": "001",
+      "section_code": "vespers_psalm",
+      "section_name": "من مزامير أبينا داود النبي (مز 23)",
+      "title": "من مزامير أبينا داود النبي (مز 23)",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
+        "speaker": null
+       },
+       {
+        "id": 1,
+        "lang_type": "arabic",
+        "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
+        "speaker": null
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
+        "speaker": null
+       },
+       {
+        "id": 3,
+        "lang_type": "arabic",
+        "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
+        "speaker": null
+       }
+      ],
+      "has_coptic": false
+     }
+    },
+    {
+     "source": "lectionary",
+     "file": "001.json",
+     "label": "قطمارس — 1 توت — انجيل عشية",
+     "slide": {
+      "id": "global-lectionary-001-vespers_gospel-1",
+      "day_key": "001",
+      "section_code": "vespers_gospel",
+      "section_name": "انجيل عشية",
+      "title": "انجيل عشية",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
+        "speaker": null
+       },
+       {
+        "id": 1,
+        "lang_type": "arabic",
+        "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
+        "speaker": null
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
+        "speaker": null
+       },
+       {
+        "id": 3,
+        "lang_type": "arabic",
+        "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
+        "speaker": null
+       }
+      ],
+      "has_coptic": false
+     }
+    },
+    {
+     "source": "lectionary",
+     "file": "001.json",
+     "label": "قطمارس — 1 توت — مزمور باكر",
+     "slide": {
+      "id": "global-lectionary-001-matins_psalm-1",
+      "day_key": "001",
+      "section_code": "matins_psalm",
+      "section_name": "مزمور باكر",
+      "title": "مزمور باكر",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "الرَّبُّ رَاعِيَّ فَلاَ يُعْوِزُنِي شَيْءٌ.",
+        "speaker": null
+       },
+       {
+        "id": 1,
+        "lang_type": "arabic",
+        "text": "فِي مَرَاعٍ خُضْرٍ يُرْبِضُنِي. إِلَى مِيَاهِ الرَّاحَةِ يُورِدُنِي.",
+        "speaker": null
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "يَرُدُّ نَفْسِي. يَهْدِينِي إِلَى سُبُلِ الْبِرِّ مِنْ أَجْلِ اسْمِهِ.",
+        "speaker": null
+       },
+       {
+        "id": 3,
+        "lang_type": "arabic",
+        "text": "أَيْضًا إِذَا سِرْتُ فِي وَادِي ظِلِّ الْمَوْتِ لاَ أَخَافُ شَرًّا، لأَنَّكَ أَنْتَ مَعِي.",
+        "speaker": null
+       }
+      ],
+      "has_coptic": false
+     }
+    }
+   ]
+  },
+  {
+   "query": "صل",
+   "type": "liturgy",
+   "limit": 3,
+   "results": [
+    {
+     "source": "liturgy",
+     "file": "أتيت إلى الذبح مثل حمل.json",
+     "label": "قداس — أتيت إلى الذبح مثل حمل",
+     "slide": {
+      "id": "global-liturgy-atait_ela_alzabh-part-1",
+      "day_key": "أتيت إلى الذبح مثل حمل",
+      "section_code": "atait_ela_alzabh",
+      "section_name": "أتيت إلى الذبح مثل حمل",
+      "title": "أتيت إلى الذبح مثل حمل",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "أتيت إلى الذبح مثل حمل حتى إلى الصليب أظهرت",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 1,
+        "lang_type": "coptic_arabized",
+        "text": "آكئي إى إبخوخيل إفريتي إن أو إيسو أو شا إى إخري إى أو إستافروس آكئوأونه إيفول",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "عظم إهتمامك بي قتلت خطيئتي بقبرك. أصعدت باكورتي إلى السماء. أظهرت لي إعلان مجيئك هذا الذي تأتي فيه لتدين الأحياء والأموات. وتعطي كل واحد كأعماله.",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 3,
+        "lang_type": "coptic_arabized",
+        "text": "إنتيك نيشتي إمميت فاي روؤوش خاروي آكخوتيب إمبا نوفي خين بيك إمهاف. آك أولى إنتا أبارشي إى إبشوى إى إتفي أب أوأونه ني إيفول إن إتباروسيا إنتي بيك جينئي. ثاى إيت أكينو إنخيتس إيتهياب إى أني إيتئونخ نيم نيئثموؤوت. أووه إيتي إمبي أواى بي أواطي كاطا نيف إهفيئوي.",
+        "speaker": "الكاهن"
+       }
+      ],
+      "has_coptic": true
+     }
+    },
+    {
+     "source": "liturgy",
+     "file": "أصعدها كمقدارها كنعمتك.json",
+     "label": "قداس — أصعدها كمقدارها كنعمتك",
+     "slide": {
+      "id": "global-liturgy-aseadha_k_meqdriha-part-2",
+      "day_key": "أصعدها كمقدارها كنعمتك",
+      "section_code": "aseadha_k_meqdriha",
+      "section_name": "أصعدها كمقدارها كنعمتك",
+      "title": "أصعدها كمقدارها كنعمتك",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "أصعدها كمقدارها كنعمتك فرح وجه الأرض ليرو حرثها ولتكثر أثمارها أعدها للزرع والحصاد ودبر حياتنا كما",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 1,
+        "lang_type": "coptic_arabized",
+        "text": "أنيتوى إى إبشوى كاطا نوشى كاطا في إيتى فوك إنئهموت ما إبؤونوف إم إبهو إم إبكاهى مارو ثيخى إنجى نيف إثلوم مارو آشاى إنجى نيف أوطاه. سيف طوطف إى أو إجروج نيم أو أوسخ أووه أريئكو",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "يليق بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و الغريب والضيف ومن أجلنا كلنا نحن الذين نرجوك ونطلب إسمك القدوس لأن أعين",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 3,
+        "lang_type": "coptic_arabized",
+        "text": "نومين إم بين جين أونخ كاطابيتر نوفرى. إزمو إى بى إكلوم إنتى تى رومبى هيتين تيك ميت إخرستوس إثفى نى هيكى إنتى بيك لاؤس إثفى تى شيرا نيم بى أورفانوس نيم بى شيممو نيم بى ريم إنجويلى نيم إثفيتين تيرين خانيئيت إير هيلبيس إيروك أووه إتطبه إم بيكران إثؤواب.",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 4,
+        "lang_type": "arabic",
+        "text": "الكل تترجاك لأنك انت الذي تعطيهم طعامهم في حين حسن إصنع معنا حسب صلاحك يا معطياً طعاماً لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا الكفاف في كل",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 5,
+        "lang_type": "coptic_arabized",
+        "text": "جى نين فال إن أؤون نيفين سى إير هيليبس إيروك جى إنثوك إت تى إنطو إخرى نوؤوخين أوسيو إينانيف. إريئوى نيمان كاطاتيك ميت أغاثوس. فيئيت تى إخرى إن ساركس نيفين. موه إن نينهيت إن راشى نيم أوأو نوف هينا آنون هون إرى إفروشى إنتوتين خين هوب",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 6,
+        "lang_type": "arabic",
+        "text": "شيء كل حين نزداد في كل عمل صالح",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 7,
+        "lang_type": "coptic_arabized",
+        "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون.",
+        "speaker": "الكاهن"
+       }
+      ],
+      "has_coptic": true
+     }
+    },
+    {
+     "source": "liturgy",
+     "file": "أصعدها كمقدارها كنعمتك.json",
+     "label": "قداس — أصعدها كمقدارها كنعمتك",
+     "slide": {
+      "id": "global-liturgy-aseadha_k_meqdriha-part-5",
+      "day_key": "أصعدها كمقدارها كنعمتك",
+      "section_code": "aseadha_k_meqdriha",
+      "section_name": "أصعدها كمقدارها كنعمتك",
+      "title": "أصعدها كمقدارها كنعمتك",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "صلوا من أجل هذه القرابين المقدسة الكريمة و تقدماتنا والذين قدموها",
+        "speaker": "الشماس"
+       },
+       {
+        "id": 1,
+        "lang_type": "coptic_arabized",
+        "text": "إبروس إيفئكساستي إيبرتون آجيون تيمون ذورون طوطون كي ثيسيون إيمون كي إبروس فيرون طون.",
+        "speaker": "الشماس"
+       }
+      ],
+      "has_coptic": true
+     }
+    }
+   ]
+  },
+  {
+   "query": "مارمينا",
+   "type": "synaxarium",
+   "limit": 3,
+   "results": [
+    {
+     "source": "synaxarium",
+     "file": "075.json",
+     "label": "السنكسار — اليوم الخامس عشر من شهر هاتور — استشهاد القديس مارمينا العجايبى",
+     "slide": {
+      "id": "global-synaxarium-075",
+      "day_key": "075",
+      "section_code": "synaxarium",
+      "section_name": "السنكسار",
+      "title": "استشهاد القديس مارمينا العجايبى",
+      "intonation": "اليوم الخامس عشر من شهر هاتور",
+      "conclusion": null,
+      "lines": [
+       {
+        "text": "1. استشهاد القديس مارمينا العجايبى",
+        "class": ""
+       },
+       {
+        "text": "في مثل هذا اليوم استشهد القديس",
+        "class": ""
+       },
+       {
+        "text": "مينا الملقب بالآمين المبارك، كان والده اوذكسيوس من أهالي نقيوس وواليا عليها،",
+        "class": ""
+       },
+       {
+        "text": "فحسده أخوه وسعي به عند الملك ، فنقله إلى أفريقيا وولاه عليها ففرح به أهلها لأنه",
+        "class": ""
+       },
+       {
+        "text": "كان رحوما خائفا من الله ،",
+        "class": ""
+       },
+       {
+        "text": "أما أمه إذ لم يكن لها ولد ،",
+        "class": ""
+       },
+       {
+        "text": "وذهبت في أحد الأيام إلى الكنيسة في عيد السيدة البتول والدة الإله الكائنة باتريب",
+        "class": ""
+       },
+       {
+        "text": "، ونظرت الأولاد في الكنيسة بملابسهم النظيفة مع والديهم فأنها تنهدت وبكت أمام",
+        "class": ""
+       },
+       {
+        "text": "صورة السيدة العذراء متوسلة بها إلى ابنها الحبيب إن يرزقها ولدا ، فخرج صوت من",
+        "class": ""
+       },
+       {
+        "text": "الصورة قائلا \"امين\" ، ففرحت بما سمعت وتحققت إن الرب قد استجاب صلاتها ، ولما عادت",
+        "class": ""
+       },
+       {
+        "text": "إلى منزلها وأخبرت زوجها بذلك ، قال له \"فلتكن إرادة الله\" ، وقد رزقهما الله هذا",
+        "class": ""
+       },
+       {
+        "text": "القديس فأسمياه مينا كالصوت الذي سمعته والدته ، ولما نشا علماه الكتابة وهذباه",
+        "class": ""
+       },
+       {
+        "text": "بالآداب المسيحية ، ولما بلغ من العمر إحدى عشرة سنة توفي والده بشيخوخة صالحة ، ثم",
+        "class": ""
+       },
+       {
+        "text": "والدته بعد ثلاث سنوات ، فكرس هذا القديس حياته للصوم والصلاة والسلوك المستقيم ،",
+        "class": ""
+       },
+       {
+        "text": "حتى انه من حب الجميع له ولأبيه ، أقاموه مكان أبيه، ومع هذا فانه لم يتخل عن",
+        "class": ""
+       },
+       {
+        "text": "عبادته ، ولما ارتد دقلديانوس واصدر أوامره بعبادة الأوثان ، واستشهد كثيرون علي",
+        "class": ""
+       },
+       {
+        "text": "اسم السيد المسيح ، ترك هذا القديس ولايته ومضي إلى البرية حيث أقام هناك أياما",
+        "class": ""
+       },
+       {
+        "text": "كثيرة يتعبد لله من كل قلبه ، وذات يوم رأي السماء مفتوحة والشهداء يكللون بأكاليل",
+        "class": ""
+       },
+       {
+        "text": "حسنة، وسمع صوتا يقول \"من تعب علي اسم المسيح ينال هذه الأكاليل\" ، فعاد إلى",
+        "class": ""
+       },
+       {
+        "text": "المدينة التي كان واليا عليها واعترف باسم المسيح ، فلاطفوه أولا لعلمهم بشرف اصله",
+        "class": ""
+       },
+       {
+        "text": "وجنسه ، ووعدوه بعطايا ثمينة ، ثم توعدوه ، وإذ لم ينثن عن رأيه أمر القائد بتعذيبه",
+        "class": ""
+       },
+       {
+        "text": "، ولما عجز عن تحويله عن إيمانه بالمسيح ، أرسله إلى أخيه عساه يتمكن من التأثير",
+        "class": ""
+       },
+       {
+        "text": "عليه ، ولكنه فشل ايضا ، وأخيرا أمر بقطع رأسه بحد السيف وطرح الجسد في النار ،",
+        "class": ""
+       },
+       {
+        "text": "وتذرية رماده في الرياح ، فلبث الجسد فيها ثلاثة ايام وثلاث ليال لم ينله فساد ،",
+        "class": ""
+       },
+       {
+        "text": "فتقدمت أخته وبذلت أموالا كثيرة للجند حتى آخذت الجسد ، ووضعته في فرد ( جوال ) خوص",
+        "class": ""
+       },
+       {
+        "text": "وعزمت علي التوجه إلى الإسكندرية كما أوصاها أخوها ، فركبت ومعها جسد أخيها إحدى",
+        "class": ""
+       },
+       {
+        "text": "المراكب إلى الإسكندرية ، وقد حدث أثناء سيرهم إن طلعت عليهم وحوش بحرية لافتراس",
+        "class": ""
+       },
+       {
+        "text": "ركاب المركب ، ففزعوا وصرخوا ، فصلت آخت القديس إلى الله واستشفعت بأخيها ، وبينما",
+        "class": ""
+       },
+       {
+        "text": "كان الركاب في فزع واضطراب خرجت نار من الجسد إلى وجوه تلك الوحوش ، فغطست لوقتها",
+        "class": ""
+       },
+       {
+        "text": "في الماء ، ولما عادت إلى الظهور ثانية لحقتها النار ايضا ، فغطست ولم تعد بعد ،",
+        "class": ""
+       },
+       {
+        "text": "ولما وصلت المركب إلى مدينة الإسكندرية ، خرج اغلب الشعب مع الاب البطريرك وحملوا",
+        "class": ""
+       },
+       {
+        "text": "الجسد الطاهر بكل إكرام واحترام ، وادخلوه المدينة باحتفال مهيب وأودعوه في الكنيسة",
+        "class": ""
+       },
+       {
+        "text": "بعدما كفنوه بأكفان غالية ، ولما انقضي زمان الاضطهاد ، ظهر ملاك الرب للقديس",
+        "class": ""
+       },
+       {
+        "text": "المكرم البطريرك أثناسيوس الرسولي ، واعلمه بأمر الرب إن يحمل جسد القديس مينا علي",
+        "class": ""
+       },
+       {
+        "text": "جمل ويخرجه من المدينة، ولا يدع أحدا يقوده بل يتبعه من بعيد ، حتى يقف في المكان",
+        "class": ""
+       },
+       {
+        "text": "الذي يريده الرب فساروا وراء الجمل حتى وصلوا إلى مكان يسمي بحيرة بياض بجهة مريوط",
+        "class": ""
+       },
+       {
+        "text": "، وحينئذ سمعوا صوتا يقول “ هذا هو المكان الذي أراد الرب إن يكون فيه جسد حبيبه",
+        "class": ""
+       },
+       {
+        "text": "مينا ، فأنزلوه ووضعوه في تابوت وجعلوه في بستان جميل وجرت منه عجائب كثيرة ،",
+        "class": ""
+       },
+       {
+        "text": "و حدث بعد ذلك إن ثار أهالي الخمس",
+        "class": ""
+       },
+       {
+        "text": "المدن علي البلاد المجاورة للإسكندرية، فتأهب الأهالي للقاء هؤلاء البربر ، واختار",
+        "class": ""
+       },
+       {
+        "text": "الوالي إن يأخذ معه جسد القديس مينا ليكون له منجيا وحصنا منيعا ، أخذه خفية وببركة",
+        "class": ""
+       },
+       {
+        "text": "هذا القديس تغلب علي البربر ، وعاد ظافرا منصورا ، وقد صمم الوالي علي عدم إرجاع",
+        "class": ""
+       },
+       {
+        "text": "جسد القديس إلى مكانه الأصلي وأراد أخذه إلى الإسكندرية ، وفيما هم سائرون مروا في",
+        "class": ""
+       },
+       {
+        "text": "طريقهم علي بحيرة بياض مكانه الأصلي ، فبرك الجمل الحامل له ولم يبرح مكانه رغم",
+        "class": ""
+       },
+       {
+        "text": "الضرب الكثير ، فنقلوه علي جمل ثان فلم يتحرك من مكانه ايضا ، فتحقق إن هذا أمر",
+        "class": ""
+       },
+       {
+        "text": "الرب ، ثم صنع تابوتا من الخشب الذي لا يسوس ووضع فيه التابوت الفضة ووضعه في مكانه",
+        "class": ""
+       },
+       {
+        "text": "، وتبارك منه وسافر إلى مدينته ، ولما أراد الرب إظهار جسده المقدس كان في البرية",
+        "class": ""
+       },
+       {
+        "text": "راعي غنم قد غطس منه يوما ما خروف اجرب في بركة ماء كانت بجانب المكان الذي به جسد",
+        "class": ""
+       },
+       {
+        "text": "القديس ، ثم خرج وتمرغ في تراب ذلك المكان فبرئ في الحال ، فلما عاين الراعي هذه",
+        "class": ""
+       },
+       {
+        "text": "الأعجوبة بهت وصار يأخذ من تراب ذلك المكان ويسكب علي الماء ويلطخ به كل خروف اجرب",
+        "class": ""
+       },
+       {
+        "text": "، أو به عاهة فيبرا في الحال ، وشاع هذا الأمر في كل الأقاليم حتى سمع به ملك",
+        "class": ""
+       },
+       {
+        "text": "القسطنطينية ، وكانت له ابنة وحيدة مصابة بمرض الجذام ، فأرسلها أبوها إلى هناك ،",
+        "class": ""
+       },
+       {
+        "text": "واستعلمت من الراعي عما تفعل ، فأخذت من التراب وبللته بالماء ولطخت جسمها ونامت",
+        "class": ""
+       },
+       {
+        "text": "تلك الليلة في ذلك المكان ، فرأت في نومها القديس مينا وهو يقول لهه \"قومي باكرا",
+        "class": ""
+       },
+       {
+        "text": "واحفري في هذا المكان فتجدي جسدي\" ، ولما استيقظت وجدت نفسها قد شفيت ، ولما حفرت",
+        "class": ""
+       },
+       {
+        "text": "في المكان وجدت الجسد المقدس فأرسلت إلى والدها وأعلمته بالأمر ففرح كثيرا وشكر",
+        "class": ""
+       },
+       {
+        "text": "الله ومجد اسمه ، وأرسل المال والرجال وبني في ذلك الموضع كنيسة ، كرست في اليوم",
+        "class": ""
+       },
+       {
+        "text": "الخامس عشر من شهر بؤونة ،",
+        "class": ""
+       },
+       {
+        "text": "و لما ملك أركاديوس وانوريوس أمرا",
+        "class": ""
+       },
+       {
+        "text": "إن تبني هناك مدينة وكانت الجماهير تتقاطر إلى تلك الكنيسة يتشفعون بالقديس",
+        "class": ""
+       },
+       {
+        "text": "الطوباوي مينا ، وقد شرفه الله بالآيات والعجائب التي كانت تظهر من جسده الطاهر ،",
+        "class": ""
+       },
+       {
+        "text": "ومع دخول العرب مصر اعتدي البعض علي المدينة وتهدمت الكنيسة ولم تبق إلا آثارها ،",
+        "class": ""
+       },
+       {
+        "text": "و عندما ارتقي غبطة البطريرك",
+        "class": ""
+       },
+       {
+        "text": "المتنيح البابا الانبا كيرلس السادس كرسي الكرازة المرقسية ، اهتم بإقامة دير كبير",
+        "class": ""
+       },
+       {
+        "text": "في تلك المنطقة باسم القديس مار مينا ، انفق عليه مبالغ طائلة ، وبالدير كنيستان",
+        "class": ""
+       },
+       {
+        "text": "يزورهما شعب الكرازة المرقسية للتبرك والصلاة ، كما اشتري ايضا مائة فدان وأقام",
+        "class": ""
+       },
+       {
+        "text": "سورا لاحاطتها ، وقد رسم عددا من الأباء الرهبان الذين نالوا قسطا وافرا من الثقافة",
+        "class": ""
+       },
+       {
+        "text": "العلمية والدينية .",
+        "class": ""
+       },
+       {
+        "text": "شفاعة القديس مار مينا ، البابا الانبا كيرلس السادس ، تكون",
+        "class": ""
+       },
+       {
+        "text": "معنا ولربنا المجد دائما ابديا امين .",
+        "class": ""
+       },
+       {
+        "text": "2. نياحة القديس يوحنا الربان",
+        "class": ""
+       },
+       {
+        "text": "تذكار نياحة القديس يوحنا الربان . صلواته تكون معنا ولربنا",
+        "class": ""
+       },
+       {
+        "text": "المجد دائما إبديا امين",
+        "class": ""
+       }
+      ],
+      "has_coptic": false
+     }
+    },
+    {
+     "source": "synaxarium",
+     "file": "206.json",
+     "label": "السنكسار — اليوم السادس والعشرون من شهر برمهات — نياحة القديسة براكسيا العذراء",
+     "slide": {
+      "id": "global-synaxarium-206",
+      "day_key": "206",
+      "section_code": "synaxarium",
+      "section_name": "السنكسار",
+      "title": "نياحة القديسة براكسيا العذراء",
+      "intonation": "اليوم السادس والعشرون من شهر برمهات",
+      "conclusion": null,
+      "lines": [
+       {
+        "text": "1. نياحة القديسة براكسيا العذراء",
+        "class": ""
+       },
+       {
+        "text": "فى مثل هذا اليوم تنيحت القديسة الطوباوية براكسية العذراء وهذه",
+        "class": ""
+       },
+       {
+        "text": "كانت ابنة لوالدين من عظماء مدينة رومية ومن عائلة الملك أنوريوس . وعند نياحة",
+        "class": ""
+       },
+       {
+        "text": "والدها أوصى الملك بها واتفق أن أتت والدتها الى مصر لتحصيل أجرة الأملاك والبساتين",
+        "class": ""
+       },
+       {
+        "text": "التى تركها لها زوجها فأحضرت ابنتها معها وكان عمرها وقتئذ تسع سنين ونزلتا بأحد",
+        "class": ""
+       },
+       {
+        "text": "أديرة العذارى . وكانت راهبات ذلك على غاية النسك والتقشف فلا يأكلن المأكولات",
+        "class": ""
+       },
+       {
+        "text": "الدسمة ولا زيتا ولا فاكهة ، ولا يذقن خمرا ، وينمن على الأرض فأحبت هذه الصبية",
+        "class": ""
+       },
+       {
+        "text": "الدير واستأنست بالخادمة التى فيه . فقالت لها الخادمة : \" عاهدينى أنك لا تتركين",
+        "class": ""
+       },
+       {
+        "text": "هذا الدير \" فعاهدتها على ذلك ولما أنهت والدتها عملها الذي كانت قد أتت لا جله",
+        "class": ""
+       },
+       {
+        "text": "امتنعت ابنتها عن العودة معها قائلة \" أنى قد نذرت نفسي للمسيح ولا حاجة بي الى هذا",
+        "class": ""
+       },
+       {
+        "text": "العالم ، لان عريسى الحقيقي هو السيد المسيح ، . فلما عرفت والدتها ذلك منها وزعت",
+        "class": ""
+       },
+       {
+        "text": "كل مالها على المساكين وأقامت معها في الدير عدة سنين ثم تنيحت بسلام. وسمع أنوريوس",
+        "class": ""
+       },
+       {
+        "text": "هذا الخبر فأرسل يطلبها . فأجابته قائلة بأنها نذرت نفسها للسيد المسيح ولا تقدر أن",
+        "class": ""
+       },
+       {
+        "text": "تخلف نذرها فتعجب الملك من تقواها على صغر سنها وتركها أما هي فسارت سيرة فاضلة",
+        "class": ""
+       },
+       {
+        "text": "وتعبدت تعبدا زائدا فكانت تصوم يومين يومين ثم ثلاثة فأربعة فأسبوعا وفي صوم",
+        "class": ""
+       },
+       {
+        "text": "الأربعين لم تكن تأكل شيئا مطبوخا . فحسدها الشيطان وضربها في رجلها ضربة آلمتها",
+        "class": ""
+       },
+       {
+        "text": "زمانا طويلا إلى أن تحنن الرب عليها وشفاها وقد أنعم الرب عليها بموهبة شفاء المرضى",
+        "class": ""
+       },
+       {
+        "text": ". وكانت محبوبة من الأخوات والآم الرئيسة لطاعتها العظيمة لهن .",
+        "class": ""
+       },
+       {
+        "text": "وفى إحدى الليالي رأت",
+        "class": ""
+       },
+       {
+        "text": "الرئيسة أكاليل معدة . فسألت لمن هذه ؟ فقيل لها : \" لابنتك بركسية \" وهى ستجيء",
+        "class": ""
+       },
+       {
+        "text": "الينا بعد قليل \" وقصت الام الرؤيا علي الأخوات وأوصتهن ألا يعلمن براكسية بها .",
+        "class": ""
+       },
+       {
+        "text": "ولما حانت أيامها لتترك هذا العالم اعترتها حمى بسيطة فاجتمع عندها الام والأخوات",
+        "class": ""
+       },
+       {
+        "text": "والخادمة وطلبن منها أن تذكرهن أمام العرش الإلهي ثم تنيحت بسلام .",
+        "class": ""
+       },
+       {
+        "text": "ثم تنيحت بعدها الخادمة",
+        "class": ""
+       },
+       {
+        "text": "صديقتها وبعدها بقليل مرضت الأم فجمعت الأخوات وقالت لهن \" تدبرن في من تقمنها",
+        "class": ""
+       },
+       {
+        "text": "عليكن لاني ذاهبة إلى الرب \" وفي صباح اليوم التالي افتقدنها فوجدن أنها قد تنيحت .",
+        "class": ""
+       },
+       {
+        "text": "صلا’ الجميع تكون معنا . آمين ..",
+        "class": ""
+       },
+       {
+        "text": "2. نياحة البابا بطرس السادس ال104",
+        "class": ""
+       },
+       {
+        "text": "فى مثل هذا اليوم تعيد الكنيسة تذكار نياحة البابا بطرس السادس",
+        "class": ""
+       },
+       {
+        "text": "البطريرك 104 في سنة 1442 ش ( 2 أبريل سنة 1726 م ) وكان هذا الأب الطوباوى والملاك",
+        "class": ""
+       },
+       {
+        "text": "الروحانى ابنا لأبوين مسيحيين طاهرين من المدينة المحبة لله أسيوط . فربياه أحسن",
+        "class": ""
+       },
+       {
+        "text": "تربية وثقفاه بالعلوم والآداب الكنسية حتى برع فيها . وكان اسمه مرجان ولكنه اشتهر",
+        "class": ""
+       },
+       {
+        "text": "باسم بطرس الاسيوطى فيما بعد",
+        "class": ""
+       },
+       {
+        "text": "وكانت نعمة الله حالة عليه من صغره فلما بلغ أشده زهد العالم",
+        "class": ""
+       },
+       {
+        "text": "وكل ما فيه واشتاق إلى سيرة الرهبنة . فمضى إلى دير القديس العظيم أنطونيوس بالعربة",
+        "class": ""
+       },
+       {
+        "text": "فمكث فيه وترهب ولبس الزي الرهباني وأجهد نفسه في العبادة ولما نجح في الفضيلة",
+        "class": ""
+       },
+       {
+        "text": "والحياة النسكية والطهارة والتواضع اختاره الآباء الرهبان قسا . فأخذوه رغم أرادته",
+        "class": ""
+       },
+       {
+        "text": "وقاموا به إلى مصر ورسم قسا علي دير القديس العظيم أنبا بولا أول السواح . هو وكهنة",
+        "class": ""
+       },
+       {
+        "text": "آخرون من يد البابا يؤنس الطوخي البطريرك ( 103 ) في بيعة السيدة العذراء بحارة",
+        "class": ""
+       },
+       {
+        "text": "الروم فزاد في الفضيلة وشاع ذكره بين الناس",
+        "class": ""
+       },
+       {
+        "text": "ولما تنيح البابا يؤنس المذكور وخلا الكرسى بعده مدة شهرين وستة",
+        "class": ""
+       },
+       {
+        "text": "أيام لبثوا يبحثون عمن يصلح لهذه الرتبة الجليلة فاختاروا بعض الكهنة والرهبان",
+        "class": ""
+       },
+       {
+        "text": "وكتبوا أسماءهم في وريقات وضعوها علي المذبح وأقاموا القداس . وفي ثالث يوم وقعت",
+        "class": ""
+       },
+       {
+        "text": "القرعة على هذا الأب بعد الطلبة والتضرع إلى الله أن يقيم لهم المختار من عنده .",
+        "class": ""
+       },
+       {
+        "text": "فتحققوا بذلك أنه مختار من الله . ورسم بطريركا علي الكرسى المرقسى في يوم الأحد 17",
+        "class": ""
+       },
+       {
+        "text": "مسرى سنة 1434 ش ( 21 أغسطس سنة 1718 م ) في بيعة القديس مرقوريوس أبى سيفين بمصر",
+        "class": ""
+       },
+       {
+        "text": "القديمة وكان فرح عظيم بإقامته . وحضر رسامته الشعب المسيحي وبعض من الإفرنج والروم",
+        "class": ""
+       },
+       {
+        "text": "والأرمن وطائفة من العسكر.",
+        "class": ""
+       },
+       {
+        "text": "ثم بعد ذلك مضى إلى بلاد الوجه البحري وافتقد الكنائس ووصل",
+        "class": ""
+       },
+       {
+        "text": "الإسكندرية لزيارة بيعة مار مرقس الانجيلى لها في 11 برمودة سنة 1438 ش واهتم هناك",
+        "class": ""
+       },
+       {
+        "text": "بإصلاحات معمارية داخل الكنيسة وقبل الرأس المقدسة الطاهرة . ولما أراد الرجوع علم",
+        "class": ""
+       },
+       {
+        "text": "أن جماعة بالإسكندرية تكلموا علي الرأس المقدسة فأخفاها في الدير من ذلك الوقت . ثم",
+        "class": ""
+       },
+       {
+        "text": "قدم قنديلا من الفضة هدية وأسرجه علي قبر البشير . كما أحاطه بحجاب له طاقات تطل",
+        "class": ""
+       },
+       {
+        "text": "علي الداخل ومضى آلي الوجهين البحري والقبلي وفرح به أهل كوره مصر",
+        "class": ""
+       },
+       {
+        "text": "وفى أيام هذا البابا حضر جماعة من الكهنة والشمامسة من قبل",
+        "class": ""
+       },
+       {
+        "text": "سلطان أثيوبيا ومعهم هدايا فاخرة مع مرسوم من الملك يطلب مطرانا فتشاور في الآمر مع",
+        "class": ""
+       },
+       {
+        "text": "المعلم لطف الله أبو يوسف كبير الأراخنة في القاهرة وباقي أراخنة الشعب علي أبينا",
+        "class": ""
+       },
+       {
+        "text": "المكرم خرستوذلو أسقف القدس الشريف فامسكوه ورسموه مطرانا لانه كان خبيرا كاملا",
+        "class": ""
+       },
+       {
+        "text": "ومعلما عالما وحبرا فاضلا فمضوا به فرحين مسرورين . ودعى خرستوذلو الثالث وتولى هذه",
+        "class": ""
+       },
+       {
+        "text": "الابرشية من سنة 1720 م إلى 1742 م ورسم الأنبا اثناسيوس اسقفا علي أورشليم وقد",
+        "class": ""
+       },
+       {
+        "text": "شيدت في مدة رئاسة هذا البابا كنائس كثيرة وكرست بيده المباركة ومن بينها كنيسة دير",
+        "class": ""
+       },
+       {
+        "text": "العدوية علي البحر جهة المعادى التى جددها المعلم مرقورة الشهير بديك أبيض وكنيسة",
+        "class": ""
+       },
+       {
+        "text": "الملاك ميخائيل القبلي بجهة بابلون وكنيسة مارمينا العجايبى بفم الخليج بمصر عمرهما",
+        "class": ""
+       },
+       {
+        "text": "الثرى الشهير والارخن الكبير المعلم لطف الله يوسف من جيبه الخاص . وبسبب هذا",
+        "class": ""
+       },
+       {
+        "text": "التجديد غرمه الوزير أربعين كيسا من المال دفعها له من ماله كما قام هذا المحسن",
+        "class": ""
+       },
+       {
+        "text": "الكريم أثناء نظارته علي دير القديس أنطونيوس ببناء كنيسة آبائنا الرسل وكرسها مع",
+        "class": ""
+       },
+       {
+        "text": "كنيسة أنبا مرقس بالدير المذكور لأنه كان مملوءا غيرة واهتماما بشئون أمته وكنيسته",
+        "class": ""
+       },
+       {
+        "text": "القبطية وقام أيضا بتحمل مصاريف حفلة إقامة تنصيب البطريرك علي نفقته الخاصة",
+        "class": ""
+       },
+       {
+        "text": "وانقضت أياما هذا البابا",
+        "class": ""
+       },
+       {
+        "text": "في هدوء واطمئنان وكان يعمل علي تنفيذ القوانين الكنسية فأبطل الطلاق لآي سبب ومضى",
+        "class": ""
+       },
+       {
+        "text": "لهذا الغرض إلى الوالى ابن ايواز وباحث علماء الإسلام فكتبوا له فتاوى وفرمانا من",
+        "class": ""
+       },
+       {
+        "text": "الوزير بأن عدم الطلاق لا يسرى إلا علي الدين المسيحي دون غيره وانه ليس لأحد أن",
+        "class": ""
+       },
+       {
+        "text": "يعارضه في أحكامه فأمر الكهنة أن لا يعقدوا زواجا إلا علي يده في قلايته بعدما",
+        "class": ""
+       },
+       {
+        "text": "اعترضه رجل ابن قسيس كان طلق امرأته وتزوج غيرها بدون علمه فأمر بإحضاره فيفصل",
+        "class": ""
+       },
+       {
+        "text": "بينهما فأبى ولم يحضر فحرمه هو وزوجته وأبيه القمص فمات هذا الرجل بعد أن تهرأ فمه",
+        "class": ""
+       },
+       {
+        "text": "وذاب لسانه وسقطت أسنانه . أما أباه فاستغفر وأخذ الحل من البابا ومات",
+        "class": ""
+       },
+       {
+        "text": "رعى هذا البابا رعية",
+        "class": ""
+       },
+       {
+        "text": "المسيح رعاية صالحة . ولما أكمل سعيه مرض قليلا وتنيح فى يوم 26 برمهات سنة 1442 ش",
+        "class": ""
+       },
+       {
+        "text": "في الصوم الكبير ووضع جسده في مقبرة الآباء البطاركة ببيعة مرقوريوس أبى سيفين بمصر",
+        "class": ""
+       },
+       {
+        "text": "القديمة . وأقام علي الكرسى مدة 7 سنين و7 أشهر و 11 يوما . وكان عمره ستة وأربعين",
+        "class": ""
+       },
+       {
+        "text": "سنة تقريبا وعاصر السلطان احمد الثالث العثماني وخلا الكرسى بعده تسعة أشهر واحد",
+        "class": ""
+       },
+       {
+        "text": "عشر يوما.",
+        "class": ""
+       },
+       {
+        "text": "وفئ سنة نياحة هذا",
+        "class": ""
+       },
+       {
+        "text": "البابا وقع وباء الطاعون فى البلاد مع قحط شديد وتنيح قسوس كثيرون وأساقفة ووقع",
+        "class": ""
+       },
+       {
+        "text": "الموت علي الناس من الإسكندرية إلى أسوان واضطر الناس إلى ترك الزرع حتى صاروا",
+        "class": ""
+       },
+       {
+        "text": "يدفنون في الحصر من قلة الأكفان . وفي تلك السنة تلفت زراعة القمح في وادي النيل",
+        "class": ""
+       },
+       {
+        "text": "ولم يسد حاجة البلاد ووقع القحط والغلاء . لطف الله بعباده ونفعنا ببركات وصلوات",
+        "class": ""
+       },
+       {
+        "text": "المثلث الرحمة البابا البطريرك بطرس الاسيوطى . ولربنا المجد دائما . آمين",
+        "class": ""
+       }
+      ],
+      "has_coptic": false
+     }
+    },
+    {
+     "source": "synaxarium",
+     "file": "285.json",
+     "label": "السنكسار — اليوم الخامس عشر من شهر بؤونه — تذكار كنيسة مارمينا بمريوط",
+     "slide": {
+      "id": "global-synaxarium-285",
+      "day_key": "285",
+      "section_code": "synaxarium",
+      "section_name": "السنكسار",
+      "title": "تذكار كنيسة مارمينا بمريوط",
+      "intonation": "اليوم الخامس عشر من شهر بؤونه",
+      "conclusion": null,
+      "lines": [
+       {
+        "text": "1. تذكار كنيسة مارمينا بمريوط",
+        "class": ""
+       },
+       {
+        "text": "في مثل هذا اليوم تذكار ظهور جسد القديس الجليل والشهيد العظيم",
+        "class": ""
+       },
+       {
+        "text": "ما رمينا وتكريس كنيسته بمريوط وذلك أنه لما كان جسد هذا القديس مخفي وأراد الرب",
+        "class": ""
+       },
+       {
+        "text": "إظهاره حدث أنه كان في تلك الجهة راعي غنم وفي أحد الأيام غطس خروف أجرب من خرافه",
+        "class": ""
+       },
+       {
+        "text": "في بركة ماء كانت بجانب المكان الذي به جسد القديس ثم خرج من الماء وتمرغ في تراب",
+        "class": ""
+       },
+       {
+        "text": "ذلك المكان فبريء في الحال فلما عاين الراعي هذه الأعجوبة بهت وصار يأخذ تراب ذلك",
+        "class": ""
+       },
+       {
+        "text": "المكان ويسكب عليه من ماء هذه البركة ويلطخ به كل خروف أجرب أو به عاهة فيبرأ في",
+        "class": ""
+       },
+       {
+        "text": "الحال وشاع هذا الآمر في كل الأقاليم حتى سمع به ملك القسطنطينية وكان له ابنة",
+        "class": ""
+       },
+       {
+        "text": "وحيدة مصابة بالبرص فأرسلها أبوها إلى هناك واستعلمت من الراعي عن كيفية التخلص من",
+        "class": ""
+       },
+       {
+        "text": "مرضها فعرفها فأخذت من التراب وبللته بالماء وتوارت ثم لطخت جسمها ونامت تلك الليلة",
+        "class": ""
+       },
+       {
+        "text": "في ذلك المكان فرأت في الحلم القديس مينا وهو يقول لها \" قومي باكرا واحفري في هذا",
+        "class": ""
+       },
+       {
+        "text": "المكان فتجدي جسدي \" واستيقظت من نومها فوجدت نفسها قد شفيت ولما حفرت في المكان",
+        "class": ""
+       },
+       {
+        "text": "وجدت الجسد المقدس فأرسلت إلى والدها وأعلمته بهذا الآمر ففرح كثيرا وشكر الله ومجد",
+        "class": ""
+       },
+       {
+        "text": "اسمه . وأرسل المال والرجال وبني في ذلك الموضع كنيسة كرست في مثل هذا اليوم .",
+        "class": ""
+       },
+       {
+        "text": "ولما تملك أركاديوس وأنوريوس أمرا أن تبني هناك مدينة سميت",
+        "class": ""
+       },
+       {
+        "text": "مريوط وكانت الجماهير تتقاطر إلى تلك الكنيسة يستشفعون بالقديس الطوباوي مار مينا",
+        "class": ""
+       },
+       {
+        "text": "وقد شرفه الله بعمل الآيات والعجائب التي كانت تظهر من جسده الطاهر حتى احتل",
+        "class": ""
+       },
+       {
+        "text": "المسلمون المدينة وهدمت الكنيسة .",
+        "class": ""
+       },
+       {
+        "text": "أما تاريخ حياة هذا القديس فهو مذكور تحت اليوم الخامس عشر من",
+        "class": ""
+       },
+       {
+        "text": "شهر هاتور شفاعته تكون معنا ولربنا المجد دائما . آمين",
+        "class": ""
+       },
+       {
+        "text": "2. استلام رفات مار مرقس بروما",
+        "class": ""
+       },
+       {
+        "text": "في مثل هذ1 اليوم من سنة 1684 للشهداء الأطهار الموافق السبت 22",
+        "class": ""
+       },
+       {
+        "text": "من شهر يونيو سنة 1968 م وفي السنة العاشرة لحبرية البابا كيرلس السادس وهو البابا",
+        "class": ""
+       },
+       {
+        "text": "المائة والسادس عشر في سلسلة باباوات الكرازة المرقسية تسلم الوفد الرسمي الموفد من",
+        "class": ""
+       },
+       {
+        "text": "قبل البابا كيرلس السادس رفات القديس العظيم مار مرقس الرسول كاروز الديار المصرية",
+        "class": ""
+       },
+       {
+        "text": "والبطريرك الأول للكرازة المرقسية من يد البابا بولس السادس بابا روما في القصر",
+        "class": ""
+       },
+       {
+        "text": "البابوي بمدينة الفاتيكان",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "وكان الوفد مؤلفا من عشرة من المطارنة والأساقفة بينهم سبعة من",
+        "class": ""
+       },
+       {
+        "text": "الأقباط وثلاثة من المطارنة الأثيوبيين وثلاثة من الأراخنه . أما المطارنة",
+        "class": ""
+       },
+       {
+        "text": "والأساقفة فهم علي التوالي بحسب أقدمية الرسامة : الأنبا مرقس مطران أبو تيج وطهطا",
+        "class": ""
+       },
+       {
+        "text": "وطما وتوابعها رئيس الوفد ، الأنبا ميخائيل مطران أسيوط وتوابعها والأنبا أنطونيوس",
+        "class": ""
+       },
+       {
+        "text": "مطران سوهاج والمنشاة وتوابعهما ، والأنبا بطرس مطران أخميم وساقلته وتوابعهما",
+        "class": ""
+       },
+       {
+        "text": "والأنبا يوأنس مطران تيجراي وتوابعها بأثيوبيا والأنبا لوكاس مطران أروسي وتوابعها",
+        "class": ""
+       },
+       {
+        "text": "بأثيوبيا والأنبا بطرس مطران جوندار وتوابعها بأثيوبيا والأنبا دوماديوس أسقف",
+        "class": ""
+       },
+       {
+        "text": "الجيزة وتوابعها ، والأنبا غريغوريوس أسقف عام للدراسات اللاهوتية العليا والثقافة",
+        "class": ""
+       },
+       {
+        "text": "القبطية والبحث العلمي والأنبا بولس أسقف حلوان وتوابعها",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "وأما الأراخنه المدنيون بحسب ترتيب الحروف الأبجدية فهم الأستاذ",
+        "class": ""
+       },
+       {
+        "text": "إدوارد ميخائيل الأمين العام للجنة الملية لأوقاف البطريركية والأستاذ فرح إندراوس",
+        "class": ""
+       },
+       {
+        "text": "الأمين العام لهيئة الأوقاف القبطية والأستاذ المستشار فريد الفرعوني وكيل المجلس",
+        "class": ""
+       },
+       {
+        "text": "الملي بالإسكندرية .",
+        "class": ""
+       },
+       {
+        "text": "وقد غادر الوفد البابوي السكندري القاهرة بعد ظهر يوم الخميس 23",
+        "class": ""
+       },
+       {
+        "text": "بؤونة سنة 1684 ش الموافق 20 يونيو سنة 1968 م في طائرة خاصة يرافقه فيها نحو 90 من",
+        "class": ""
+       },
+       {
+        "text": "اراخنه القبط بينهم سبعة من الكهنة",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "وكان في استقبالهم بمطار روما بعض المطارنة والكهنة موفدين من",
+        "class": ""
+       },
+       {
+        "text": "قبل البابا بولس السادس وسفير جمهورية مصر العربية لدي الفاتيكان",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "وتحددت الساعة الثانية عشرة من صباح يوم السبت 15 بؤونة الموافق",
+        "class": ""
+       },
+       {
+        "text": "22 يونيو لمقابلة الوفد البابوي السكندري لبابا روما وتسلم رفات مار مرقس الرسول",
+        "class": ""
+       },
+       {
+        "text": "وقبيل الموعد المحدد بوقت كاف تحرك الركب المؤلف من الوفد البابوي السكندري وأعضاء",
+        "class": ""
+       },
+       {
+        "text": "البعثة الرومانية الكاثوليكية برياسة الكاردينال دوفال كاردينال الجزائر ومعه",
+        "class": ""
+       },
+       {
+        "text": "المطران فيلبرا اندز أمين عام لجنة العمل علي اتحاد المسيحيين والمطران أوليفوتي",
+        "class": ""
+       },
+       {
+        "text": "مطران البندقية ( فينيسيا ) وثلاثة من الكهنة في موكب رسمي وقد أقلتهم سيارات",
+        "class": ""
+       },
+       {
+        "text": "الفاتيكان الفاخرة تتقدمها الدراجات البخارية إلى القصر البابوي بمدينة الفاتيكان",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "وفي الساعة عشرة تماما دخل الوفد البابوي السكندري يتقدمه",
+        "class": ""
+       },
+       {
+        "text": "الأنبا مرقس مطران أبو تبج وطنطا رئيس الوفد يتبعه المطارنة والأساقفة بحسب ترتيب",
+        "class": ""
+       },
+       {
+        "text": "الرسامة ثم الأراخنه ، وكان البابا بولس السادس عند مدخل مكتبه الخاص واقفا يستقبل",
+        "class": ""
+       },
+       {
+        "text": "رئيس وأعضاء الوفد الواحد بعد الأخر ثم جلس علي عرشه وجلس أعضاء الوفد وبدأ البابا",
+        "class": ""
+       },
+       {
+        "text": "بولس السادس يتكلم وهو جالس يحيي الوفد ومشيدا بالبابا كيرلس السادس وبكنيسة",
+        "class": ""
+       },
+       {
+        "text": "الإسكندرية ويهنئ بافتتاح الكاتدرائية المرقسية الجديدة وباستلام رفات مار مرقس",
+        "class": ""
+       },
+       {
+        "text": "الرسول ورد الأنبا مرقس رئيس الوفد بكلمة قصيرة قال فيها أنه يحمل إليه تحيات أخيه",
+        "class": ""
+       },
+       {
+        "text": "بابا الإسكندرية ثم سلمه خطابا من البابا كيرلس السادس يوجه فيه الشكر إليه ويفيده",
+        "class": ""
+       },
+       {
+        "text": "بأسماء أعضاء الوفد الرسمي الذين انتدبهم نيابة عنه لاستلام رفات مار مرقس الرسول",
+        "class": ""
+       },
+       {
+        "text": "ثم نهض البابا بولس ونهض أعضاء الوفد معه وحمل بابا روما ورئيس الوفد السكندري معا",
+        "class": ""
+       },
+       {
+        "text": "الصندوق الحاوي لرفات مار مرقس وسار الكل اثنين اثنين في موكب رسمي وانتقلوا من",
+        "class": ""
+       },
+       {
+        "text": "مكتب البابا إلى قاعة كبيرة كانت قد أعدت لاستقبال الأقباط المرافقين للوفد الرسمي",
+        "class": ""
+       },
+       {
+        "text": "ليشهدوا اللحظة المقدسة السعيدة ووضع صندوق الرفات علي مائدة خاصة ثم تقدم الحبر",
+        "class": ""
+       },
+       {
+        "text": "الروماني وسجد أمام الصندوق وقبله وفعل كذلك الوفد البابوي السكندري وتلاه بقيه",
+        "class": ""
+       },
+       {
+        "text": "أعضاء الوفد وفي أثناء أداء هذه التحية الإكرامية لرفات مار مرقس الرسول كان الكهنة",
+        "class": ""
+       },
+       {
+        "text": "القبط ينشدون الألحان الكنسية المناسبة وقد استحوذت السعادة علي قلوب الجميع مصريين",
+        "class": ""
+       },
+       {
+        "text": "وأجانب ومرت تلك اللحظات رهيبة وسعيدة وكان الموقف كله مثيرا وقد خيم علي القاعة جو",
+        "class": ""
+       },
+       {
+        "text": "عميق من الروحانية والتقوى والقداسة والورع",
+        "class": ""
+       },
+       {
+        "text": "ثم جلس بابا روما علي عرشه وحينئذ نهض الأنبا غريغوريوس وألقي",
+        "class": ""
+       },
+       {
+        "text": "نيابة عن الوفد خطابا باللغة الإنجليزية نقل فيه تحية البابا كيرلس السادس إلى",
+        "class": ""
+       },
+       {
+        "text": "البابا بولس السادس معبرا عن سعادة مسيحيي مصر وأثيوبيا بعودة رفات مار مرقس الرسول",
+        "class": ""
+       },
+       {
+        "text": "بعد أحد عشر قرنا ظل فيها جسد مار مرقس غريبا عن البلد الذي مات فيه شهيدا.",
+        "class": ""
+       },
+       {
+        "text": "ورد بابا روما في خطاب رسمي باللغة الفرنسية كان يقرأه وهو جالس",
+        "class": ""
+       },
+       {
+        "text": "علي عرشه أشاد فيه بتاريخ كنيسة الإسكندرية ونضالها الطويل الرائد في ميدان العقيدة",
+        "class": ""
+       },
+       {
+        "text": "وأشاد أيضا بأبطالها وعلمائها من أمثال أثناسيوس الرسولي وكيرلس عمود الإيمان",
+        "class": ""
+       },
+       {
+        "text": "وبنتينوس واكليمنضس راجيا أن يكون حفل اليوم علامة محبة ورابطة تربط بين كنيسة",
+        "class": ""
+       },
+       {
+        "text": "الإسكندرية وكنيسة روما وطلب البابا الروماني في خطابه إلى رئيس وأعضاء البعثة",
+        "class": ""
+       },
+       {
+        "text": "البابوية الرومانية أن يحملوا تحياته ومحبته وتقديره إلى البابا كيرلس السادس",
+        "class": ""
+       },
+       {
+        "text": "وأكليروس كنيسة الإسكندرية ومصر وشعبها",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "بعد ذلك نهض البابا بولس والأنبا مرقس رئيس الوفد ليتبادلا",
+        "class": ""
+       },
+       {
+        "text": "الهدايا التذكارية فقدم الأنبا مرقس هدايا البابا كيرلس السادس وهي أربع كالآتي",
+        "class": ""
+       },
+       {
+        "text": ":",
+        "class": ""
+       },
+       {
+        "text": "1 –",
+        "class": ""
+       },
+       {
+        "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
+        "class": ""
+       },
+       {
+        "text": "ويحمل كتاب العهد الجديد باللغة القبطية البحيرية مجلد بجلد فاخر بلون بني ممتاز",
+        "class": ""
+       },
+       {
+        "text": "وكتب عليه الإهداء باللغتين القبطية والإنجليزية من البابا كيرلس إلى البابا بولس",
+        "class": ""
+       },
+       {
+        "text": "السادس مع الإشارة إلى تاريخ اليوم وهو السبت 22 يونيو 1968 الموافق 15 بؤونة 1684ش",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "2 –",
+        "class": ""
+       },
+       {
+        "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
+        "class": ""
+       },
+       {
+        "text": "ويشتمل علي قطعة نسيج أثرية ثمينة من القرن الخامس والسادس الميلادي عثر عليها في",
+        "class": ""
+       },
+       {
+        "text": "بلدة الشيخ عبادة بمحافظة المنيا وقد كانت هذه القطعة ضمن محفوظات المعهد العالي",
+        "class": ""
+       },
+       {
+        "text": "للدراسات القبطية بالقاهرة قدمها للبابا كيرلس السادس مساهمة وتعبيرا عن السرور",
+        "class": ""
+       },
+       {
+        "text": "العام بعودة رفات مار مرقس .",
+        "class": ""
+       },
+       {
+        "text": "3 –",
+        "class": ""
+       },
+       {
+        "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
+        "class": ""
+       },
+       {
+        "text": "ويحمل اسطوانات القداس الباسيلي وألحانه كاملة التي أصدرها قسم الموسيقي والألحان",
+        "class": ""
+       },
+       {
+        "text": "بالمعهد العالي للدراسات القبطية .",
+        "class": ""
+       },
+       {
+        "text": "4 -",
+        "class": ""
+       },
+       {
+        "text": "صندوق فاخر مغطي ومبطن بالقطيفة الحمراء",
+        "class": ""
+       },
+       {
+        "text": "ويحمل سجادة ممتازة طولها متران و30 سنتيمترا من صنع فلاحي قرية الحرانية بمصر تحت",
+        "class": ""
+       },
+       {
+        "text": "أشراف الفنان الدكتور رمسيس ويصا واصف الأستاذ بالمعهد العالي للدراسات القبطية وقد",
+        "class": ""
+       },
+       {
+        "text": "سجل علي هذه السجادة رسوم عدة تمثل قصة يوسف الصديق كاملة .",
+        "class": ""
+       },
+       {
+        "text": "وقد أعجب بابا روما بهذه الهدايا الثمينة كل الإعجاب وشكر بابا",
+        "class": ""
+       },
+       {
+        "text": "الإسكندرية شكرا جزيلا وقال أنه سيحتفظ بهذا كله في الفاتيكان ذخيرة لكل الأجيال .",
+        "class": ""
+       },
+       {
+        "text": "ثم وزع البابا بولس السادس بيده هدية تذكارية لكل أعضاء الوفد البابوي السكندري",
+        "class": ""
+       },
+       {
+        "text": "عبارة عن صليب رسم عليه المسيح مصلوبا ويقف علي جانبي الصليب القديس بطرس الرسل علي",
+        "class": ""
+       },
+       {
+        "text": "يمين المسيح والقديس بولس الرسول علي يساره ومن خلف الصليب نقش اسم بولس السادس",
+        "class": ""
+       },
+       {
+        "text": "الحبر الأعظم . كما أهدي البابا لجميع الكهنة والمرافقين مداليات تذكارية نقشت",
+        "class": ""
+       },
+       {
+        "text": "عليها صورتا مار بطرس ومار بولس الرسولين من جهة وعلي الوجه الآخر نقش صورة بولس",
+        "class": ""
+       },
+       {
+        "text": "السادس الحبر الروماني ثم قدم البابا الروماني للأنبا مرقس رئيس الوفد البابوي",
+        "class": ""
+       },
+       {
+        "text": "السكندري وثيقة رسمية بتاريخ 28 مايو سنة 1968 م تشهد بصحة الرفات وأنها بالحقيقة",
+        "class": ""
+       },
+       {
+        "text": "رفات مار مرقس الرسول وأنها استخرجت من مكانها الأصلي بكل وقار وقد وقع عليها أسقف",
+        "class": ""
+       },
+       {
+        "text": "بورفير حارس ذخيرة الكرسي الرسولي ووكيل عام الفاتيكان وكانت الساعة قد صارت الأولي",
+        "class": ""
+       },
+       {
+        "text": "بعد الظهر وبذلك أنتهي الحفل الرسمي لتسليم رفات القديس مرقس وعاد الوفد إلى فندق",
+        "class": ""
+       },
+       {
+        "text": "ميكل أنجلو ( الملاك ميخائيل ) بروما",
+        "class": ""
+       },
+       {
+        "text": ".",
+        "class": ""
+       },
+       {
+        "text": "بركة مار مرقس الرسول تشمل الجميع ولربنا المجد دائما .",
+        "class": ""
+       }
+      ],
+      "has_coptic": false
+     }
+    }
+   ]
+  },
+  {
+   "query": "قدوس",
+   "type": "all",
+   "limit": 3,
+   "results": [
+    {
+     "source": "liturgy",
+     "file": "ellison emas.json",
+     "label": "قداس — اليسون إيماس",
+     "slide": {
+      "id": "global-liturgy-ellison_emas-part-1",
+      "day_key": "ellison emas",
+      "section_code": "ellison_emas",
+      "section_name": "اليسون إيماس",
+      "title": "اليسون إيماس",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "رحمنا يا الله الأب ضابط الكل",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 1,
+        "lang_type": "coptic_arabized",
+        "text": "إليسون إيماس أوثيؤس أو باتير أو بانطو كراطور",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "أيها الثالوث القدوس ارحمنا",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 3,
+        "lang_type": "coptic_arabized",
+        "text": "بان أجيا إترياس إيليسون إيماس",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 4,
+        "lang_type": "arabic",
+        "text": "أيها الرب إله القوات كن معنا",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 5,
+        "lang_type": "coptic_arabized",
+        "text": "إبشويس إفنوتي إنتي نيجوم شوبي نيمان",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 6,
+        "lang_type": "arabic",
+        "text": "لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 7,
+        "lang_type": "coptic_arabized",
+        "text": "جي إممون إنتان إنؤفوئيثوس خين نين إثليبسيس نيم نين جهيج إيقيل إيروك.",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 8,
+        "lang_type": "arabic",
+        "text": "إجعلنا مستحقين أن نقول بشكر:",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 9,
+        "lang_type": "coptic_arabized",
+        "text": "آريتين إن أم إبشا إنجوس خين أو شبئهمون جي :",
+        "speaker": "الكاهن"
+       }
+      ],
+      "has_coptic": true
+     }
+    },
+    {
+     "source": "liturgy",
+     "file": "أصعدها كمقدارها كنعمتك.json",
+     "label": "قداس — أصعدها كمقدارها كنعمتك",
+     "slide": {
+      "id": "global-liturgy-aseadha_k_meqdriha-part-2",
+      "day_key": "أصعدها كمقدارها كنعمتك",
+      "section_code": "aseadha_k_meqdriha",
+      "section_name": "أصعدها كمقدارها كنعمتك",
+      "title": "أصعدها كمقدارها كنعمتك",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "أصعدها كمقدارها كنعمتك فرح وجه الأرض ليرو حرثها ولتكثر أثمارها أعدها للزرع والحصاد ودبر حياتنا كما",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 1,
+        "lang_type": "coptic_arabized",
+        "text": "أنيتوى إى إبشوى كاطا نوشى كاطا في إيتى فوك إنئهموت ما إبؤونوف إم إبهو إم إبكاهى مارو ثيخى إنجى نيف إثلوم مارو آشاى إنجى نيف أوطاه. سيف طوطف إى أو إجروج نيم أو أوسخ أووه أريئكو",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "يليق بارك أكليل السنة بصلاحك من أجل فقراء شعبك من أجل الأرملة واليتيم و الغريب والضيف ومن أجلنا كلنا نحن الذين نرجوك ونطلب إسمك القدوس لأن أعين",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 3,
+        "lang_type": "coptic_arabized",
+        "text": "نومين إم بين جين أونخ كاطابيتر نوفرى. إزمو إى بى إكلوم إنتى تى رومبى هيتين تيك ميت إخرستوس إثفى نى هيكى إنتى بيك لاؤس إثفى تى شيرا نيم بى أورفانوس نيم بى شيممو نيم بى ريم إنجويلى نيم إثفيتين تيرين خانيئيت إير هيلبيس إيروك أووه إتطبه إم بيكران إثؤواب.",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 4,
+        "lang_type": "arabic",
+        "text": "الكل تترجاك لأنك انت الذي تعطيهم طعامهم في حين حسن إصنع معنا حسب صلاحك يا معطياً طعاماً لكل جسد إملأ قلوبنا فرحاً ونعيماً لكي نحن أيضاً إذ يكون لنا الكفاف في كل",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 5,
+        "lang_type": "coptic_arabized",
+        "text": "جى نين فال إن أؤون نيفين سى إير هيليبس إيروك جى إنثوك إت تى إنطو إخرى نوؤوخين أوسيو إينانيف. إريئوى نيمان كاطاتيك ميت أغاثوس. فيئيت تى إخرى إن ساركس نيفين. موه إن نينهيت إن راشى نيم أوأو نوف هينا آنون هون إرى إفروشى إنتوتين خين هوب",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 6,
+        "lang_type": "arabic",
+        "text": "شيء كل حين نزداد في كل عمل صالح",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 7,
+        "lang_type": "coptic_arabized",
+        "text": "نيفين إنسيو نيفين إنتين إيرو هوؤو هين هوب نيفين إن أغاثون.",
+        "speaker": "الكاهن"
+       }
+      ],
+      "has_coptic": true
+     }
+    },
+    {
+     "source": "liturgy",
+     "file": "اجيوس اجيوس اجيوس - غريغوري.json",
+     "label": "قداس — اجيوس اجيوس اجيوس",
+     "slide": {
+      "id": "global-liturgy-agioas_agioas-part-1",
+      "day_key": "اجيوس اجيوس اجيوس - غريغوري",
+      "section_code": "agioas_agioas",
+      "section_name": "اجيوس اجيوس اجيوس",
+      "title": "اجيوس اجيوس اجيوس",
+      "intonation": null,
+      "conclusion": null,
+      "lines": [
+       {
+        "id": 0,
+        "lang_type": "arabic",
+        "text": "(قدوس)3",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 1,
+        "lang_type": "arabic",
+        "text": "قدوس قدوس أنت أيها الرب وقدوس في كل شيء، وبالأكثر مختار هو نور جوهريتك، وغير موصوفة هي قوة حكمتك وليس شيء من النطق يستطيع أن يحد عمق محبتك للبشر، خلقتني إنساناً كمحب للبشر، ولم تكن أنت محتاجاً إلى عبوديتي بل أنا المحتاج إلى ربوبيتك، من أجل تعطفاتك الجزيلة كونتي إذ لم أكن أقمت السماء لي سقفاً،",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 2,
+        "lang_type": "arabic",
+        "text": "وثبت لي الأرض لأمشي عليها من أجلي ألجمت البحر، من أجلي أظهرت طبيعة الحيوان، أخضعت كل شئ تحت قدمي لم تدعني معوزاً شيئاً من أعمال كرامتك أنت الذي جبلتني ووضعت يدك علي، ورسمت في صورة سلطانك ووضعت في موهبة النطق، وفتحت لي الفردوس لأتنعم وأعطيتني علم معرفتك اظهرت لي شجرة الحياة وعرفتني شوكة الموت. غرس واحد نهيتني ان آكل منه هذا الذي قلت لا تأكل منه وحده فأكلت بإرادتي وتركت عني ناموسك برأيي وتكاسلت عن وصاياك",
+        "speaker": "الكاهن"
+       },
+       {
+        "id": 3,
+        "lang_type": "arabic",
+        "text": "أنا أختطفت لي قضية الموت",
+        "speaker": "الكاهن"
+       }
+      ],
+      "has_coptic": false
+     }
+    }
+   ]
+  }
+ ]
 }

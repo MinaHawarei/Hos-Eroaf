@@ -19,6 +19,7 @@ import {
     resolveMultiColumnMode,
     type MultiColumnMode,
 } from '@/utils/presentationLayout';
+import { calculateDynamicRatios } from '@/utils/dynamicRatios';
 
 /**
  * Represents a single line of text in the liturgical content.
@@ -87,6 +88,19 @@ export interface SplitViewReaderProps {
     conclusion?: string | null;
     /** Whether to render in Chroma key mode (high contrast for broadcasting) */
     chromaMode?: boolean;
+    /**
+     * Column width ratios the slide was measured with (attached by the slide
+     * splitter). When provided, the render uses them verbatim so rendered row
+     * heights equal the measured ones.
+     */
+    columnRatios?: number[] | null;
+    /**
+     * Pages computed up front by the presentation loader (same constraints as
+     * this reader). When provided, the reader skips its own measurement and
+     * uses these pages directly, so navigating to a slide never triggers a
+     * lazy re-pagination mid-show.
+     */
+    precomputedPages?: Line[][] | null;
     /** Callback triggered whenever pagination metadata changes (e.g., page navigation) */
     onPaginationMetaChange?: (meta: {
         isFirstPage: boolean;
@@ -331,62 +345,10 @@ function bodyParagraphClassNames(
 }
 
 /**
- * Calculates the effective text length for column width distribution.
- * Ignores spaces, punctuation, and kashida characters to focus on actual content.
- *
- * @param text The text to measure
- * @returns Effective character count for width calculation
+ * NOTE: getEffectiveTextLength and calculateDynamicRatios moved to
+ * @/utils/dynamicRatios so the pagination measurement in computeSlidePages
+ * uses the exact same ratios as the render below.
  */
-function getEffectiveTextLength(text: string): number {
-    if (!text) return 0;
-    // Remove spaces, punctuation, and kashida (tatweel) characters
-    // This ensures column width is based on meaningful content only
-    return text.replace(/[\s\u0640\u061F\u060C\u061B\u061E\u066A-\u066D\u06D4]+/g, '').length;
-}
-
-/**
- * Calculates dynamic column width ratios based on actual content length.
- *
- * @param texts Array of text strings for each column (1-3 columns)
- * @returns Array of ratios that sum to 1 (e.g., [0.4, 0.6] for two columns)
- */
-function calculateDynamicRatios(texts: string[]): number[] {
-    // Filter out empty texts
-    const validTexts = texts.filter(t => t && t.trim().length > 0);
-    const columnCount = validTexts.length;
-
-    // If only one column has content, it takes 100% width
-    if (columnCount === 1) {
-        return texts.map(t => (t && t.trim().length > 0 ? 1 : 0));
-    }
-
-    // Calculate effective lengths for all columns
-    const lengths = texts.map(t => getEffectiveTextLength(t || ''));
-    const totalLength = lengths.reduce((sum, len) => sum + len, 0);
-
-    if (totalLength === 0) {
-        // Fallback to equal distribution if no measurable content
-        return texts.map(() => 1 / texts.length);
-    }
-
-    // Calculate initial ratios based on content length
-    let ratios = lengths.map(len => len / totalLength);
-
-    // Apply constraints to avoid extreme ratios
-    const minRatio = 0.20; // Minimum 20% width for any column with content
-    const maxRatio = 0.80; // Maximum 80% width for any single column
-
-    // Apply minimum constraints
-    let adjusted = ratios.map(r => Math.max(minRatio, Math.min(maxRatio, r)));
-
-    // Renormalize to sum to 1
-    const sum = adjusted.reduce((a, b) => a + b, 0);
-    if (sum > 0) {
-        adjusted = adjusted.map(r => r / sum);
-    }
-
-    return adjusted;
-}
 
 /**
  * SplitViewReader Component
@@ -412,6 +374,8 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
             intonation,
             conclusion,
             chromaMode = false,
+            columnRatios = null,
+            precomputedPages = null,
             onPaginationMetaChange,
         },
         ref
@@ -461,7 +425,17 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
          * This ensures each page has optimal column widths based on its actual content.
          */
         useEffect(() => {
-            const currentLinesList = pages[currentPage] || [];
+            // Measured ratios win: the slide was packed with these, so the
+            // render must use the exact same ones.
+            if (columnRatios && columnRatios.length > 0 && columnMode !== 'single') {
+                setDynamicRatios(columnRatios);
+                return;
+            }
+            // Ratios are computed from the whole slide's lines — the exact same
+            // input the pagination measurement in computeSlidePages uses — so
+            // measured row heights match the rendered ones and pages fill the
+            // available height instead of leaving large empty areas.
+            const currentLinesList = lines || [];
             if (!currentLinesList.length || columnMode === 'single') {
                 // Single column mode always uses 100% width
                 setDynamicRatios([1]);
@@ -494,7 +468,7 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
                 // Single column fallback
                 setDynamicRatios([1]);
             }
-        }, [pages, currentPage, columnMode]);
+        }, [lines, columnMode, columnRatios]);
 
         /**
          * Use ResizeObserver to keep track of the container's width.
@@ -550,6 +524,14 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
             if (!lines || lines.length === 0) {
                 setPages([]);
                 emitMeta(0, []);
+                return;
+            }
+
+            // Pages were prepared up front (at presentation start): use them
+            // as-is instead of re-measuring now that the slide is on screen.
+            if (precomputedPages && precomputedPages.length > 0) {
+                setPages(precomputedPages);
+                emitMeta(0, precomputedPages);
                 return;
             }
 
@@ -617,7 +599,19 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
                 linesForPagination = lines;
             }
 
-            // Recursively split lines into pages that fit the maxContentHeight
+            // Recursively split lines into pages that fit the maxContentHeight.
+            // Column ratios come from the slide's original lines — the same
+            // input the render's dynamicRatios uses — so measured pages match.
+            const combinedAr = lines.filter(l => l.lang_type === 'arabic').map(l => l.text ?? '').join(' ');
+            const combinedCopAr = lines.filter(l => l.lang_type === 'coptic_arabized').map(l => l.text ?? '').join(' ');
+            const combinedCop = lines.filter(l => l.lang_type === 'coptic').map(l => l.text ?? '').join(' ');
+            let ratiosOverride: number[] | undefined;
+            if (columnMode === 'triple' && combinedCop.trim().length > 0) {
+                ratiosOverride = calculateDynamicRatios([combinedAr, combinedCopAr, combinedCop]);
+            } else if (isMultiColumn) {
+                const r = calculateDynamicRatios([combinedAr, combinedCopAr]);
+                ratiosOverride = r.length >= 2 ? [r[0], r[1]] : [0.5, 0.5];
+            }
             const computedPages = computeSlidePages(
                 linesForPagination,
                 columnMode,
@@ -625,7 +619,8 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
                 tolerance,
                 fontSizePx,
                 measureAdapter,
-                (text, maxH) => paginator.paginate(text, maxH)
+                (text, maxH) => paginator.paginate(text, maxH),
+                ratiosOverride
             );
 
             // Important: Clean up the measurement sandbox element from the document body
@@ -633,7 +628,7 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
             const finalPages = computedPages.length > 0 ? computedPages : [linesForPagination];
             setPages(finalPages);
             emitMeta(0, finalPages);
-        }, [lines, integratedRows, columnMode, isMultiColumn, maxContentHeight, fontSizePx, contentWidthPx, emitMeta]);
+        }, [lines, integratedRows, columnMode, isMultiColumn, maxContentHeight, fontSizePx, contentWidthPx, precomputedPages, emitMeta]);
 
         useEffect(() => {
             emitMeta(currentPage, pages);

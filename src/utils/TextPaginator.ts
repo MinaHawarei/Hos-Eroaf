@@ -20,11 +20,15 @@ function escapeHtml(s: string): string {
 const SANDBOX_PAD_X = '1.5rem';
 
 /** Standard Arabic text style */
-const P_RTL = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} text-foreground font-reading font-bold break-words text-center`;
+/** Arabic text style used in measurements — must carry the same typography
+ * classes as the rendered paragraphs (pres-arabic-text sets line-height 1.75
+ * in index.css, which wins over the Tailwind leading class), otherwise the
+ * measured heights disagree with the rendered heights. */
+const P_RTL = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} pres-arabic-text text-foreground font-reading font-bold break-words text-center`;
 /** Coptic-Arabic (Arabized Coptic) text style - usually red/blue for distinction */
-const P_COP_AR = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} font-reading font-bold break-words text-center !text-[#880808] dark:!text-sky-400`;
-/** Native Coptic script text style */
-const P_COP_LTR = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} text-foreground font-reading font-bold break-words text-center`;
+const P_COP_AR = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} pres-arabic-text font-reading font-bold break-words text-center !text-[#880808] dark:!text-sky-400`;
+/** Native Coptic script text style (pres-coptic-text sets line-height 1.8) */
+const P_COP_LTR = `pres-slide-body-text ${PRES_BODY_LEADING_CLASS} pres-coptic-text text-foreground font-reading font-bold break-words text-center`;
 
 /**
  * Attempts to move a split index backwards to the nearest whitespace boundary

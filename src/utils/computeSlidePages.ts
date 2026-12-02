@@ -5,6 +5,7 @@ import {
     paginationVerticalReservePx,
     speakerBlockExtraPx,
 } from '@/utils/presentationLayout';
+import { calculateDynamicRatios } from '@/utils/dynamicRatios';
 
 /**
  * Represents a single line of text that can be paginated.
@@ -238,15 +239,43 @@ export function paginateIntegratedRows(
     budgetPx: number,
     ceiling: number,
     speakerExtra: number,
-    measure: SlideMeasureAdapter
+    measure: SlideMeasureAdapter,
+    ratiosOverride?: number[]
 ): PaginatableLine[][] {
     const pages: PaginatableLine[][] = [];
     let currentPageRows: IntegratedRow[] = [];
     let currentHeight = 0;
     let i = 0;
 
-    // Cache for row ratios
-    const rowRatios = new Map<number, number[]>();
+    // The multi-column render stacks row paragraphs with NO vertical gap
+    // (single-column uses space-y-3 = 12px, which paginateSingleColumn
+    // budgets via PRES_ROW_BLOCK_STACK_GAP_PX). Budgeting a phantom 12px per
+    // row here under-fills every page by ~12px per row.
+    const ROW_STACK_GAP_PX = 0;
+
+    // Column width ratios MUST match what SplitViewReader renders. The reader
+    // derives them from the slide's combined column texts (length-based
+    // dynamic ratios), so use the exact same computation here. Previously this
+    // used per-row height-balanced ratios, which disagreed with the render:
+    // rows were measured taller than they render and pages under-filled,
+    // leaving large empty areas on screen.
+    let slideRatios: number[];
+    if (ratiosOverride && ratiosOverride.length > 0) {
+        // Caller computed the ratios from the slide's ORIGINAL lines — the
+        // exact same input SplitViewReader's render uses — so measured row
+        // heights match the rendered ones.
+        slideRatios = ratiosOverride;
+    } else {
+        const combinedArabic = rows.map(r => r.arabic.text ?? '').join(' ');
+        const combinedCopticArabized = rows.map(r => r.copticArabized.text ?? '').join(' ');
+        const combinedCoptic = rows.map(r => r.copticScript?.text ?? '').join(' ');
+        if (triple && combinedCoptic.trim().length > 0) {
+            slideRatios = calculateDynamicRatios([combinedArabic, combinedCopticArabized, combinedCoptic]);
+        } else {
+            const r = calculateDynamicRatios([combinedArabic, combinedCopticArabized]);
+            slideRatios = r.length >= 2 ? [r[0], r[1]] : [0.5, 0.5];
+        }
+    }
 
     // Calculate height for a single integrated row
     const getRowHeight = (row: IntegratedRow, rowIndex: number): number => {
@@ -254,13 +283,7 @@ export function paginateIntegratedRows(
         const copArT = row.copticArabized.text ?? '';
         const copT = row.copticScript?.text ?? '';
 
-        if (!rowRatios.has(rowIndex)) {
-            const ratios = measure.findBalancedRatios(arT, copArT, copT, triple);
-            rowRatios.set(rowIndex, ratios);
-        }
-
-        const ratios = rowRatios.get(rowIndex)!;
-        const textH = measure.measureRowWithRatios(arT, copArT, copT, triple, ratios);
+        const textH = measure.measureRowWithRatios(arT, copArT, copT, triple, slideRatios);
 
         // Check if speaker changed from previous row
         const prevRow = i > 0 ? rows[i - 1] : null;
@@ -272,7 +295,7 @@ export function paginateIntegratedRows(
     while (i < rows.length) {
         const row = rows[i];
         const cost = getRowHeight(row, i);
-        const gapBeforeRow = currentPageRows.length > 0 ? PRES_ROW_BLOCK_STACK_GAP_PX : 0;
+        const gapBeforeRow = currentPageRows.length > 0 ? ROW_STACK_GAP_PX : 0;
         const totalWithGap = currentHeight + gapBeforeRow + cost;
 
         // Check if this row is too tall and needs to be split
@@ -289,7 +312,7 @@ export function paginateIntegratedRows(
             const copArT = row.copticArabized.text ?? '';
             const copT = row.copticScript?.text ?? '';
 
-            const ratios = rowRatios.get(i) || measure.findBalancedRatios(arT, copArT, copT, triple);
+            const ratios = slideRatios;
 
             const segments = measure.splitFullRowSynchronizedWithRatios(
                 arT, copArT, copT, triple, budgetPx, ratios
@@ -316,7 +339,7 @@ export function paginateIntegratedRows(
                     currentHeight = 0;
                 }
 
-                const pushGap = currentPageRows.length > 0 ? PRES_ROW_BLOCK_STACK_GAP_PX : 0;
+                const pushGap = currentPageRows.length > 0 ? ROW_STACK_GAP_PX : 0;
                 currentPageRows.push(newRow);
                 currentHeight += pushGap + segCost;
             }
@@ -337,7 +360,7 @@ export function paginateIntegratedRows(
             currentHeight = cost;
         } else {
             // Add row to current page
-            const pushGap = currentPageRows.length > 0 ? PRES_ROW_BLOCK_STACK_GAP_PX : 0;
+            const pushGap = currentPageRows.length > 0 ? ROW_STACK_GAP_PX : 0;
             currentPageRows.push(row);
             currentHeight += pushGap + cost;
         }
@@ -625,7 +648,8 @@ export function computeSlidePages(
     tolerancePx: number,
     fontSizePx: number,
     measure: SlideMeasureAdapter,
-    splitLongParagraph: (text: string, maxHeightPx: number) => string[]
+    splitLongParagraph: (text: string, maxHeightPx: number) => string[],
+    ratiosOverride?: number[]
 ): PaginatableLine[][] {
     const safeBudget = Math.max(80, Math.floor(budgetPx));
     const reserve = paginationVerticalReservePx(fontSizePx);
@@ -659,6 +683,8 @@ export function computeSlidePages(
         contentBudget,
         ceiling,
         speakerExtra,
-        measure
+        measure,
+        ratiosOverride
     );
 }
+
