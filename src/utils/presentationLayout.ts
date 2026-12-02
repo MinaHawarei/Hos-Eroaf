@@ -20,8 +20,23 @@ export type MultiColumnMode = 'single' | 'dual' | 'triple';
  * Reduced to optimize screen usage for more text content.
  */
 export function speakerBlockExtraPx(fontSizePx: number): number {
-    // Reduced from fontSizePx * 1.12 to fontSizePx * 0.85
-    return Math.round(Math.min(40, Math.max(20, fontSizePx * 0.85)));
+    // Must cover the real rendered cost of a speaker change: the badge pill
+    // (~0.75em tall, 24px at 32px font) + its wrapper margins (my-1.5 = 12px)
+    // + the group gap that only appears between speaker groups (space-y-3 in
+    // single-column, mt-3 in multi-column = 12px). Measured live in the reader:
+    // under-budgeting this let pages render taller than the slot, and the
+    // reader's overflow-hidden (with justify-center) clipped lines off the
+    // top AND bottom of the screen.
+    return Math.round(Math.min(84, Math.max(48, fontSizePx * 0.75 + 28)));
+}
+
+/**
+ * Height to reserve when a slide shows the intonation bar (first page) or the
+ * conclusion bar (last page): pill + my-1.5 margins. The pagination budget
+ * subtracts it so those pages stay within the physical slot.
+ */
+export function intonationBarReservePx(): number {
+    return 40;
 }
 
 /** 

@@ -25,8 +25,21 @@ export const annualConfig: LiturgyConfigFile = {
   Salat_AlShoakr: 'صلاة الشكر - حضور الاسقف',
   sotis_amin: 'سوتيس امين',
   ne_saviv: 'ني صافيف',
+  // نيف سنتي: said after سوتيس آمين on fast days — st-takla.org Maradat-217
+  // «هذه تقال بعد سوتيس آمين في أيام الصوم». Present in the base config so
+  // Nativity/Apostles fasts and ordinary Wed/Fri get it; the service removes
+  // it outside fast days.
+  naiv_santy: 'نيف سنتي',
   tahlil_alkhodam: 'تحليل الخدام',
-  te_shory: 'تي شوري',
+  // The Virgin's hymn after سوتيس آمين. Per athanasiusdeacons 2737: طاي شوري
+  // «هذه المجمرة الذهب…» for feasts and every non-fasting day; the Cross
+  // variant تي شوري «المجمرة الذهب هي العذراء…» for the feasts of the Cross
+  // and the Crowns (and hour 9 of Good Friday). Great Lent overrides this
+  // with انثو تي شوري below.
+  te_shory: [
+    { file: 'طاي شوري', label: 'طاي شوري (للأعياد وأيام الإفطار)' },
+    { file: 'تي شوري', label: 'تي شوري (لأعياد الصليب والأكاليل)' },
+  ],
   hetaniat: [
     { file: 'الهيتنيات', label: 'الهيتنيات' },
     { file: 'الهيتنيات مجمعة', label: 'الهيتنيات مجمعة' },
@@ -34,7 +47,12 @@ export const annualConfig: LiturgyConfigFile = {
   be_ehmot_ghar: 'بي اهموت غار الصغير',
   pauline: { type: 'lectionary' },
   catholic: { type: 'lectionary' },
-  marad_praxis: 'اري باميفي',
+  // Annual praxis response: شيري ني ماريا (with its ختام) is the annual
+  // response per athanasiusdeacons 2737; اري باميفي kept as the alternative.
+  marad_praxis: [
+    { file: 'شيري ني ماريا', label: 'شيري ني ماريا (سنوي)' },
+    { file: 'اري باميفي', label: 'اري باميفي' },
+  ],
   praxis: { type: 'lectionary' },
   synaxarium: { type: 'lectionary' },
   mohaier_abenshoais: 'محير ابنشويس',
@@ -150,7 +168,14 @@ export const annualConfig: LiturgyConfigFile = {
  */
 export const greatLentConfig: LiturgyConfigFile = {
   ...annualConfig,
-  naiv_santy: 'نيف سنتي',
+  // الليلويا إي إ: response of the Lamb's procession on Great Lent weekdays
+  // (not Sat/Sun) — st-takla.org Maradat-216 + athanasiusdeacons ViewHymns
+  // 333. Placed after مجدا واكراما; the service removes it on weekends, the
+  // preparation week, and outside Lent/Jonah.
+  aliloia_ei_e: 'الليلويا إي إ',
+  // الصوم الكبير says انثو تي شوري (athanasiusdeacons 2737: «أما في الصوم
+  // فيقال انثو تي شوري»; also Maradat-218).
+  te_shory: 'انثو تي شوري',
   mi_ghalo: 'لحن ميغالو',
   marad_alangel: 'مرد إنجيل أحاد وسبوت الصوم الكبير',
   esbasmos_adam: 'اسبسمس ادام للصوم الكبير',
@@ -165,12 +190,13 @@ export const greatLentConfig: LiturgyConfigFile = {
 };
 
 // Rebuild in canonical key order: spread+override appends new keys at the end,
-// but slide order follows key order — نيف سنتي must stay after ني صافيف and
-// ميغالو after السنكسار.
+// but slide order follows key order — الليلويا إي إ after مجدا واكراما and
+// ميغالو after السنكسار (نيف سنتي is already ordered after ني صافيف in the
+// annual base).
 const lentOrdered: LiturgyConfigFile = {};
 for (const key of Object.keys(annualConfig)) {
   lentOrdered[key] = greatLentConfig[key];
-  if (key === 'ne_saviv') lentOrdered.naiv_santy = greatLentConfig.naiv_santy;
+  if (key === 'magdan_w_ekraman') lentOrdered.aliloia_ei_e = greatLentConfig.aliloia_ei_e;
   if (key === 'synaxarium') lentOrdered.mi_ghalo = greatLentConfig.mi_ghalo;
 }
 export const greatLentConfigOrdered: LiturgyConfigFile = lentOrdered;

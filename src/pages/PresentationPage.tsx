@@ -6,6 +6,7 @@ import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
 import { SplitViewReader, SplitViewReaderRef, Line } from '@/components/SplitViewReader';
 import { paginateSlideLines } from '@/utils/paginateSlideLines';
+import { intonationBarReservePx } from '@/utils/presentationLayout';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
 import { SearchOverlay } from '@/components/SearchOverlay';
 import { Button } from '@/components/ui/button';
@@ -408,6 +409,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             // reader pipeline, so the show never paginates lazily mid-show.
             const prePages: Record<string, Line[][]> = {};
             for (const slide of result.slides) {
+                // Slides with an intonation bar (first page) or conclusion bar
+                // (last page) reserve that bar's height from the page budget.
+                const barReserve = (slide.intonation || slide.conclusion) ? intonationBarReservePx() : 0;
                 if (slide.has_alternatives && slide.alternatives) {
                     slide.alternatives.forEach((alt, altIdx) => {
                         if (alt?.lines && alt.lines.length > 0) {
@@ -416,7 +420,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 alt.has_coptic ?? false,
                                 availableHeight,
                                 effectiveFontSize,
-                                containerWidth
+                                containerWidth,
+                                slide.columnRatios,
+                                barReserve
                             );
                         }
                     });
@@ -427,7 +433,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                         availableHeight,
                         effectiveFontSize,
                         containerWidth,
-                        slide.columnRatios
+                        slide.columnRatios,
+                        barReserve
                     );
                 }
             }
@@ -869,7 +876,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <main
                 ref={mainRef}
-                className="flex min-h-0 flex-1 flex-col items-stretch justify-start overflow-hidden px-10 pt-3 pb-3 md:px-16 md:pt-4 md:pb-4"
+                className="flex min-h-0 flex-1 flex-col items-stretch justify-start overflow-hidden px-10 pt-3 pb-24 md:px-16 md:pt-4 md:pb-24"
             >
                 <div className="pres-slide-column flex min-h-0 w-full max-w-none flex-1 flex-col justify-start">
 

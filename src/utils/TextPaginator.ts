@@ -440,7 +440,21 @@ export class TextPaginator {
             });
         }
 
-        return result;
+        // Sentence-aware splitting can stall when a column has too few
+        // sentence boundaries (one long hymn line, comma-separated): a
+        // segment then comes back taller than the capacity and is clipped by
+        // the reader's overflow-hidden. Force-fit those segments with the
+        // proportional binary-search splitter, which always makes progress.
+        const fitted: MultiColumnRowSegment[] = [];
+        for (const seg of result) {
+            if (rowH(seg.ar, seg.copAr, seg.cop) > cap) {
+                fitted.push(...this.splitOverflowRow(seg.ar, seg.copAr, seg.cop, triple, maxHeightPx));
+            } else {
+                fitted.push(seg);
+            }
+        }
+
+        return fitted;
     }
 
     /** Alias for measureArabicParagraphHeight used in generic pagination */

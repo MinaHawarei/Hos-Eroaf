@@ -79,21 +79,69 @@ describe('LiturgyConfigService', () => {
 
   it('uses the Lent weekday Praxis response on Great Lent weekdays only', () => {
     expect(service.getConfig('great_lent', 'الثلاثاء').marad_praxis).toBe('مرد ابركسيس ايام الصوم');
-    expect(service.getConfig('great_lent', 'الأحد').marad_praxis).toBe('اري باميفي');
-    expect(service.getConfig('annual', 'الثلاثاء').marad_praxis).toBe('اري باميفي');
+    // Annual praxis response: شيري ني ماريا first, اري باميفي as the alternative
+    // (athanasiusdeacons 2737). Lent weekends and the prep weekend keep it.
+    const annualPraxis = [
+      { file: 'شيري ني ماريا', label: 'شيري ني ماريا (سنوي)' },
+      { file: 'اري باميفي', label: 'اري باميفي' },
+    ];
+    expect(service.getConfig('great_lent', 'الأحد').marad_praxis).toEqual(annualPraxis);
+    expect(service.getConfig('annual', 'الثلاثاء').marad_praxis).toEqual(annualPraxis);
+    expect(service.getConfig('great_lent', 'الأحد', true, 'gl-99-0').marad_praxis).toEqual(annualPraxis);
   });
 
-  it('shows نيف سنتي only on fast days (Great Lent / Jonah base)', () => {
+  it('shows نيف سنتي on fast days (fast seasons and ordinary Wed/Fri)', () => {
+    // st-takla.org Maradat-217: «تقال بعد سوتيس آمين في أيام الصوم»
     expect(service.getConfig('great_lent', 'الأربعاء').naiv_santy).toBe('نيف سنتي');
-    expect('naiv_santy' in service.getConfig('annual', 'الأربعاء')).toBe(false);
+    expect(service.getConfig('nativity_fast', 'الأحد').naiv_santy).toBe('نيف سنتي');
+    expect(service.getConfig('apostles_fast', 'الخميس').naiv_santy).toBe('نيف سنتي');
+    expect(service.getConfig('annual', 'الأربعاء').naiv_santy).toBe('نيف سنتي');
+    expect(service.getConfig('annual', 'الجمعة').naiv_santy).toBe('نيف سنتي');
+    expect('naiv_santy' in service.getConfig('annual', 'الثلاثاء')).toBe(false);
+    expect('naiv_santy' in service.getConfig('annual', 'الأحد')).toBe(false);
     expect('naiv_santy' in service.getConfig('pentecost', 'الأحد')).toBe(false);
+    expect('naiv_santy' in service.getConfig('holy_week', 'الخميس')).toBe(false);
   });
 
-  it('shows لحن ميغالو only on Great Lent Sundays', () => {
+  it('shows لحن ميغالو on Great Lent Saturdays, Sundays and the closing Friday only', () => {
+    // st-takla.org Maradat-220: «آحاد الصوم المقدس وجمعة ختام الصوم» (+ Saturdays)
     expect(service.getConfig('great_lent', 'الأحد').mi_ghalo).toBe('لحن ميغالو');
-    expect('mi_ghalo' in service.getConfig('great_lent', 'السبت')).toBe(false);
+    expect(service.getConfig('great_lent', 'السبت').mi_ghalo).toBe('لحن ميغالو');
+    expect(service.getConfig('great_lent', 'الجمعة', true, 'gl-7-5').mi_ghalo).toBe('لحن ميغالو');
+    expect('mi_ghalo' in service.getConfig('great_lent', 'الجمعة', true, 'gl-3-5')).toBe(false);
+    expect('mi_ghalo' in service.getConfig('great_lent', 'الأحد', true, 'gl-99-0')).toBe(false);
     expect('mi_ghalo' in service.getConfig('annual', 'الأحد')).toBe(false);
     expect('mi_ghalo' in service.getConfig('nativity_fast', 'الأحد')).toBe(false);
+    expect('mi_ghalo' in service.getConfig('jonah_fast', 'الاثنين')).toBe(false);
+  });
+
+  it('applies the Palm Sunday rite (gl-7-0) — دلال أسبوع الآلام 88', () => {
+    const c = service.getConfig('great_lent', 'الأحد', true, 'gl-7-0');
+    expect(c.evlogimenos).toBe('افلوجيمينوس');
+    expect(c.gales_fawq_alsharobeem).toBe('الجالس فوق الشاروبيم احد الشعانين');
+    expect(c.marad_alangel).toBe('مردات اناجيل الشعانين');
+    expect(c.hoshanna_baad_al3eza).toBe('هوشعنا في الأعالي');
+    expect(c.esbasmos_adam).toBe('اسبسمس ادام احد الشعانين');
+    expect('synaxarium' in c).toBe(false);
+    // Key order: افلوجيمينوس right after الإبركسيس
+    const keys = Object.keys(c);
+    expect(keys.indexOf('evlogimenos')).toBe(keys.indexOf('praxis') + 1);
+    expect(keys.indexOf('gales_fawq_alsharobeem')).toBe(keys.indexOf('praxis') + 2);
+  });
+
+  it('applies the Holy Thursday rite (hw-thursday) — دلال أسبوع الآلام 356', () => {
+    const c = service.getConfig('holy_week', 'الخميس', true, 'hw-thursday');
+    expect(c.marad_alangel).toBe('مرد انجيل خميس العهد');
+    expect(c.kanon_al_eman).toBe('قانون ايمان مختصر خميس العهد');
+    expect(c.esbasmos_adam).toBe('اسبسمس ادام خميس العهد');
+    expect(c.os_pireen).toBe('اوس بيرين');
+    expect(c.el_qisma).toEqual([{ file: 'قسمة ذبح اسحق', label: 'قسمة ذبح إسحق (خميس العهد)' }]);
+    for (const gone of ['aliloia_fay_be', 'sotis_amin', 'te_shory', 'catholic', 'praxis', 'marad_praxis', 'synaxarium', 'salat_alsoalh', 'el_magmaa', 'traheam', 'naiv_santy']) {
+      expect(gone in c, gone).toBe(false);
+    }
+    // Other Holy Week days keep the Lent base untouched by this rite
+    const monday = service.getConfig('holy_week', 'الاثنين', true, 'hw-monday');
+    expect('os_pireen' in monday).toBe(false);
   });
 
   it('gates bishop-presence hymns on the bishop setting', () => {

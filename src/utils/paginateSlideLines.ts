@@ -134,15 +134,20 @@ export function paginateSlideLines<T extends PaginatableDisplayLine>(
     maxContentHeight: number,
     fontSizePx: number,
     widthPx: number,
-    columnRatios?: number[]
+    columnRatios?: number[],
+    reservedBarsPx = 0
 ): T[][] {
     if (!lines || lines.length === 0) return [];
+
+    // Slides showing an intonation bar (first page) or conclusion bar (last
+    // page) reserve that bar's height so those pages never overflow the slot.
+    const effectiveMax = Math.max(120, maxContentHeight - reservedBarsPx);
 
     const widthForMeasure = Math.max(280, widthPx || 960);
     const hasCopticScript = linesHaveCopticScript(lines);
     const columnMode = resolveMultiColumnMode(hasCoptic, hasCopticScript);
     const isMultiColumn = columnMode === 'dual' || columnMode === 'triple';
-    const tolerance = paginationTolerancePx(maxContentHeight);
+    const tolerance = paginationTolerancePx(effectiveMax);
 
     const paginator = new TextPaginator('slide-content-enter', fontSizePx, widthForMeasure);
     paginator.setContentWidth(widthForMeasure);
@@ -176,8 +181,8 @@ export function paginateSlideLines<T extends PaginatableDisplayLine>(
                     ? measureAdapter.tripleRow(row.arabic.text, row.copticArabized.text, row.copticScript.text || '')
                     : measureAdapter.dualRow(row.arabic.text, row.copticArabized.text);
 
-            if (rowHeight > maxContentHeight - 100) {
-                processedRows.push(...splitRow(row, maxContentHeight - 100, measureAdapter, paginator));
+            if (rowHeight > effectiveMax - 100) {
+                processedRows.push(...splitRow(row, effectiveMax - 100, measureAdapter, paginator));
             } else {
                 processedRows.push(row);
             }
@@ -203,7 +208,7 @@ export function paginateSlideLines<T extends PaginatableDisplayLine>(
     const computedPages = computeSlidePages(
         linesForPagination,
         columnMode,
-        maxContentHeight,
+        effectiveMax,
         tolerance,
         fontSizePx,
         measureAdapter,

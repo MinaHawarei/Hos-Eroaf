@@ -653,7 +653,16 @@ export function computeSlidePages(
 ): PaginatableLine[][] {
     const safeBudget = Math.max(80, Math.floor(budgetPx));
     const reserve = paginationVerticalReservePx(fontSizePx);
-    const contentBudget = Math.max(64, safeBudget - reserve);
+    // The ceiling may exceed the budget by the tolerance, but must never exceed
+    // the physical slot minus the reserve: budgetPx here IS the slot height, and
+    // a page packed past it is clipped by the reader's overflow-hidden (top and
+    // bottom, because the content is justify-center) — lines "disappeared" off
+    // the viewport edge. So the tolerance is absorbed INTO the budget.
+    // Line-height drift: measured line boxes run a hair shorter than the
+    // rendered ones (~1px per line), which adds up over a full page and was
+    // part of the clipped-lines bug. Absorb it with a small safety margin.
+    const driftPx = Math.max(16, Math.round(fontSizePx * 0.5));
+    const contentBudget = Math.max(64, safeBudget - reserve - tolerancePx - driftPx);
     const ceiling = paginationOverflowCeiling(contentBudget, tolerancePx);
     const speakerExtra = speakerBlockExtraPx(fontSizePx);
 

@@ -12,7 +12,7 @@ export const pentecostConfig: LiturgyConfigFile = {
   sotis_amin: 'سوتيس امين',
   ne_saviv: 'ني صافيف',
   tahlil_alkhodam: 'تحليل الخدام',
-  te_shory: 'تي شوري',
+  te_shory: 'طاي شوري',
   hetaniat: [
     { file: 'الهيتنيات', label: 'الهيتنيات' },
     { file: 'الهيتنيات مجمعة', label: 'الهيتنيات مجمعة' },

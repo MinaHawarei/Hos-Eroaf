@@ -7,6 +7,7 @@ import {
     paginationVerticalReservePx,
     paginationOverflowCeiling,
     speakerBlockExtraPx,
+    intonationBarReservePx,
     PRES_ROW_BLOCK_STACK_GAP_PX,
 } from './presentationLayout';
 
@@ -116,10 +117,15 @@ async function splitSingleSlide(
     const hasCopticScript = slide.lines.some(line => line.lang_type === 'coptic');
     const columnMode = resolveMultiColumnMode(slide.has_coptic ?? false, hasCopticScript);
 
-    // Calculate layout constraints
-    const tolerance = paginationTolerancePx(maxHeightPx);
+    // Calculate layout constraints. A slide that carries an intonation bar
+    // (shown on its first page) or a conclusion bar (shown on its last page)
+    // must reserve that bar's height from the pagination budget, or those
+    // pages render taller than the slot and get clipped by overflow-hidden.
+    const barReserve = (slide.intonation || slide.conclusion) ? intonationBarReservePx() : 0;
+    const effectiveMaxHeight = Math.max(120, maxHeightPx - barReserve);
+    const tolerance = paginationTolerancePx(effectiveMaxHeight);
     const reserve = paginationVerticalReservePx(fontSizePx);
-    const contentBudget = Math.max(64, maxHeightPx - reserve);
+    const contentBudget = Math.max(64, effectiveMaxHeight - reserve);
     const ceiling = paginationOverflowCeiling(contentBudget, tolerance);
 
     // Closure to wrap the low-level text splitter (sentence-aware for better splitting)
@@ -146,7 +152,7 @@ async function splitSingleSlide(
     const pages = computeSlidePages(
         slide.lines,
         columnMode,
-        maxHeightPx,
+        effectiveMaxHeight,
         tolerance,
         fontSizePx,
         measureAdapter,

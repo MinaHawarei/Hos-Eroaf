@@ -16,6 +16,7 @@ import {
     PRES_BODY_LEADING_CLASS,
     linesHaveCopticScript,
     paginationTolerancePx,
+    intonationBarReservePx,
     resolveMultiColumnMode,
     type MultiColumnMode,
 } from '@/utils/presentationLayout';
@@ -541,8 +542,14 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
                 contentWidthPx || (typeof window !== 'undefined' ? window.innerWidth - 64 : 960)
             );
 
+            // Slides showing an intonation bar (first page) or conclusion bar
+            // (last page) reserve that bar's height so those pages stay within
+            // the slot instead of being clipped by overflow-hidden.
+            const barReserve = (intonation || conclusion) ? intonationBarReservePx() : 0;
+            const effectiveMaxHeight = Math.max(120, maxContentHeight - barReserve);
+
             // Apply a small tolerance to the height to avoid strictly cutting off lines
-            const tolerance = paginationTolerancePx(maxContentHeight);
+            const tolerance = paginationTolerancePx(effectiveMaxHeight);
 
             // Initialise the paginator which uses a hidden DOM sandbox for height measurement
             const paginator = new TextPaginator('slide-content-enter', fontSizePx, widthForMeasure);
@@ -584,9 +591,9 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
                         ? measureAdapter.tripleRow(row.arabic.text, row.copticArabized.text, row.copticScript.text || '')
                         : measureAdapter.dualRow(row.arabic.text, row.copticArabized.text);
 
-                    if (rowHeight > maxContentHeight - 100) { // Leave some buffer
+                    if (rowHeight > effectiveMaxHeight - 100) { // Leave some buffer
                         // Split the row using sentence-aware splitting
-                        const splitRows = splitIntegratedRow(row, maxContentHeight - 100, measureAdapter, paginator);
+                        const splitRows = splitIntegratedRow(row, effectiveMaxHeight - 100, measureAdapter, paginator);
                         processedRows.push(...splitRows);
                     } else {
                         processedRows.push(row);
@@ -615,7 +622,7 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
             const computedPages = computeSlidePages(
                 linesForPagination,
                 columnMode,
-                maxContentHeight,
+                effectiveMaxHeight,
                 tolerance,
                 fontSizePx,
                 measureAdapter,
@@ -628,7 +635,7 @@ export const SplitViewReader = forwardRef<SplitViewReaderRef, SplitViewReaderPro
             const finalPages = computedPages.length > 0 ? computedPages : [linesForPagination];
             setPages(finalPages);
             emitMeta(0, finalPages);
-        }, [lines, integratedRows, columnMode, isMultiColumn, maxContentHeight, fontSizePx, contentWidthPx, precomputedPages, emitMeta]);
+        }, [lines, integratedRows, columnMode, isMultiColumn, maxContentHeight, fontSizePx, contentWidthPx, precomputedPages, emitMeta, intonation, conclusion]);
 
         useEffect(() => {
             emitMeta(currentPage, pages);
