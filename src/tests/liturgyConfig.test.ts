@@ -122,11 +122,40 @@ describe('LiturgyConfigService', () => {
     expect(c.marad_alangel).toBe('مردات اناجيل الشعانين');
     expect(c.hoshanna_baad_al3eza).toBe('هوشعنا في الأعالي');
     expect(c.esbasmos_adam).toBe('اسبسمس ادام احد الشعانين');
-    expect('synaxarium' in c).toBe(false);
+    expect(c.mazmor_150_shaaneen).toBe('مزمور 150 بلحن الشعانين');
+    expect(c.je_efizmarowout).toBe('مبارك الرب اف ازماروؤوت');
+    for (const gone of ['synaxarium', 'mi_ghalo', 'naiv_santy']) {
+      expect(gone in c, gone).toBe(false);
+    }
     // Key order: افلوجيمينوس right after الإبركسيس
     const keys = Object.keys(c);
     expect(keys.indexOf('evlogimenos')).toBe(keys.indexOf('praxis') + 1);
     expect(keys.indexOf('gales_fawq_alsharobeem')).toBe(keys.indexOf('praxis') + 2);
+  });
+
+  it('selects the Virgin\'s hymn by fasting day — content-staging variants 80/81', () => {
+    // Non-fasting days: طاي شوري
+    expect(service.getConfig('annual', 'الثلاثاء').te_shory).toBe('طاي شوري');
+    expect(service.getConfig('annual', 'الأحد').te_shory).toBe('طاي شوري');
+    // Ordinary fasting Wednesdays/Fridays: تي شوري
+    expect(service.getConfig('annual', 'الأربعاء').te_shory).toBe('تي شوري');
+    expect(service.getConfig('annual', 'الجمعة').te_shory).toBe('تي شوري');
+    // Nativity/Apostles fasts: weekdays تي شوري, weekends طاي شوري
+    expect(service.getConfig('nativity_fast', 'الاثنين').te_shory).toBe('تي شوري');
+    expect(service.getConfig('nativity_fast', 'الأحد').te_shory).toBe('طاي شوري');
+    expect(service.getConfig('apostles_fast', 'الأربعاء').te_shory).toBe('تي شوري');
+    // Great Lent and Jonah keep انثو تي شوري from the Lent base
+    expect(service.getConfig('great_lent', 'الاثنين', true, 'gl-2-0').te_shory).toBe('انثو تي شوري');
+    expect(service.getConfig('jonah_fast', 'الاثنين').te_shory).toBe('انثو تي شوري');
+    // The preparation week follows the ordinary-day rule
+    expect(service.getConfig('great_lent', 'الأربعاء', true, 'gl-99-3').te_shory).toBe('تي شوري');
+    expect(service.getConfig('great_lent', 'الأحد', true, 'gl-99-0').te_shory).toBe('طاي شوري');
+  });
+
+  it('uses the Jonah Wednesday gospel response — Maradat-213', () => {
+    expect(service.getConfig('jonah_fast', 'الأربعاء').marad_alangel).toBe('مرد انجيل اربعاء يونان');
+    expect(service.getConfig('jonah_fast', 'الاثنين').marad_alangel).toBe('مرد انجيل ايام الصوم');
+    expect(service.getConfig('great_lent', 'الأربعاء', true, 'gl-2-2').marad_alangel).toBe('مرد انجيل ايام الصوم');
   });
 
   it('applies the Holy Thursday rite (hw-thursday) — دلال أسبوع الآلام 356', () => {
@@ -136,7 +165,7 @@ describe('LiturgyConfigService', () => {
     expect(c.esbasmos_adam).toBe('اسبسمس ادام خميس العهد');
     expect(c.os_pireen).toBe('اوس بيرين');
     expect(c.el_qisma).toEqual([{ file: 'قسمة ذبح اسحق', label: 'قسمة ذبح إسحق (خميس العهد)' }]);
-    for (const gone of ['aliloia_fay_be', 'sotis_amin', 'te_shory', 'catholic', 'praxis', 'marad_praxis', 'synaxarium', 'salat_alsoalh', 'el_magmaa', 'traheam', 'naiv_santy']) {
+    for (const gone of ['aliloia_fay_be', 'sotis_amin', 'te_shory', 'catholic', 'praxis', 'marad_praxis', 'synaxarium', 'salat_alsoalh', 'el_magmaa', 'traheam', 'naiv_santy', 'marad_alqareouan', 'barakathom_al_mpkadasa']) {
       expect(gone in c, gone).toBe(false);
     }
     // Other Holy Week days keep the Lent base untouched by this rite

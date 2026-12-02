@@ -68,6 +68,13 @@ export class LiturgyConfigService {
       fileConfigs.marad_alangel = 'مرد انجيل ايام الصوم';
     }
 
+    // The Wednesday of Jonah's fast has its own gospel response «السبع خبزات»
+    // (st-takla.org Maradat-213 «مرد قداس الأربعاء في صوم نينوى»; the day's
+    // gospel is the feeding of the four thousand).
+    if (season === 'jonah_fast' && dayName === 'الأربعاء') {
+      fileConfigs.marad_alangel = 'مرد انجيل اربعاء يونان';
+    }
+
     // Praxis response on Lent/Jonah weekdays: «شاي افنوتي» (athanasiusdeacons 2737,
     // «مرد الإبركسيس: في أيام الأسبوع من الصوم المقدس وصوم نينوى»). Lent weekends
     // keep the annual «اري باميفي».
@@ -76,12 +83,11 @@ export class LiturgyConfigService {
     }
 
     // The preparation week is a set of ordinary fast days, not Lent proper:
-    // annual te_shory (طاي شوري variants), annual اسبسمس/قسمة, and annual
-    // weekend responses. (Preparation weekdays keep the annual season and
-    // their annual day-file readings via the resolver, so this override only
-    // ever fires for the gl-99 weekend.)
+    // annual اسبسمس/قسمة, and annual weekend responses; the Virgin's hymn
+    // follows the ordinary-day rule applied below. (Preparation weekdays keep
+    // the annual season and their annual day-file readings via the resolver,
+    // so this override only ever fires for the gl-99 weekend.)
     if (isPrepWeek) {
-      fileConfigs.te_shory = annualConfig.te_shory;
       fileConfigs.esbasmos_adam = annualConfig.esbasmos_adam;
       fileConfigs.asbasmos_wates = annualConfig.asbasmos_wates;
       fileConfigs.el_qisma = annualConfig.el_qisma;
@@ -89,6 +95,21 @@ export class LiturgyConfigService {
         fileConfigs.marad_alangel = annualConfig.marad_alangel;
         fileConfigs.marad_praxis = annualConfig.marad_praxis;
       }
+    }
+
+    // The Virgin's hymn after سوتيس آمين, by day (content-staging variants,
+    // e.g. 03-alkdas-alsnwa-…-80/81 and 03-alkdas-shhr-kyhk-…-80/81):
+    // طاي شوري «هذه المجمرة الذهب…» for non-fasting days (and Sat/Sun of the
+    // Nativity/Apostles fasts); تي شوري «المجمرة الذهب هي العذراء…» for
+    // fasting days (ordinary Wednesdays/Fridays and fast-season weekdays);
+    // Great Lent and Jonah keep انثو تي شوري from the Lent base (Maradat-218:
+    // «تقال بدلا من اى شورى في أيام الصوم المقدس»).
+    if (season === 'annual' || isPrepWeek) {
+      fileConfigs.te_shory = LiturgyConfigService.FASTING_WEEKDAYS.includes(dayName)
+        ? 'تي شوري'
+        : 'طاي شوري';
+    } else if (season === 'nativity_fast' || season === 'apostles_fast') {
+      fileConfigs.te_shory = isWeekend ? 'طاي شوري' : 'تي شوري';
     }
 
     // نيف سنتي (after سوتيس آمين, st-takla.org Maradat-217 «تقال في أيام
@@ -128,11 +149,13 @@ export class LiturgyConfigService {
     // الآلام 88: after the Praxis come افلوجيمينوس and the hymn الجالس فوق
     // الشاروبيم, then the four gospels with their responses (Maradat-233),
     // the post-sermon response هوشعنا في الأعالي, and the Adam Aspasmos
-    // «المسيح مخلصنا بعظم تواضع» (Maradat-234). No Synaxarium is listed.
+    // «المسيح مخلصنا بعظم تواضع» (Maradat-234). No Synaxarium is listed, and
+    // neither are ميغالو nor نيف سنتي, so both are omitted; communion is
+    // Psalm 150 in the Shaaneen tune plus one quarter «جي إفإزماروؤوت».
     if (season === 'great_lent' && dayKey === 'gl-7-0') {
       const palm: LiturgyConfigFile = {};
       for (const key of Object.keys(fileConfigs)) {
-        if (key === 'synaxarium') continue;
+        if (key === 'synaxarium' || key === 'mi_ghalo' || key === 'naiv_santy') continue;
         palm[key] = fileConfigs[key];
         if (key === 'praxis') {
           palm.evlogimenos = 'افلوجيمينوس';
@@ -144,6 +167,8 @@ export class LiturgyConfigService {
         }
       }
       palm.esbasmos_adam = 'اسبسمس ادام احد الشعانين';
+      palm.mazmor_150_shaaneen = 'مزمور 150 بلحن الشعانين';
+      palm.je_efizmarowout = 'مبارك الرب اف ازماروؤوت';
       fileConfigs = palm;
     }
 
@@ -152,8 +177,9 @@ export class LiturgyConfigService {
     // Pauline is read but no Catholic, Praxis or Synaxarium, gospel response
     // «جسدك ودمك», the creed is said only until «تأنس» then «نعم نؤمن بالروح
     // القدس», no reconciliation prayer, the Adam Aspasmos «خبز الحياة الذي
-    // نزل», no مجمع and no تراحيم — instead «أوس بيرين» — and the fraction
-    // of Isaac's sacrifice.
+    // نزل», no مجمع and no تراحيم — instead «أوس بيرين», and with the
+    // diptych gone its responses (مرد القارئون and بركاتهم المقدسة) are
+    // omitted too — and the fraction of Isaac's sacrifice.
     if (season === 'holy_week' && dayKey === 'hw-thursday') {
       const ht: LiturgyConfigFile = {};
       for (const key of Object.keys(fileConfigs)) {
@@ -168,6 +194,8 @@ export class LiturgyConfigService {
           case 'salat_alsoalh':
           case 'into_alsoalh':
           case 'el_magmaa':
+          case 'marad_alqareouan':
+          case 'barakathom_al_mpkadasa':
             continue;
           case 'traheam':
             ht.os_pireen = 'اوس بيرين';
