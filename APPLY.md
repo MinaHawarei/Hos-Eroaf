@@ -1,38 +1,14 @@
-# تعليمات تطبيق الباتش (Hos-Eroaf)
+# باتش v3 (Hos-Eroaf) — إصلاح "القراءات مبتحملش"
 
-## 1) محتوى القراءات
-- فك ضغط hos-eroaf-lectionary-content.zip — جواه مجلدات days/ وsundays/ وgreat_lent/ إلخ مباشرة.
-  اعمل مجلد `resources/content/lectionary/` وحط المجلدات دي جواه، بحيث يبقى المسار:
-  `resources/content/lectionary/days/1/1.json` وهكذا. (MANIFEST.json وREADME.md ممكن يفضلوا جنبهم أو يتحذفوا.)
+## السبب الفعلي
+ملف `electron/contentManager.ts` في الريبو لسه النسخة القديمة (دالة getLectionary ما اتبدلتش — كانت خطوة يدوية).
+الـ resolver الجديد (اللي اتطبق) بيبعت مفاتيح زي `day-4-23` و`sunday-4-4`، والدالة القديمة بتدور على ملف
+`lectionary/day-4-23.json` مش موجود، فبترجع null، فمفيش slides. (اختبرت: 365 من 365 يوم في 2026 بيرجعوا null بالكود الحالي.)
 
-## 2) ملفات كاملة للاستبدال (انسخها مكان الموجود)
-- `src/core/readings/ReadingResolverService.ts` — استبدال كامل.
-  الجديد: `lectionaryRoute` + `routeKey` في الـ DTO، وتوجيه الأيام/الآحاد/الصوم/الخماسين/أسبوع الآلام/يونان.
-  ملحوظة: نافذة الصوم الكبير اتوسعت لتشمل أسبوع الاستعداد (السبت والحد قبل أول أثنين)،
-  فاليومين دول هيبقى seasonLabel بتاعهم "الصوم الكبير" بدل "السنوي".
-- `src/services/dashboardService.ts` — استبدال كامل.
-  الجديد: `dayKey` بقى الـ routeKey (بيستخدم مباشرة في لينكات العرض)،
-  واتصلح بج اسم اليوم بعد الساعة 6 مساءً (كان بيعرض اسم النهاردة مع قراءات بكرة).
-
-## 3) تعديلات يدوية صغيرة
-### أ) `electron/contentManager.ts`
-- استبدل ميثود `getLectionary` بالكامل بالنسخة في `patches/contentManager.getLectionary.ts` (الجزء الأول).
-- استبدل ميثود `readCategoryFiles` بالكامل بالنسخة في نفس الملف (الجزء الثاني) — بتمشي recursive جوه المجلدات الفرعية.
-
-### ب) `src/pages/Dashboard.tsx` (اختياري بس مستحسن — عشان نتائج البحث من المجلدات الفرعية)
-في سطرين فيهم regex:
-  /^(lectionary|synaxarium)-([a-zA-Z0-9_]+)/
-غيّرهم لـ:
-  /^(lectionary|synaxarium)-([a-zA-Z0-9_-]+)/
-
-## 4) ملفات جديدة
-- `electron-builder.yml` — كونفيج تغليف جديد (راجع main/output paths حسب package.json عندك).
-- `README.md` — ريدمي حقيقي للمشروع.
-
-## 5) حذف ملفات ميتة (starter kit)
-- شوف DELETE.txt — كلها ملفات مش مستخدمة (متأكد إن الصفحات الحية بتستخدم HosLayout بس).
-
-## 6) تحقق سريع بعد التطبيق
-- شغّل التطبيق: قراءات النهاردة لازم تظهر بنفس الشاشة الحالية.
-- جرّب يوم أحد (مثلاً من التقويم): لازم قراءات الأحد تظهر مش قراءات اليوم العادي.
-- جرّب تاريخ في الصوم الكبير: لازم قراءات الأسبوع المناسب تظهر.
+## الخطوات (استبدال ملفات كاملة، مفيش تعديل يدوي)
+1. انسخ `electron/contentManager.ts` فوق الموجود (استبدال كامل).
+2. انسخ `src/core/readings/ReadingResolverService.ts` فوق الموجود (استبدال كامل، فيه إصلاح الأحد الخامس).
+3. فك hos-eroaf-lectionary-content.zip (النسخة الأخيرة v3) جوه `resources/content/lectionary/` بحيث
+   يبقى `resources/content/lectionary/days/1/1.json` وكده. استبدل أي ملفات قديمة بنفس الأسماء.
+4. امسح من `%APPDATA%/<اسم التطبيق>/content/lectionary` (مجلد userData) أي نسخة قديمة، أو سيب التطبيق يعمل sync لوحده.
+5. شغّل التطبيق وافتح عرض القطمارس / القداس.

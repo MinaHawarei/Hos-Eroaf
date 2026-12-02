@@ -4,7 +4,8 @@ export type LectionaryRouteKind =
   | 'great_lent'
   | 'pentecost'
   | 'holy_week'
-  | 'jonah_fast';
+  | 'jonah_fast'
+  | 'special29';
 
 export interface LectionaryRoute {
   kind: LectionaryRouteKind;
@@ -79,6 +80,19 @@ export class ReadingResolverService {
     nativity_fast: 'صوم الميلاد',
     advent: 'عيدالميلاد',
   };
+
+  private static readonly SUNDAY_DAY_ROUTES: ReadonlySet<string> = new Set([
+    '1-1', '1-17', '1-18', '1-19',
+    '3-29', '3-30',
+    '4-30',
+    '5-6', '5-10', '5-11', '5-13',
+    '6-8',
+    '7-10', '7-29',
+    '9-24',
+    '10-29', '10-30',
+    '11-5',
+    '12-13', '12-16',
+  ]);
 
   private static readonly HOLY_WEEK_KEYS: Record<number, string> = {
     6: 'monday',
@@ -171,7 +185,33 @@ export class ReadingResolverService {
     }
 
     // Annual and the other fasts: Sunday vs weekday of the Coptic month.
-    if (dow === 0 && copticMonth <= 12) {
+    if (dow === 0) {
+      // 1) The source API keys Christmas to the GREGORIAN Jan 7 (in the year after a
+      //    Coptic leap year that is 28 Kiahk). The Christmas readings live in the
+      //    29-Kiahk day file.
+      if (date.getMonth() === 0 && date.getDate() === 7) {
+        return { kind: 'day', routeKey: 'day-4-29', copticMonth: 4, copticDay: 29 };
+      }
+      // 2) Dates whose annual day-file already holds what the source serves on a
+      //    Sunday: fixed feasts (Nayrouz, Cross x3, Theophany+paramoun, Cana,
+      //    TempleEntrance 8 Amshir, Cross 10 Baramhat, Annunciation, Egypt Entrance,
+      //    Apostles, Transfiguration, St Mary) and the 29th/30th of Hatur, Kiahk (30th)
+      //    and Baona, which the live API serves with the annual-date readings
+      //    (verified against api.katameros.app).
+      if (ReadingResolverService.SUNDAY_DAY_ROUTES.has(`${copticMonth}-${copticDay}`)) {
+        return { kind: 'day', routeKey: `day-${copticMonth}-${copticDay}`, copticMonth, copticDay };
+      }
+      // 3) 29th-of-month on a Sunday (months 1, 2, 9, 11, 12 reach here): the source
+      //    serves a fixed Annunciation set (verified live for Tout, Babah, Bashans,
+      //    Abib, Misra). Tuba/Amshir are excluded by the source rule; months 3, 4, 7,
+      //    10 are handled above; Baramouda is always inside the Pentecost season.
+      if (copticDay === 29 && copticMonth !== 5 && copticMonth !== 6) {
+        return { kind: 'special29', routeKey: 'm29', copticMonth, copticDay };
+      }
+      // 4) Ordinary Sunday; a 5th Sunday only reaches here on the 30th of months
+      //    1, 2, 5, 9, 11, 12, all of which have verified 5th-Sunday files.
+      //    (Amshir/Baramhat/Baramouda 5th Sundays are always inside the Lent /
+      //    preparation / Pentecost seasons, so they never reach this branch.)
       const nth = Math.floor((copticDay - 1) / 7) + 1;
       return { kind: 'sunday', routeKey: `sunday-${copticMonth}-${nth}`, copticMonth, copticDay, sundayOrdinal: nth };
     }
