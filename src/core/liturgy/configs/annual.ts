@@ -128,6 +128,10 @@ export const annualConfig: LiturgyConfigFile = {
  * (Esbasmos Adam/Wates "السنوى", annual fractions 14, 15, 16, 18).
  */
 export const annualSeasonVariants: LiturgyConfigFile = {
+  // The annual gospel response (طوباهم بالحقيقة / أونياتو خين أو ميثمي) replaces the
+  // Great Lent Sat/Sun response outside Great Lent and Holy Week.
+  // Source: st-takla.org Deacon's Service, Maradat-073 (مرد الإنجيل السنوي).
+  marad_alangel: 'مرد انجيل سنوي',
   esbasmos_adam: 'اسبسمس ادام سنوي',
   asbasmos_wates: 'اسبسمس واطس سنوي',
   el_qisma: [

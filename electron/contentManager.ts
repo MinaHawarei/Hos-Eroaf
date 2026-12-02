@@ -567,12 +567,31 @@ export class ContentManager {
     const dayName = data.dayName;
     const season = data.season;
 
-    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName);
+    const bishopPresent = ContentManager.hasPresentBishop(data);
+    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName, bishopPresent);
 
     const variables: Record<string, unknown> = { ...data };
     delete variables.dayKey;
     delete variables.dayName;
     delete variables.season;
+
+    // The bishop's name is commemorated whether or not a name is configured;
+    // an unset name renders as the book-style placeholder. When the diocesan
+    // bishop has no name but a named visiting bishop is set, the visitor is the
+    // one attending, so the texts carry his name and titles instead.
+    let bishopName = typeof variables.bishopname === 'string' ? variables.bishopname.trim() : '';
+    if (bishopName.length === 0 && Array.isArray(data.visiting_bishops)) {
+      const visitor = data.visiting_bishops.find(
+        (b) => b && typeof b === 'object' && typeof (b as Record<string, unknown>).name === 'string' && String((b as Record<string, unknown>).name).trim().length > 0
+      ) as Record<string, unknown> | undefined;
+      if (visitor) {
+        bishopName = String(visitor.name).trim();
+        if (typeof visitor.role === 'string') variables.bishoprole = visitor.role;
+        if (typeof visitor.coRole === 'string') variables.bishopCoRole = visitor.coRole;
+        if (typeof visitor.DefNoun === 'string') variables.DefNoun = visitor.DefNoun;
+      }
+    }
+    variables.bishopname = bishopName.length > 0 ? bishopName : '(......)';
 
     const combinedData: Record<string, unknown> = {};
     let counter = 1;
@@ -690,6 +709,24 @@ export class ContentManager {
       missing: true,
       content: [{ speaker: null, text_ar: [`[ناقص: الملف غير موجود — ${files.join(' / ')}]`], text_ar_co: [], text_co: [] }],
     };
+  }
+
+  /**
+   * A bishop counts as present when the diocesan bishop's name or any visiting
+   * bishop's name is set in Settings. An empty name means no bishop is present.
+   */
+  private static hasPresentBishop(data: LiturgyRequestData): boolean {
+    const names: unknown[] = [];
+    if (data.diocesan_bishop && typeof data.diocesan_bishop === 'object') {
+      names.push((data.diocesan_bishop as Record<string, unknown>).name);
+    }
+    names.push(data.bishopname);
+    if (Array.isArray(data.visiting_bishops)) {
+      for (const b of data.visiting_bishops) {
+        if (b && typeof b === 'object') names.push((b as Record<string, unknown>).name);
+      }
+    }
+    return names.some((n) => typeof n === 'string' && n.trim().length > 0);
   }
 
   private replaceVariables(content: unknown, variables: Record<string, unknown>): unknown {

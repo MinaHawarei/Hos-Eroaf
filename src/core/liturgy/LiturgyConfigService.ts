@@ -15,7 +15,7 @@ export class LiturgyConfigService {
     'great_lent',
   ];
 
-  public getConfig(season: string, dayName: string): LiturgyConfigFile {
+  public getConfig(season: string, dayName: string, bishopPresent = true): LiturgyConfigFile {
     let fileConfigs: LiturgyConfigFile;
 
     if (season === 'pentecost') {
@@ -30,6 +30,18 @@ export class LiturgyConfigService {
     // unverified and is left exactly as before.
     if (season !== 'pentecost' && season !== 'great_lent' && season !== 'holy_week') {
       Object.assign(fileConfigs, annualSeasonVariants);
+    }
+
+    // Bishop-presence hymns (a user setting, not derived from the season). Two hymns
+    // are chanted only when a bishop attends: Maro Etshasf (st-takla.org,
+    // St-Basilious-Mass-016: «ما يقال عند حضور أحد الآباء») and Ni Saviv
+    // (St-Basilious-Mass-007: «وفي حضور الأب البطريرك، أو أحد الأباء المطارنة يقولون»).
+    // With no bishop present both sections are omitted. Every other text keeps its
+    // bishop clause; an empty bishop name renders as a placeholder, handled in
+    // electron/contentManager.ts.
+    if (!bishopPresent) {
+      delete fileConfigs.maro_etshasf;
+      delete fileConfigs.ne_saviv;
     }
 
     const isGreatLentSunday = season === 'great_lent' && dayName === 'الأحد';
