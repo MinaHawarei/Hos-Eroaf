@@ -4,14 +4,14 @@ import { loadLectionaryPresentation, loadLiturgyPresentation, PresentationData }
 import { Head, router } from '@/lib/router';
 import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
-import { SplitViewReader, SplitViewReaderRef, Line } from '@/components/SplitViewReader';
-import { paginateSlideLines } from '@/utils/paginateSlideLines';
-import { intonationBarReservePx } from '@/utils/presentationLayout';
+import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
+import { PresentationHeader } from '@/components/PresentationHeader';
+import { allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { useIsMobile } from '@/hooks/use-mobile';
+import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
 import { SearchOverlay } from '@/components/SearchOverlay';
 import { Button } from '@/components/ui/button';
-import { splitLargeSlides, SplitResult } from '@/utils/splitLargeSlides';
-import { TextPaginator } from '@/utils/TextPaginator';
 import { cn } from '@/lib/utils';
 import {
     Search,
@@ -26,7 +26,6 @@ import {
     Plus,
     Minus,
     RotateCcw,
-    Loader2,
     Tv,
     TvMinimalPlay
 } from 'lucide-react';
@@ -53,9 +52,7 @@ interface Slide {
     /** Display title for the slide */
     title?: string;
     /** Array of text lines to be rendered */
-    lines?: any[];
-    /** Column width ratios used when this slide was measured — the render must use the same ones */
-    columnRatios?: number[];
+    lines?: ReadingLine[];
     /** Whether Coptic script is present in the lines */
     has_coptic?: boolean;
     /** Whether this slide has alternative content versions (e.g., Seasonal variations) */
@@ -93,41 +90,14 @@ const ZOOM_MAX = 2;
 const EMPTY_SECTIONS: LiturgySection[] = [];
 const EMPTY_SLIDES: Slide[] = [];
 
-/**
- * Splits a slide into multiple slides if it contains lines from more than one speaker.
- * Used in chroma mode to ensure each resulting slide shows only one speaker group.
- */
-function splitBySpeaker(slide: Slide): Slide[] {
-    if (!slide.lines || slide.lines.length === 0) return [slide];
+const EMPTY_LINES: ReadingLine[] = [];
 
-    const speakers = [...new Set(slide.lines.map((l: any) => l.speaker ?? '__none__'))];
-    if (speakers.length <= 1) return [slide]; // single speaker — no split needed
-
-    // Group lines by speaker, preserving order
-    const groups: { speaker: string | undefined; lines: any[] }[] = [];
-    let currentSpeaker: string | undefined = undefined;
-    let currentGroup: any[] = [];
-
-    for (const line of slide.lines) {
-        const sp = line.speaker;
-        if (sp !== currentSpeaker && currentGroup.length > 0) {
-            groups.push({ speaker: currentSpeaker, lines: currentGroup });
-            currentGroup = [];
-        }
-        currentSpeaker = sp;
-        currentGroup.push(line);
-    }
-    if (currentGroup.length > 0) {
-        groups.push({ speaker: currentSpeaker, lines: currentGroup });
-    }
-
-    return groups.map((g, i) => ({
-        ...slide,
-        id: `${slide.id}_sp${i}`,
-        lines: g.lines,
-        intonation: i === 0 ? slide.intonation : null,
-        conclusion: i === groups.length - 1 ? slide.conclusion : null,
-    }));
+function alternativeIndex(slide: Slide, preferences: Record<string, number>) {
+    const alternatives = slide.alternatives;
+    if (!slide.has_alternatives || !alternatives?.length) return 0;
+    const signature = alternatives.map(alt => alt.label).join('|');
+    const next = preferences[signature] ?? slide.active_index ?? 0;
+    return alternatives[next] ? next : 0;
 }
 
 export default function PresentationPage(props: Partial<PresentationPageProps>) {
@@ -191,11 +161,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const [sidebarOpen, setSidebarOpen] = useState(false);
     const [searchOpen, setSearchOpen] = useState(false);
     const [highlightQuery, setHighlightQuery] = useState<string | undefined>(undefined);
-    const [isSplitting, setIsSplitting] = useState(true);
-    const [splitInfo, setSplitInfo] = useState<SplitResult | null>(null);
-    // Pages for every deck slide (and each alternative), computed up front at
-    // presentation preparation time so no slide re-paginates lazily mid-show.
-    const [slidePages, setSlidePages] = useState<Record<string, Line[][]>>({});
     const [altPreferences, setAltPreferences] = useState<Record<string, number>>({});
 
     // ✅ State for tracking updated sections
@@ -209,34 +174,19 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         return settingsManager.getSettings().zoomScale ?? 1.0;
     });
 
-    // Presentation mode (affects slide segmentation height)
+    // Chroma preparation previews its safe band and separates speakers.
     const [presentationMode, setPresentationMode] = useState<'normal' | 'chroma'>('normal');
 
-    // Track current slide ID for index restoration after deck rebuild
-    const currentSlideIdRef = useRef<string | null>(null);
-
-    const readerRef = React.useRef<SplitViewReaderRef>(null);
-    const readerSlotRef = useRef<HTMLDivElement>(null);
+    // Phones scroll a whole reading instead of paging it, unless an external display needs pages.
+    const isMobile = useIsMobile();
+    const [languageMode] = useState(() => settingsManager.getSettings().languageColumns);
+    const allowed = useMemo(() => allowedScripts(languageMode), [languageMode]);
 
     const mainRef = useRef<HTMLElement>(null);
-    const [readerSlotHeight, setReaderSlotHeight] = useState(400);
-    // Navigation and state synchronization metadata
-    const [readerNav, setReaderNav] = useState({
-        isFirstPage: true,
-        isLastPage: true,
-        pageIndex: 0,
-        pageCount: 1,
-    });
-
-    // Font size calculation including the user-controlled zoom scale
+    const [controllerSize, setControllerSize] = useState<StageSize | null>(null);
+    const [fontRevision, setFontRevision] = useState(0);
+    const [cursor, setCursor] = useState<{ key: string; anchor?: Pick<PageRow, 'ordinal' | 'offset'>; last?: boolean }>();
     const effectiveFontSize = Math.round(baseFontSize * zoomScale);
-
-    /**
-     * Calculate the actual available height for the SplitViewReader.
-     * readerSlotRef is attached to the content-only div (below header),
-     * so no deductions are needed.
-     */
-    const effectiveReaderHeight = Math.max(200, readerSlotHeight);
 
     // ✅ Sync currentSections with sections prop when it changes
     useEffect(() => {
@@ -318,319 +268,140 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         });
     }, [currentSections]);
 
-    // Token identifying the latest split run; a stale async run must not
-    // overwrite the deck of a newer run (the re-split after the real slot
-    // measurement races the first split that used the height fallback).
-    const splitRunIdRef = useRef(0);
-
-    const processAndSplitSlides = useCallback(async () => {
-        if (!slidesProp || slidesProp.length === 0) {
-            setDeck([]);
-            setIsSplitting(false);
-            return;
-        }
-
-        const runId = ++splitRunIdRef.current;
-        setIsSplitting(true);
-
-        try {
-            // Must match the real reader content width: main has px-10 (40px)
-            // below md and md:px-16 (64px) at md+, and the reader itself adds
-            // px-8 (32px) / md:px-10 (40px) — total horizontal padding is
-            // 144px / 208px. The old value (innerWidth - 64) measured a width
-            // wider than the reader, so slides that 'fit' here overflowed the
-            // reader and got re-paginated lazily when they appeared on screen.
-            const horizontalPadding = typeof window !== 'undefined' && window.innerWidth >= 768 ? 208 : 144;
-            const containerWidth = typeof window !== 'undefined'
-                ? Math.max(280, window.innerWidth - horizontalPadding)
-                : 960;
-
-            const paginator = new TextPaginator(
-                'slide-content-enter',
-                effectiveFontSize,
-                containerWidth
-            );
-            paginator.setContentWidth(containerWidth);
-
-            const measureAdapter = {
-                arabicParagraph: (t: string) => paginator.measureArabicParagraphHeight(t),
-                dualRow: (ar: string, copAr: string) => paginator.measureFullRowHeight(ar, copAr, '', false),
-                tripleRow: (ar: string, copAr: string, cop: string) => paginator.measureFullRowHeight(ar, copAr, cop, true),
-                fullRowHeight: (ar: string, copAr: string, cop: string, triple: boolean) =>
-                    paginator.measureFullRowHeight(ar, copAr, cop, triple),
-                measureRowWithRatios: (ar: string, copAr: string, cop: string, triple: boolean, ratios: number[]) =>
-                    paginator.measureRowWithRatios(ar, copAr, cop, triple, ratios),
-                findBalancedRatios: (ar: string, copAr: string, cop: string, triple: boolean) =>
-                    paginator.findBalancedRatios(ar, copAr, cop, triple),
-                splitFullRowSynchronizedWithRatios: (
-                    ar: string, copAr: string, cop: string, triple: boolean, maxH: number, ratios: number[]
-                ) => paginator.splitFullRowSynchronizedWithRatios(ar, copAr, cop, triple, maxH, ratios),
-                splitOverflowRow: (a: string, b: string, c: string, t: boolean, m: number) =>
-                    paginator.splitOverflowRow(a, b, c, t, m),
-            };
-
-            // Read height directly from DOM at call time — avoids stale state on first render
-            const slotEl = readerSlotRef.current;
-            const measuredHeight = slotEl
-                ? Math.floor(slotEl.getBoundingClientRect().height)
-                : Math.floor(window.innerHeight * 0.75);
-            let availableHeight = Math.max(300, measuredHeight);
-            if (presentationMode === 'chroma') {
-                // Ensure text block does not exceed 20% of the viewport height as per strict broadcast requirements
-                const chromaConstraint = typeof window !== 'undefined'
-                    ? Math.max(120, window.innerHeight * 0.20)
-                    : 120;
-                availableHeight = Math.min(availableHeight, chromaConstraint);
-            }
-
-            console.log(`Chroma mode: using ${availableHeight}px (${Math.round(window.innerHeight * 0.20)}px = 20% of ${window.innerHeight}px viewport)`);
-
-
-            const result = await splitLargeSlides(
-                slidesProp,
-                availableHeight,
-                effectiveFontSize,
-                containerWidth,
-                measureAdapter
-            );
-
-            // In chroma mode, apply a second pass: split slides by speaker
-            if (presentationMode === 'chroma') {
-                const chromaSplit: Slide[] = [];
-                for (const slide of result.slides) {
-                    const subSlides = splitBySpeaker(slide);
-                    chromaSplit.push(...subSlides);
-                }
-                result.slides = chromaSplit;
-                result.totalSplitSlides = chromaSplit.length;
-            }
-
-            // Pre-paginate every slide (and every alternative) with the exact
-            // reader pipeline, so the show never paginates lazily mid-show.
-            const prePages: Record<string, Line[][]> = {};
-            for (const slide of result.slides) {
-                // Slides with an intonation bar (first page) or conclusion bar
-                // (last page) reserve that bar's height from the page budget.
-                const barReserve = (slide.intonation || slide.conclusion) ? intonationBarReservePx() : 0;
-                if (slide.has_alternatives && slide.alternatives) {
-                    slide.alternatives.forEach((alt, altIdx) => {
-                        if (alt?.lines && alt.lines.length > 0) {
-                            prePages[`${slide.id}::${altIdx}`] = paginateSlideLines(
-                                alt.lines,
-                                alt.has_coptic ?? false,
-                                availableHeight,
-                                effectiveFontSize,
-                                containerWidth,
-                                slide.columnRatios,
-                                barReserve
-                            );
-                        }
-                    });
-                } else if (slide.lines && slide.lines.length > 0) {
-                    prePages[slide.id] = paginateSlideLines(
-                        slide.lines,
-                        slide.has_coptic ?? false,
-                        availableHeight,
-                        effectiveFontSize,
-                        containerWidth,
-                        slide.columnRatios,
-                        barReserve
-                    );
-                }
-            }
-            paginator.cleanup();
-            if (runId !== splitRunIdRef.current) return; // a newer split superseded this one
-
-            setSlidePages(prePages);
-            setDeck(result.slides);
-            setSplitInfo(result);
-
-            // Log segmentation results for debugging/optimisation
-            if (result.totalSplitSlides > result.totalOriginalSlides) {
-                console.log(
-                    `Slides segmented: ${result.totalOriginalSlides} → ${result.totalSplitSlides} slides ` +
-                    `(+${result.totalSplitSlides - result.totalOriginalSlides} new segments generated)`
-                );
-            }
-        } catch (error) {
-            if (runId === splitRunIdRef.current) {
-                console.error('خطأ في تقسيم الشرائح:', error);
-                setDeck(slidesProp);
-            }
-        } finally {
-            if (runId === splitRunIdRef.current) {
-                setIsSplitting(false);
-            }
-        }
-    }, [slidesProp, effectiveFontSize, presentationMode]);
-
-    useEffect(() => {
-        processAndSplitSlides();
-    }, [processAndSplitSlides]);
-
-    // Re-split once webfonts finish loading: the Coptic font (CS New
-    // Athanasius, font-display: swap) is wider/narrower than the fallback
-    // serif, so rows measured before it loads get wrong wrap points (measured
-    // two lines where the render fits one) and every page under-fills. The
-    // run token inside processAndSplitSlides makes this extra pass safe.
-    useEffect(() => {
-        if (typeof document === 'undefined' || !document.fonts?.ready) return;
-        let cancelled = false;
-        document.fonts.ready.then(() => {
-            if (!cancelled) processAndSplitSlides();
-        });
-        return () => { cancelled = true; };
-    }, [processAndSplitSlides]);
-
-    // Re-split whenever the measured slot height changes materially. The old
-    // one-shot effect fired at mount (initial state 400 > 200) before the
-    // ResizeObserver ever measured, so the deck stayed split for the
-    // innerHeight*0.75 fallback (810px at 1080p) instead of the real slot
-    // height (970px) — every page left ~160px unused at the bottom.
-    const lastSplitHeightRef = useRef(0);
-    useEffect(() => {
-        if (!readerSlotHeight || readerSlotHeight <= 0) return;
-        if (!readerSlotRef.current) return; // slot not mounted yet; the callback ref will retrigger
-        if (Math.abs(readerSlotHeight - lastSplitHeightRef.current) < 8) return;
-        lastSplitHeightRef.current = readerSlotHeight;
-        processAndSplitSlides();
-    }, [readerSlotHeight, processAndSplitSlides]);
-
-    // Restore slide index after deck rebuild (fixes zoom reset bug)
-    useEffect(() => {
-        if (!deck || deck.length === 0) return;
-        const savedId = currentSlideIdRef.current;
-        if (!savedId) {
-            // First load — start at 0
-            setCurrentSlideIndex(0);
-            currentSlideIdRef.current = deck[0]?.id ?? null;
-            return;
-        }
-        // Try to find the same slide (or closest match by section_code prefix)
-        const exactIdx = deck.findIndex(s => s.id === savedId);
-        if (exactIdx !== -1) {
-            setCurrentSlideIndex(exactIdx);
-            return;
-        }
-        // Fallback: find slide with same section_code prefix
-        const prefix = savedId.split('-').slice(0, 2).join('-');
-        const prefixIdx = deck.findIndex(s => s.id.startsWith(prefix));
-        if (prefixIdx !== -1) {
-            setCurrentSlideIndex(prev => Math.min(prev, deck.length - 1));
-            return;
-        }
-        // Last resort: clamp to valid range
-        setCurrentSlideIndex(prev => Math.min(prev, deck.length - 1));
-    }, [deck]);
+    // Keep source slides stable across zoom, fullscreen and output changes. Only the controlled pages reflow.
+    useLayoutEffect(() => {
+        setDeck(slidesProp);
+        setCurrentSlideIndex(0);
+        setCursor(undefined);
+    }, [slidesProp]);
 
     useEffect(() => {
         settingsManager.saveSettings({ zoomScale });
     }, [zoomScale]);
 
-    // Callback ref on the reader slot: fires exactly when the element mounts
-    // or unmounts (the slot only renders once loading/splitting finishes), so
-    // unlike a mount-time effect it never misses the element. Measures the
-    // slot and keeps a ResizeObserver on it.
-    const slotObserverRef = useRef<ResizeObserver | null>(null);
-    const slotCallbackRef = useCallback((el: HTMLDivElement | null) => {
-        (readerSlotRef as React.MutableRefObject<HTMLDivElement | null>).current = el;
-        slotObserverRef.current?.disconnect();
-        slotObserverRef.current = null;
-        if (!el || typeof ResizeObserver === 'undefined') return;
-        const ro = new ResizeObserver((entries) => {
-            const h = entries[0]?.contentRect.height;
-            if (h && h > 0) {
-                setReaderSlotHeight(Math.floor(h));
-            }
-        });
-        ro.observe(el);
-        slotObserverRef.current = ro;
-        const h = Math.floor(el.getBoundingClientRect().height);
-        if (h > 0) setReaderSlotHeight(h);
+    useEffect(() => {
+        let present = true;
+        const refresh = () => { if (present) setFontRevision(revision => revision + 1); };
+        document.fonts?.addEventListener('loadingdone', refresh);
+        void document.fonts?.load('600 32px "CS New Athanasius"', 'Ou`wou Ⲡϭⲟⲓⲥ').then(refresh, refresh);
+        return () => { present = false; document.fonts?.removeEventListener('loadingdone', refresh); };
     }, []);
 
-    const resetScrollPositions = useCallback(() => {
-        window.scrollTo(0, 0);
-        document.documentElement.scrollTop = 0;
-        document.body.scrollTop = 0;
-        if (mainRef.current) {
-            mainRef.current.scrollTop = 0;
-            mainRef.current.scrollLeft = 0;
-        }
+    const reportControllerSize = useCallback((size: StageSize) => {
+        if (size.width < 1 || size.height < 1) return;
+        setControllerSize(prev => prev?.width === size.width && prev.height === size.height ? prev : size);
     }, []);
+
+    const { broadcast, broadcastStatus, stages, openMirrorWindow, openChromaWindow, closeMirrors, mirrorCount, hasMirrors } = useSync('source');
+    const currentSlide = deck[currentSlideIndex];
+    const activeIdx = currentSlide ? alternativeIndex(currentSlide, altPreferences) : 0;
+    const alt = currentSlide?.has_alternatives ? currentSlide.alternatives?.[activeIdx] : undefined;
+    const lines = alt?.lines ?? currentSlide?.lines ?? EMPTY_LINES;
+    const activeKey = currentSlide ? `${currentSlide.id}::${activeIdx}` : '';
+    const rows = useMemo(() => sourceRows(lines, alt ? null : currentSlide?.intonation, alt ? null : currentSlide?.conclusion), [lines, alt, currentSlide]);
+    const readingFont = stageFont(effectiveFontSize, rows);
+    const externalDisplays = Object.keys(stages).length;
+    const scrollMode = isMobile && externalDisplays === 0;
+    // Three columns on a phone need a smaller face than a projector does.
+    const stageFontSize = scrollMode ? Math.max(12, Math.min(readingFont, Math.round(window.innerWidth / 20))) : readingFont;
+    const layout = useMemo(() => {
+        if (!controllerSize && !scrollMode) return null;
+        const displays = Object.values(stages);
+        const sizes: StageSize[] = controllerSize ? [controllerSize, ...displays] : displays;
+        if (presentationMode === 'chroma' && !displays.some(display => display.kind === 'chroma')) {
+            // Preview the same lower-fifth band before an actual Chroma window reports its geometry.
+            if (controllerSize) sizes.push({ width: controllerSize.width, height: Math.floor(window.innerHeight * 0.20) });
+        }
+        return { rows, sizes, readingFont: stageFontSize, oneSpeaker: presentationMode === 'chroma', fontRevision, allowed, scrollMode };
+    }, [controllerSize, stages, rows, stageFontSize, presentationMode, fontRevision, allowed, scrollMode]);
+    const [measured, setMeasured] = useState<{ layout: NonNullable<typeof layout>; pages: VisiblePage[] }>();
+    useLayoutEffect(() => {
+        if (!layout) return;
+        if (layout.scrollMode) {
+            // One continuous reading: no page split, the stage itself scrolls.
+            setMeasured({ layout, pages: [layout.rows.map((row, ordinal) => ({ ...row, ordinal, offset: 0 }))] });
+            return;
+        }
+        const probe = createStageMeasure(layout.readingFont, layout.sizes, true, layout.allowed);
+        try {
+            setMeasured({ layout, pages: paginatePresentation(layout.rows, probe.fits, layout.oneSpeaker, layout.allowed) });
+        } finally {
+            probe.dispose();
+        }
+    }, [layout]);
+    const pages = measured?.layout === layout ? measured?.pages : undefined;
+    const pageIndex = cursor?.key === activeKey && pages
+        ? (cursor.last ? pages.length - 1 : pageForAnchor(pages, cursor.anchor)) : 0;
+    const visiblePage = pages?.[pageIndex];
+    const pageCount = pages?.length ?? 0;
+
+    const goToSlide = useCallback((index: number) => {
+        setCursor(undefined);
+        setHighlightQuery(undefined);
+        setCurrentSlideIndex(index);
+    }, []);
+    const handleNextSlide = useCallback(() => {
+        if (!pages) return;
+        if (pageIndex + 1 < pages.length) {
+            setCursor({ key: activeKey, anchor: pages[pageIndex + 1][0] });
+        } else if (currentSlideIndex + 1 < deck.length) {
+            goToSlide(currentSlideIndex + 1);
+        }
+    }, [pages, pageIndex, activeKey, currentSlideIndex, deck.length, goToSlide]);
+    const handlePrevSlide = useCallback(() => {
+        if (!pages) return;
+        if (pageIndex > 0) {
+            setCursor({ key: activeKey, anchor: pages[pageIndex - 1][0] });
+        } else if (currentSlideIndex > 0) {
+            const previous = deck[currentSlideIndex - 1];
+            setCursor({ key: `${previous.id}::${alternativeIndex(previous, altPreferences)}`, last: true });
+            setHighlightQuery(undefined);
+            setCurrentSlideIndex(currentSlideIndex - 1);
+        }
+    }, [pages, pageIndex, activeKey, currentSlideIndex, deck, altPreferences]);
+    const { isFullscreen, toggleFullscreen } = usePresentationNavigation(deck, currentSlideIndex, goToSlide, handleNextSlide, handlePrevSlide);
+
+    // Touch: a horizontal swipe flips slides exactly like the arrow buttons do.
+    const swipeStart = useRef<{ x: number; y: number; t: number } | null>(null);
+    const onTouchStart = useCallback((event: React.TouchEvent) => {
+        const touch = event.touches[0];
+        swipeStart.current = touch ? { x: touch.clientX, y: touch.clientY, t: Date.now() } : null;
+    }, []);
+    const onTouchEnd = useCallback((event: React.TouchEvent) => {
+        const start = swipeStart.current;
+        swipeStart.current = null;
+        const touch = event.changedTouches[0];
+        if (!start || !touch) return;
+        const dx = touch.clientX - start.x;
+        const dy = touch.clientY - start.y;
+        if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.4 || Date.now() - start.t > 900) return;
+        if (dx < 0) handleNextSlide();
+        else handlePrevSlide();
+    }, [handleNextSlide, handlePrevSlide]);
 
     useLayoutEffect(() => {
-        resetScrollPositions();
-    }, [currentSlideIndex, deck, resetScrollPositions]);
-
-    const handleNextSlide = useCallback(() => {
-        if (readerRef.current?.nextPage()) {
-            return;
-        }
-        setCurrentSlideIndex((prev) => {
-            if (prev < deck.length - 1) {
-                return prev + 1;
-            }
-            return prev;
-        });
-    }, [deck.length]);
-
-    const handlePrevSlide = useCallback(() => {
-        if (readerRef.current?.prevPage()) {
-            return;
-        }
-        setCurrentSlideIndex((prev) => {
-            if (prev > 0) {
-                return prev - 1;
-            }
-            return prev;
-        });
-    }, []);
-
-    const { isFullscreen, toggleFullscreen } = usePresentationNavigation(
-        deck,
-        currentSlideIndex,
-        setCurrentSlideIndex,
-        handleNextSlide,
-        handlePrevSlide
-    );
-
-    const { broadcast, openMirrorWindow, openChromaWindow, closeMirrors, mirrorCount, hasMirrors } =
-        useSync('source');
-
-    const currentSlide = useMemo(() => deck?.[currentSlideIndex], [deck, currentSlideIndex]);
-
-    // Keep the ref in sync with current slide
-    useEffect(() => {
-        if (currentSlide?.id) {
-            currentSlideIdRef.current = currentSlide.id;
-        }
-    }, [currentSlide?.id]);
+        window.scrollTo(0, 0);
+        if (mainRef.current) mainRef.current.scrollTop = 0;
+    }, [activeKey]);
 
     useEffect(() => {
-        setHighlightQuery(undefined);
-        setReaderNav({ isFirstPage: true, isLastPage: true, pageIndex: 0, pageCount: 1 });
-    }, [currentSlideIndex]);
-
-    useEffect(() => {
-        if (currentSlide) {
-            const signature = currentSlide.alternatives?.map((a: any) => a.label).join('|') || '';
-            const activeAlternativeIndex = altPreferences[signature] ?? currentSlide.active_index ?? 0;
-
+        if (isLoadingData || (slidesProp !== deck && !deck.length)) broadcastStatus('loading');
+        else if (!currentSlide) broadcastStatus('idle');
+        else if (visiblePage) {
             broadcast({
                 slideId: currentSlide.id,
-                currentSlide: currentSlide,
-                activeAlternativeIndex: activeAlternativeIndex,
-                currentSlideIndex: currentSlideIndex,
+                sectionName: currentSlide.section_name,
+                activeAlternativeIndex: activeIdx,
+                currentSlideIndex,
                 totalSlides: deck.length,
-                copticDate,
-                seasonLabel,
-                effectiveFontSize,
-                readerPageIndex: readerNav.pageIndex,
+                effectiveFontSize: stageFontSize,
+                readerPageIndex: pageIndex,
+                pageCount,
+                visiblePage,
                 displayMode: presentationMode,
             });
         }
-    }, [currentSlideIndex, currentSlide, copticDate, seasonLabel, deck.length, effectiveFontSize, readerNav.pageIndex, broadcast, altPreferences, presentationMode]);
+    }, [isLoadingData, slidesProp, deck, currentSlide, activeIdx, currentSlideIndex, readingFont, pageIndex, pageCount, visiblePage, presentationMode, broadcast, broadcastStatus]);
 
     useEffect(() => {
         const h = (e: KeyboardEvent) => {
@@ -654,18 +425,18 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const jumpToSection = useCallback((code: string) => {
         const idx = deck.findIndex((s) => s.section_code === code);
         if (idx !== -1) {
-            setCurrentSlideIndex(idx);
+            goToSlide(idx);
             setSidebarOpen(false);
         }
-    }, [deck]);
+    }, [deck, goToSlide]);
 
     const handleLocalSearchResult = useCallback((slideId: string, q: string) => {
         const idx = deck.findIndex((s) => s.id === slideId);
         if (idx !== -1) {
+            goToSlide(idx);
             setHighlightQuery(q);
-            setCurrentSlideIndex(idx);
         }
-    }, [deck]);
+    }, [deck, goToSlide]);
 
     /**
      * ✅ Handle global insert from search overlay
@@ -678,7 +449,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             id: `${s.id}-ins-${Date.now()}`,
         };
 
-        currentSlideIdRef.current = inserted.id;
+        setCursor(undefined);
 
         setDeck((d) => {
             const next = [...d];
@@ -696,14 +467,12 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     }, [currentSlideIndex, updateSectionsWithNewSlide]);
 
     // ── Early return: Loading state ──
-    if (isLoadingData || isSplitting) {
+    if (isLoadingData) {
         return (
             <div className="presentation-bg flex h-screen items-center justify-center p-8" dir="rtl">
                 <Head title="جاري التحميل..." />
                 <div className="text-center heritage-surface rounded-2xl p-12 max-w-md">
-                    <Loader2 className="h-16 w-16 text-primary/30 mx-auto mb-6 animate-spin" />
-                    <h1 className="text-2xl pres-arabic-text font-bold mb-4 text-foreground">جاري تجهيز العرض</h1>
-                    <p className="text-muted-foreground">يتم تقسيم الشرائح الكبيرة لتحسين العرض...</p>
+                    <h1 className="text-2xl pres-arabic-text font-bold text-foreground">جارٍ تجهيز العرض…</h1>
                 </div>
             </div>
         );
@@ -743,12 +512,11 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         >
             <Head title={`عرض - ${copticDate || 'القداس'}`} />
 
-            {/* ── Toolbar ── */}
-            <div
-                className={`fixed top-0 left-0 right-15 z-30 p-3 md:p-4 transition-all duration-500 ${isFullscreen ? 'opacity-0 hover:opacity-100' : ''}`}
-            >
-                <div className="max-w-screen-xl mx-auto flex items-center justify-between">
-                    <div className="flex items-center gap-3 pres-toolbar px-4 py-2 rounded-full">
+            <PresentationHeader
+                title={currentSlide.section_name}
+                hideControls={isFullscreen}
+                startControls={
+                    <div className="hos-show-meta flex min-w-0 items-center gap-2 pres-toolbar px-3 py-1.5 rounded-full">
                         <Button
                             variant="ghost"
                             size="sm"
@@ -758,20 +526,21 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             <LogOut className="h-4 w-4 rtl-flip" />
                             <span className="hidden sm:inline">الخروج</span>
                         </Button>
-                        <div className="w-px h-4 bg-border" />
+                        <div className="h-4 w-px shrink-0 bg-border" />
                         {copticDate ? (
                             <>
-                                <span className="text-sm md:text-base font-bold text-primary hidden sm:inline-block">
+                                <span className="text-sm font-bold text-primary hidden truncate sm:inline-block">
                                     {copticDate}
                                 </span>
-                                <span className="text-xs text-muted-foreground hidden md:inline-block">{seasonLabel}</span>
+                                <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
                             </>
                         ) : (
-                            <span className="text-sm font-bold text-primary">القداس الإلهي</span>
+                            <span className="text-sm font-bold text-primary truncate">القداس الإلهي</span>
                         )}
                     </div>
-
-                    <div className="flex items-center gap-1.5 pres-toolbar px-2 py-1.5 rounded-full">
+                }
+                endControls={
+                    <div className="hos-show-tools flex items-center gap-1 pres-toolbar px-2 py-1.5 rounded-full">
                         <Button
                             variant="ghost"
                             size="icon"
@@ -800,7 +569,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 aria-checked={presentationMode === 'normal'}
                                 onClick={() => setPresentationMode('normal')}
                                 className={cn(
-                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-3 h-full text-xs font-bold rounded-full transition-colors outline-none",
+                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
                                     presentationMode === 'normal' ? "text-primary" : "text-muted-foreground hover:text-foreground"
                                 )}
                                 title="نمط عادي"
@@ -813,7 +582,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 aria-checked={presentationMode === 'chroma'}
                                 onClick={() => setPresentationMode('chroma')}
                                 className={cn(
-                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-3 h-full text-xs font-bold rounded-full transition-colors outline-none",
+                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
                                     presentationMode === 'chroma' ? "text-primary" : "text-muted-foreground hover:text-foreground"
                                 )}
                                 title="بث مباشر (Chroma)"
@@ -822,6 +591,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             </button>
                         </div>
 
+                        {/* Mirror and Chroma need extra windows, so a phone shows neither. */}
+                        {!isMobile && (<>
                         <Button
                             variant="ghost"
                             size="icon"
@@ -845,6 +616,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                         >
                             <Tv className="h-4 w-4" />
                         </Button>
+                        </>)}
                         <Button
                             variant="ghost"
                             size="icon"
@@ -855,16 +627,30 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             {isFullscreen ? <Minimize className="h-4 w-4" /> : <Maximize className="h-4 w-4" />}
                         </Button>
                     </div>
-                </div>
-            </div>
-
-            <PresentationSidebar
-                isOpen={sidebarOpen}
-                setIsOpen={setSidebarOpen}
-                sections={currentSections}
-                currentSlideCode={currentSlide.section_code}
-                onJumpToSection={jumpToSection}
+                }
             />
+
+            {isMobile ? (
+                <div className="hos-mobile-index">
+                    <select
+                        aria-label="فهرس الصلاة"
+                        value={currentSlide.section_code}
+                        onChange={event => jumpToSection(event.target.value)}
+                    >
+                        {currentSections.map(section => (
+                            <option key={section.id} value={section.code}>{section.name_ar || section.code}</option>
+                        ))}
+                    </select>
+                </div>
+            ) : (
+                <PresentationSidebar
+                    isOpen={sidebarOpen}
+                    setIsOpen={setSidebarOpen}
+                    sections={currentSections}
+                    currentSlideCode={currentSlide.section_code}
+                    onJumpToSection={jumpToSection}
+                />
+            )}
 
             <SearchOverlay
                 open={searchOpen}
@@ -876,96 +662,28 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <main
                 ref={mainRef}
-                className="flex min-h-0 flex-1 flex-col items-stretch justify-start overflow-hidden px-10 pt-3 pb-24 md:px-16 md:pt-4 md:pb-24"
+                className={`relative flex min-h-0 flex-1 flex-col pb-20 ${scrollMode ? 'overflow-y-auto overscroll-contain' : 'overflow-hidden'}`}
+                onTouchStart={onTouchStart}
+                onTouchEnd={onTouchEnd}
             >
-                <div className="pres-slide-column flex min-h-0 w-full max-w-none flex-1 flex-col justify-start">
-
-                    {/*
-                     * ── Slide Header ──
-                     * هذا الـ div بيتقاس ارتفاعه بـ ResizeObserver
-                     * وبيتخصم من effectiveReaderHeight قبل ما يتبعت للـ SplitViewReader
-                     */}
-                    <div className="flex w-full flex-shrink-0 flex-col items-center">
-                        <div className="slide-section-header pres-section-header-scale mb-3 text-center md:mb-4">
-                            <span className="ornament" aria-hidden="true" />
-                            <span>{currentSlide.section_name}</span>
-                            <span className="ornament" aria-hidden="true" />
-                        </div>
-                        <div className="ornamental-rule mb-3 md:mb-4">
-                            <span className="ornament-diamond" />
-                        </div>
+                <PresentationStage page={visiblePage} fontSize={stageFontSize} onSize={reportControllerSize} highlightQuery={highlightQuery} roleBadges allowedScripts={allowed} scroll={scrollMode} />
+                {currentSlide.has_alternatives && currentSlide.alternatives && (
+                    <div className="fixed bottom-2 left-16 z-40">
+                        <AlternativeSwitcher section={{
+                            id: currentSlide.id,
+                            section_code: currentSlide.section_code,
+                            section_name: currentSlide.section_name,
+                            has_alternatives: true,
+                            active_index: activeIdx,
+                            alternatives: currentSlide.alternatives,
+                        } satisfies SlideAlternativeSection}
+                        onSelect={index => {
+                            const signature = currentSlide.alternatives!.map(item => item.label).join('|');
+                            setCursor(undefined);
+                            setAltPreferences(prev => ({ ...prev, [signature]: index }));
+                        }} />
                     </div>
-
-                    {/*
-                     * ── Reader Slot ──
-                     * Measures the total available height for the viewport.
-                     * SplitViewReader receives effectiveReaderHeight, which accounts for the header.
-                     */}
-                    <div
-                        ref={slotCallbackRef}
-                        style={{ transition: 'opacity 0.15s ease' }}
-                        className="flex min-h-0 w-full flex-1 flex-col justify-center overflow-hidden"
-                    >
-                        {currentSlide.has_alternatives && currentSlide.alternatives ? (() => {
-                            const signature = currentSlide.alternatives.map(a => a.label).join('|');
-                            const activeIdx = altPreferences[signature] ?? currentSlide.active_index ?? 0;
-                            const activeAlt = currentSlide.alternatives[activeIdx];
-                            const slideAsSection: SlideAlternativeSection = {
-                                id: currentSlide.id,
-                                section_code: currentSlide.section_code,
-                                section_name: currentSlide.section_name,
-                                has_alternatives: true,
-                                active_index: activeIdx,
-                                alternatives: currentSlide.alternatives,
-                            };
-                            return (
-                                <>
-                                    <SplitViewReader
-                                        key={`${currentSlide.id}-alt-${activeIdx}`}
-                                        ref={readerRef}
-                                        lines={activeAlt?.lines ?? []}
-                                        hasCoptic={activeAlt?.has_coptic ?? false}
-                                        precomputedPages={slidePages[`${currentSlide.id}::${activeIdx}`] ?? null}
-                                        justified={true}
-                                        className="flex min-h-0 w-full min-w-0 flex-1 flex-col justify-center"
-                                        maxContentHeight={effectiveReaderHeight}
-                                        fontSizePx={effectiveFontSize}
-                                        highlightQuery={highlightQuery}
-                                        onPaginationMetaChange={setReaderNav}
-                                    />
-                                    <div className="fixed bottom-2 left-16 z-40">
-                                        <AlternativeSwitcher
-                                            section={slideAsSection}
-                                            onSelect={(index) => {
-                                                setAltPreferences((prev) => ({
-                                                    ...prev,
-                                                    [signature]: index,
-                                                }));
-                                            }}
-                                        />
-                                    </div>
-                                </>
-                            );
-                        })() : (
-                            <SplitViewReader
-                                key={currentSlide.id}
-                                ref={readerRef}
-                                lines={currentSlide.lines ?? []}
-                                hasCoptic={currentSlide.has_coptic ?? false}
-                                columnRatios={currentSlide.columnRatios ?? null}
-                                precomputedPages={slidePages[currentSlide.id] ?? null}
-                                justified={true}
-                                className="flex min-h-0 w-full min-w-0 flex-1 flex-col justify-center"
-                                maxContentHeight={effectiveReaderHeight}
-                                fontSizePx={effectiveFontSize}
-                                highlightQuery={highlightQuery}
-                                intonation={currentSlide.intonation}
-                                conclusion={currentSlide.conclusion}
-                                onPaginationMetaChange={setReaderNav}
-                            />
-                        )}
-                    </div>
-                </div>
+                )}
             </main>
 
             {/* ── Floating Navigation Controls ── */}
@@ -981,7 +699,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                         variant="ghost"
                         className="h-10 w-10 md:h-12 md:w-12 rounded-full hover:bg-muted disabled:opacity-30 text-foreground"
                         onClick={handleNextSlide}
-                        disabled={currentSlideIndex === deck.length - 1 && readerNav.isLastPage}
+                        disabled={!pages || (currentSlideIndex === deck.length - 1 && pageIndex === pages.length - 1)}
                         aria-label="الشريحة التالية"
                     >
                         <ChevronRight className="h-6 w-6 md:h-7 md:w-7" />
@@ -990,13 +708,14 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                         <span>{deck.length}</span>
                         <span className="mx-1.5 text-border">/</span>
                         <span className="text-foreground font-bold">{currentSlideIndex + 1}</span>
+                        {pageCount > 1 && <span className="mr-3 text-sm" dir="ltr" aria-label="صفحة القراءة">{pageIndex + 1}/{pageCount}</span>}
                     </span>
                     <Button
                         size="icon"
                         variant="ghost"
                         className="h-10 w-10 md:h-12 md:w-12 rounded-full hover:bg-muted disabled:opacity-30 text-foreground"
                         onClick={handlePrevSlide}
-                        disabled={currentSlideIndex === 0 && readerNav.isFirstPage}
+                        disabled={!pages || (currentSlideIndex === 0 && pageIndex === 0)}
                         aria-label="الشريحة السابقة"
                     >
                         <ChevronLeft className="h-6 w-6 md:h-7 md:w-7" />
@@ -1004,9 +723,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 </div>
             </div>
 
-            {/* ── Floating Zoom Controls ── */}
+            {/* ── Floating Zoom Controls (desktop only; a phone reads at the size that fits its columns) ── */}
             <div
-                className={`fixed bottom-4 left-4 z-40 flex flex-col gap-2 pointer-events-auto transition-all duration-500 ${isFullscreen ? 'opacity-0 hover:opacity-100' : 'opacity-100'
+                className={`fixed bottom-4 left-4 z-40 ${isMobile ? 'hidden' : 'flex'} flex-col gap-2 pointer-events-auto transition-all duration-500 ${isFullscreen ? 'opacity-0 hover:opacity-100' : 'opacity-100'
                     }`}
             >
                 <Button

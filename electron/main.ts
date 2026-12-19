@@ -3,6 +3,7 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { ContentManager, LiturgyRequestData } from './contentManager';
+import { chromaColors, normalizeChromaBackground, type ChromaBackground } from '../src/core/presentation/chromaBackground';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -27,8 +28,9 @@ function createMainWindow() {
   mainWindow = new BrowserWindow({
     width: 1280,
     height: 800,
-    minWidth: 960,
-    minHeight: 600,
+    // A narrow window is the phone layout; keep it usable down to a small phone viewport.
+    minWidth: 360,
+    minHeight: 480,
     title: 'هوس إيروف',
     icon: path.join(process.env.VITE_PUBLIC || path.join(__dirname, '../public'), 'icon.png'),
     webPreferences: {
@@ -71,7 +73,7 @@ function notifyDisplayClosed(windowId: number) {
   }
 }
 
-function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
+function openSecondaryWindow(route: string, isChroma = false, background: ChromaBackground = 'green'): BrowserWindow {
   const displays = screen.getAllDisplays();
   const externalDisplay = displays.find((d) => d.bounds.x !== 0 || d.bounds.y !== 0);
 
@@ -85,9 +87,11 @@ function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
     fullscreen: !!externalDisplay,
     frame: !externalDisplay,
     title: isChroma ? 'Chroma Display — Hos Erof' : 'Mirror Display — Hos Erof',
-    backgroundColor: isChroma ? '#00b140' : '#F5E6C8',
+    backgroundColor: isChroma ? chromaColors[background] : '#F5E6C8',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
+      // A projector or OBS capture can still be live when its window is not focused.
+      backgroundThrottling: false,
       contextIsolation: true,
       nodeIntegration: false,
     },
@@ -170,12 +174,15 @@ app.whenReady().then(async () => {
     });
   });
 
-  ipcMain.handle('window:openChroma', () => {
+  ipcMain.handle('window:openChroma', (event, value: unknown) => {
+    if (event.sender !== mainWindow?.webContents) return;
+    const background = normalizeChromaBackground(value);
     if (chromaWindow && !chromaWindow.isDestroyed()) {
+      chromaWindow.setBackgroundColor(chromaColors[background]);
       chromaWindow.focus();
       return;
     }
-    const win = openSecondaryWindow('/presentation/croma', true);
+    const win = openSecondaryWindow('/presentation/croma', true, background);
     chromaWindow = win;
     const windowId = win.id;
     win.on('closed', () => {
@@ -184,23 +191,18 @@ app.whenReady().then(async () => {
     });
   });
 
+  ipcMain.handle('window:setChromaBackground', (event, value: unknown) => {
+    if (event.sender !== mainWindow?.webContents || !chromaWindow || chromaWindow.isDestroyed()) return;
+    chromaWindow.setBackgroundColor(chromaColors[normalizeChromaBackground(value)]);
+  });
+
   ipcMain.handle('window:setFullscreen', (_event, flag: boolean) => {
     if (mainWindow && !mainWindow.isDestroyed()) {
       mainWindow.setFullScreen(flag);
     }
   });
 
-  ipcMain.handle('app:getVersion', () => {
-    try {
-      const root = process.env.APP_ROOT || process.cwd();
-      const vPath = path.join(root, 'version.json');
-      if (fs.existsSync(vPath)) {
-        const data = JSON.parse(fs.readFileSync(vPath, 'utf-8'));
-        return data.version || app.getVersion();
-      }
-    } catch {}
-    return app.getVersion();
-  });
+  ipcMain.handle('app:getVersion', () => app.getVersion());
 
   ipcMain.handle('app:getPath', (_event, name: string) => {
     return app.getPath(name as Parameters<typeof app.getPath>[0]);
@@ -214,13 +216,22 @@ app.whenReady().then(async () => {
     );
 
     if (event.sender === mainWindow.webContents) {
-      if (data.type === 'SYNC_STATE' || data.type === 'CLOSE_MIRRORS') {
+      if (data.type === 'SYNC_STATE' || data.type === 'SOURCE_HELLO' || data.type === 'SOURCE_STATUS' || data.type === 'CLOSE_MIRRORS') {
         for (const display of displays) display.webContents.send('sync:state-update', data);
       }
-    } else if (data.type === 'MIRROR_READY') {
+    } else if (data.type === 'MIRROR_READY' || data.type === 'DISPLAY_STAGE') {
       const display = displays.find((win) => win.webContents === event.sender);
       if (display) {
-        mainWindow.webContents.send('sync:state-update', { type: 'MIRROR_READY', windowId: String(display.id) });
+        const id = String(display.id);
+        if (data.type === 'MIRROR_READY') {
+          mainWindow.webContents.send('sync:state-update', { type: 'MIRROR_READY', windowId: id });
+        } else if ('stage' in data && data.stage && typeof data.stage === 'object' && 'width' in data.stage && 'height' in data.stage) {
+          const { width, height } = data.stage;
+          if (typeof width !== 'number' || typeof height !== 'number' || !Number.isInteger(width) || !Number.isInteger(height) || width < 1 || height < 1 || width > 16000 || height > 16000) return;
+          mainWindow.webContents.send('sync:state-update', {
+            type: 'DISPLAY_STAGE', windowId: id, stage: { kind: display === chromaWindow ? 'chroma' : 'mirror', width, height },
+          });
+        }
       }
     }
   });

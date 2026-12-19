@@ -28,10 +28,16 @@ describe('legacy content references', () => {
     expect(new Set(missing)).toEqual(documentedMissingLiturgyFiles);
   });
 
-  it('has a Synaxarium fallback for every Coptic day index in the 1..366 range', () => {
-    for (let dayKey = 1; dayKey <= 366; dayKey++) {
-      const filename = `${String(dayKey).padStart(3, '0')}.json`;
-      expect(fs.existsSync(path.join(contentDir, 'lectionary', 'synaxarium', filename))).toBe(true);
-    }
+  it('has a Synaxarium reading for every Coptic day in the 1..366 range', () => {
+    // Synaxarium files are stored per Coptic month: synaxarium/<month>/<day>.json.
+    // Months 1..12 have 30 days; month 13 (النسيء) has 5 or 6.
+    const synaxarium = path.join(contentDir, 'lectionary', 'synaxarium');
+    const dayFile = (dayKey: number) => {
+      const month = Math.floor((dayKey - 1) / 30) + 1;
+      const day = ((dayKey - 1) % 30) + 1;
+      return path.join(synaxarium, String(month), `${day}.json`);
+    };
+    const missing = Array.from({ length: 366 }, (_, i) => i + 1).filter(dayKey => !fs.existsSync(dayFile(dayKey)));
+    expect(missing).toEqual([]);
   });
 });

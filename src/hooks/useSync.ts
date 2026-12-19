@@ -1,46 +1,33 @@
 import { useEffect, useCallback, useState, useRef } from 'react';
+import type { DisplayKind, DisplayStage, StageSize, VisiblePage } from '@/core/presentation/presentationPages';
+import { settingsManager } from '@/services/settingsService';
 
 const CHANNEL_NAME = 'presentation_sync';
 let nextSequence = 0;
 
 export type DisplayMode = 'normal' | 'chroma';
 
-/**
- * Global synchronization state that defines exactly what is being 
- * displayed on all presentation screens (Master, Mirror, Chroma).
- */
 export interface SyncState {
-    /** Unique ID of the current slide */
     slideId: string;
-    /** The actual slide object data */
-    currentSlide: any;
-    /** If the slide has multiple versions (alternatives), which one is selected */
+    sectionName: string;
     activeAlternativeIndex: number;
-    /** Index of the slide within its section or overall list */
     currentSlideIndex: number;
-    /** Total number of slides in the current context */
     totalSlides: number;
-    /** Current Coptic date (for header sync) */
-    copticDate?: string;
-    /** Liturgical season label (e.g., 'Great Lent') */
-    seasonLabel?: string;
-    /** Computed font size in pixels (synchronized across displays) */
     effectiveFontSize: number;
-    /** CSS zoom scale for manual viewport overrides */
-    zoomScale?: number;
-    /** Which 'page' of a large split slide is currently visible */
     readerPageIndex: number;
-    /** The target display mode: 'normal' (Mirror) or 'chroma' (Broadcast) */
+    pageCount: number;
+    visiblePage: VisiblePage;
     displayMode: DisplayMode;
-    /** High-res timestamp to ensure state freshness and avoid race conditions */
     timestamp: number;
 }
 
-export interface SyncMessage<T = any> {
+export interface SyncMessage {
     id: string;
     seq: number;
-    type: 'SYNC_STATE' | 'CLOSE_MIRRORS' | 'MIRROR_READY' | 'MIRROR_CLOSED';
-    payload?: T;
+    type: 'SYNC_STATE' | 'SOURCE_HELLO' | 'SOURCE_STATUS' | 'CLOSE_MIRRORS' | 'MIRROR_READY' | 'MIRROR_CLOSED' | 'DISPLAY_STAGE';
+    payload?: SyncState;
+    status?: 'idle' | 'loading';
+    stage?: DisplayStage;
     windowId?: string;
 }
 
@@ -55,14 +42,18 @@ export interface SyncMessage<T = any> {
  * - Source mode: The Master window that broadcasts state changes.
  * - Receiver mode: Mirror windows that listen for and apply the state.
  */
-export function useSync(mode: 'source' | 'receiver' = 'source') {
+export function useSync(mode: 'source' | 'receiver' = 'source', displayKind?: DisplayKind) {
     const [state, setState] = useState<SyncState | null>(null);
     const sendRef = useRef<((msg: SyncMessage) => void) | null>(null);
     const [mirrorCount, setMirrorCount] = useState(0);
+    const [sourceStatus, setSourceStatus] = useState<'idle' | 'loading'>('idle');
+    const [stages, setStages] = useState<Record<string, DisplayStage>>({});
+    const localStage = useRef<DisplayStage | null>(null);
+    const lastStatusRef = useRef<'idle' | 'loading'>('idle');
     const knownDisplaysRef = useRef(new Set<string>());
     const browserDisplayId = useRef(`display-${Date.now()}-${Math.random().toString(36).slice(2)}`);
     const lastPayloadRef = useRef<Omit<SyncState, 'timestamp'> | null>(null);
-    const lastAppliedSeqRef = useRef(0);
+    const lastAppliedRef = useRef({ timestamp: 0, seq: 0 });
 
     const createMessage = useCallback((type: SyncMessage['type'], payload?: SyncState): SyncMessage => {
         const seq = ++nextSequence;
@@ -95,10 +86,17 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
                 if (msg.type === 'SYNC_STATE' && msg.payload) {
                     // A single IPC sender preserves order, including when the controller reloads.
                     if (!ipc && typeof msg.seq === 'number') {
-                        if (msg.seq <= lastAppliedSeqRef.current) return;
-                        lastAppliedSeqRef.current = msg.seq;
+                        const last = lastAppliedRef.current;
+                        if (msg.payload.timestamp < last.timestamp || (msg.payload.timestamp === last.timestamp && msg.seq <= last.seq)) return;
+                        lastAppliedRef.current = { timestamp: msg.payload.timestamp, seq: msg.seq };
                     }
                     setState(msg.payload);
+                } else if (msg.type === 'SOURCE_HELLO') {
+                    send({ ...createMessage('MIRROR_READY'), windowId: browserDisplayId.current });
+                    if (localStage.current) send({ ...createMessage('DISPLAY_STAGE'), stage: localStage.current, windowId: browserDisplayId.current });
+                } else if (msg.type === 'SOURCE_STATUS') {
+                    setState(null);
+                    setSourceStatus(msg.status === 'loading' ? 'loading' : 'idle');
                 } else if (msg.type === 'CLOSE_MIRRORS') {
                     window.close();
                 }
@@ -111,7 +109,23 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
                 setMirrorCount(knownDisplaysRef.current.size);
                 // Readiness can repeat after a display reload, so always send the current slide.
                 if (lastPayloadRef.current) sendState(lastPayloadRef.current);
+                else send({ ...createMessage('SOURCE_STATUS'), status: lastStatusRef.current });
+            } else if (msg.type === 'DISPLAY_STAGE' && msg.stage) {
+                const { kind, width, height } = msg.stage;
+                if ((kind !== 'mirror' && kind !== 'chroma') || !Number.isInteger(width) || !Number.isInteger(height) || width < 1 || height < 1 || width > 16000 || height > 16000) return;
+                const id = msg.windowId;
+                setStages(prev => {
+                    const known = prev[id];
+                    return known?.kind === kind && known.width === width && known.height === height ? prev : { ...prev, [id]: { kind, width, height } };
+                });
             } else if (msg.type === 'MIRROR_CLOSED') {
+                const id = msg.windowId;
+                setStages(prev => {
+                    if (!(id in prev)) return prev;
+                    const next = { ...prev };
+                    delete next[id];
+                    return next;
+                });
                 knownDisplaysRef.current.delete(msg.windowId);
                 setMirrorCount(knownDisplaysRef.current.size);
             }
@@ -127,11 +141,15 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
         if (mode === 'receiver') {
             // Install the listener first so the controller can immediately replay the live slide.
             send({ ...createMessage('MIRROR_READY'), windowId: browserDisplayId.current });
+            if (localStage.current) send({ ...createMessage('DISPLAY_STAGE'), stage: localStage.current, windowId: browserDisplayId.current });
             // Native windows report closure from Electron main, even when the page cannot run JS.
             if (channel) window.addEventListener('beforeunload', sendBrowserClose);
+        } else {
+            send(createMessage('SOURCE_HELLO'));
         }
 
         return () => {
+            if (mode === 'source') send({ ...createMessage('SOURCE_STATUS'), status: 'idle' });
             sendRef.current = null;
             window.removeEventListener('beforeunload', sendBrowserClose);
             unlisten?.();
@@ -146,6 +164,22 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
             sendState(payload);
         }
     }, [mode, sendState]);
+
+    const broadcastStatus = useCallback((status: 'idle' | 'loading') => {
+        if (mode !== 'source') return;
+        lastPayloadRef.current = null;
+        lastStatusRef.current = status;
+        sendRef.current?.({ ...createMessage('SOURCE_STATUS'), status });
+    }, [createMessage, mode]);
+
+    const reportStage = useCallback((size: StageSize) => {
+        if (!displayKind || !size.width || !size.height) return;
+        const old = localStage.current;
+        if (old?.width === size.width && old.height === size.height && old.kind === displayKind) return;
+        const stage = { ...size, kind: displayKind };
+        localStage.current = stage;
+        sendRef.current?.({ ...createMessage('DISPLAY_STAGE'), stage, windowId: browserDisplayId.current });
+    }, [displayKind, createMessage]);
 
     /** Commands all open mirror windows to close themselves */
     const closeMirrors = useCallback(() => {
@@ -197,7 +231,7 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
      */
     const openChromaWindow = useCallback(async () => {
         if (typeof window !== 'undefined' && window.electronAPI?.window?.openChroma) {
-            await window.electronAPI.window.openChroma();
+            await window.electronAPI.window.openChroma(settingsManager.getSettings().chromaBackground);
             return null;
         }
 
@@ -229,7 +263,7 @@ export function useSync(mode: 'source' | 'receiver' = 'source') {
     }, []);
 
     return { 
-        state, 
+        state, sourceStatus, stages, reportStage, broadcastStatus,
         broadcast, 
         closeMirrors, 
         openMirrorWindow,

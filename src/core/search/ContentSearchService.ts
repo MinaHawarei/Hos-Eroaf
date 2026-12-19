@@ -180,55 +180,76 @@ export class ContentSearchService {
     results: SearchResultItem[],
     limit: number
   ): void {
-    const files = provider.getSynaxariumFiles();
-    for (const { filename, content } of files) {
-      if (results.length >= limit) return;
-      if (!content || !content.content) continue;
+    // Current files are { coptic_month, coptic_day, entries: [{ title_ar, html }] };
+    // older drops stored a single text body in `content`.
+    const days = provider.getSynaxariumFiles().map(({ filename, content }) => {
+      const month = Number(content?.coptic_month);
+      const day = Number(content?.coptic_day);
+      const indexed = Number.isInteger(month) && Number.isInteger(day) && month >= 1 && month <= 13 && day >= 1 && day <= 30;
+      const entries: Array<{ title_ar?: string; html?: string }> = Array.isArray(content?.entries) ? content.entries : [];
+      const legacy = typeof content?.content === 'string' ? content.content : '';
+      return {
+        filename,
+        dayKey: indexed ? String((month - 1) * 30 + day) : filename.replace(/\.json$/, ''),
+        formattedDate: indexed
+          ? `اليوم ${this.copticDateService.getDayWord(day)} من شهر ${this.copticDateService.getMonthName(month)}`
+          : this.copticDateService.formatSearchLabel(content?.coptic_date ?? '', 'verbal'),
+        entries: entries.length
+          ? entries.map(entry => ({ title: entry?.title_ar ?? '', body: this.synaxariumText(entry?.html ?? '') }))
+          : legacy.trim() ? [{ title: '', body: legacy }] : [],
+      };
+    });
 
-      const textContent = content.content as string;
-      const normalizedContent = this.normalizeArabic(textContent);
-      if (!normalizedContent.includes(query)) continue;
+    // Liturgical day order: the folder layout sorts lexicographically ("1", "10", "2").
+    days.sort((a, b) => Number(a.dayKey) - Number(b.dayKey) || a.filename.localeCompare(b.filename));
 
-      const dayKey = filename.replace(/\.json$/, '');
-      const copticDate = content.coptic_date ?? '';
-      const formattedDate = this.copticDateService.formatSearchLabel(copticDate, 'verbal');
+    for (const day of days) {
+      for (const entry of day.entries) {
+        if (results.length >= limit) return;
+        const textContent = `${entry.title}\n${entry.body}`.trim();
+        if (!textContent) continue;
+        if (!this.normalizeArabic(textContent).includes(query)) continue;
 
-      const textLines = textContent
-        .split('\n')
-        .map((s) => s.trim())
-        .filter((s) => s.length > 0);
+        const textLines = textContent.split('\n').map(line => line.trim()).filter(Boolean);
+        const firstLine = textLines[0] ?? '';
+        const cleanTitle = (entry.title || firstLine)
+          .replace(/^\d+[\s.\-–—]*/, '')
+          .replace(/^السنكسار[\s\-–—]*/, '')
+          .replace(/^اليوم[\s\d/\-–—]*/, '')
+          .trim();
 
-      const firstLine = textLines[0] ?? '';
-      const cleanTitle = firstLine
-        .replace(/^\d+[\s.\-–—]*/, '')
-        .replace(/^السنكسار[\s\-–—]*/, '')
-        .replace(/^اليوم[\s\d/\-–—]*/, '')
-        .trim();
-
-      const lines = textLines.map((text, i) => ({
-        id: i,
-        lang_type: 'arabic' as const,
-        text,
-        speaker: null,
-      }));
-
-      results.push({
-        source: 'synaxarium',
-        file: filename,
-        label: `السنكسار — ${formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
-        slide: {
-          id: `global-synaxarium-${dayKey}`,
-          day_key: dayKey,
-          section_code: 'synaxarium',
-          section_name: 'السنكسار',
-          title: cleanTitle || 'السنكسار',
-          intonation: formattedDate,
-          conclusion: null,
-          lines,
-          has_coptic: false,
-        },
-      });
+        results.push({
+          source: 'synaxarium',
+          file: `${String(day.dayKey).padStart(3, '0')}.json`,
+          label: `السنكسار — ${day.formattedDate}${cleanTitle ? ' — ' + cleanTitle : ''}`,
+          slide: {
+            id: `global-synaxarium-${day.dayKey}`,
+            day_key: day.dayKey,
+            section_code: 'synaxarium',
+            section_name: 'السنكسار',
+            title: cleanTitle || 'السنكسار',
+            intonation: day.formattedDate,
+            conclusion: null,
+            lines: textLines.map((text, i) => ({ id: i, lang_type: 'arabic' as const, text, speaker: null })),
+            has_coptic: false,
+          },
+        });
+      }
     }
+  }
+
+  /** Synaxarium stories are HTML paragraphs; one line per paragraph keeps the slide readable. */
+  private synaxariumText(html: string): string {
+    return String(html)
+      .replace(/<\/p>|<br\s*\/?>/gi, '\n')
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/&nbsp;/g, ' ')
+      .replace(/&amp;/g, '&')
+      .replace(/[ \t]+/g, ' ')
+      .split('\n')
+      .map(line => line.trim())
+      .filter(Boolean)
+      .join('\n');
   }
 
   private linesMatch(lines: Array<{ text: string }>, query: string): boolean {

@@ -136,8 +136,8 @@ export async function loadLiturgyPresentation(
     if (sectionData.has_alternatives === true) {
       const alternatives = (sectionData.alternatives || []).map((alt: any) => {
         let allLines: any[] = [];
-        for (const readingPart of alt.content || []) {
-          const partLines = ReadingLineAssembler.buildLines(readingPart);
+        for (const [partIndex, readingPart] of (alt.content ?? []).entries()) {
+          const partLines = ReadingLineAssembler.buildLines(readingPart, String(partIndex));
           allLines = allLines.concat(partLines);
         }
         return {
@@ -182,8 +182,8 @@ export async function loadLiturgyPresentation(
     const sectionTitle = sectionData.title;
     let allLinesInOneReading: any[] = [];
 
-    for (const readingPart of items) {
-      const partLines = ReadingLineAssembler.buildLines(readingPart);
+    for (const [partIndex, readingPart] of items.entries()) {
+      const partLines = ReadingLineAssembler.buildLines(readingPart, String(partIndex));
       allLinesInOneReading = allLinesInOneReading.concat(partLines);
     }
 

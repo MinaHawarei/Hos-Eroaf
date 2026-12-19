@@ -15,18 +15,21 @@ describe('ReadingLineAssembler', () => {
 
     expect(lines[0]).toEqual({
       id: 0,
+      rowId: '0:0',
       lang_type: 'arabic',
       text: 'السلام لجميعكم',
       speaker: 'الكاهن',
     });
     expect(lines[1]).toEqual({
       id: 1,
+      rowId: '0:0',
       lang_type: 'coptic_arabized',
       text: 'ايريني باسي',
       speaker: 'الكاهن',
     });
     expect(lines[2]).toEqual({
       id: 2,
+      rowId: '0:0',
       lang_type: 'coptic',
       text: 'Iryny pasi',
       speaker: 'الكاهن',

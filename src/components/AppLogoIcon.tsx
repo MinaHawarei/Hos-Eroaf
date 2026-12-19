@@ -1,7 +1,7 @@
 export default function AppLogoIcon({ className }: { className?: string }) {
     return (
         <img
-            src="/icon.png"
+            src={`${import.meta.env.BASE_URL}icon.png`}
             alt="هوس إيروف"
             className={className}
             style={{ objectFit: 'contain' }}

@@ -3,7 +3,7 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['dist', 'dist-electron', 'release', 'node_modules', 'build', 'resources/content'],
+    ignores: ['dist', 'dist-electron', 'release', 'node_modules', 'build', 'resources/content', 'patches'],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

@@ -31,10 +31,14 @@ describe('legacy catalog: seasonal day branches', () => {
     expect(seasonAtOffset(-7)).toBe('great_lent');
   });
 
-  it('GreatLentCoversOffsetsSevenThroughFiftyFive', () => {
+  it('GreatLentCoversOffsetsSevenThroughFiftySeven', () => {
+    // determineSeason keeps the preparation weekend (56 and 57 days before Easter)
+    // inside great_lent; resolveRoute serves it as gl-99-0 / gl-99-6.
     expect(seasonAtOffset(-7)).toBe('great_lent');
     expect(seasonAtOffset(-55)).toBe('great_lent');
-    expect(seasonAtOffset(-56)).toBe('annual');
+    expect(seasonAtOffset(-56)).toBe('great_lent');
+    expect(seasonAtOffset(-57)).toBe('great_lent');
+    expect(seasonAtOffset(-58)).toBe('annual');
   });
 
   it('JonahFastCoversOffsetsSixtySevenThroughSixtyNine', () => {

@@ -93,8 +93,10 @@ describe('legacy content reseeding', () => {
       zero: 0,
     }) as Record<string, any>;
 
-    expect(liturgy['1_magdan_w_ekraman'].content[0].text_ar[0]).toBe('P|M||$&|1|0');
-    expect(liturgy['2_esbatir_agious']).toMatchObject({
+    // Keys are "<position>_<configKey>"; the position moves as the rite config grows, so match on the key.
+    const section = (key: string) => liturgy[Object.keys(liturgy).find(name => name.endsWith(`_${key}`)) ?? ''];
+    expect(section('magdan_w_ekraman').content[0].text_ar[0]).toBe('P|M||$&|1|0');
+    expect(section('esbatir_agious')).toMatchObject({
       title: 'الثاني',
       style: 3,
       has_alternatives: true,

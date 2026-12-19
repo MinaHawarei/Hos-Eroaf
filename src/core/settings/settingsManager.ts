@@ -1,3 +1,4 @@
+import { normalizeChromaBackground, type ChromaBackground } from '../presentation/chromaBackground';
 import { DEFAULT_CHURCH_SETTINGS } from './defaultChurchConfig';
 
 export interface Bishop {
@@ -14,12 +15,17 @@ export interface ChurchSettings {
   visiting_bishops: Bishop[];
 }
 
+/** Which language columns the reader may show: Arabic and Coptic-in-Arabic only, or those plus native Coptic. */
+export type LanguageColumns = 'ar_arco' | 'all';
+
 export interface AppSettings {
   version: number;
   church: ChurchSettings;
   appearance: 'light' | 'dark' | 'system';
   baseFontSize: number;
   zoomScale: number;
+  chromaBackground: ChromaBackground;
+  languageColumns: LanguageColumns;
   lastContentUpdate: string | null;
   readingsVersion: string | null;
 }
@@ -39,6 +45,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   appearance: 'system',
   baseFontSize: 28,
   zoomScale: 1.0,
+  chromaBackground: 'green',
+  languageColumns: 'all',
   lastContentUpdate: null,
   readingsVersion: '1.0.0',
 };
@@ -60,6 +68,8 @@ export class SettingsManager {
       return {
         ...DEFAULT_SETTINGS,
         ...parsed,
+        chromaBackground: normalizeChromaBackground(parsed.chromaBackground),
+        languageColumns: parsed.languageColumns === 'ar_arco' ? 'ar_arco' : 'all',
         church: {
           ...DEFAULT_SETTINGS.church,
           ...(parsed.church || {}),
@@ -75,6 +85,7 @@ export class SettingsManager {
     const updated: AppSettings = {
       ...current,
       ...settings,
+      chromaBackground: normalizeChromaBackground(settings.chromaBackground ?? current.chromaBackground),
       church: {
         ...current.church,
         ...(settings.church || {}),

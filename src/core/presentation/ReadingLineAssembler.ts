@@ -1,5 +1,7 @@
 export interface ReadingLine {
   id: number;
+  /** Index in the original parallel arrays, scoped to a reading part. */
+  rowId?: string;
   lang_type: 'arabic' | 'coptic_arabized' | 'coptic';
   text: string;
   speaker?: string | null;
@@ -34,7 +36,7 @@ function toPhpString(value: unknown): string {
  * Builds normalized line arrays for presentation from lectionary / liturgy reading payloads.
  */
 export class ReadingLineAssembler {
-  public static buildLines(reading: ReadingItem): ReadingLine[] {
+  public static buildLines(reading: ReadingItem, partId = '0'): ReadingLine[] {
     const lines: ReadingLine[] = [];
     let lineOrder = 0;
     const speaker = reading.speaker ?? null;
@@ -53,6 +55,7 @@ export class ReadingLineAssembler {
       if (!isPhpEmpty(arText)) {
         lines.push({
           id: lineOrder++,
+          rowId: `${partId}:${i}`,
           lang_type: 'arabic',
           text: toPhpString(arText),
           speaker,
@@ -62,6 +65,7 @@ export class ReadingLineAssembler {
       if (!isPhpEmpty(arCoText)) {
         lines.push({
           id: lineOrder++,
+          rowId: `${partId}:${i}`,
           lang_type: 'coptic_arabized',
           text: toPhpString(arCoText),
           speaker,
@@ -71,6 +75,7 @@ export class ReadingLineAssembler {
       if (!isPhpEmpty(coText)) {
         lines.push({
           id: lineOrder++,
+          rowId: `${partId}:${i}`,
           lang_type: 'coptic',
           text: toPhpString(coText),
           speaker,

@@ -1,17 +1,28 @@
 {
-    "code": "te_shory",
-    "title": "تي شوري",
-    "style": 1,
-    "content": [
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "المجمرة الذهب هي العذراء وعنبرها هو مخلصنا، ولدته وخلصنا، وغفر لنا خطايانا."
-            ],
-            "text_ar_co": [
-                "تى شورى إن نوف تى تى بارثينوس. بس أروماتا بى بنسوتير. اسميسى امموف افسوتى اممون اووه اف كانين نوفى نان إيفول"
-            ],
-            "text_co": []
-        }
+  "code": "te_shory",
+  "title": "تي شوري",
+  "style": 1,
+  "content": [
+    {
+      "speaker": "الشعب",
+      "text_ar": [
+        "المجمرة الذهب هي العذراء وعنبرها هو مخلصنا، ولدته وخلصنا، وغفر لنا خطايانا."
+      ],
+      "text_ar_co": [
+        "تى شورى إن نوف تى تى بارثينوس. بس أروماتا بى بنسوتير. اسميسى امموف افسوتى اممون اووه اف كانين نوفى نان إيفول"
+      ],
+      "text_co": []
+    }
+  ],
+  "source": {
+    "status": "unverified",
+    "note": "لا يوجد أثر في الريبو يحدد مصدر هذا الملف: لا وحدة مطابقة في content-staging ولا سجل في content-staging/provenance ولا رابط في أي سجل استيراد. المطلوب: رابط الصفحة الأصلية أو اسم ملف العرض (PPTX) الذي أُخذ منه.",
+    "matches": [
+      "03-alkdas-alsnwa-twbh-w-amshyr-lhn-ta-shwry-fy-ayam-alaswam-81",
+      "03-alkdas-alsnwa-twt-babh-hatw-lhn-ta-shwry-fy-ayam-alaswam-81",
+      "03-kdas-sbt-laazr-lhn-ta-shwry-fy-ayam-alaswam-81",
+      "04-kdas-khmys-alahd-lhn-ta-shwry-fy-ayam-alaswam-77",
+      "03-kdas-swm-alrsl-lhn-ta-shwry-fy-ayam-alaswam-81"
     ]
+  }
 }

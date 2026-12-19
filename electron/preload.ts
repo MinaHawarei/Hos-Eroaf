@@ -15,7 +15,8 @@ export interface ElectronAPI {
   };
   window: {
     openMirror: () => Promise<void>;
-    openChroma: () => Promise<void>;
+    openChroma: (background?: 'green' | 'black') => Promise<void>;
+    setChromaBackground: (background: 'green' | 'black') => Promise<void>;
     setFullscreen: (flag: boolean) => Promise<void>;
   };
   app: {
@@ -43,7 +44,8 @@ const api: ElectronAPI = {
   },
   window: {
     openMirror: () => ipcRenderer.invoke('window:openMirror'),
-    openChroma: () => ipcRenderer.invoke('window:openChroma'),
+    openChroma: (background) => ipcRenderer.invoke('window:openChroma', background),
+    setChromaBackground: (background) => ipcRenderer.invoke('window:setChromaBackground', background),
     setFullscreen: (flag) => ipcRenderer.invoke('window:setFullscreen', flag),
   },
   app: {

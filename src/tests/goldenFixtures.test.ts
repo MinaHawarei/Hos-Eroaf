@@ -33,10 +33,23 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
         content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
       }));
     },
+    // Synaxarium lives at synaxarium/<month>/<day>.json; older drops used flat NNN.json files.
     getSynaxariumFiles: () => {
       const dir = path.join(contentDir, 'lectionary', 'synaxarium');
       if (!fs.existsSync(dir)) return [];
-      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
+      const files: string[] = [];
+      for (const entry of fs.readdirSync(dir).sort()) {
+        const full = path.join(dir, entry);
+        if (entry.endsWith('.json')) {
+          files.push(entry);
+          continue;
+        }
+        if (!fs.statSync(full).isDirectory()) continue;
+        for (const day of fs.readdirSync(full).filter(f => f.endsWith('.json')).sort()) {
+          files.push(`${entry}/${day}`);
+        }
+      }
+      return files.map(filename => ({
         filename,
         content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
       }));
@@ -50,9 +63,9 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     }
   });
 
-  it('matches ReadingLineAssembler output exactly against old PHP implementation', () => {
+  it('preserves the original PHP line content and order with extra row metadata', () => {
     for (const [index, testCase] of golden.assembler.entries()) {
-      const tsOutput = ReadingLineAssembler.buildLines(testCase.input as any);
+      const tsOutput = ReadingLineAssembler.buildLines(testCase.input as any).map(({ rowId: _rowId, ...line }) => line);
       expect(tsOutput, `Failed for assembler item: ${index}`).toEqual(testCase.output);
     }
   });

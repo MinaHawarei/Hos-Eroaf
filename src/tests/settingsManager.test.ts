@@ -25,6 +25,16 @@ describe('SettingsManager with injected StorageAdapter', () => {
     expect(settings.church.popename).toBe('تواضروس الثاني');
   });
 
+  it('defaults old or invalid Chroma preferences to green and persists black', () => {
+    const storage = new MockStorage();
+    const manager = new SettingsManager(storage);
+    storage.setItem('hos_erof_settings', JSON.stringify({ chromaBackground: '#123456' }));
+    expect(manager.getSettings().chromaBackground).toBe('green');
+    manager.saveSettings({ chromaBackground: 'black' });
+    manager.saveSettings({ zoomScale: 1.2 });
+    expect(new SettingsManager(storage).getSettings().chromaBackground).toBe('black');
+  });
+
   it('persists and retrieves updated settings through the injected adapter', () => {
     const storage = new MockStorage();
     const manager = new SettingsManager(storage);

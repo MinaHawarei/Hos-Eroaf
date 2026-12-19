@@ -26,7 +26,11 @@ describe('liturgy content schema', () => {
       expect(d.source).toBeDefined();
       const fromWeb = typeof d.source.site === 'string' && typeof d.source.url === 'string';
       const fromStaging = typeof d.source.repo === 'string' && typeof d.source.path === 'string';
-      expect(fromWeb || fromStaging).toBe(true);
+      // Files whose origin is not recorded anywhere in the repo are listed in
+      // resources/content/liturgy/UNVERIFIED_SOURCES.md; each one still has to say what is missing.
+      const documentedUnverified = d.source.status === 'unverified'
+        && typeof d.source.note === 'string' && d.source.note.length > 0;
+      expect(fromWeb || fromStaging || documentedUnverified).toBe(true);
     });
   }
 });

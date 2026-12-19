@@ -1,3 +1,4 @@
+import { version as appVersion } from '../../package.json';
 import { useAppearance, type Appearance } from '@/composables/useAppearance';
 import { Head, Link, usePage } from '@/lib/router';
 import {
@@ -197,7 +198,7 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
                         <div className="flex items-center gap-2 text-[10px] uppercase tracking-widest text-muted-foreground opacity-60" dir="ltr">
                             <span>VERSION</span>
                             <span className="font-mono bg-muted px-1.5 py-0.5 rounded">
-                                {(usePage().props as any).appVersion || '1.0.0'}
+                                {appVersion}
                             </span>
                         </div>
 

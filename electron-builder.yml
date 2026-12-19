@@ -1,22 +1,60 @@
-# electron-builder config for Hos-Eroaf (React + Vite + Electron)
-# NOTE: verify "main" and the output paths against package.json before first build.
 appId: com.hoseroaf.app
-productName: Hos Eroaf
+productName: Hos Erof
+copyright: Copyright © 2026 Hos Erof
+artifactName: 'Hos-Eroaf-${version}-${os}-${arch}.${ext}'
+
+asar: true
+npmRebuild: false
+
 directories:
   output: release
+  buildResources: build
+
+# Vite bundles the renderer and Electron code. Source, tests, tools and the
+# raw content-staging library are not runtime inputs.
 files:
-  - dist/**
-  - dist-electron/**
-  - package.json
-# Bundle the lectionary/liturgy content inside the app resources.
-# contentManager looks for <resources>/content and <appPath>/resources/content.
+  - 'dist/**/*'
+  - 'dist-electron/**/*'
+  - 'package.json'
+  - '!dist/**/*.map'
+  - '!dist-electron/**/*.map'
+  - '!dist/icon.ai'
+  - '!dist/icon.ico'
+  - '!dist/icon.jpg'
+  - '!node_modules/**/*'
+
+# Keep editable/seedable JSON outside app.asar. ContentManager finds it at
+# process.resourcesPath/content and copies defaults to userData as needed.
 extraResources:
   - from: resources/content
     to: content
-asar: true
+    filter:
+      - '**/*.json'
+
 win:
-  target: nsis
-mac:
-  target: dmg
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+
+nsis:
+  artifactName: 'Hos-Eroaf-${version}-win-${arch}-setup.${ext}'
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+
+portable:
+  artifactName: 'Hos-Eroaf-${version}-win-${arch}-portable.${ext}'
+
 linux:
+  icon: build/icons
+  category: Utility
   target: AppImage
+
+mac:
+  icon: build/icon.icns
+  category: public.app-category.utilities
+  target: dmg

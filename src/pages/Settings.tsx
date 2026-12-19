@@ -1,3 +1,4 @@
+import { normalizeChromaBackground } from '@/core/presentation/chromaBackground';
 import HosLayout from '@/layouts/HosLayout';
 import { useAppearance } from '@/composables/useAppearance';
 import {
@@ -56,6 +57,8 @@ export default function Settings(props: Partial<Props>) {
     const [appVersion, setAppVersion] = useState(props.appVersion || '0.1.0');
 
     const storedSettings = settingsManager.getSettings();
+    const [chromaBackground, setChromaBackground] = useState(storedSettings.chromaBackground);
+    const [languageColumns, setLanguageColumns] = useState(storedSettings.languageColumns);
     const churchData = props.initialChurchData || storedSettings.church;
     const patrons = props.patronsList && props.patronsList.length > 0 ? props.patronsList : DEFAULT_PATRONS_LIST;
     const lastUpdated = props.lastUpdated || storedSettings.lastContentUpdate;
@@ -399,6 +402,33 @@ export default function Settings(props: Partial<Props>) {
                     </h2>
 
                     <div className="space-y-4">
+                        <div className="space-y-2" dir="rtl">
+                            <label htmlFor="chroma-background" className="block text-sm font-medium text-foreground">خلفية شاشة الكروما</label>
+                            <select id="chroma-background" value={chromaBackground} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-foreground"
+                                onChange={(event) => {
+                                    const value = normalizeChromaBackground(event.target.value);
+                                    setChromaBackground(value);
+                                    settingsManager.saveSettings({ chromaBackground: value });
+                                    void window.electronAPI?.window?.setChromaBackground?.(value).catch(console.error);
+                                }}>
+                                <option value="green">أخضر (الافتراضي)</option>
+                                <option value="black">أسود</option>
+                            </select>
+                            <p className="text-xs text-muted-foreground">الخلفية السوداء معتمة. لاستخدام عزل اللون الأخضر في البث، اختر الأخضر.</p>
+                        </div>
+                        <div className="space-y-2" dir="rtl">
+                            <label htmlFor="language-columns" className="block text-sm font-medium text-foreground">أعمدة اللغات في العرض</label>
+                            <select id="language-columns" value={languageColumns} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-foreground"
+                                onChange={(event) => {
+                                    const value = event.target.value === 'ar_arco' ? 'ar_arco' : 'all';
+                                    setLanguageColumns(value);
+                                    settingsManager.saveSettings({ languageColumns: value });
+                                }}>
+                                <option value="all">عربي + قبطي معرّب + قبطي</option>
+                                <option value="ar_arco">عربي + قبطي معرّب فقط</option>
+                            </select>
+                            <p className="text-xs text-muted-foreground">الاختيار الثاني يخفي عمود القبطي بالحروف الأصلية. العربية والقبطي المعرّب يفضلوا زي ما هما.</p>
+                        </div>
                         <div className="space-y-3">
                             <div className="flex items-center justify-between">
                                 <label className="text-sm font-medium text-foreground flex items-center gap-2">
