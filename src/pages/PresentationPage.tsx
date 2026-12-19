@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useCallback, useLayoutEffect, useRef, useMemo } from 'react';
 import { useParams, useLocation } from 'react-router-dom';
 import { loadLectionaryPresentation, loadLiturgyPresentation, PresentationData } from '@/services/presentationDataLoader';
+import { loadPsalmodyPresentation, PSALMODY_DAY_LABELS } from '@/services/psalmodyDataLoader';
+import { getDashboardDataForDate } from '@/services/dashboardService';
 import { Head, router } from '@/lib/router';
 import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
@@ -106,6 +108,20 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const searchParams = new URLSearchParams(location.search);
     const seasonQuery = searchParams.get('season') || undefined;
     const isLiturgyRoute = location.pathname.includes('/liturgy');
+    const isPsalmodyRoute = location.pathname.includes('/psalmody');
+    // التسبحة تفتح على تسبحة الليلة الحالية: اليوم، وشهر اليوم القبطي لاختيار الدفنار.
+    const psalmodyDefaults = useMemo(() => {
+        const today = getDashboardDataForDate();
+        const month = Math.min(13, Math.floor((today.copticDayIndex - 1) / 30) + 1);
+        return { day: new Date().getDay(), month, dayOfMonth: today.copticDate.day };
+    }, []);
+    const psalmodyRite = searchParams.get('rite') === 'kiahk' ? 'kiahk' : 'annual';
+    const psalmodyDayParam = Number(searchParams.get('day'));
+    const psalmodyDay = Number.isInteger(psalmodyDayParam) && psalmodyDayParam >= 0 && psalmodyDayParam <= 6
+        ? psalmodyDayParam
+        : psalmodyDefaults.day;
+    const psalmodyMonth = Number(searchParams.get('month')) || psalmodyDefaults.month;
+    const psalmodyDayOfMonth = Number(searchParams.get('dom')) || psalmodyDefaults.dayOfMonth;
 
     const [loadedData, setLoadedData] = useState<PresentationData | null>(null);
     const [isLoadingData, setIsLoadingData] = useState(!props.slides);
@@ -122,7 +138,14 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         const fetchPresentation = async () => {
             try {
                 let res: PresentationData;
-                if (isLiturgyRoute) {
+                if (isPsalmodyRoute) {
+                    res = await loadPsalmodyPresentation({
+                        rite: psalmodyRite,
+                        day: psalmodyDay,
+                        month: psalmodyMonth,
+                        dayOfMonth: psalmodyDayOfMonth,
+                    });
+                } else if (isLiturgyRoute) {
                     const dayKey = searchParams.get('dayKey') || routeDayKey || '0';
                     const dayName = searchParams.get('dayName') || '';
                     const season = seasonQuery || 'annual';
@@ -148,7 +171,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         return () => {
             isMounted = false;
         };
-    }, [props.slides, routeDayKey, isLiturgyRoute, seasonQuery, props.dayKey]);
+    }, [props.slides, routeDayKey, isLiturgyRoute, seasonQuery, props.dayKey, isPsalmodyRoute, psalmodyRite, psalmodyDay, psalmodyMonth, psalmodyDayOfMonth]);
 
     const copticDate = props.copticDate ?? loadedData?.copticDate ?? '';
     const seasonLabel = props.seasonLabel ?? loadedData?.seasonLabel ?? '';
@@ -179,8 +202,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
     // Phones scroll a whole reading instead of paging it, unless an external display needs pages.
     const isMobile = useIsMobile();
-    // A browser tab has no IPC: Mirror and Chroma are Electron-only surfaces.
-    const hasDesktopWindows = typeof window !== 'undefined' && !!window.electronAPI?.window;
     const [languageMode] = useState(() => settingsManager.getSettings().languageColumns);
     const allowed = useMemo(() => allowedScripts(languageMode), [languageMode]);
 
@@ -529,7 +550,33 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             <span className="hidden sm:inline">الخروج</span>
                         </Button>
                         <div className="h-4 w-px shrink-0 bg-border" />
-                        {copticDate ? (
+                        {isPsalmodyRoute ? (
+                            <>
+                                <select
+                                    aria-label="نوع التسبحة"
+                                    value={psalmodyRite}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/psalmody?rite=${event.target.value}&day=${psalmodyDay}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                    )}
+                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
+                                >
+                                    <option value="annual">سنوي</option>
+                                    <option value="kiahk">كيهك</option>
+                                </select>
+                                <select
+                                    aria-label="يوم التسبحة"
+                                    value={String(psalmodyDay)}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/psalmody?rite=${psalmodyRite}&day=${event.target.value}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                    )}
+                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
+                                >
+                                    {PSALMODY_DAY_LABELS.map((label, index) => (
+                                        <option key={label} value={index}>{label}</option>
+                                    ))}
+                                </select>
+                            </>
+                        ) : copticDate ? (
                             <>
                                 <span className="text-sm font-bold text-primary hidden truncate sm:inline-block">
                                     {copticDate}
@@ -593,8 +640,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             </button>
                         </div>
 
-                        {/* Mirror and Chroma need extra windows: hidden on a phone and in a plain browser. */}
-                        {!isMobile && hasDesktopWindows && (<>
+                        {/* Mirror and Chroma need extra windows, so a phone shows neither. */}
+                        {!isMobile && (<>
                         <Button
                             variant="ghost"
                             size="icon"
@@ -643,6 +690,31 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             <option key={section.id} value={section.code}>{section.name_ar || section.code}</option>
                         ))}
                     </select>
+                    {isPsalmodyRoute && (
+                        <div className="hos-psalmody-selects">
+                            <select
+                                aria-label="نوع التسبحة"
+                                value={psalmodyRite}
+                                onChange={(event) => router.visit(
+                                    `/presentation/psalmody?rite=${event.target.value}&day=${psalmodyDay}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                )}
+                            >
+                                <option value="annual">سنوي</option>
+                                <option value="kiahk">كيهك</option>
+                            </select>
+                            <select
+                                aria-label="يوم التسبحة"
+                                value={String(psalmodyDay)}
+                                onChange={(event) => router.visit(
+                                    `/presentation/psalmody?rite=${psalmodyRite}&day=${event.target.value}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                )}
+                            >
+                                {PSALMODY_DAY_LABELS.map((label, index) => (
+                                    <option key={label} value={index}>{label}</option>
+                                ))}
+                            </select>
+                        </div>
+                    )}
                 </div>
             ) : (
                 <PresentationSidebar

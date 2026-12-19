@@ -66,6 +66,10 @@ export class ContentSearchService {
       const title = content.title || filename;
       const slug = content.code || filename.replace(/\.json$/, '');
       const dayKey = filename.replace(/\.json$/, '');
+      // ملفات التسبحة تحمل book؛ تُعرض بعنوانها الكامل بدل «قداس —».
+      const label = content.book
+        ? `تسبحة — ${content.section_label || title}`
+        : `قداس — ${title}`;
 
       content.content.forEach((part: ReadingItem, idx: number) => {
         if (results.length >= limit) return;
@@ -77,7 +81,7 @@ export class ContentSearchService {
         results.push({
           source: 'liturgy',
           file: filename,
-          label: `قداس — ${title}`,
+          label,
           slide: {
             id: `global-liturgy-${slug}-part-${idx + 1}`,
             day_key: dayKey,

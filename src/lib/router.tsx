@@ -28,6 +28,17 @@ export function route(name?: string, params?: any): string {
     }
     return `/presentation/lectionary/${key}${qs}`;
   }
+  if (name === 'presentation.psalmody') {
+    if (params && typeof params === 'object') {
+      const sp = new URLSearchParams();
+      for (const [k, v] of Object.entries(params)) {
+        if (v !== undefined && v !== null) sp.append(k, String(v));
+      }
+      const qs = sp.toString();
+      return '/presentation/psalmody' + (qs ? '?' + qs : '');
+    }
+    return '/presentation/psalmody';
+  }
   if (name === 'presentation.search') return '/presentation/search';
   if (name === 'mirror') return '/presentation/mirror';
   if (name === 'croma') return '/presentation/croma';

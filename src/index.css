@@ -818,7 +818,17 @@
     justify-items: center;
     align-items: safe center;
 }
-.hos-stage-slot > .hos-stage-grid {
+.hos-stage-slot > .hos-mobile-index .hos-psalmody-selects {
+    display: flex;
+    gap: 0.4rem;
+    margin-top: 0.4rem;
+}
+.hos-mobile-index .hos-psalmody-selects select {
+    flex: 1 1 0;
+    padding: 0.45rem 0.5rem;
+    font-size: 0.85rem;
+}
+.hos-stage-grid {
     position: absolute;
     top: 50%;
     translate: 0 -50%;

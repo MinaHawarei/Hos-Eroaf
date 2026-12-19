@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
+import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '../src/core/psalmody/PsalmodyConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
 import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
 import { LiturgyRequestData } from '../src/types/liturgy';
@@ -44,6 +45,7 @@ export class ContentManager {
   private contentDir: string;
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
+  private psalmodyConfigService = new PsalmodyConfigService();
   private copticDateService = new CopticDateService();
   private searchService = new ContentSearchService(this.copticDateService);
 
@@ -698,6 +700,87 @@ export class ContentManager {
   }
 
   /**
+   * فهرس التسبحة كما هو مبني في resources/content/psalmody/index.json.
+   * يحمل ترتيب كل كتاب (عشية، نصف الليل، الأيام، الدفنار، باكر) كما ورد في العرض المصدر.
+   */
+  public getPsalmodyIndex(): PsalmodyIndex | null {
+    this.ensureContentSeeded();
+    const p = path.join(this.contentDir, 'psalmody', 'index.json');
+    if (!fs.existsSync(p)) return null;
+    try {
+      return JSON.parse(fs.readFileSync(p, 'utf-8')) as PsalmodyIndex;
+    } catch {
+      return null;
+    }
+  }
+
+  /**
+   * التسبحة ليوم واحد: عشية، ثم نصف الليل، ثم تسبحة اليوم (وفيها موضع الدفنار
+   * الذي يشير إليه فهرس المصدر)، ثم دفنار اليوم القبطي، ثم ذكصولوجية باكر.
+   * كل وحدة تُقرأ كما هي من ملفها، ونصّها منقول من العرض المصدر بلا تعديل.
+   */
+  public getPsalmody(selection: PsalmodySelection): Record<string, unknown> | null {
+    this.ensureContentSeeded();
+    const index = this.getPsalmodyIndex();
+    if (!index) return null;
+
+    const plan = this.psalmodyConfigService.plan(index, selection);
+    const combinedData: Record<string, unknown> = {};
+    let counter = 1;
+
+    for (const entry of plan.entries) {
+      const p = path.join(this.contentDir, 'psalmody', entry.path);
+      let fileContent: Record<string, unknown> | null = null;
+      if (fs.existsSync(p)) {
+        try {
+          fileContent = JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, unknown>;
+        } catch {
+          fileContent = null;
+        }
+      }
+      if (!fileContent) {
+        combinedData[`${counter}_missing`] = this.missingPlaceholder('psalmody', [entry.path]);
+        counter++;
+        continue;
+      }
+      const code = typeof fileContent.code === 'string' ? fileContent.code : `psalmody-${counter}`;
+      const title = typeof fileContent.section_label === 'string'
+        ? fileContent.section_label
+        : typeof fileContent.title === 'string' ? fileContent.title : '';
+      combinedData[`${counter}_${code}`] = {
+        title,
+        style: typeof fileContent.style === 'number' ? fileContent.style : 1,
+        has_alternatives: false,
+        intonation: fileContent.intonation ?? null,
+        conclusion: fileContent.conclusion ?? null,
+        book: fileContent.book ?? '',
+        deck_label: fileContent.deck_label ?? '',
+        source: fileContent.source ?? null,
+        content: Array.isArray(fileContent.content) ? fileContent.content : [],
+      };
+      counter++;
+    }
+
+    for (const miss of plan.missing) {
+      combinedData[`${counter}_missing`] = {
+        title: `[ناقص] ${miss.label_ar}`,
+        style: 1,
+        has_alternatives: false,
+        missing: true,
+        content: [{
+          speaker: null,
+          text_ar: [`[ناقص: ${miss.reason} — ${miss.label_ar}]`],
+          text_ar_co: [],
+          text_co: [],
+        }],
+      };
+      counter++;
+    }
+
+    return Object.keys(combinedData).length > 0 ? combinedData : null;
+  }
+
+  /**
    * Visible marker for a configured part whose content file does not exist.
    * It carries no liturgical text, only a notice, so a gap is never silent.
    */
@@ -759,7 +842,7 @@ export class ContentManager {
       query,
       type,
       {
-        getLiturgyFiles: () => this.readCategoryFiles('liturgy'),
+        getLiturgyFiles: () => [...this.readCategoryFiles('liturgy'), ...this.readCategoryFiles('psalmody')],
         getLectionaryFiles: () => this.readCategoryFiles('lectionary'),
         getSynaxariumFiles: () => this.readCategoryFiles('lectionary/synaxarium'),
       },

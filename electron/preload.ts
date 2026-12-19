@@ -11,6 +11,8 @@ export interface ElectronAPI {
     restoreDefault: (category: string, filename: string) => Promise<boolean>;
     getLectionary: (dayKey: string | number, season?: string) => Promise<Record<string, unknown> | null>;
     getLiturgy: (data: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
+    getPsalmodyIndex: () => Promise<unknown>;
+    getPsalmody: (selection: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
     search: (query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => Promise<unknown[]>;
   };
   window: {
@@ -40,6 +42,8 @@ const api: ElectronAPI = {
     restoreDefault: (category, filename) => ipcRenderer.invoke('content:restoreDefault', category, filename),
     getLectionary: (dayKey, season) => ipcRenderer.invoke('content:getLectionary', dayKey, season),
     getLiturgy: (data) => ipcRenderer.invoke('content:getLiturgy', data),
+    getPsalmodyIndex: () => ipcRenderer.invoke('content:getPsalmodyIndex'),
+    getPsalmody: (selection) => ipcRenderer.invoke('content:getPsalmody', selection),
     search: (query, type) => ipcRenderer.invoke('content:search', query, type),
   },
   window: {

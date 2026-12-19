@@ -87,6 +87,12 @@ export default function Dashboard(props: Partial<Props>) {
     const dayName = props.dayName || resolvedData.dayName;
     const { setDateContext, changeDate } = useDayContext();
 
+    // التسبحة: كيهك في شهر كيهك، ودفنار اليوم القبطي يُختار من نفس الرابط.
+    const psalmodyRite = copticDate.month === 'كيهك' ? 'kiahk' : 'annual';
+    const psalmodyWeekday = new Date(gregorianDateISO).getDay();
+    const psalmodyHref = `/presentation/psalmody?rite=${psalmodyRite}&day=${psalmodyWeekday}`
+        + `&month=${Math.min(13, Math.floor((resolvedData.copticDayIndex - 1) / 30) + 1)}&dom=${copticDate.day}`;
+
     const currentSeasonStyle = useMemo(() => {
         return seasonStyles[season] || seasonStyles.annual;
     }, [season]);
@@ -414,7 +420,7 @@ export default function Dashboard(props: Partial<Props>) {
                         </Link>
 
                         <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=psalms`}
+                            href={psalmodyHref}
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >
                             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
@@ -422,8 +428,11 @@ export default function Dashboard(props: Partial<Props>) {
                             </div>
                             <div className="min-w-0 flex-1">
                                 <h3 className="truncate text-sm font-semibold text-foreground">
-                                    تسبحة
+                                    التسبحة
                                 </h3>
+                                <p className="truncate text-xs text-muted-foreground">
+                                    {psalmodyRite === 'kiahk' ? 'تسبحة كيهك' : 'التسبحة السنوية'} — {dayName}
+                                </p>
                             </div>
                             <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
                         </Link>

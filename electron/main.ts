@@ -149,6 +149,14 @@ app.whenReady().then(async () => {
     return contentManager.getLiturgy(data);
   });
 
+  ipcMain.handle('content:getPsalmodyIndex', () => {
+    return contentManager.getPsalmodyIndex();
+  });
+
+  ipcMain.handle('content:getPsalmody', (_event, selection: Record<string, unknown>) => {
+    return contentManager.getPsalmody(selection as unknown as Parameters<typeof contentManager.getPsalmody>[0]);
+  });
+
   ipcMain.handle('content:search', (_event, query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => {
     return contentManager.search(query, type);
   });
