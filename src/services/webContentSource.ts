@@ -7,8 +7,10 @@
  * rite order and the variable replacement are the same.
  */
 import { LiturgyConfigService } from '@/core/liturgy/LiturgyConfigService';
+import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '@/core/psalmody/PsalmodyConfigService';
 
 const liturgyConfigService = new LiturgyConfigService();
+const psalmodyConfigService = new PsalmodyConfigService();
 
 function phpScalarString(value: string | number | boolean): string {
     if (value === true) return '1';
@@ -213,4 +215,67 @@ export async function getLiturgy(data: Record<string, unknown>): Promise<Record<
     return Object.keys(combined).length > 0 ? combined : null;
 }
 
-export const webContentSource = { getLectionary, getLiturgy };
+/**
+ * Psalmody index and one night's worth of units, read from the served content.
+ * Same shape `contentManager.getPsalmody` returns, so the loader does not care
+ * whether it is running in Electron or in a browser.
+ */
+export async function getPsalmodyIndex(): Promise<PsalmodyIndex | null> {
+    const file = await readJson('psalmody/index.json');
+    return (file as unknown as PsalmodyIndex) ?? null;
+}
+
+export async function getPsalmody(selection: PsalmodySelection): Promise<Record<string, unknown> | null> {
+    const index = await getPsalmodyIndex();
+    if (!index) return null;
+
+    const plan = psalmodyConfigService.plan(index, selection);
+    const files = await Promise.all(plan.entries.map(entry => readJson(`psalmody/${entry.path}`)));
+
+    const combined: Record<string, unknown> = {};
+    let counter = 1;
+    files.forEach((file, position) => {
+        if (!file) {
+            combined[`${counter}_missing`] = {
+                title: `[ناقص] ${plan.entries[position].path}`,
+                style: 1,
+                has_alternatives: false,
+                missing: true,
+                content: [{ speaker: null, text_ar: [`[ناقص: الملف غير موجود — ${plan.entries[position].path}]`], text_ar_co: [], text_co: [] }],
+            };
+            counter++;
+            return;
+        }
+        const code = typeof file.code === 'string' ? file.code : `psalmody-${counter}`;
+        const title = typeof file.section_label === 'string'
+            ? file.section_label
+            : typeof file.title === 'string' ? file.title : '';
+        combined[`${counter}_${code}`] = {
+            title,
+            style: typeof file.style === 'number' ? file.style : 1,
+            has_alternatives: false,
+            intonation: file.intonation ?? null,
+            conclusion: file.conclusion ?? null,
+            book: file.book ?? '',
+            deck_label: file.deck_label ?? '',
+            source: file.source ?? null,
+            content: Array.isArray(file.content) ? file.content : [],
+        };
+        counter++;
+    });
+
+    for (const miss of plan.missing) {
+        combined[`${counter}_missing`] = {
+            title: `[ناقص] ${miss.label_ar}`,
+            style: 1,
+            has_alternatives: false,
+            missing: true,
+            content: [{ speaker: null, text_ar: [`[ناقص: ${miss.reason} — ${miss.label_ar}]`], text_ar_co: [], text_co: [] }],
+        };
+        counter++;
+    }
+
+    return Object.keys(combined).length > 0 ? combined : null;
+}
+
+export const webContentSource = { getLectionary, getLiturgy, getPsalmodyIndex, getPsalmody };

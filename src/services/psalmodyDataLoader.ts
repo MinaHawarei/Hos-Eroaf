@@ -2,6 +2,7 @@ import { ReadingLineAssembler } from '@/core/presentation/ReadingLineAssembler';
 import { CopticDateService } from '@/core/calendar/CopticDateService';
 import { LiturgySection } from '@/types';
 import type { PresentationData } from '@/services/presentationDataLoader';
+import { getPsalmody as webGetPsalmody } from '@/services/webContentSource';
 
 /** ترتيب أيام التسبحة كما في فهرس المحتوى: 0 = الأحد … 6 = السبت. */
 export const PSALMODY_DAY_LABELS = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
@@ -30,15 +31,20 @@ export async function loadPsalmodyPresentation(request: PsalmodyRequest): Promis
   const dayLabel = PSALMODY_DAY_LABELS[day];
   const monthLabel = request.month ? CopticDateService.MONTHS_AR[request.month] ?? '' : '';
 
+  const selection = {
+    rite,
+    day,
+    month: request.month,
+    dayOfMonth: request.dayOfMonth,
+    includeOccasions: request.includeOccasions === true,
+  };
+
   let psalmodyData: Record<string, unknown> | null = null;
   if (typeof window !== 'undefined' && window.electronAPI?.content?.getPsalmody) {
-    psalmodyData = await window.electronAPI.content.getPsalmody({
-      rite,
-      day,
-      month: request.month,
-      dayOfMonth: request.dayOfMonth,
-      includeOccasions: request.includeOccasions === true,
-    });
+    psalmodyData = await window.electronAPI.content.getPsalmody(selection);
+  } else {
+    // Browser: the same psalmody JSON files, served as static assets.
+    psalmodyData = await webGetPsalmody(selection);
   }
 
   const seasonLabel = monthLabel ? `${dayLabel} — دفنار ${monthLabel}` : dayLabel;

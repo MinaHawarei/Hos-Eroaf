@@ -3,7 +3,7 @@ import json
 import os
 from collections import OrderedDict
 
-ROOT = '/tmp/hos'
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'resources/content/psalmody')
 index = json.load(io.open(os.path.join(OUT, 'index.json'), encoding='utf-8'))
 
@@ -47,6 +47,13 @@ lines.append('\n**الإجمالي: %d وحدة في %d عرضًا.**\n' % (len(
 lines.append('كيهك يستخدم عرض ذكصولوجية باكر السنوي وعروض الدفنار السنوية لبقية الشهور،')
 lines.append('لأنها ليست موسمية، فلا تُكرَّر ملفاتها.\n')
 
+lines.append('## ترتيب الأعمدة (عربي / قبطي معرّب / قبطي)\n')
+lines.append('في عروض المصدر، الترجمة العربية والنقل القبطي بالحروف العربية موضوعين في نفس')
+lines.append('المصفوفة في أغلب الوحدات، وفي بعضها مقلوبين. لذلك يمر كل جزء على `script_classifier.py`')
+lines.append('الذي يضع كل سطر في عموده بحسب خطه نفسه: القبطي بالحروف القبطية إلى عمود القبطي، والنقل')
+lines.append('الذي يشبه القبطي صوتيًا إلى عمود المعرّب، والعربي الذي فيه علامات نثر عربي إلى عمود العربي،')
+lines.append('وما لا دليل عليه يبقى في عموده كما ورد. لا يتغير حرف واحد من النص؛ والاختبار')
+lines.append('`psalmodyContent.test.ts` يقارن كل سطر بنص المصدر ويؤكد أن كل عمود يحمل خطه.\n')
 lines.append('## ما هو ناقص في المصدر\n')
 lines.append('- **الدفنار — بابه ١**: عرض «02 دفنار بابه» يبدأ من يوم ٢، واليوم الأول غير موجود فيه،')
 lines.append('  فلا يُخترع نص له. التطبيق يعرض مكانه علامة `[ناقص]` عند اختيار ١ بابه.')

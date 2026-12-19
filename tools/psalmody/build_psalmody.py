@@ -10,6 +10,10 @@ import glob
 import os
 import re
 import shutil
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from script_classifier import sort_part
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'resources/content/psalmody')
@@ -83,15 +87,24 @@ def slug(unit_id):
 
 
 def clean(parts):
+    # Copy every part verbatim, then put each line in the column its own script
+    # justifies: the source decks mix the Arabic translation and the Coptic-in-Arabic
+    # transliteration inside one array, and the app renders by column. No character
+    # of text is altered; see script_classifier.py for the rule.
     out = []
     for c in parts:
         if not isinstance(c, dict):
             continue
-        out.append({
-            'speaker': c.get('speaker'),
+        columns = sort_part({
             'text_ar': [str(x) for x in (c.get('text_ar') or [])],
             'text_co': [str(x) for x in (c.get('text_co') or [])],
             'text_ar_co': [str(x) for x in (c.get('text_ar_co') or [])],
+        })
+        out.append({
+            'speaker': c.get('speaker'),
+            'text_ar': columns['text_ar'],
+            'text_co': columns['text_co'],
+            'text_ar_co': columns['text_ar_co'],
         })
     return out
 
