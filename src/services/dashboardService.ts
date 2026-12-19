@@ -31,16 +31,13 @@ export interface DashboardData {
 }
 
 export function getDashboardDataForDate(dateParam?: string | null): DashboardData {
-  let date = new Date();
-  if (dateParam) {
-    const [y, m, d] = dateParam.split('-').map(Number);
-    if (y && m && d) {
-      date = new Date(y, m - 1, d, date.getHours(), date.getMinutes(), date.getSeconds());
-    }
-  }
-
-  const targetDate = new Date(date);
-  if (targetDate.getHours() >= 18) {
+  const targetDate = new Date();
+  const [year, month, day] = (dateParam || '').split('-').map(Number);
+  if (year && month && day) {
+    // A calendar choice already names the liturgical day to display.
+    targetDate.setFullYear(year, month - 1, day);
+  } else if (targetDate.getHours() >= 18) {
+    // Roll forward after 6 PM only when selecting the current day automatically.
     targetDate.setDate(targetDate.getDate() + 1);
   }
 

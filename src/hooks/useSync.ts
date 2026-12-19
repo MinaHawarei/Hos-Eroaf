@@ -1,6 +1,7 @@
 import { useEffect, useCallback, useState, useRef } from 'react';
 
 const CHANNEL_NAME = 'presentation_sync';
+let nextSequence = 0;
 
 export type DisplayMode = 'normal' | 'chroma';
 
@@ -40,14 +41,15 @@ export interface SyncMessage<T = any> {
     seq: number;
     type: 'SYNC_STATE' | 'CLOSE_MIRRORS' | 'MIRROR_READY' | 'MIRROR_CLOSED';
     payload?: T;
+    windowId?: string;
 }
 
 /**
  * useSync Hook
  * 
  * Manages real-time synchronization between the Master control window and multiple 
- * Mirror/Chroma windows using both BroadcastChannel and Electron IPC relay.
- * Includes unique message IDs and monotonic sequence numbers to drop duplicates.
+ * Mirror/Chroma windows using Electron IPC, or BroadcastChannel in a web browser.
+ * Browser updates carry a sequence number to drop out-of-order state.
  * 
  * Supports:
  * - Source mode: The Master window that broadcasts state changes.
@@ -55,137 +57,99 @@ export interface SyncMessage<T = any> {
  */
 export function useSync(mode: 'source' | 'receiver' = 'source') {
     const [state, setState] = useState<SyncState | null>(null);
-    const channelRef = useRef<BroadcastChannel | null>(null);
+    const sendRef = useRef<((msg: SyncMessage) => void) | null>(null);
     const [mirrorCount, setMirrorCount] = useState(0);
+    const knownDisplaysRef = useRef(new Set<string>());
+    const browserDisplayId = useRef(`display-${Date.now()}-${Math.random().toString(36).slice(2)}`);
     const lastPayloadRef = useRef<Omit<SyncState, 'timestamp'> | null>(null);
+    const lastAppliedSeqRef = useRef(0);
 
-    // Sequence & deduplication tracking
-    const seqCounterRef = useRef<number>(0);
-    const lastAppliedSeqRef = useRef<number>(0);
-    const seenIdsRef = useRef<Set<string>>(new Set());
-
-    const shouldProcessMessage = useCallback((msg: any): boolean => {
-        if (!msg || typeof msg !== 'object') return false;
-
-        // Check unique message id
-        if (msg.id && typeof msg.id === 'string') {
-            if (seenIdsRef.current.has(msg.id)) {
-                return false; // Duplicate message already received (via channel or IPC)
-            }
-            seenIdsRef.current.add(msg.id);
-            // Keep seenIds bounded to last 200 IDs to avoid memory leaks
-            if (seenIdsRef.current.size > 200) {
-                const first = seenIdsRef.current.values().next().value;
-                if (first) seenIdsRef.current.delete(first);
-            }
-        }
-
-        // Monotonic sequence check for state updates
-        if (msg.type === 'SYNC_STATE' && typeof msg.seq === 'number') {
-            if (msg.seq <= lastAppliedSeqRef.current) {
-                return false; // Stale or out-of-order state update
-            }
-            lastAppliedSeqRef.current = msg.seq;
-        }
-
-        return true;
-    }, []);
-
-    const createMessage = useCallback((type: SyncMessage['type'], payload?: any): SyncMessage => {
-        seqCounterRef.current += 1;
-        const id = `${Date.now()}-${seqCounterRef.current}-${Math.random().toString(36).slice(2, 9)}`;
+    const createMessage = useCallback((type: SyncMessage['type'], payload?: SyncState): SyncMessage => {
+        const seq = ++nextSequence;
         return {
-            id,
-            seq: seqCounterRef.current,
+            id: `${Date.now()}-${seq}-${Math.random().toString(36).slice(2, 9)}`,
+            seq,
             type,
             payload,
         };
     }, []);
 
+    const sendState = useCallback((payload: Omit<SyncState, 'timestamp'>) => {
+        sendRef.current?.(createMessage('SYNC_STATE', { ...payload, timestamp: Date.now() }));
+    }, [createMessage]);
+
     useEffect(() => {
-        const channel = new BroadcastChannel(CHANNEL_NAME);
-        channelRef.current = channel;
+        const ipc = window.electronAPI?.sync;
+        const channel = !ipc && typeof BroadcastChannel !== 'undefined'
+            ? new BroadcastChannel(CHANNEL_NAME)
+            : null;
+        const send = (msg: SyncMessage) => {
+            if (ipc) ipc.broadcast(msg);
+            else channel?.postMessage(msg);
+        };
+        sendRef.current = send;
 
-        const handleIncoming = (msg: any) => {
-            if (!shouldProcessMessage(msg)) return;
-
+        const onMessage = (msg: SyncMessage) => {
+            if (!msg || typeof msg !== 'object') return;
             if (mode === 'receiver') {
                 if (msg.type === 'SYNC_STATE' && msg.payload) {
+                    // A single IPC sender preserves order, including when the controller reloads.
+                    if (!ipc && typeof msg.seq === 'number') {
+                        if (msg.seq <= lastAppliedSeqRef.current) return;
+                        lastAppliedSeqRef.current = msg.seq;
+                    }
                     setState(msg.payload);
                 } else if (msg.type === 'CLOSE_MIRRORS') {
                     window.close();
                 }
-            } else {
-                // Source mode
-                if (msg.type === 'MIRROR_READY') {
-                    setMirrorCount(prev => prev + 1);
-                    if (lastPayloadRef.current) {
-                        const fullPayload = { ...lastPayloadRef.current, timestamp: Date.now() };
-                        const updateMsg = createMessage('SYNC_STATE', fullPayload);
-                        channelRef.current?.postMessage(updateMsg);
-                        if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                            window.electronAPI.sync.broadcast(updateMsg);
-                        }
-                    }
-                } else if (msg.type === 'MIRROR_CLOSED') {
-                    setMirrorCount(prev => Math.max(0, prev - 1));
-                }
+                return;
+            }
+
+            if (typeof msg.windowId !== 'string') return;
+            if (msg.type === 'MIRROR_READY') {
+                knownDisplaysRef.current.add(msg.windowId);
+                setMirrorCount(knownDisplaysRef.current.size);
+                // Readiness can repeat after a display reload, so always send the current slide.
+                if (lastPayloadRef.current) sendState(lastPayloadRef.current);
+            } else if (msg.type === 'MIRROR_CLOSED') {
+                knownDisplaysRef.current.delete(msg.windowId);
+                setMirrorCount(knownDisplaysRef.current.size);
             }
         };
 
-        let unlistenIpc: (() => void) | undefined;
-        if (typeof window !== 'undefined' && window.electronAPI?.sync?.onUpdate) {
-            unlistenIpc = window.electronAPI.sync.onUpdate((msg: any) => {
-                handleIncoming(msg);
-            });
-        }
+        const unlisten = ipc?.onUpdate(onMessage);
+        if (channel) channel.onmessage = (event) => onMessage(event.data);
 
-        channel.onmessage = (event) => {
-            handleIncoming(event.data);
+        const sendBrowserClose = () => {
+            send({ ...createMessage('MIRROR_CLOSED'), windowId: browserDisplayId.current });
         };
 
         if (mode === 'receiver') {
-            // Notify source that mirror is ready to receive state
-            const readyMsg = createMessage('MIRROR_READY');
-            channel.postMessage(readyMsg);
-            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                window.electronAPI.sync.broadcast(readyMsg);
-            }
+            // Install the listener first so the controller can immediately replay the live slide.
+            send({ ...createMessage('MIRROR_READY'), windowId: browserDisplayId.current });
+            // Native windows report closure from Electron main, even when the page cannot run JS.
+            if (channel) window.addEventListener('beforeunload', sendBrowserClose);
         }
 
         return () => {
-            channel.close();
-            if (unlistenIpc) unlistenIpc();
+            sendRef.current = null;
+            window.removeEventListener('beforeunload', sendBrowserClose);
+            unlisten?.();
+            channel?.close();
         };
-    }, [mode, shouldProcessMessage, createMessage]);
+    }, [mode, createMessage, sendState]);
 
     /** Broadcasts the current state to all connected mirrors/receivers */
     const broadcast = useCallback((payload: Omit<SyncState, 'timestamp'>) => {
         if (mode === 'source') {
             lastPayloadRef.current = payload;
-            const fullPayload = { ...payload, timestamp: Date.now() };
-            const msg = createMessage('SYNC_STATE', fullPayload);
-
-            if (channelRef.current) {
-                channelRef.current.postMessage(msg);
-            }
-            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                window.electronAPI.sync.broadcast(msg);
-            }
+            sendState(payload);
         }
-    }, [mode, createMessage]);
+    }, [mode, sendState]);
 
-    /** Commands all open mirror windows to safely close themselves */
+    /** Commands all open mirror windows to close themselves */
     const closeMirrors = useCallback(() => {
-        if (mode === 'source') {
-            const msg = createMessage('CLOSE_MIRRORS');
-            if (channelRef.current) {
-                channelRef.current.postMessage(msg);
-            }
-            if (typeof window !== 'undefined' && window.electronAPI?.sync?.broadcast) {
-                window.electronAPI.sync.broadcast(msg);
-            }
-        }
+        if (mode === 'source') sendRef.current?.(createMessage('CLOSE_MIRRORS'));
     }, [mode, createMessage]);
 
     /** 

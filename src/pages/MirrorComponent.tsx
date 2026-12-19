@@ -25,9 +25,7 @@ export default function MirrorComponent() {
 
     /**
      * Initialization effect:
-     * 1. Attempts to enter fullscreen mode (browser permitting).
-     * 2. Sets up a BroadcastChannel for auxiliary communication with the master.
-     * 3. Handles window closure notifications.
+     * Attempts to enter fullscreen mode (browser permitting).
      */
     useEffect(() => {
         const enterFullscreen = () => {
@@ -46,19 +44,7 @@ export default function MirrorComponent() {
         // Also bind to a one-time click as a fallback for browser blocks
         document.addEventListener('click', enterFullscreen, { once: true });
 
-        const channel = new BroadcastChannel('presentation_sync');
-        const handleBeforeUnload = () => {
-            // Inform the master presentation that this mirror window is closing
-            channel.postMessage({ type: 'MIRROR_CLOSED' });
-        };
-
-        window.addEventListener('beforeunload', handleBeforeUnload);
-
-        return () => {
-            document.removeEventListener('click', enterFullscreen);
-            window.removeEventListener('beforeunload', handleBeforeUnload);
-            channel.close();
-        };
+        return () => document.removeEventListener('click', enterFullscreen);
     }, []);
 
     // Measure content area height dynamically

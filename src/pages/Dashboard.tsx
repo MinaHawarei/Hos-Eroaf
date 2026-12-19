@@ -75,7 +75,7 @@ import { getDashboardDataForDate } from '@/services/dashboardService';
 export default function Dashboard(props: Partial<Props>) {
     const location = useLocation();
     const searchParams = new URLSearchParams(location.search);
-    const dayParam = searchParams.get('day');
+    const dayParam = searchParams.get('day') || searchParams.get('date');
     const resolvedData = useMemo(() => getDashboardDataForDate(dayParam), [dayParam]);
 
     const copticDate = props.copticDate || resolvedData.copticDate;
@@ -85,7 +85,7 @@ export default function Dashboard(props: Partial<Props>) {
     const seasonLabel = props.seasonLabel || resolvedData.seasonLabel;
     const dayKey = props.dayKey || resolvedData.dayKey;
     const dayName = props.dayName || resolvedData.dayName;
-    const { setDateContext } = useDayContext();
+    const { setDateContext, changeDate } = useDayContext();
 
     const currentSeasonStyle = useMemo(() => {
         return seasonStyles[season] || seasonStyles.annual;
@@ -266,11 +266,9 @@ export default function Dashboard(props: Partial<Props>) {
 
                             <div className="pt-2">
                                 <DateSelector
+                                    key={gregorianDateISO}
                                     currentDate={gregorianDateISO}
-                                    onDateChange={(d) => {
-                                        localStorage.setItem('hos_selected_date', d);
-                                        router.visit(`/?day=${d}`);
-                                    }}
+                                    onDateChange={changeDate}
                                 />
                             </div>
                         </div>

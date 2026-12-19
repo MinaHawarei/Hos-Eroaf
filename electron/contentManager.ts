@@ -568,7 +568,7 @@ export class ContentManager {
     const season = data.season;
 
     const bishopPresent = ContentManager.hasPresentBishop(data);
-    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName, bishopPresent, data.dayKey);
+    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName, bishopPresent, String(day));
 
     const variables: Record<string, unknown> = { ...data };
     delete variables.dayKey;

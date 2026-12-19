@@ -1,3 +1,4 @@
+import type { SlideAlternativeItem } from '@/types';
 import { TextPaginator } from './TextPaginator';
 import { computeSlidePages, groupIntoIntegratedRows, flattenIntegratedRows } from './computeSlidePages';
 import { calculateDynamicRatios } from './dynamicRatios';
@@ -30,6 +31,7 @@ interface Slide {
     lines?: Line[];
     has_coptic?: boolean;
     has_alternatives?: boolean;
+    alternatives?: SlideAlternativeItem[];
 }
 
 /**

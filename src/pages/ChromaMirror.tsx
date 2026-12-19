@@ -8,6 +8,7 @@ import { useSync } from '@/hooks/useSync';
  */
 const CHROMA_TEXT_SHADOW = '-1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000';
 const CHROMA_GREEN = '#00b140';
+const CHROMA_ICON_URL = `${import.meta.env.BASE_URL}icon.png`;
 
 interface ChromaLine {
     id: number;
@@ -95,9 +96,7 @@ export default function ChromaMirror() {
 
     /**
      * Initialization effect:
-     * 1. Attempts to enter fullscreen mode.
-     * 2. Sets up the BroadcastChannel for master-mirror communication.
-     * 3. Handles window teardown notifications.
+     * Attempts to enter fullscreen mode.
      */
     useEffect(() => {
         const enterFullscreen = () => {
@@ -110,18 +109,7 @@ export default function ChromaMirror() {
         enterFullscreen();
         document.addEventListener('click', enterFullscreen, { once: true });
 
-        const channel = new BroadcastChannel('presentation_sync');
-        const handleBeforeUnload = () => {
-            channel.postMessage({ type: 'MIRROR_CLOSED' });
-        };
-
-        window.addEventListener('beforeunload', handleBeforeUnload);
-
-        return () => {
-            document.removeEventListener('click', enterFullscreen);
-            window.removeEventListener('beforeunload', handleBeforeUnload);
-            channel.close();
-        };
+        return () => document.removeEventListener('click', enterFullscreen);
     }, []);
 
     /**
@@ -152,7 +140,7 @@ export default function ChromaMirror() {
                 <Head title="Chroma Mode — Broadcast" />
                 <div className="flex flex-col items-center gap-6">
                     <img
-                        src="/icon.png"
+                        src={CHROMA_ICON_URL}
                         alt="هوس إيروف"
                         style={{
                             height: 128,
@@ -286,7 +274,7 @@ export default function ChromaMirror() {
                 >
                     <div className="flex flex-col items-center gap-6">
                         <img
-                            src="/icon.png"
+                            src={CHROMA_ICON_URL}
                             alt="هوس إيروف"
                             style={{
                                 height: 128,
@@ -324,7 +312,7 @@ export default function ChromaMirror() {
                 }}
             >
                 <img
-                    src="/icon.png"
+                    src={CHROMA_ICON_URL}
                     alt="هوس إيروف"
                     style={{
                         height: 36,

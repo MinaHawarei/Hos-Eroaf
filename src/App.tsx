@@ -11,8 +11,8 @@ import ChromaMirror from '@/pages/ChromaMirror';
 
 export default function App() {
   return (
-    <DayProvider>
-      <HashRouter>
+    <HashRouter>
+      <DayProvider>
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/presentation/liturgy" element={<PresentationPage />} />
@@ -27,7 +27,7 @@ export default function App() {
           <Route path="/reader" element={<Reader />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </HashRouter>
-    </DayProvider>
+      </DayProvider>
+    </HashRouter>
   );
 }

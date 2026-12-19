@@ -65,6 +65,12 @@ function createMainWindow() {
   });
 }
 
+function notifyDisplayClosed(windowId: number) {
+  if (mainWindow && !mainWindow.isDestroyed()) {
+    mainWindow.webContents.send('sync:state-update', { type: 'MIRROR_CLOSED', windowId: String(windowId) });
+  }
+}
+
 function openSecondaryWindow(route: string, isChroma = false): BrowserWindow {
   const displays = screen.getAllDisplays();
   const externalDisplay = displays.find((d) => d.bounds.x !== 0 || d.bounds.y !== 0);
@@ -155,9 +161,12 @@ app.whenReady().then(async () => {
       mirrorWindow.focus();
       return;
     }
-    mirrorWindow = openSecondaryWindow('/presentation/mirror', false);
-    mirrorWindow.on('closed', () => {
-      mirrorWindow = null;
+    const win = openSecondaryWindow('/presentation/mirror', false);
+    mirrorWindow = win;
+    const windowId = win.id;
+    win.on('closed', () => {
+      if (mirrorWindow === win) mirrorWindow = null;
+      notifyDisplayClosed(windowId);
     });
   });
 
@@ -166,9 +175,12 @@ app.whenReady().then(async () => {
       chromaWindow.focus();
       return;
     }
-    chromaWindow = openSecondaryWindow('/presentation/croma', true);
-    chromaWindow.on('closed', () => {
-      chromaWindow = null;
+    const win = openSecondaryWindow('/presentation/croma', true);
+    chromaWindow = win;
+    const windowId = win.id;
+    win.on('closed', () => {
+      if (chromaWindow === win) chromaWindow = null;
+      notifyDisplayClosed(windowId);
     });
   });
 
@@ -194,13 +206,22 @@ app.whenReady().then(async () => {
     return app.getPath(name as Parameters<typeof app.getPath>[0]);
   });
 
-  // State synchronization relay across windows
-  ipcMain.on('sync:broadcast', (_event, data) => {
-    if (mirrorWindow && !mirrorWindow.isDestroyed()) {
-      mirrorWindow.webContents.send('sync:state-update', data);
-    }
-    if (chromaWindow && !chromaWindow.isDestroyed()) {
-      chromaWindow.webContents.send('sync:state-update', data);
+  // The controller sends slides and close commands. Only presentation windows can signal readiness.
+  ipcMain.on('sync:broadcast', (event, data: unknown) => {
+    if (!mainWindow || mainWindow.isDestroyed() || !data || typeof data !== 'object' || !('type' in data)) return;
+    const displays = [mirrorWindow, chromaWindow].filter(
+      (win): win is BrowserWindow => win !== null && !win.isDestroyed(),
+    );
+
+    if (event.sender === mainWindow.webContents) {
+      if (data.type === 'SYNC_STATE' || data.type === 'CLOSE_MIRRORS') {
+        for (const display of displays) display.webContents.send('sync:state-update', data);
+      }
+    } else if (data.type === 'MIRROR_READY') {
+      const display = displays.find((win) => win.webContents === event.sender);
+      if (display) {
+        mainWindow.webContents.send('sync:state-update', { type: 'MIRROR_READY', windowId: String(display.id) });
+      }
     }
   });
 

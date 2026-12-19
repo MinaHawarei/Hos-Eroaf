@@ -1,5 +1,5 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
-import { router } from '@/lib/router';
+import React, { createContext, useContext, useState, useEffect, useRef } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 
 /**
  * State for the global Liturgical Day context.
@@ -32,31 +32,34 @@ export function DayProvider({ children }: { children: React.ReactNode }) {
     const [resolvedSeason, setResolvedSeason] = useState<string>('');
     const [resolvedReadings, setResolvedReadings] = useState<any[]>([]);
 
-    // Initialize from local storage on mount (if we want the app to reopen on that day)
+    const { pathname, search } = useLocation();
+    const navigate = useNavigate();
+    const checkedInitialRoute = useRef(false);
+
     useEffect(() => {
+        if (checkedInitialRoute.current) return;
+        checkedInitialRoute.current = true;
+        // In HashRouter, the dashboard and both display windows share the outer pathname.
+        if (pathname !== '/') return;
+        const params = new URLSearchParams(search);
+        if (params.get('day') || params.get('date')) return;
         const storedDate = localStorage.getItem('hos_selected_date');
-        // If we are on the home page and there's a stored date that differs from current URL
-        if (storedDate && window.location.pathname === '/') {
-            const urlParams = new URLSearchParams(window.location.search);
-            const queryDate = urlParams.get('date');
-            if (storedDate !== queryDate) {
-                router.visit(`/?date=${storedDate}`, { replace: true, preserveState: false });
-            }
+        if (storedDate && /^\d{4}-\d{2}-\d{2}$/.test(storedDate)) {
+            params.set('day', storedDate);
+            navigate({ pathname: '/', search: `?${params}` }, { replace: true });
         }
-    }, []);
+    }, [pathname, search, navigate]);
 
     const setDateContext = (date: string, coptic: string, season: string, readings: any[]) => {
         setSelectedDate(date);
         setResolvedCopticDate(coptic);
         setResolvedSeason(season);
         setResolvedReadings(readings);
-        localStorage.setItem('hos_selected_date', date);
     };
 
     const changeDate = (newDate: string) => {
         localStorage.setItem('hos_selected_date', newDate);
-        // Only home page handles date changing by navigating
-        router.visit(`/?date=${newDate}`);
+        navigate({ pathname: '/', search: `?${new URLSearchParams({ day: newDate })}` });
     };
 
     return (
