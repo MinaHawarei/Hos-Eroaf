@@ -1,6 +1,7 @@
 import { ReadingLineAssembler, ReadingItem } from '@/core/presentation/ReadingLineAssembler';
 import { settingsManager } from '@/services/settingsService';
 import { LiturgySection } from '@/types';
+import { getLectionary as webGetLectionary, getLiturgy as webGetLiturgy } from '@/services/webContentSource';
 
 export interface PresentationData {
   dayKey: string;
@@ -19,6 +20,9 @@ export async function loadLectionaryPresentation(
 
   if (typeof window !== 'undefined' && window.electronAPI?.content?.getLectionary) {
     dayData = await window.electronAPI.content.getLectionary(dayKey, season);
+  } else {
+    // Browser: the same JSON files, served as static assets.
+    dayData = await webGetLectionary(dayKey, season);
   }
 
   if (!dayData) {
@@ -123,6 +127,8 @@ export async function loadLiturgyPresentation(
   let liturgyData: any = null;
   if (typeof window !== 'undefined' && window.electronAPI?.content?.getLiturgy) {
     liturgyData = await window.electronAPI.content.getLiturgy(reqData);
+  } else {
+    liturgyData = await webGetLiturgy(reqData as unknown as Record<string, unknown>);
   }
 
   if (!liturgyData) {

@@ -179,6 +179,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
     // Phones scroll a whole reading instead of paging it, unless an external display needs pages.
     const isMobile = useIsMobile();
+    // A browser tab has no IPC: Mirror and Chroma are Electron-only surfaces.
+    const hasDesktopWindows = typeof window !== 'undefined' && !!window.electronAPI?.window;
     const [languageMode] = useState(() => settingsManager.getSettings().languageColumns);
     const allowed = useMemo(() => allowedScripts(languageMode), [languageMode]);
 
@@ -591,8 +593,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             </button>
                         </div>
 
-                        {/* Mirror and Chroma need extra windows, so a phone shows neither. */}
-                        {!isMobile && (<>
+                        {/* Mirror and Chroma need extra windows: hidden on a phone and in a plain browser. */}
+                        {!isMobile && hasDesktopWindows && (<>
                         <Button
                             variant="ghost"
                             size="icon"

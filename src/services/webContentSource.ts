@@ -1,0 +1,216 @@
+/**
+ * Browser content source.
+ *
+ * The Electron build reads `resources/content` from disk through IPC. In a browser there is no
+ * IPC, so the same files are served as static JSON next to the app and resolved here with the
+ * same rules `electron/contentManager.ts` uses. Only the storage differs; the file names, the
+ * rite order and the variable replacement are the same.
+ */
+import { LiturgyConfigService } from '@/core/liturgy/LiturgyConfigService';
+
+const liturgyConfigService = new LiturgyConfigService();
+
+function phpScalarString(value: string | number | boolean): string {
+    if (value === true) return '1';
+    if (value === false) return '';
+    return String(value);
+}
+
+const BASE = import.meta.env.BASE_URL || '/';
+const cache = new Map<string, Promise<Record<string, unknown> | null>>();
+
+async function readJson(rel: string): Promise<Record<string, unknown> | null> {
+    const cached = cache.get(rel);
+    if (cached) return cached;
+    const request = (async () => {
+        try {
+            const response = await fetch(`${BASE}content/${rel}`, { cache: 'force-cache' });
+            if (!response.ok) return null;
+            const data = await response.json();
+            return data && typeof data === 'object' ? data : null;
+        } catch {
+            return null;
+        }
+    })();
+    cache.set(rel, request);
+    return request;
+}
+
+function replaceVariables(content: unknown, variables: Record<string, unknown>): unknown {
+    if (Array.isArray(content)) return content.map(item => replaceVariables(item, variables));
+    if (content && typeof content === 'object') {
+        const out: Record<string, unknown> = {};
+        for (const [key, value] of Object.entries(content as Record<string, unknown>)) {
+            out[key] = replaceVariables(value, variables);
+        }
+        return out;
+    }
+    if (typeof content === 'string') {
+        let text = content;
+        for (const [key, value] of Object.entries(variables)) {
+            if (value !== undefined && value !== null && ['string', 'number', 'boolean'].includes(typeof value)) {
+                text = text.replaceAll(`$${key}`, () => phpScalarString(value as string | number | boolean));
+            }
+        }
+        return text;
+    }
+    return content;
+}
+
+async function lectionaryPath(day: string | number, _season?: string): Promise<string | null> {
+    const raw = String(day);
+    const exists = async (rel: string) => (await readJson(`lectionary/${rel}`)) ? rel : null;
+    let match: RegExpMatchArray | null;
+
+    if ((match = raw.match(/^day-(\d{1,2})-(\d{1,2})$/))) {
+        return exists(`days/${Number(match[1])}/${Number(match[2])}.json`);
+    }
+    if ((match = raw.match(/^sunday-(\d{1,2})-(\d)$/))) {
+        const month = Number(match[1]);
+        for (let nth = Number(match[2]); nth >= 1; nth--) {
+            const hit = await exists(`sundays/${month}/${nth}.json`);
+            if (hit) return hit;
+        }
+        return null;
+    }
+    if ((match = raw.match(/^gl-(\d{1,2})-(\d)$/))) return exists(`great_lent/week-${Number(match[1])}/day-${Number(match[2])}.json`);
+    if ((match = raw.match(/^pent-(\d)-(\d)$/))) return exists(`pentecost/week-${Number(match[1])}/day-${Number(match[2])}.json`);
+    if (raw === 'm29') return exists('special/29_of_month.json');
+    if ((match = raw.match(/^jonah-(\d)$/))) return exists(`jonah_fast/day-${Number(match[1])}.json`);
+    if ((match = raw.match(/^hw-([a-z_]+)$/))) return exists(`holy_week/${match[1]}.json`);
+    if (/^\d{1,3}$/.test(raw)) {
+        const index = Number(raw);
+        const month = Math.min(13, Math.floor((index - 1) / 30) + 1);
+        const dom = index - 30 * (month - 1);
+        return (await exists(`days/${month}/${dom}.json`)) ?? (await exists(`${raw.padStart(3, '0')}.json`));
+    }
+    return null;
+}
+
+export async function getLectionary(day: string | number, season?: string): Promise<Record<string, unknown> | null> {
+    const rel = await lectionaryPath(day, season);
+    if (!rel) return null;
+    const file = await readJson(`lectionary/${rel}`);
+    if (!file) return null;
+
+    const parts = (file.parts && typeof file.parts === 'object' ? file.parts : file) as Record<string, unknown>;
+    const data: Record<string, unknown> = {
+        Day: typeof file.label === 'string' ? file.label : '',
+        style: 1,
+        ...parts,
+    };
+
+    const month = Number(file.coptic_month);
+    const dom = Number(file.coptic_day);
+    if (month >= 1 && month <= 13 && dom >= 1) {
+        const synaxarium = await readJson(`lectionary/synaxarium/${month}/${dom}.json`);
+        const entries = Array.isArray((synaxarium as any)?.entries) ? (synaxarium as any).entries : [];
+        const textAr: string[] = [];
+        for (const entry of entries) {
+            if (entry?.title_ar) textAr.push(String(entry.title_ar));
+            const lines = Array.isArray(entry?.text_ar) ? entry.text_ar : [];
+            for (const line of lines) textAr.push(String(line));
+            textAr.push('');
+        }
+        if (textAr.length > 0) {
+            data.synaxarium = [{ title_ar: 'السنكسار', intonation: null, conclusion: null, text_ar: textAr, text_co: [], text_ar_co: [] }];
+        }
+    }
+    return data;
+}
+
+function lectionarySections(data: Record<string, unknown> | null, keys: string[]): Array<Record<string, unknown>> {
+    if (!data) return [];
+    const sections: Array<Record<string, unknown>> = [];
+    for (const key of keys) {
+        const items = data[key];
+        if (!Array.isArray(items)) continue;
+        for (const item of items as Array<Record<string, unknown>>) {
+            sections.push({
+                title: (item.title_ar as string) ?? key,
+                style: (data.style as number) ?? 1,
+                has_alternatives: false,
+                intonation: item.intonation ?? null,
+                conclusion: item.conclusion ?? null,
+                content: [{ speaker: '', text_ar: item.text_ar ?? [], text_ar_co: item.text_ar_co ?? [], text_co: item.text_co ?? [] }],
+            });
+        }
+    }
+    return sections;
+}
+
+/** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */
+export async function getLiturgy(data: Record<string, unknown>): Promise<Record<string, unknown> | null> {
+    const season = typeof data.season === 'string' ? data.season : 'annual';
+    const dayName = typeof data.dayName === 'string' ? data.dayName : '';
+    const config = liturgyConfigService.getConfig(season, dayName) as Record<string, unknown>;
+    if (!config) return null;
+
+    const combined: Record<string, unknown> = {};
+    let counter = 1;
+
+    for (const [configKey, entry] of Object.entries(config)) {
+        if (entry && typeof entry === 'object' && !Array.isArray(entry) && (entry as Record<string, unknown>).type === 'lectionary') {
+            const lectionary = await getLectionary(String(data.dayKey ?? ''), season);
+            for (const section of lectionarySections(lectionary, [configKey])) {
+                combined[`${counter}_${configKey}`] = section;
+                counter++;
+            }
+            continue;
+        }
+
+        if (Array.isArray(entry)) {
+            const alternatives: Array<Record<string, unknown>> = [];
+            const missing: string[] = [];
+            for (const alternative of entry as Array<Record<string, unknown>>) {
+                const fileName = String(alternative.file ?? '');
+                const file = await readJson(`liturgy/${encodeURIComponent(fileName)}.json`);
+                if (!file) {
+                    missing.push(fileName);
+                    continue;
+                }
+                alternatives.push({
+                    label: alternative.label,
+                    title: file.title ?? '',
+                    style: file.style ?? 1,
+                    content: replaceVariables(file.content ?? [], data),
+                });
+            }
+            if (alternatives.length > 0) {
+                combined[`${counter}_${configKey}`] = {
+                    title: alternatives[0].title,
+                    style: alternatives[0].style,
+                    has_alternatives: true,
+                    active_index: 0,
+                    alternatives,
+                };
+                counter++;
+            } else if (missing.length > 0) {
+                combined[`${counter}_${configKey}`] = { title: configKey, style: 1, has_alternatives: false, missing, content: [] };
+                counter++;
+            }
+            continue;
+        }
+
+        if (typeof entry === 'string') {
+            const file = await readJson(`liturgy/${encodeURIComponent(entry)}.json`);
+            if (!file) {
+                combined[`${counter}_${configKey}`] = { title: configKey, style: 1, has_alternatives: false, missing: [entry], content: [] };
+                counter++;
+                continue;
+            }
+            const slug = (file.code as string) ?? configKey;
+            combined[`${counter}_${slug}`] = {
+                title: file.title ?? '',
+                style: file.style ?? 1,
+                has_alternatives: false,
+                content: replaceVariables(file.content ?? [], data),
+            };
+            counter++;
+        }
+    }
+
+    return Object.keys(combined).length > 0 ? combined : null;
+}
+
+export const webContentSource = { getLectionary, getLiturgy };
