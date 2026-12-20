@@ -157,6 +157,22 @@ app.whenReady().then(async () => {
     return contentManager.getPsalmody(selection as unknown as Parameters<typeof contentManager.getPsalmody>[0]);
   });
 
+  ipcMain.handle('content:getAgpeyaIndex', () => {
+    return contentManager.getAgpeyaIndex();
+  });
+
+  ipcMain.handle('content:getAgpeya', (_event, hourId: string) => {
+    return contentManager.getAgpeya(hourId);
+  });
+
+  ipcMain.handle('content:getIncenseIndex', () => {
+    return contentManager.getIncenseIndex();
+  });
+
+  ipcMain.handle('content:getIncense', (_event, serviceId: string) => {
+    return contentManager.getIncense(serviceId);
+  });
+
   ipcMain.handle('content:search', (_event, query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => {
     return contentManager.search(query, type);
   });

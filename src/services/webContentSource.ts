@@ -8,9 +8,17 @@
  */
 import { LiturgyConfigService } from '@/core/liturgy/LiturgyConfigService';
 import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '@/core/psalmody/PsalmodyConfigService';
+import {
+    AgpeyaIndex,
+    IncenseIndex,
+    PrologueIndex,
+    ServiceConfigService,
+    ServiceDayContext,
+} from '@/core/services/ServiceConfigService';
 
 const liturgyConfigService = new LiturgyConfigService();
 const psalmodyConfigService = new PsalmodyConfigService();
+const serviceConfigService = new ServiceConfigService();
 
 function phpScalarString(value: string | number | boolean): string {
     if (value === true) return '1';
@@ -148,8 +156,9 @@ export async function getLiturgy(data: Record<string, unknown>): Promise<Record<
     const config = liturgyConfigService.getConfig(season, dayName) as Record<string, unknown>;
     if (!config) return null;
 
-    const combined: Record<string, unknown> = {};
-    let counter = 1;
+    // مقدمة القداس: شرائح العرض المصدر التي تسبق «مجدا و اكراما».
+    const combined: Record<string, unknown> = await prologueSections(data);
+    let counter = Object.keys(combined).length + 1;
 
     for (const [configKey, entry] of Object.entries(config)) {
         if (entry && typeof entry === 'object' && !Array.isArray(entry) && (entry as Record<string, unknown>).type === 'lectionary') {
@@ -278,4 +287,107 @@ export async function getPsalmody(selection: PsalmodySelection): Promise<Record<
     return Object.keys(combined).length > 0 ? combined : null;
 }
 
-export const webContentSource = { getLectionary, getLiturgy, getPsalmodyIndex, getPsalmody };
+/**
+ * مقدمة القداس: كل وحدة تُقرأ من content/liturgy/prologue بنفس ترتيب الفهرس.
+ */
+async function prologueSections(data: Record<string, unknown>): Promise<Record<string, unknown>> {
+    const index = (await readJson('liturgy/prologue/index.json')) as unknown as PrologueIndex | null;
+    if (!index) return {};
+    const rawDayKey = String(data.dayKey ?? '');
+    const match = rawDayKey.match(/^day-(\d{1,2})-(\d{1,2})$/);
+    const context: ServiceDayContext = {
+        season: typeof data.season === 'string' ? data.season : 'annual',
+        dayName: typeof data.dayName === 'string' ? data.dayName : '',
+        dayKey: rawDayKey,
+        month: match ? Number(match[1]) : undefined,
+        day: match ? Number(match[2]) : undefined,
+    };
+    const resolution = serviceConfigService.prologue(index, context);
+    if (!resolution.entry) return {};
+
+    const out: Record<string, unknown> = {};
+    let position = 1;
+    for (const rel of resolution.entry.files) {
+        const encoded = rel.split('/').map(encodeURIComponent).join('/');
+        const file = await readJson(`liturgy/prologue/${encoded}`);
+        if (!file) {
+            out[`0_${position}_missing`] = {
+                title: `[ناقص] ${resolution.entry.label}`,
+                style: 1,
+                has_alternatives: false,
+                missing: true,
+                content: [{ speaker: null, text_ar: [`[ناقص: الملف غير موجود — ${rel}]`], text_ar_co: [], text_co: [] }],
+            };
+            position++;
+            continue;
+        }
+        const code = typeof file.code === 'string' ? file.code : `prologue-${position}`;
+        out[`0_${position}_${code}`] = {
+            title: file.title ?? '',
+            style: typeof file.style === 'number' ? file.style : 1,
+            has_alternatives: false,
+            intonation: file.intonation ?? null,
+            conclusion: file.conclusion ?? null,
+            content: replaceVariables(file.content ?? [], data),
+        };
+        position++;
+    }
+    return out;
+}
+
+export async function getAgpeyaIndex(): Promise<AgpeyaIndex | null> {
+    const file = await readJson('agpeya/index.json');
+    return (file as unknown as AgpeyaIndex) ?? null;
+}
+
+export async function getAgpeya(hourId: string): Promise<Record<string, unknown> | null> {
+    const index = await getAgpeyaIndex();
+    const hour = serviceConfigService.agpeyaHour(index, hourId);
+    if (!hour) return null;
+    return readServiceUnits('agpeya', hour.files);
+}
+
+export async function getIncenseIndex(): Promise<IncenseIndex | null> {
+    const file = await readJson('incense/index.json');
+    return (file as unknown as IncenseIndex) ?? null;
+}
+
+export async function getIncense(serviceId: string): Promise<Record<string, unknown> | null> {
+    const index = await getIncenseIndex();
+    const service = (index?.services ?? []).find(entry => entry.id === serviceId);
+    if (!service) return null;
+    return readServiceUnits('incense', service.files);
+}
+
+async function readServiceUnits(category: 'agpeya' | 'incense', files: string[]): Promise<Record<string, unknown> | null> {
+    const loaded = await Promise.all(files.map(rel => readJson(`${category}/${rel.split('/').map(encodeURIComponent).join('/')}`)));
+    const combined: Record<string, unknown> = {};
+    let counter = 1;
+    loaded.forEach((file, position) => {
+        if (!file) {
+            combined[`${counter}_missing`] = {
+                title: `[ناقص] ${files[position]}`,
+                style: 1,
+                has_alternatives: false,
+                missing: true,
+                content: [{ speaker: null, text_ar: [`[ناقص: الملف غير موجود — ${files[position]}`], text_ar_co: [], text_co: [] }],
+            };
+            counter++;
+            return;
+        }
+        const code = typeof file.code === 'string' ? file.code : `${category}-${counter}`;
+        combined[`${counter}_${code}`] = {
+            title: typeof file.title === 'string' ? file.title : '',
+            style: typeof file.style === 'number' ? file.style : 1,
+            has_alternatives: false,
+            intonation: file.intonation ?? null,
+            conclusion: file.conclusion ?? null,
+            source: file.source ?? null,
+            content: Array.isArray(file.content) ? file.content : [],
+        };
+        counter++;
+    });
+    return Object.keys(combined).length > 0 ? combined : null;
+}
+
+export const webContentSource = { getLectionary, getLiturgy, getPsalmodyIndex, getPsalmody, getAgpeyaIndex, getAgpeya, getIncenseIndex, getIncense };

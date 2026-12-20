@@ -390,7 +390,7 @@ export default function Dashboard(props: Partial<Props>) {
 
                         {/* Other sections */}
                         <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=vespers`}
+                            href="/presentation/incense?kind=vespers"
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >
                             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
@@ -400,21 +400,45 @@ export default function Dashboard(props: Partial<Props>) {
                                 <h3 className="truncate text-sm font-semibold text-foreground">
                                     رفع بخور عشية
                                 </h3>
+                                <p className="truncate text-xs text-muted-foreground">
+                                    حسب طقس اليوم
+                                </p>
                             </div>
                             <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
                         </Link>
 
                         <Link
-                            href={`/presentation/lectionary/${dayKey}?season=${season}&mode=agpeya`}
+                            href="/presentation/incense?kind=matins"
                             className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
                         >
                             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                                <BookOpen className="h-5 w-5" />
+                                <Sun className="h-5 w-5" />
                             </div>
                             <div className="min-w-0 flex-1">
                                 <h3 className="truncate text-sm font-semibold text-foreground">
-                                    الاجبية
+                                    رفع بخور باكر
                                 </h3>
+                                <p className="truncate text-xs text-muted-foreground">
+                                    حسب طقس اليوم
+                                </p>
+                            </div>
+                            <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
+                        </Link>
+
+                        <Link
+                            href="/presentation/agpeya"
+                            className="group flex items-center gap-4 rounded-xl border border-border bg-card p-4 shadow-sm transition-all hover:border-primary/20 hover:shadow-md active:scale-[0.98]"
+                        >
+                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                                <Clock className="h-5 w-5" />
+                            </div>
+                            <div className="min-w-0 flex-1">
+                                <h3 className="truncate text-sm font-semibold text-foreground">
+                                    الأجبية
+                                </h3>
+                                <p className="truncate text-xs text-muted-foreground">
+                                    باكر والثالثة والسادسة والتاسعة والغروب والنوم ونصف الليل
+                                </p>
                             </div>
                             <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground/50 transition-transform group-hover:-translate-x-1 rtl:rotate-0" />
                         </Link>

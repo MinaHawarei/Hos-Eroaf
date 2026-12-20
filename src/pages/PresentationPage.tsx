@@ -2,6 +2,8 @@ import React, { useState, useEffect, useCallback, useLayoutEffect, useRef, useMe
 import { useParams, useLocation } from 'react-router-dom';
 import { loadLectionaryPresentation, loadLiturgyPresentation, PresentationData } from '@/services/presentationDataLoader';
 import { loadPsalmodyPresentation, PSALMODY_DAY_LABELS } from '@/services/psalmodyDataLoader';
+import { loadAgpeyaPresentation, loadAgpeyaIndex, loadIncenseIndex, loadIncensePresentation } from '@/services/serviceDataLoader';
+import type { AgpeyaHour, IncenseService } from '@/core/services/ServiceConfigService';
 import { getDashboardDataForDate } from '@/services/dashboardService';
 import { Head, router } from '@/lib/router';
 import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
@@ -109,6 +111,58 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const seasonQuery = searchParams.get('season') || undefined;
     const isLiturgyRoute = location.pathname.includes('/liturgy');
     const isPsalmodyRoute = location.pathname.includes('/psalmody');
+    const isAgpeyaRoute = location.pathname.includes('/agpeya');
+    const isIncenseRoute = location.pathname.includes('/incense');
+    // خدمة رفع البخور: عشية أو باكر، والخدمة المختارة صراحةً إن وُجدت.
+    const incenseKind: 'vespers' | 'matins' = searchParams.get('kind') === 'matins' ? 'matins' : 'vespers';
+    const incenseServiceId = searchParams.get('service') || '';
+    const agpeyaHourId = searchParams.get('hour') || '';
+    // طقس اليوم لاختيار خدمة رفع البخور المطابقة (عيد بعينه أو صوم أو الشهر).
+    // أي طلب بيقدر يحدد تاريخ اليوم القبطي صراحةً (?month=&day=&season=&dayName=)
+    // بدل ما نعتمد على تاريخ الجهاز، زي ما التسبحة بتعمل مع الدفنار.
+    const serviceDay = useMemo(() => {
+        const today = getDashboardDataForDate();
+        const monthParam = Number(searchParams.get('month'));
+        const dayParam = Number(searchParams.get('day'));
+        const seasonParam = searchParams.get('season');
+        const dayNameParam = searchParams.get('dayName');
+        return {
+            season: seasonParam || today.season,
+            dayName: dayNameParam || today.dayName,
+            dayKey: searchParams.get('dayKey') || today.dayKey,
+            month: Number.isInteger(monthParam) && monthParam >= 1 && monthParam <= 13
+                ? monthParam
+                : Math.min(13, Math.floor((today.copticDayIndex - 1) / 30) + 1),
+            day: Number.isInteger(dayParam) && dayParam >= 1 && dayParam <= 30
+                ? dayParam
+                : today.copticDate.day,
+        };
+        // المفتاح نصّي وثابت، وإلا الكائن بيتغير كل رسمة ويسبب حلقة تحميل.
+    }, [location.search]);
+    // التنقل بين رفع البخور والقداس بنفس اليوم القبطي والطقس.
+    const dayQuery = () => {
+        const params = new URLSearchParams();
+        params.set('season', serviceDay.season || 'annual');
+        if (serviceDay.month) params.set('month', String(serviceDay.month));
+        if (serviceDay.day) params.set('day', String(serviceDay.day));
+        if (serviceDay.dayName) params.set('dayName', serviceDay.dayName);
+        return params;
+    };
+    const continueToLiturgy = useCallback(() => {
+        const params = dayQuery();
+        params.set('dayKey', serviceDay.dayKey && serviceDay.dayKey !== '0'
+            ? serviceDay.dayKey
+            : `day-${serviceDay.month}-${serviceDay.day}`);
+        router.visit(`/presentation/liturgy?${params.toString()}`);
+    }, [serviceDay]);
+    const backToMatins = useCallback(() => {
+        const params = dayQuery();
+        params.set('kind', 'matins');
+        router.visit(`/presentation/incense?${params.toString()}`);
+    }, [serviceDay]);
+
+    const [agpeyaHours, setAgpeyaHours] = useState<AgpeyaHour[]>([]);
+    const [incenseServices, setIncenseServices] = useState<IncenseService[]>([]);
     // التسبحة تفتح على تسبحة الليلة الحالية: اليوم، وشهر اليوم القبطي لاختيار الدفنار.
     const psalmodyDefaults = useMemo(() => {
         const today = getDashboardDataForDate();
@@ -138,7 +192,11 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         const fetchPresentation = async () => {
             try {
                 let res: PresentationData;
-                if (isPsalmodyRoute) {
+                if (isAgpeyaRoute) {
+                    res = await loadAgpeyaPresentation(agpeyaHourId || undefined);
+                } else if (isIncenseRoute) {
+                    res = await loadIncensePresentation(incenseKind, serviceDay, incenseServiceId || undefined);
+                } else if (isPsalmodyRoute) {
                     res = await loadPsalmodyPresentation({
                         rite: psalmodyRite,
                         day: psalmodyDay,
@@ -171,7 +229,23 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         return () => {
             isMounted = false;
         };
-    }, [props.slides, routeDayKey, isLiturgyRoute, seasonQuery, props.dayKey, isPsalmodyRoute, psalmodyRite, psalmodyDay, psalmodyMonth, psalmodyDayOfMonth]);
+    }, [props.slides, routeDayKey, isLiturgyRoute, seasonQuery, props.dayKey, isPsalmodyRoute, psalmodyRite, psalmodyDay, psalmodyMonth, psalmodyDayOfMonth, isAgpeyaRoute, agpeyaHourId, isIncenseRoute, incenseKind, incenseServiceId, serviceDay]);
+
+    // قوائم اختيار الخدمة: ساعات الأجبية وخدمات رفع البخور المتاحة في المحتوى.
+    useEffect(() => {
+        let active = true;
+        if (isAgpeyaRoute) {
+            loadAgpeyaIndex().then(index => {
+                if (active && index) setAgpeyaHours(index.hours.slice().sort((a, b) => a.order - b.order));
+            }).catch(() => undefined);
+        }
+        if (isIncenseRoute) {
+            loadIncenseIndex().then(index => {
+                if (active && index) setIncenseServices(index.services);
+            }).catch(() => undefined);
+        }
+        return () => { active = false; };
+    }, [isAgpeyaRoute, isIncenseRoute]);
 
     const copticDate = props.copticDate ?? loadedData?.copticDate ?? '';
     const seasonLabel = props.seasonLabel ?? loadedData?.seasonLabel ?? '';
@@ -576,6 +650,56 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                     ))}
                                 </select>
                             </>
+                        ) : isAgpeyaRoute ? (
+                            <>
+                                <select
+                                    aria-label="ساعة الأجبية"
+                                    value={agpeyaHourId}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/agpeya?hour=${event.target.value}`
+                                    )}
+                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
+                                >
+                                    {agpeyaHours.map((hour) => (
+                                        <option key={hour.id} value={hour.id}>
+                                            {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
+                                        </option>
+                                    ))}
+                                </select>
+                                <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
+                            </>
+                        ) : isIncenseRoute ? (
+                            <>
+                                <select
+                                    aria-label="عشية أو باكر"
+                                    value={incenseKind}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/incense?kind=${event.target.value}`
+                                    )}
+                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
+                                >
+                                    <option value="vespers">عشية</option>
+                                    <option value="matins">باكر</option>
+                                </select>
+                                <select
+                                    aria-label="الخدمة"
+                                    value={incenseServiceId}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/incense?kind=${incenseKind}${event.target.value ? `&service=${event.target.value}` : ''}`
+                                    )}
+                                    className="h-8 max-w-[16rem] rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
+                                >
+                                    <option value="">المطابق لطقس اليوم</option>
+                                    {incenseServices
+                                        .filter((service) => service.kind === incenseKind)
+                                        .map((service) => (
+                                            <option key={service.id} value={service.id}>{service.label}</option>
+                                        ))}
+                                </select>
+                                {seasonLabel && (
+                                    <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
+                                )}
+                            </>
                         ) : copticDate ? (
                             <>
                                 <span className="text-sm font-bold text-primary hidden truncate sm:inline-block">
@@ -715,6 +839,47 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             </select>
                         </div>
                     )}
+                    {isAgpeyaRoute && (
+                        <div className="hos-psalmody-selects">
+                            <select
+                                aria-label="ساعة الأجبية"
+                                value={agpeyaHourId}
+                                onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
+                            >
+                                {agpeyaHours.map((hour) => (
+                                    <option key={hour.id} value={hour.id}>
+                                        {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
+                                    </option>
+                                ))}
+                            </select>
+                        </div>
+                    )}
+                    {isIncenseRoute && (
+                        <div className="hos-psalmody-selects">
+                            <select
+                                aria-label="عشية أو باكر"
+                                value={incenseKind}
+                                onChange={(event) => router.visit(`/presentation/incense?kind=${event.target.value}`)}
+                            >
+                                <option value="vespers">عشية</option>
+                                <option value="matins">باكر</option>
+                            </select>
+                            <select
+                                aria-label="الخدمة"
+                                value={incenseServiceId}
+                                onChange={(event) => router.visit(
+                                    `/presentation/incense?kind=${incenseKind}${event.target.value ? `&service=${event.target.value}` : ''}`
+                                )}
+                            >
+                                <option value="">المطابق لطقس اليوم</option>
+                                {incenseServices
+                                    .filter((service) => service.kind === incenseKind)
+                                    .map((service) => (
+                                        <option key={service.id} value={service.id}>{service.label}</option>
+                                    ))}
+                            </select>
+                        </div>
+                    )}
                 </div>
             ) : (
                 <PresentationSidebar
@@ -794,6 +959,28 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                     >
                         <ChevronLeft className="h-6 w-6 md:h-7 md:w-7" />
                     </Button>
+                    {isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
+                        <Button
+                            variant="ghost"
+                            className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-primary hover:bg-primary/10 md:h-12"
+                            onClick={continueToLiturgy}
+                            title="كمّل للقداس من أوله"
+                        >
+                            <span>كمّل للقداس</span>
+                            <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
+                        </Button>
+                    )}
+                    {isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0 && (
+                        <Button
+                            variant="ghost"
+                            className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-muted-foreground hover:bg-muted md:h-12"
+                            onClick={backToMatins}
+                            title="ارجع لرفع بخور باكر"
+                        >
+                            <ChevronRight className="h-5 w-5 rtl:rotate-0" />
+                            <span>ارجع لباكر</span>
+                        </Button>
+                    )}
                 </div>
             </div>
 

@@ -17,6 +17,8 @@ export default function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/presentation/liturgy" element={<PresentationPage />} />
           <Route path="/presentation/psalmody" element={<PresentationPage />} />
+          <Route path="/presentation/agpeya" element={<PresentationPage />} />
+          <Route path="/presentation/incense" element={<PresentationPage />} />
           <Route path="/presentation/lectionary/:dayKey" element={<PresentationPage />} />
           <Route path="/presentation/:dayKey" element={<PresentationPage />} />
           <Route path="/presentation/mirror" element={<MirrorComponent />} />

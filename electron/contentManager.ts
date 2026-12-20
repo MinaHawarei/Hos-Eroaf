@@ -5,6 +5,13 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '../src/core/psalmody/PsalmodyConfigService';
+import {
+  AgpeyaIndex,
+  IncenseIndex,
+  PrologueIndex,
+  ServiceConfigService,
+  ServiceDayContext,
+} from '../src/core/services/ServiceConfigService';
 import { CopticDateService } from '../src/core/calendar/CopticDateService';
 import { ContentSearchService, SearchResultItem } from '../src/core/search/ContentSearchService';
 import { LiturgyRequestData } from '../src/types/liturgy';
@@ -46,6 +53,7 @@ export class ContentManager {
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
   private psalmodyConfigService = new PsalmodyConfigService();
+  private serviceConfigService = new ServiceConfigService();
   private copticDateService = new CopticDateService();
   private searchService = new ContentSearchService(this.copticDateService);
 
@@ -595,8 +603,10 @@ export class ContentManager {
     }
     variables.bishopname = bishopName.length > 0 ? bishopName : '(......)';
 
-    const combinedData: Record<string, unknown> = {};
-    let counter = 1;
+    // مقدمة القداس: شرائح العرض المصدر التي تسبق «مجدا و اكراما» (بدء قداس
+    // الكلمة، تقديم الحمل، لحن أل القربان، آبيناف شوبي، الأرباع وختامها).
+    const combinedData: Record<string, unknown> = this.prologueSections(data, variables);
+    let counter = Object.keys(combinedData).length + 1;
 
     for (const [configKey, entry] of Object.entries(fileConfigs)) {
       // 1. Lectionary section
@@ -697,6 +707,143 @@ export class ContentManager {
     }
 
     return Object.keys(combinedData).length > 0 ? combinedData : null;
+  }
+
+  /**
+   * مقدمة القداس كما وردت في العرض المصدر: كل وحدة تُقرأ من
+   * resources/content/liturgy/prologue، وتُعاد بمفاتيح قبل باقي أقسام القداس.
+   */
+  private prologueSections(data: LiturgyRequestData, variables: Record<string, unknown>): Record<string, unknown> {
+    const index = this.getPrologueIndex();
+    if (!index) return {};
+    const resolution = this.serviceConfigService.prologue(index, ContentManager.dayContext(data));
+    if (!resolution.entry) return {};
+
+    const out: Record<string, unknown> = {};
+    let position = 1;
+    for (const rel of resolution.entry.files) {
+      const p = path.join(this.contentDir, 'liturgy', 'prologue', rel);
+      if (!fs.existsSync(p)) {
+        out[`0_${position}_missing`] = this.missingPlaceholder('liturgy/prologue', [rel]);
+        position++;
+        continue;
+      }
+      try {
+        const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
+        const slug = typeof fileContent.code === 'string' ? fileContent.code : `prologue-${position}`;
+        out[`0_${position}_${slug}`] = {
+          title: fileContent.title ?? '',
+          style: fileContent.style ?? 1,
+          has_alternatives: false,
+          intonation: fileContent.intonation ?? null,
+          conclusion: fileContent.conclusion ?? null,
+          content: this.replaceVariables(fileContent.content ?? [], variables),
+        };
+      } catch {
+        out[`0_${position}_missing`] = this.missingPlaceholder('liturgy/prologue', [rel]);
+      }
+      position++;
+    }
+    return out;
+  }
+
+  private static dayContext(data: LiturgyRequestData): ServiceDayContext {
+    const raw = String(data.dayKey ?? '');
+    const match = raw.match(/^day-(\d{1,2})-(\d{1,2})$/);
+    return {
+      season: data.season,
+      dayName: data.dayName,
+      dayKey: raw,
+      month: match ? Number(match[1]) : undefined,
+      day: match ? Number(match[2]) : undefined,
+    };
+  }
+
+  public getPrologueIndex(): PrologueIndex | null {
+    this.ensureContentSeeded();
+    const p = path.join(this.contentDir, 'liturgy', 'prologue', 'index.json');
+    if (!fs.existsSync(p)) return null;
+    try {
+      return JSON.parse(fs.readFileSync(p, 'utf-8')) as PrologueIndex;
+    } catch {
+      return null;
+    }
+  }
+
+  /** فهرس الأجبية كما هو مبني في resources/content/agpeya/index.json. */
+  public getAgpeyaIndex(): AgpeyaIndex | null {
+    this.ensureContentSeeded();
+    const p = path.join(this.contentDir, 'agpeya', 'index.json');
+    if (!fs.existsSync(p)) return null;
+    try {
+      return JSON.parse(fs.readFileSync(p, 'utf-8')) as AgpeyaIndex;
+    } catch {
+      return null;
+    }
+  }
+
+  /** ساعة من الأجبية: وحداتها بترتيب العرض المصدر. */
+  public getAgpeya(hourId: string): Record<string, unknown> | null {
+    this.ensureContentSeeded();
+    const index = this.getAgpeyaIndex();
+    const hour = this.serviceConfigService.agpeyaHour(index, hourId);
+    if (!hour) return null;
+    return this.readServiceUnits('agpeya', hour.files);
+  }
+
+  /** فهرس خدمات رفع البخور (عشية وباكر). */
+  public getIncenseIndex(): IncenseIndex | null {
+    this.ensureContentSeeded();
+    const p = path.join(this.contentDir, 'incense', 'index.json');
+    if (!fs.existsSync(p)) return null;
+    try {
+      return JSON.parse(fs.readFileSync(p, 'utf-8')) as IncenseIndex;
+    } catch {
+      return null;
+    }
+  }
+
+  /** خدمة رفع بخور واحدة بوحداتها بترتيب العرض المصدر. */
+  public getIncense(serviceId: string): Record<string, unknown> | null {
+    this.ensureContentSeeded();
+    const index = this.getIncenseIndex();
+    const service = (index?.services ?? []).find(entry => entry.id === serviceId);
+    if (!service) return null;
+    return this.readServiceUnits('incense', service.files);
+  }
+
+  /** قراءة وحدات خدمة (أجبية أو رفع بخور) وردّها بنفس شكل getPsalmody. */
+  private readServiceUnits(category: 'agpeya' | 'incense', files: string[]): Record<string, unknown> | null {
+    const combined: Record<string, unknown> = {};
+    let counter = 1;
+    for (const rel of files) {
+      const p = path.join(this.contentDir, category, rel);
+      if (!fs.existsSync(p)) {
+        combined[`${counter}_missing`] = this.missingPlaceholder(category, [rel]);
+        counter++;
+        continue;
+      }
+      let fileContent: Record<string, unknown>;
+      try {
+        fileContent = JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, unknown>;
+      } catch {
+        combined[`${counter}_missing`] = this.missingPlaceholder(category, [rel]);
+        counter++;
+        continue;
+      }
+      const code = typeof fileContent.code === 'string' ? fileContent.code : `${category}-${counter}`;
+      combined[`${counter}_${code}`] = {
+        title: typeof fileContent.title === 'string' ? fileContent.title : '',
+        style: typeof fileContent.style === 'number' ? fileContent.style : 1,
+        has_alternatives: false,
+        intonation: fileContent.intonation ?? null,
+        conclusion: fileContent.conclusion ?? null,
+        source: fileContent.source ?? null,
+        content: Array.isArray(fileContent.content) ? fileContent.content : [],
+      };
+      counter++;
+    }
+    return Object.keys(combined).length > 0 ? combined : null;
   }
 
   /**
