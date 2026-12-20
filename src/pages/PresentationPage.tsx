@@ -10,7 +10,7 @@ import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
 import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
 import { PresentationHeader } from '@/components/PresentationHeader';
-import { allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { AGPEYA_STACK, allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
 import { useIsMobile } from '@/hooks/use-mobile';
 import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
@@ -334,6 +334,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     // Arabic reads right-to-left, so the finger gestures that flip a page are mirrored from the English ones.
     const [appLanguage] = useState(() => settingsManager.getSettings().language);
     const allowed = useMemo(() => allowedScripts(languages), [languages]);
+    // The Agpeya stacks its three texts in one column instead of drawing columns.
+    const stack = isAgpeyaRoute ? AGPEYA_STACK : undefined;
 
     const mainRef = useRef<HTMLElement>(null);
     const [controllerSize, setControllerSize] = useState<StageSize | null>(null);
@@ -465,8 +467,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             // Preview the same lower-fifth band before an actual Chroma window reports its geometry.
             if (controllerSize) sizes.push({ width: controllerSize.width, height: Math.floor(window.innerHeight * 0.20) });
         }
-        return { rows, sizes, readingFont: stageFontSize, oneSpeaker: presentationMode === 'chroma', fontRevision, allowed, scrollMode };
-    }, [controllerSize, stages, rows, stageFontSize, presentationMode, fontRevision, allowed, scrollMode]);
+        return { rows, sizes, readingFont: stageFontSize, oneSpeaker: presentationMode === 'chroma', fontRevision, allowed, scrollMode, stack };
+    }, [controllerSize, stages, rows, stageFontSize, presentationMode, fontRevision, allowed, scrollMode, stack]);
     const [measured, setMeasured] = useState<{ layout: NonNullable<typeof layout>; pages: VisiblePage[] }>();
     useLayoutEffect(() => {
         if (!layout) return;
@@ -475,9 +477,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
             setMeasured({ layout, pages: [layout.rows.map((row, ordinal) => ({ ...row, ordinal, offset: 0 }))] });
             return;
         }
-        const probe = createStageMeasure(layout.readingFont, layout.sizes, true, layout.allowed);
+        const probe = createStageMeasure(layout.readingFont, layout.sizes, true, layout.allowed, layout.stack);
         try {
-            setMeasured({ layout, pages: paginatePresentation(layout.rows, probe.fits, layout.oneSpeaker, layout.allowed) });
+            setMeasured({ layout, pages: paginatePresentation(layout.rows, probe.fits, layout.oneSpeaker, layout.stack ?? layout.allowed) });
         } finally {
             probe.dispose();
         }
@@ -911,7 +913,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 onTouchStart={onTouchStart}
                 onTouchEnd={onTouchEnd}
             >
-                <PresentationStage page={visiblePage} fontSize={stageFontSize} onSize={reportControllerSize} highlightQuery={highlightQuery} roleBadges allowedScripts={allowed} scroll={scrollMode} />
+                <PresentationStage page={visiblePage} fontSize={stageFontSize} onSize={reportControllerSize} highlightQuery={highlightQuery} roleBadges allowedScripts={allowed} scroll={scrollMode} stack={stack} />
                 {currentSlide.has_alternatives && currentSlide.alternatives && (
                     <div className="fixed bottom-2 left-16 z-40">
                         <AlternativeSwitcher section={{

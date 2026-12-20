@@ -62,6 +62,12 @@ export function allowedScripts(languages: readonly LanguageColumn[] | undefined)
     return scripts.filter((script) => picked.has(script));
 }
 
+/**
+ * The Agpeya is printed as one column, never as columns: each reading stacks its
+ * Coptic line, then its Arabic line, then its Arabic-letters line.
+ */
+export const AGPEYA_STACK: readonly Script[] = ['coptic', 'arabic', 'coptic_arabized'];
+
 export function pageTracks(page: readonly SourceRow[], allowed: readonly Script[] = scripts): Script[] {
     return scripts.filter(script => allowed.includes(script) && page.some(row => !row.cue && row.cells[script]?.trim()));
 }

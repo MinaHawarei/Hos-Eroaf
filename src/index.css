@@ -942,6 +942,11 @@
 .hos-stage-role[data-role="deacon"] { background: #8b2e2e; color: #f5e6c8; }
 .hos-stage-role[data-role="congregation"] { background: #5c5c5c; color: #ffffff; }
 .hos-stage-cue { font-size: clamp(14px, 0.58em, 26px); color: var(--muted-foreground); }
+/* Agpeya: one column, the Coptic line, then the Arabic, then the Arabic-letters line. */
+.hos-stage-grid[data-stack] .hos-stage-text[data-script="arabic"] { margin-top: 0.5em; }
+.hos-stage-grid[data-stack] .hos-stage-text[data-script="coptic_arabized"] { margin-top: 0.12em; }
+.hos-stage-grid[data-stack] .hos-stage-speaker,
+.hos-stage-grid[data-stack] .hos-stage-cue { margin-top: 0.35em; }
 .hos-stage-text mark { color: inherit; background: #f6ce63; }
 .hos-chroma-root { color: #fff; }
 .hos-chroma-root .hos-stage-text, .hos-chroma-root .hos-stage-speaker, .hos-chroma-root .hos-stage-cue { color: #fff; }
