@@ -1,33 +1,26 @@
 {
- "code": "03-kdas-mn-ayd-almylad-layd-al-rba-llsydh-alathraa-30",
- "title": "رُبع للسيدة العذراء",
- "section_label": "من عيد الميلاد إلى الختان",
- "service": "christmas-octave",
- "order": 10,
- "style": 1,
- "speaker": null,
- "intonation": null,
- "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
- "has_coptic": true,
- "source": {
-  "deck": "06 من عيد الميلاد لعيد الختان/03 قداس من عيد الميلاد لعيد الختان.pptx",
-  "slides": [
-   30,
-   30
-  ]
- },
- "content": [
-  {
-   "speaker": null,
-   "text_ar": [
-    "بركة والدة الإله مريم، أم يسوع المسيح."
-   ],
-   "text_co": [
-    "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ."
-   ],
-   "text_ar_co": [
-    "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس."
-   ]
-  }
- ]
+    "code": "03-kdas-mn-ayd-almylad-layd-al-rba-llsydh-alathraa-30",
+    "title": "رُبع للسيدة العذراء",
+    "section_label": "من عيد الميلاد إلى الختان",
+    "service": "christmas-octave",
+    "order": 10,
+    "style": 1,
+    "speaker": null,
+    "intonation": null,
+    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+    "has_coptic": true,
+    "content": [
+        {
+            "speaker": null,
+            "text_ar": [
+                "بركة والدة الإله مريم، أم يسوع المسيح."
+            ],
+            "text_ar_co": [
+                "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس."
+            ],
+            "text_co": [
+                "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ."
+            ]
+        }
+    ]
 }

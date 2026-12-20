@@ -1,37 +1,30 @@
 {
- "code": "03-kdas-ayd-alslyb-tkdym-alhml-19",
- "title": "تقديم الحمل",
- "section_label": "عيد الصليب",
- "service": "cross",
- "order": 6,
- "style": 1,
- "speaker": "الكاهن",
- "intonation": null,
- "conclusion": null,
- "has_coptic": false,
- "source": {
-  "deck": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
-  "slides": [
-   19,
-   19
-  ]
- },
- "content": [
-  {
-   "speaker": "الكاهن",
-   "text_ar": [
-    "لـــحن (أل القربان )"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  },
-  {
-   "speaker": "الكاهن",
-   "text_ar": [
-    "لـــحن (آبيناف شوبي)"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  }
- ]
+    "code": "03-kdas-ayd-alslyb-tkdym-alhml-19",
+    "title": "تقديم الحمل",
+    "section_label": "عيد الصليب",
+    "service": "cross",
+    "order": 6,
+    "style": 1,
+    "speaker": "الكاهن",
+    "intonation": null,
+    "conclusion": null,
+    "has_coptic": false,
+    "content": [
+        {
+            "speaker": "الكاهن",
+            "text_ar": [
+                "لـــحن (أل القربان )"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        },
+        {
+            "speaker": "الكاهن",
+            "text_ar": [
+                "لـــحن (آبيناف شوبي)"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        }
+    ]
 }

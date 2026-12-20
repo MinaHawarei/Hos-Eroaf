@@ -1,37 +1,30 @@
 {
- "code": "03-kdas-alkhmasyn-almkdsh-hta-tkdym-alhml-19",
- "title": "تقديم الحمل",
- "section_label": "الخماسين حتى عيد الصعود",
- "service": "pentecost",
- "order": 6,
- "style": 1,
- "speaker": "الكاهن",
- "intonation": null,
- "conclusion": null,
- "has_coptic": false,
- "source": {
-  "deck": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
-  "slides": [
-   19,
-   19
-  ]
- },
- "content": [
-  {
-   "speaker": "الكاهن",
-   "text_ar": [
-    "لـــحن (أل القربان )"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  },
-  {
-   "speaker": "الكاهن",
-   "text_ar": [
-    "لـــحن (آبيناف شوبي)"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  }
- ]
+    "code": "03-kdas-alkhmasyn-almkdsh-hta-tkdym-alhml-19",
+    "title": "تقديم الحمل",
+    "section_label": "الخماسين حتى عيد الصعود",
+    "service": "pentecost",
+    "order": 6,
+    "style": 1,
+    "speaker": "الكاهن",
+    "intonation": null,
+    "conclusion": null,
+    "has_coptic": false,
+    "content": [
+        {
+            "speaker": "الكاهن",
+            "text_ar": [
+                "لـــحن (أل القربان )"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        },
+        {
+            "speaker": "الكاهن",
+            "text_ar": [
+                "لـــحن (آبيناف شوبي)"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        }
+    ]
 }

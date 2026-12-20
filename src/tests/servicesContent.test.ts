@@ -45,7 +45,8 @@ describe('Agpeya content', () => {
         expect(Array.isArray(unit.content)).toBe(true);
         const lines = unit.content.flatMap((block: any) => [...(block.text_ar ?? []), ...(block.text_ar_co ?? []), ...(block.text_co ?? [])]);
         expect(lines.length).toBeGreaterThan(0);
-        expect(unit.source?.deck).toBeTruthy();
+        // The text sits in the unit file; the deck provenance was removed at the owner's request.
+        expect(unit.source).toBeUndefined();
       }
     }
   });
@@ -65,7 +66,7 @@ describe('Incense services', () => {
       for (const rel of service.files) {
         const unit = readUnit('incense', rel);
         expect(Array.isArray(unit.content)).toBe(true);
-        expect(unit.source?.deck ?? unit.source?.url).toBeTruthy();
+        expect(unit.source).toBeUndefined();
       }
     }
   });

@@ -1,34 +1,27 @@
 {
- "code": "05-kdas-ayd-almylad-almgyd-htha-alrba-llab-albtryrk-22",
- "title": "هذا الرُبع للأب البطريرك",
- "section_label": "عيد الميلاد",
- "service": "nativity",
- "order": 15,
- "style": 1,
- "speaker": null,
- "intonation": null,
- "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
- "has_coptic": true,
- "source": {
-  "deck": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
-  "slides": [
-   22,
-   22
-  ]
- },
- "content": [
-  {
-   "speaker": null,
-   "text_ar": [
-    "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
-   ],
-   "text_co": [
-    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
-   ],
-   "text_ar_co": [
-    "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
-    "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
-   ]
-  }
- ]
+    "code": "05-kdas-ayd-almylad-almgyd-htha-alrba-llab-albtryrk-22",
+    "title": "هذا الرُبع للأب البطريرك",
+    "section_label": "عيد الميلاد",
+    "service": "nativity",
+    "order": 15,
+    "style": 1,
+    "speaker": null,
+    "intonation": null,
+    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+    "has_coptic": true,
+    "content": [
+        {
+            "speaker": null,
+            "text_ar": [
+                "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
+            ],
+            "text_ar_co": [
+                "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
+                "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
+            ],
+            "text_co": [
+                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
+            ]
+        }
+    ]
 }

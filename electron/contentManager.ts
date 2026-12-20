@@ -573,24 +573,13 @@ export class ContentManager {
 
 
   /**
-   * One liturgy unit with its text. The unit file names its text with `text`; the
-   * words live once in liturgy/texts, so twenty decks chant the same file.
+   * One liturgy unit. Its text sits in the file itself, in the shape the content
+   * owner specified: code, title, style and a content array.
    */
   private readLiturgyUnit(fileName: string): Record<string, unknown> | null {
     const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
     if (!fs.existsSync(p)) return null;
-    const unit = JSON.parse(fs.readFileSync(p, 'utf-8'));
-    if (!unit || typeof unit.text !== 'string') return unit;
-    const poolPath = path.join(this.contentDir, 'liturgy', 'texts', `${unit.text}.json`);
-    if (!fs.existsSync(poolPath)) return { ...unit, content: [], missing: [fileName] };
-    const text = JSON.parse(fs.readFileSync(poolPath, 'utf-8'));
-    return {
-      ...unit,
-      speaker: text.speaker ?? null,
-      intonation: text.intonation ?? null,
-      conclusion: text.conclusion ?? null,
-      content: text.content ?? [],
-    };
+    return JSON.parse(fs.readFileSync(p, 'utf-8'));
   }
 
   public getLiturgy(data: LiturgyRequestData): Record<string, unknown> | null {
@@ -1035,14 +1024,6 @@ export class ContentManager {
             const rawText = fs.readFileSync(full, 'utf-8');
             let content = JSON.parse(rawText);
             if (!content) continue;
-            // A liturgy unit names its text; the words live once in liturgy/texts.
-            if (typeof content.text === 'string') {
-              const poolPath = path.join(this.contentDir, 'liturgy', 'texts', `${content.text}.json`);
-              if (fs.existsSync(poolPath)) {
-                const text = JSON.parse(fs.readFileSync(poolPath, 'utf-8'));
-                content = { ...content, content: text.content ?? [] };
-              }
-            }
             // New lectionary day files wrap sections in "parts": unwrap for search.
             if (content.parts && typeof content.parts === 'object') {
               content = { ...content.parts };

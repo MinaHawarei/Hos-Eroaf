@@ -1,14 +1,6 @@
 {
  "name": "hos-eroaf-lectionary-content",
  "built": "2026-12-02",
- "source": {
-  "project": "katameros-api",
-  "repo": "https://github.com/pierresaid/katameros-api",
-  "license": "MIT",
-  "live_api": "https://api.katameros.app",
-  "bible": "Van Dyck Arabic with diacritics (bibleId 11, public domain)",
-  "method": "every JSON file built verbatim from the live API response named in its source_url field; no generated or paraphrased content"
- },
  "coverage": {
   "days": "annual weekday readings per coptic day (366 files incl. Nasie 6th leap day), from a year where the date is a weekday (1742/1743/1744)",
   "sundays": "Sunday readings per coptic month ordinal where reachable in the annual season (months 7,8 removed: always inside Lent/Pentecost; month 6 ordinals 2-4 rebuilt from coptic year 1794, the next year they fall in the annual season; month 13 Nasie Sunday added)",

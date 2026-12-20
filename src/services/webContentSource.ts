@@ -174,29 +174,11 @@ export function hasPresentBishop(data: Record<string, unknown>): boolean {
 
 /** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */
 /**
- * One liturgy unit together with its text.
- *
- * A unit file carries the unit's own identity — code, title, style, the source it
- * came from — and a `text` id. The words live once, in `liturgy/texts/<id>.json`,
- * so twenty-three decks that chant the same hymn read the same file. Merging the
- * two here keeps every caller on the shape the desktop build returns.
+ * One liturgy unit. The text sits in the unit file itself: code, title, style
+ * and a content array, the shape the content owner works in.
  */
 async function readLiturgyUnit(name: string): Promise<Record<string, unknown> | null> {
-    const unit = await readJson(`liturgy/${encodeURIComponent(name)}.json`);
-    if (!unit) return null;
-    if (typeof unit.text !== 'string') return unit;
-    const text = await readJson(`liturgy/texts/${encodeURIComponent(unit.text)}.json`);
-    if (!text) {
-        // A unit whose text is missing is reported as a missing unit, not as an empty slide.
-        return { ...unit, content: [], missing: [name] };
-    }
-    return {
-        ...unit,
-        speaker: text.speaker ?? null,
-        intonation: text.intonation ?? null,
-        conclusion: text.conclusion ?? null,
-        content: text.content ?? [],
-    };
+    return readJson(`liturgy/${encodeURIComponent(name)}.json`);
 }
 
 function isLectionaryEntry(entry: unknown): boolean {

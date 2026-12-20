@@ -1,63 +1,56 @@
 {
- "code": "03-kdas-mn-ayd-almylad-layd-al-bda-kdas-alklmh-kdas-almwawzyn-18",
- "title": "بدء قداس الكلمة (قداس الموعوظين)",
- "section_label": "من عيد الميلاد إلى الختان",
- "service": "christmas-octave",
- "order": 5,
- "style": 1,
- "speaker": null,
- "intonation": null,
- "conclusion": null,
- "has_coptic": false,
- "source": {
-  "deck": "06 من عيد الميلاد لعيد الختان/03 قداس من عيد الميلاد لعيد الختان.pptx",
-  "slides": [
-   18,
-   18
-  ]
- },
- "content": [
-  {
-   "speaker": null,
-   "text_ar": [
-    "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية: ثم تبدأ صلوات الأجبية"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  },
-  {
-   "speaker": null,
-   "text_ar": [
-    "لحن البركة"
-   ],
-   "text_co": [],
-   "text_ar_co": [
-    "(تين أوأوشت)"
-   ]
-  },
-  {
-   "speaker": null,
-   "text_ar": [
-    "شيريه ماريا"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  },
-  {
-   "speaker": null,
-   "text_ar": [
-    "السلامُ لمريم الملكة"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  },
-  {
-   "speaker": null,
-   "text_ar": [
-    "ثالثة و سادسة"
-   ],
-   "text_co": [],
-   "text_ar_co": []
-  }
- ]
+    "code": "03-kdas-mn-ayd-almylad-layd-al-bda-kdas-alklmh-kdas-almwawzyn-18",
+    "title": "بدء قداس الكلمة (قداس الموعوظين)",
+    "section_label": "من عيد الميلاد إلى الختان",
+    "service": "christmas-octave",
+    "order": 5,
+    "style": 1,
+    "speaker": null,
+    "intonation": null,
+    "conclusion": null,
+    "has_coptic": false,
+    "content": [
+        {
+            "speaker": null,
+            "text_ar": [
+                "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية: ثم تبدأ صلوات الأجبية"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        },
+        {
+            "speaker": null,
+            "text_ar": [
+                "لحن البركة"
+            ],
+            "text_ar_co": [
+                "(تين أوأوشت)"
+            ],
+            "text_co": []
+        },
+        {
+            "speaker": null,
+            "text_ar": [
+                "شيريه ماريا"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        },
+        {
+            "speaker": null,
+            "text_ar": [
+                "السلامُ لمريم الملكة"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        },
+        {
+            "speaker": null,
+            "text_ar": [
+                "ثالثة و سادسة"
+            ],
+            "text_ar_co": [],
+            "text_co": []
+        }
+    ]
 }

@@ -97,9 +97,7 @@ def main():
         base = os.path.join(ROOT, d)
         files.extend(sorted(glob.glob(os.path.join(base, '*.json'))))
         files.extend(sorted(glob.glob(os.path.join(base, '*/*.json'))))
-    # The shared text pool is not a set of units: the units point at it.
-    files = [f for f in files
-             if not f.endswith('index.json') and os.sep + 'texts' + os.sep not in f]
+    files = [f for f in files if not f.endswith('index.json')]
 
     units = 0
     blocks = 0

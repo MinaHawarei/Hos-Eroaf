@@ -1,34 +1,27 @@
 {
- "code": "03-kdas-ayd-albsharh-htha-alrba-llab-albtryrk-33",
- "title": "هذا الرُبع للأب البطريرك",
- "section_label": "عيد البشارة",
- "service": "annunciation",
- "order": 18,
- "style": 1,
- "speaker": null,
- "intonation": null,
- "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
- "has_coptic": true,
- "source": {
-  "deck": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
-  "slides": [
-   33,
-   33
-  ]
- },
- "content": [
-  {
-   "speaker": null,
-   "text_ar": [
-    "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
-   ],
-   "text_co": [
-    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
-   ],
-   "text_ar_co": [
-    "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
-    "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
-   ]
-  }
- ]
+    "code": "03-kdas-ayd-albsharh-htha-alrba-llab-albtryrk-33",
+    "title": "هذا الرُبع للأب البطريرك",
+    "section_label": "عيد البشارة",
+    "service": "annunciation",
+    "order": 18,
+    "style": 1,
+    "speaker": null,
+    "intonation": null,
+    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+    "has_coptic": true,
+    "content": [
+        {
+            "speaker": null,
+            "text_ar": [
+                "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
+            ],
+            "text_ar_co": [
+                "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
+                "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
+            ],
+            "text_co": [
+                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
+            ]
+        }
+    ]
 }

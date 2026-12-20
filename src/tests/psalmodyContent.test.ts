@@ -108,18 +108,14 @@ describe('psalmody content index', () => {
     expect(empty).toEqual([]);
   });
 
-  it('records the source deck and slide range of every unit', () => {
+  it('keeps the text in the unit file and records no source', () => {
+    // The deck provenance was removed at the content owner's request; the words stay in the file.
     const broken: string[] = [];
     for (const ref of allRefs()) {
       const unit = readUnit(ref.path);
-      const src = unit.source;
-      const ok = src
-        && typeof src.path === 'string'
-        && typeof src.source_file === 'string'
-        && Array.isArray(src.slides)
-        && src.slides.length === 2
-        && typeof src.unit_id === 'string';
-      if (!ok) broken.push(ref.path);
+      const blocks = Array.isArray(unit.content) ? unit.content : [];
+      const lines = blocks.flatMap((block: any) => [...(block.text_ar ?? []), ...(block.text_ar_co ?? []), ...(block.text_co ?? [])]);
+      if (unit.source !== undefined || lines.length === 0) broken.push(ref.path);
     }
     expect(broken).toEqual([]);
   });
