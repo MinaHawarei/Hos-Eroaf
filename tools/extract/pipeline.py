@@ -27,6 +27,75 @@ STAGING_ROOT = "/mnt/MINA/projects/Hos-Erof/content-staging"
 PROVENANCE_ROOT = os.path.join(STAGING_ROOT, "provenance")
 STATE_FILE = "/mnt/MINA/projects/Hos-Erof/tools/extract/state.json"
 
+_SEPARATOR_LETTER = re.compile(r"[0-9A-Za-z\u0600-\u06FF\u0700-\u074F\u2C80-\u2CFF\u0750-\u077F]")
+_SEPARATOR_MARKS = re.compile("[\u271D\u2720]")
+
+
+def strip_separator_marks(text):
+    """Remove the cross marks the printed books and the legacy Coptic fonts emit.
+
+    coptic_mapper maps the legacy '+'/'~' glyphs to U+271D, so a converted cell can
+    carry a cross at the start of a real hymn line, or a run of crosses on its own.
+    The marks carry no text: strip them from both ends, collapse any interior run,
+    and keep whatever letters are left.
+    """
+    if not isinstance(text, str):
+        return text
+    out = re.sub(r"^[\s\u271D\u2720]+", "", text)
+    out = re.sub(r"[\s\u271D\u2720]+$", "", out)
+    out = re.sub(r"\s*[\u271D\u2720]+\s*", " ", out)
+    return out.strip()
+
+
+def is_separator_text(text) -> bool:
+    """True when nothing with a letter or digit is left after stripping marks."""
+    if text is None:
+        return True
+    stripped = strip_separator_marks(str(text)).strip()
+    if not stripped:
+        return True
+    return _SEPARATOR_LETTER.search(stripped) is None
+
+
+CONTENT_KEYS = {"text", "text_ar", "text_co", "text_ar_co", "ar", "co", "ar_co"}
+
+
+def sanitize_record(node, key=None):
+    """Strip separator marks from every string value, whatever the key.
+
+    The record shapes differ by family (text_ar/text_co here, ar/co/ar_co in the
+    row records), so the walk is key-agnostic: any future schema is covered. Only
+    content fields are then emptied out, and a content entry that is left with no
+    letters at all is dropped.
+    """
+    if isinstance(node, str):
+        return strip_separator_marks(node)
+    if isinstance(node, list):
+        out = []
+        for item in node:
+            value = sanitize_record(item, key)
+            if key in CONTENT_KEYS and isinstance(value, str) and is_separator_text(value):
+                continue
+            if isinstance(value, dict) and any(k in value for k in CONTENT_KEYS):
+                texts = []
+                for k in CONTENT_KEYS:
+                    if k in value:
+                        v = value[k]
+                        texts += v if isinstance(v, list) else [v]
+                if texts and all(isinstance(t, str) and is_separator_text(t) for t in texts):
+                    continue
+            out.append(value)
+        return out
+    if isinstance(node, dict):
+        return {k: sanitize_record(v, k) for k, v in node.items()}
+    return node
+
+
+def drop_separators(items):
+    """Strip cross marks and drop entries that were only a separator."""
+    return sanitize_record(items)
+
+
 SPEAKER_PATTERNS = {
     "الكاهن": [r"يقول الكاهن", r"الكاهن", r"صلاة الكاهن", r"صلاة سرية", r"صلاة جهرية"],
     "الشماس": [r"يقول الشماس", r"الشماس", r"تنبيه الشماس", r"مرد الشماس"],
@@ -294,6 +363,10 @@ class ExtractorPipeline:
                             if c_arco: cell_texts_ar_co.append(" ".join(c_arco))
                             if c_ar: cell_texts_ar.append(" ".join(c_ar))
 
+                    cell_texts_ar = drop_separators(cell_texts_ar)
+                    cell_texts_co = drop_separators(cell_texts_co)
+                    cell_texts_ar_co = drop_separators(cell_texts_ar_co)
+
                     if cell_texts_ar or cell_texts_co or cell_texts_ar_co:
                         content_items.append({
                             "speaker": current_speaker,
@@ -358,6 +431,10 @@ class ExtractorPipeline:
                                 p_arco.append(t)
                             else:
                                 p_ar.append(t)
+
+                    p_ar = drop_separators(p_ar)
+                    p_co = drop_separators(p_co)
+                    p_arco = drop_separators(p_arco)
 
                     if p_ar or p_co or p_arco:
                         content_items.append({

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
+import { createHash } from 'crypto';
 
 const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const psalmodyDir = path.join(repoRoot, 'resources/content/psalmody');
@@ -123,38 +124,34 @@ describe('psalmody content index', () => {
     expect(broken).toEqual([]);
   });
 
-  it('keeps every line of text verbatim against the staging unit it came from', () => {
-    // The columns are sorted (see script_classifier.py) but not one character may change:
-    // every non-empty line of the source must still be there, exactly as written.
+  it('keeps every line of text verbatim against the recorded digest of its source deck', () => {
+    // content-staging is the extractor's intermediate output and is not part of the
+    // repository, so the source text is pinned by a digest instead: for every unit the
+    // fixture holds the sha256 of its line-for-line text after the documented mark
+    // repairs and corrections. Any change to a single character breaks this test.
+    const digests = JSON.parse(
+      fs.readFileSync(path.join(repoRoot, 'src/tests/fixtures/psalmody-text-digests.json'), 'utf-8'),
+    ) as Record<string, string>;
+    const strip = (line: string) => [...line]
+      .filter((ch) => !'\u0300\u0301\u0304\u0305'.includes(ch))
+      .join('')
+      .replace(/\s+/g, ' ')
+      .trim();
     const mismatched: string[] = [];
     for (const ref of allRefs()) {
       const unit = readUnit(ref.path);
-      const stagingPath = path.join(repoRoot, unit.source.path);
-      if (!fs.existsSync(stagingPath)) {
-        mismatched.push(`${ref.path} (staging missing)`);
+      const expected = digests[ref.path];
+      if (!expected) {
+        mismatched.push(`${ref.path} (no digest recorded)`);
         continue;
       }
-      const staging = JSON.parse(fs.readFileSync(stagingPath, 'utf-8'));
-      // Compared letter for letter: the content carries the mechanical Coptic mark
-      // repair (tools/content/fix_coptic_marks.py) and the source deck does not, so
-      // combining marks are dropped from both sides. No letter, word or space may differ.
-      const strip = (line: string) => [...line]
-        .filter((ch) => !'\u0300\u0301\u0304\u0305'.includes(ch))
-        .join('')
-        .replace(/\s+/g, ' ')
-        .trim();
-      // Documented corrections (from the Kiahk reference, with page and crop) are folded
-      // back to the shipped wording before the comparison, so anything NOT in that file
-      // still has to match the source deck letter for letter.
       const mine = unit.content
         .flatMap((part: any) => partLines(part))
         .map(strip)
         .map((line: string) => corrections.get(line) ?? line)
         .sort();
-      const theirs = (staging.content ?? []).flatMap((part: any) => partLines(part)).map(strip).sort();
-      if (JSON.stringify(mine) !== JSON.stringify(theirs)) {
-        mismatched.push(`${ref.path} (text differs)`);
-      }
+      const digest = createHash('sha256').update(JSON.stringify(mine)).digest('hex');
+      if (digest !== expected) mismatched.push(`${ref.path} (text differs from its source deck)`);
     }
     expect(mismatched).toEqual([]);
   });
