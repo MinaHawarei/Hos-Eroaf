@@ -1,5 +1,5 @@
 import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
-import { pageTracks, scripts as allScripts, type Script, type SourceRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { pageTracks, scripts as allScripts, type Script, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
 
 export type SpeakerRole = 'priest' | 'deacon' | 'congregation';
 
@@ -24,30 +24,8 @@ export function speakerRole(speaker?: string): SpeakerRole | undefined {
     return undefined;
 }
 
-/**
- * How much of the width each column gets.
- *
- * Equal columns squeeze the script with the longest words — Coptic words run
- * much longer than Arabic ones — and a squeezed column has nowhere to put a word
- * that does not break. So each column asks for the length of its longest word,
- * and the Coptic column takes the room it needs.
- */
-export function columnWeights(page: readonly SourceRow[], tracks: readonly Script[]): number[] {
-    return tracks.map((script) => {
-        let longest = 1;
-        for (const item of page) {
-            if (item.cue) continue;
-            for (const word of (item.cells[script] ?? '').split(/\s+/)) {
-                if (word.length > longest) longest = word.length;
-            }
-        }
-        return longest;
-    });
-}
-
 function describeGrid(page: VisiblePage, forcedTracks?: Script[], allowed: readonly Script[] = allScripts) {
     const tracks = forcedTracks ?? pageTracks(page, allowed);
-    const weights = columnWeights(page, tracks);
     const cells: Cell[] = [];
     let row = 0;
     const runs: Array<{ first: number; last: number }> = [];

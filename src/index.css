@@ -909,11 +909,7 @@
     margin: 0;
     min-width: 0;
     white-space: pre-wrap;
-    /* Arabic never breaks inside a word: a word that does not fit moves whole
-       to the next line, and the type is sized so that it does fit. */
-    overflow-wrap: normal;
-    word-break: normal;
-    hyphens: none;
+    overflow-wrap: anywhere;
     text-align: start;
 }
 .hos-stage-text, .hos-stage-space { padding: 0.05em 0.4em; }
@@ -1181,16 +1177,6 @@
     border-radius: 6px;
 }
 
-/* The pager arrows live on the edges; the reading keeps clear of them at every width. */
-.hos-reader-main {
-    padding-inline: 2.5rem;
-}
-@media (min-width: 768px) {
-    .hos-reader-main {
-        padding-inline: 3.25rem;
-    }
-}
-
 /* The pager keeps its place at the edge but stays quiet until it is needed. */
 .hos-pager {
     opacity: 0.45;
@@ -1200,13 +1186,3 @@
 .hos-pager:focus-visible {
     opacity: 1;
 }
-
-/* Off-screen ruler for the longest word in a column. */
-.hos-stage-measure {
-    position: fixed;
-    inset: auto auto auto -20000px;
-    visibility: hidden;
-    pointer-events: none;
-    width: max-content;
-}
-.hos-stage-measure > * { display: block; }

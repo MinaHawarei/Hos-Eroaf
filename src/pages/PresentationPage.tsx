@@ -10,7 +10,7 @@ import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
 import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
 import { PresentationHeader } from '@/components/PresentationHeader';
-import { allowedScripts, pageForAnchor, pageTracks, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
 import { useIsMobile } from '@/hooks/use-mobile';
 import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
@@ -456,17 +456,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const externalDisplays = Object.keys(stages).length;
     const scrollMode = isMobile && externalDisplays === 0;
     // Three columns on a phone need a smaller face than a projector does.
-    // A word never breaks mid-word, so the type is sized to the column instead.
-    // Measured on the real Coptic face at 390px: the reading area is 276px, three
-    // columns are 91px, and the longest word in the mass (ⲀⲠⲀⲢⲀⲔⲖⲎⲦⲞⲚ) needs 84px
-    // at 13px and 90px at 14px — 14px touches the rule, so 13px is the ceiling.
-    const stageFontSize = useMemo(() => {
-        const base = scrollMode ? Math.max(12, Math.min(readingFont, Math.round(window.innerWidth / 20))) : readingFont;
-        const tracks = pageTracks(rows, allowed);
-        if (tracks.length < 2) return base;
-        const viewport = typeof window !== 'undefined' ? window.innerWidth : 0;
-        return Math.min(base, viewport >= 400 ? 13 : 12);
-    }, [scrollMode, readingFont, controllerSize, allowed, rows]);
+    const stageFontSize = scrollMode ? Math.max(12, Math.min(readingFont, Math.round(window.innerWidth / 20))) : readingFont;
     const layout = useMemo(() => {
         if (!controllerSize && !scrollMode) return null;
         const displays = Object.values(stages);
@@ -914,7 +904,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <main
                 ref={mainRef}
-                className={`hos-reader-main relative flex min-h-0 flex-1 flex-col ${scrollMode ? 'overflow-y-auto overscroll-contain' : 'overflow-hidden'}`}
+                className={`relative flex min-h-0 flex-1 flex-col pb-20 ${scrollMode ? 'overflow-y-auto overscroll-contain' : 'overflow-hidden'}`}
                 onTouchStart={onTouchStart}
                 onTouchEnd={onTouchEnd}
             >
