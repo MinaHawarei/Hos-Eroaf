@@ -8,6 +8,7 @@ tokens are Arabic function words or definite-article words and it has five or
 more tokens. Coptic arabizations do not use the Arabic article.
 """
 import json, glob, os, re, sys
+from liturgy_store import load as load_unit, save as save_unit
 
 AR_FUNC = set('في من على ثم إلى عن أن الذي التي الذين هذا هذه ذلك تلك كل لا ما هو هي هم '
               'كان كانت يكون مع عند قبل بعد بين حتى يا و أو لكن إذا كما لأن لكي'.split())
@@ -27,7 +28,7 @@ def is_prose(t):
 def fix(paths):
     moved = 0
     for p in paths:
-        d = json.load(open(p, encoding='utf-8'))
+        d = load_unit(p)
         changed = False
         for b in d.get('content') or []:
             keep = []
@@ -40,7 +41,7 @@ def fix(paths):
                     keep.append(t)
             b['text_ar_co'] = keep
         if changed:
-            json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            save_unit(p, d, indent=1)
     return moved
 
 if __name__ == '__main__':

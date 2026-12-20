@@ -1,6 +1,6 @@
 import React from 'react';
 import { cn } from '@/lib/utils';
-import { PanelRightClose, PanelRightOpen } from 'lucide-react';
+import { PanelRightClose, PanelRightOpen, Search } from 'lucide-react';
 import { Button } from './ui/button';
 import { LiturgySection } from '@/types';
 
@@ -10,9 +10,14 @@ interface PresentationSidebarProps {
     sections: LiturgySection[];
     currentSlideCode: string;
     onJumpToSection: (code: string) => void;
+    /** Season, day or service pickers: chosen for you on entry, so they live in the sidebar. */
+    extras?: React.ReactNode;
+    onSearch?: () => void;
+    /** The sidebar's own open button is hidden when the header carries it. */
+    hideToggle?: boolean;
 }
 
-export function PresentationSidebar({ isOpen, setIsOpen, sections, currentSlideCode, onJumpToSection }: PresentationSidebarProps) {
+export function PresentationSidebar({ isOpen, setIsOpen, sections, currentSlideCode, onJumpToSection, extras, onSearch, hideToggle }: PresentationSidebarProps) {
     if (!sections || !sections.length) return null;
 
     return (
@@ -44,6 +49,23 @@ export function PresentationSidebar({ isOpen, setIsOpen, sections, currentSlideC
                         <PanelRightClose className="h-5 w-5" />
                     </Button>
                 </div>
+
+                {/* Season / day / service: already picked for this day, kept out of the reading. */}
+                {(extras || onSearch) && (
+                    <div className="space-y-2 border-b border-border p-3">
+                        {extras}
+                        {onSearch && (
+                            <button
+                                type="button"
+                                onClick={onSearch}
+                                className="flex w-full items-center gap-2 rounded-lg border border-border bg-card px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                            >
+                                <Search className="h-4 w-4" />
+                                بحث في الصلاة
+                            </button>
+                        )}
+                    </div>
+                )}
 
                 {/* Section list */}
                 <div className="flex-1 overflow-y-auto p-3 scroll-smooth-reader">
@@ -89,7 +111,7 @@ export function PresentationSidebar({ isOpen, setIsOpen, sections, currentSlideC
             </div>
 
             {/* Floating toggle button (when sidebar is closed) */}
-            {!isOpen && (
+            {!isOpen && !hideToggle && (
                 <button
                     onClick={() => setIsOpen(true)}
                     className={cn(

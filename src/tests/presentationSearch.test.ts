@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { ContentSearchService, SearchDataProvider } from '../core/search/ContentSearchService';
+import { readLiturgyDir } from './helpers/units';
 
 describe('PresentationSearch', () => {
   const searchService = new ContentSearchService();
@@ -9,14 +10,7 @@ describe('PresentationSearch', () => {
 
   const provider: SearchDataProvider = {
     getLiturgyFiles() {
-      const dir = path.join(contentDir, 'liturgy');
-      if (!fs.existsSync(dir)) return [];
-      return fs.readdirSync(dir)
-        .filter((f) => f.endsWith('.json'))
-        .map((f) => ({
-          filename: f,
-          content: JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8')),
-        }));
+      return readLiturgyDir(path.join(contentDir, 'liturgy'));
     },
     getLectionaryFiles() {
       const dir = path.join(contentDir, 'lectionary');

@@ -11,6 +11,7 @@ Usage:
 import json
 import os
 import re
+from liturgy_store import load as load_unit, save as save_unit
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -61,8 +62,7 @@ def read_unit(name):
     path = os.path.join(CONTENT, name + '.json')
     if not os.path.exists(path):
         return None
-    with open(path, encoding='utf-8') as fh:
-        return json.load(fh)
+    return load_unit(path)
 
 
 def main():

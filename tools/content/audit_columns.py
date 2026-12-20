@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools/content'))
 from column_rules import sort_part  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, 'tools/psalmody'))
 from script_classifier import script_of  # noqa: E402
+from liturgy_store import load as load_unit, save as save_unit
 
 COLUMNS = ('text_ar', 'text_ar_co', 'text_co')
 
@@ -96,7 +97,9 @@ def main():
         base = os.path.join(ROOT, d)
         files.extend(sorted(glob.glob(os.path.join(base, '*.json'))))
         files.extend(sorted(glob.glob(os.path.join(base, '*/*.json'))))
-    files = [f for f in files if not f.endswith('index.json')]
+    # The shared text pool is not a set of units: the units point at it.
+    files = [f for f in files
+             if not f.endswith('index.json') and os.sep + 'texts' + os.sep not in f]
 
     units = 0
     blocks = 0
@@ -104,8 +107,7 @@ def main():
     moved_total = 0
     script_mismatch = 0
     for path in files:
-        with open(path, encoding='utf-8') as fh:
-            unit = json.load(fh)
+        unit = load_unit(path)
         if not isinstance(unit, dict) or 'content' not in unit:
             continue
         units += 1
@@ -128,9 +130,7 @@ def main():
                     if column == 'text_ar' and kind == 'coptic':
                         script_mismatch += 1
         if args.write and changed:
-            with open(path, 'w', encoding='utf-8') as fh:
-                json.dump(unit, fh, ensure_ascii=False, indent=2)
-                fh.write('\n')
+            save_unit(path, unit)
 
     print(f'units={units} blocks={blocks} units_changed={len(affected)} lines_moved={moved_total} '
           f'remaining_script_mismatch={script_mismatch}')

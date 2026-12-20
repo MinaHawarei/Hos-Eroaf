@@ -15,7 +15,29 @@ export interface ChurchSettings {
   visiting_bishops: Bishop[];
 }
 
-/** Which language columns the reader may show: Arabic and Coptic-in-Arabic only, or those plus native Coptic. */
+/**
+ * The languages a slide can carry. Each one is a column in the presentation, and
+ * the reader ticks the ones it should show.
+ */
+export const LANGUAGE_COLUMNS = ['ar', 'ar_co', 'co'] as const;
+export type LanguageColumn = (typeof LANGUAGE_COLUMNS)[number];
+
+/** Arabic labels for the three columns, in the order they appear in a slide. */
+export const LANGUAGE_LABELS: Record<LanguageColumn, string> = {
+  ar: 'عربي',
+  ar_co: 'قبطي معرّب',
+  co: 'قبطي',
+};
+
+/**
+ * How many languages may be ticked at once. Three fit across a phone; a desktop
+ * screen has room for one more, which is where the next languages land.
+ */
+export function languageLimit(isMobile: boolean): number {
+  return isMobile ? 3 : 4;
+}
+
+/** The legacy single-choice setting, kept only so an old save still opens correctly. */
 export type LanguageColumns = 'ar_arco' | 'all';
 
 /** The app's interface language. Arabic is the default; it also decides the swipe direction in the presentation. */
@@ -29,7 +51,8 @@ export interface AppSettings {
   baseFontSize: number;
   zoomScale: number;
   chromaBackground: ChromaBackground;
-  languageColumns: LanguageColumns;
+  /** The ticked language columns, in slide order. */
+  languages: LanguageColumn[];
   lastContentUpdate: string | null;
   readingsVersion: string | null;
 }
@@ -51,10 +74,26 @@ export const DEFAULT_SETTINGS: AppSettings = {
   baseFontSize: 28,
   zoomScale: 1.0,
   chromaBackground: 'green',
-  languageColumns: 'all',
+  languages: [...LANGUAGE_COLUMNS],
   lastContentUpdate: null,
   readingsVersion: '1.0.0',
 };
+
+/** Keeps a saved selection to the columns that exist, in slide order, without duplicates. */
+export function normalizeLanguages(value: unknown): LanguageColumn[] {
+  if (!Array.isArray(value)) return [];
+  const picked = new Set(value.filter((item): item is LanguageColumn =>
+    typeof item === 'string' && (LANGUAGE_COLUMNS as readonly string[]).includes(item)));
+  return LANGUAGE_COLUMNS.filter((column) => picked.has(column));
+}
+
+function readLanguages(parsed: Partial<AppSettings> & { languageColumns?: LanguageColumns }): LanguageColumn[] {
+  const stored = normalizeLanguages((parsed as { languages?: unknown }).languages);
+  if (stored.length > 0) return stored;
+  // A save from before the checkboxes: 'ar_arco' hid native Coptic, 'all' showed it.
+  if (parsed.languageColumns === 'ar_arco') return ['ar', 'ar_co'];
+  return [...LANGUAGE_COLUMNS];
+}
 
 export class SettingsManager {
   private storage: StorageAdapter;
@@ -75,7 +114,7 @@ export class SettingsManager {
         ...parsed,
         chromaBackground: normalizeChromaBackground(parsed.chromaBackground),
         language: parsed.language === 'en' ? 'en' : 'ar',
-        languageColumns: parsed.languageColumns === 'ar_arco' ? 'ar_arco' : 'all',
+        languages: readLanguages(parsed),
         church: {
           ...DEFAULT_SETTINGS.church,
           ...(parsed.church || {}),

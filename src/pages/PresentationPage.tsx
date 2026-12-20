@@ -10,7 +10,7 @@ import { usePresentationNavigation } from '@/hooks/usePresentationNavigation';
 import { useSync } from '@/hooks/useSync';
 import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
 import { PresentationHeader } from '@/components/PresentationHeader';
-import { allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { allowedScripts, pageForAnchor, pageTracks, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
 import { useIsMobile } from '@/hooks/use-mobile';
 import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
@@ -31,7 +31,8 @@ import {
     Minus,
     RotateCcw,
     Tv,
-    TvMinimalPlay
+    TvMinimalPlay,
+    PanelRightOpen
 } from 'lucide-react';
 import { settingsManager } from '@/services/settingsService';
 
@@ -327,10 +328,12 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
     // Phones scroll a whole reading instead of paging it, unless an external display needs pages.
     const isMobile = useIsMobile();
-    const [languageMode] = useState(() => settingsManager.getSettings().languageColumns);
+    // Mirror and Chroma open extra windows through the desktop app; a browser tab has no such thing.
+    const isDesktopApp = typeof window !== 'undefined' && !!window.electronAPI;
+    const [languages] = useState(() => settingsManager.getSettings().languages);
     // Arabic reads right-to-left, so the finger gestures that flip a page are mirrored from the English ones.
     const [appLanguage] = useState(() => settingsManager.getSettings().language);
-    const allowed = useMemo(() => allowedScripts(languageMode), [languageMode]);
+    const allowed = useMemo(() => allowedScripts(languages), [languages]);
 
     const mainRef = useRef<HTMLElement>(null);
     const [controllerSize, setControllerSize] = useState<StageSize | null>(null);
@@ -453,7 +456,17 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const externalDisplays = Object.keys(stages).length;
     const scrollMode = isMobile && externalDisplays === 0;
     // Three columns on a phone need a smaller face than a projector does.
-    const stageFontSize = scrollMode ? Math.max(12, Math.min(readingFont, Math.round(window.innerWidth / 20))) : readingFont;
+    // A word never breaks mid-word, so the type is sized to the column instead.
+    // Measured on the real Coptic face at 390px: the reading area is 276px, three
+    // columns are 91px, and the longest word in the mass (ⲀⲠⲀⲢⲀⲔⲖⲎⲦⲞⲚ) needs 84px
+    // at 13px and 90px at 14px — 14px touches the rule, so 13px is the ceiling.
+    const stageFontSize = useMemo(() => {
+        const base = scrollMode ? Math.max(12, Math.min(readingFont, Math.round(window.innerWidth / 20))) : readingFont;
+        const tracks = pageTracks(rows, allowed);
+        if (tracks.length < 2) return base;
+        const viewport = typeof window !== 'undefined' ? window.innerWidth : 0;
+        return Math.min(base, viewport >= 400 ? 13 : 12);
+    }, [scrollMode, readingFont, controllerSize, allowed, rows]);
     const layout = useMemo(() => {
         if (!controllerSize && !scrollMode) return null;
         const displays = Object.values(stages);
@@ -665,6 +678,25 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <PresentationHeader
                 title={currentSlide.section_name}
+                titleSlot={isMobile ? (
+                    <select
+                        aria-label="فهرس الصلاة"
+                        value={currentSlide.section_code}
+                        onChange={event => jumpToSection(event.target.value)}
+                        className="hos-title-select"
+                    >
+                        {currentSections.map((section, index) => {
+                            const name = section.name_ar || section.code;
+                            // A section title can be a whole sentence; the menu shows its opening.
+                            const short = name.length > 34 ? `${name.slice(0, 34)}…` : name;
+                            return (
+                                <option key={section.id} value={section.code} title={name}>
+                                    {index + 1}. {short}
+                                </option>
+                            );
+                        })}
+                    </select>
+                ) : undefined}
                 hideControls={isFullscreen}
                 startControls={
                     <div className="hos-show-meta flex min-w-0 items-center gap-2 pres-toolbar px-3 py-1.5 rounded-full">
@@ -677,97 +709,31 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             <LogOut className="h-4 w-4 rtl-flip" />
                             <span className="hidden sm:inline">الخروج</span>
                         </Button>
-                        <div className="h-4 w-px shrink-0 bg-border" />
-                        {isPsalmodyRoute ? (
+                        {!isMobile && <div className="h-4 w-px shrink-0 bg-border" />}
+                        {!isMobile && (copticDate ? (
                             <>
-                                <select
-                                    aria-label="نوع التسبحة"
-                                    value={psalmodyRite}
-                                    onChange={(event) => router.visit(
-                                        `/presentation/psalmody?rite=${event.target.value}&day=${psalmodyDay}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
-                                    )}
-                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
-                                >
-                                    <option value="annual">سنوي</option>
-                                    <option value="kiahk">كيهك</option>
-                                </select>
-                                <select
-                                    aria-label="يوم التسبحة"
-                                    value={String(psalmodyDay)}
-                                    onChange={(event) => router.visit(
-                                        `/presentation/psalmody?rite=${psalmodyRite}&day=${event.target.value}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
-                                    )}
-                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
-                                >
-                                    {PSALMODY_DAY_LABELS.map((label, index) => (
-                                        <option key={label} value={index}>{label}</option>
-                                    ))}
-                                </select>
-                            </>
-                        ) : isAgpeyaRoute ? (
-                            <>
-                                <select
-                                    aria-label="ساعة الأجبية"
-                                    value={agpeyaHourId}
-                                    onChange={(event) => router.visit(
-                                        `/presentation/agpeya?hour=${event.target.value}`
-                                    )}
-                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
-                                >
-                                    {agpeyaHours.map((hour) => (
-                                        <option key={hour.id} value={hour.id}>
-                                            {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
-                                        </option>
-                                    ))}
-                                </select>
-                                <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
-                            </>
-                        ) : isIncenseRoute ? (
-                            <>
-                                <select
-                                    aria-label="عشية أو باكر"
-                                    value={incenseKind}
-                                    onChange={(event) => router.visit(
-                                        `/presentation/incense?kind=${event.target.value}`
-                                    )}
-                                    className="h-8 rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
-                                >
-                                    <option value="vespers">عشية</option>
-                                    <option value="matins">باكر</option>
-                                </select>
-                                <select
-                                    aria-label="الخدمة"
-                                    value={incenseServiceId}
-                                    onChange={(event) => router.visit(
-                                        `/presentation/incense?kind=${incenseKind}${event.target.value ? `&service=${event.target.value}` : ''}`
-                                    )}
-                                    className="h-8 max-w-[16rem] rounded-full bg-muted/60 px-2 text-xs font-bold text-foreground"
-                                >
-                                    <option value="">المطابق لطقس اليوم</option>
-                                    {incenseServices
-                                        .filter((service) => service.kind === incenseKind)
-                                        .map((service) => (
-                                            <option key={service.id} value={service.id}>{service.label}</option>
-                                        ))}
-                                </select>
-                                {seasonLabel && (
-                                    <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
-                                )}
-                            </>
-                        ) : copticDate ? (
-                            <>
-                                <span className="text-sm font-bold text-primary hidden truncate sm:inline-block">
-                                    {copticDate}
-                                </span>
+                                <span className="text-sm font-bold text-primary truncate">{copticDate}</span>
                                 <span className="hos-show-season text-xs text-muted-foreground truncate">{seasonLabel}</span>
                             </>
                         ) : (
                             <span className="text-sm font-bold text-primary truncate">القداس الإلهي</span>
-                        )}
+                        ))}
                     </div>
                 }
                 endControls={
                     <div className="hos-show-tools flex items-center gap-1 pres-toolbar px-2 py-1.5 rounded-full">
+                        {isMobile && (
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={() => setSidebarOpen(true)}
+                                title="الفهرس والبحث"
+                                aria-label="الفهرس والبحث"
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            >
+                                <PanelRightOpen className="h-4 w-4" />
+                            </Button>
+                        )}
                         <Button
                             variant="ghost"
                             size="icon"
@@ -777,72 +743,73 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                         >
                             <Search className="h-4 w-4" />
                         </Button>
-                        {/* Mode Segmented Control */}
-                        <div
-                            className="relative flex items-center bg-muted/60 p-1 rounded-full border shadow-inner h-9 overflow-hidden"
-                            role="radiogroup"
-                            aria-label="نمط التجهيز والتقسيم"
-                        >
-                            {/* Animated Background Pill */}
+                        {/* Preparing the display belongs to the desktop app; a phone reads, it does not present. */}
+                        {!isMobile && (
                             <div
-                                className={cn(
-                                    "absolute top-1 bottom-1 w-[calc(50%-4px)] bg-background rounded-full shadow-sm border transition-transform duration-300 ease-out pointer-events-none",
-                                    presentationMode === 'normal' ? "translate-x-0" : "-translate-x-[calc(100%+4px)]"
-                                )}
-                            />
-
-                            <button
-                                role="radio"
-                                aria-checked={presentationMode === 'normal'}
-                                onClick={() => setPresentationMode('normal')}
-                                className={cn(
-                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
-                                    presentationMode === 'normal' ? "text-primary" : "text-muted-foreground hover:text-foreground"
-                                )}
-                                title="نمط عادي"
+                                className="relative flex items-center bg-muted/60 p-1 rounded-full border shadow-inner h-9 overflow-hidden"
+                                role="radiogroup"
+                                aria-label="نمط التجهيز والتقسيم"
                             >
-                                <TvMinimalPlay className="h-4 w-4" />
-                            </button>
+                                <div
+                                    className={cn(
+                                        "absolute top-1 bottom-1 w-[calc(50%-4px)] bg-background rounded-full shadow-sm border transition-transform duration-300 ease-out pointer-events-none",
+                                        presentationMode === 'normal' ? "translate-x-0" : "-translate-x-[calc(100%+4px)]"
+                                    )}
+                                />
 
-                            <button
-                                role="radio"
-                                aria-checked={presentationMode === 'chroma'}
-                                onClick={() => setPresentationMode('chroma')}
-                                className={cn(
-                                    "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
-                                    presentationMode === 'chroma' ? "text-primary" : "text-muted-foreground hover:text-foreground"
+                                <button
+                                    role="radio"
+                                    aria-checked={presentationMode === 'normal'}
+                                    onClick={() => setPresentationMode('normal')}
+                                    className={cn(
+                                        "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
+                                        presentationMode === 'normal' ? "text-primary" : "text-muted-foreground hover:text-foreground"
+                                    )}
+                                    title="نمط عادي"
+                                >
+                                    <TvMinimalPlay className="h-4 w-4" />
+                                </button>
+
+                                <button
+                                    role="radio"
+                                    aria-checked={presentationMode === 'chroma'}
+                                    onClick={() => setPresentationMode('chroma')}
+                                    className={cn(
+                                        "relative z-10 flex-1 flex items-center justify-center gap-1.5 px-2 h-full text-xs font-bold rounded-full transition-colors outline-none",
+                                        presentationMode === 'chroma' ? "text-primary" : "text-muted-foreground hover:text-foreground"
+                                    )}
+                                    title="بث مباشر (Chroma)"
+                                >
+                                    <Tv className="h-4 w-4" />
+                                </button>
+                            </div>
+                        )}
+
+                        {/* Mirror and Chroma need extra windows the browser does not have. */}
+                        {!isMobile && isDesktopApp && (<>
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={hasMirrors ? closeMirrors : openMirrorWindow}
+                                title={hasMirrors ? 'إغلاق الشاشات الملحقة' : 'فتح شاشة عرض ملحقة'}
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted relative"
+                            >
+                                {hasMirrors ? <MonitorX className="h-4 w-4" /> : <Monitor className="h-4 w-4" />}
+                                {mirrorCount > 0 && (
+                                    <span className="absolute -top-0.5 -right-0.5 h-4 w-4 bg-primary text-primary-foreground text-[10px] flex items-center justify-center rounded-full font-bold">
+                                        {mirrorCount}
+                                    </span>
                                 )}
-                                title="بث مباشر (Chroma)"
+                            </Button>
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={openChromaWindow}
+                                title="فتح شاشة كروما (بث مباشر)"
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted relative"
                             >
                                 <Tv className="h-4 w-4" />
-                            </button>
-                        </div>
-
-                        {/* Mirror and Chroma need extra windows, so a phone shows neither. */}
-                        {!isMobile && (<>
-                        <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={hasMirrors ? closeMirrors : openMirrorWindow}
-                            title={hasMirrors ? 'إغلاق الشاشات الملحقة' : 'فتح شاشة عرض ملحقة'}
-                            className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted relative"
-                        >
-                            {hasMirrors ? <MonitorX className="h-4 w-4" /> : <Monitor className="h-4 w-4" />}
-                            {mirrorCount > 0 && (
-                                <span className="absolute -top-0.5 -right-0.5 h-4 w-4 bg-primary text-primary-foreground text-[10px] flex items-center justify-center rounded-full font-bold">
-                                    {mirrorCount}
-                                </span>
-                            )}
-                        </Button>
-                        <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={openChromaWindow}
-                            title="فتح شاشة كروما (بث مباشر)"
-                            className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted relative"
-                        >
-                            <Tv className="h-4 w-4" />
-                        </Button>
+                            </Button>
                         </>)}
                         <Button
                             variant="ghost"
@@ -857,93 +824,85 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 }
             />
 
-            {isMobile ? (
-                <div className="hos-mobile-index">
-                    <select
-                        aria-label="فهرس الصلاة"
-                        value={currentSlide.section_code}
-                        onChange={event => jumpToSection(event.target.value)}
-                    >
-                        {currentSections.map(section => (
-                            <option key={section.id} value={section.code}>{section.name_ar || section.code}</option>
-                        ))}
-                    </select>
-                    {isPsalmodyRoute && (
-                        <div className="hos-psalmody-selects">
-                            <select
-                                aria-label="نوع التسبحة"
-                                value={psalmodyRite}
-                                onChange={(event) => router.visit(
-                                    `/presentation/psalmody?rite=${event.target.value}&day=${psalmodyDay}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
-                                )}
-                            >
-                                <option value="annual">سنوي</option>
-                                <option value="kiahk">كيهك</option>
-                            </select>
-                            <select
-                                aria-label="يوم التسبحة"
-                                value={String(psalmodyDay)}
-                                onChange={(event) => router.visit(
-                                    `/presentation/psalmody?rite=${psalmodyRite}&day=${event.target.value}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
-                                )}
-                            >
-                                {PSALMODY_DAY_LABELS.map((label, index) => (
-                                    <option key={label} value={index}>{label}</option>
-                                ))}
-                            </select>
-                        </div>
-                    )}
-                    {isAgpeyaRoute && (
-                        <div className="hos-psalmody-selects">
-                            <select
-                                aria-label="ساعة الأجبية"
-                                value={agpeyaHourId}
-                                onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
-                            >
-                                {agpeyaHours.map((hour) => (
-                                    <option key={hour.id} value={hour.id}>
-                                        {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
-                                    </option>
-                                ))}
-                            </select>
-                        </div>
-                    )}
-                    {isIncenseRoute && (
-                        <div className="hos-psalmody-selects">
-                            <select
-                                aria-label="عشية أو باكر"
-                                value={incenseKind}
-                                onChange={(event) => router.visit(`/presentation/incense?kind=${event.target.value}`)}
-                            >
-                                <option value="vespers">عشية</option>
-                                <option value="matins">باكر</option>
-                            </select>
-                            <select
-                                aria-label="الخدمة"
-                                value={incenseServiceId}
-                                onChange={(event) => router.visit(
-                                    `/presentation/incense?kind=${incenseKind}${event.target.value ? `&service=${event.target.value}` : ''}`
-                                )}
-                            >
-                                <option value="">المطابق لطقس اليوم</option>
-                                {incenseServices
-                                    .filter((service) => service.kind === incenseKind)
-                                    .map((service) => (
-                                        <option key={service.id} value={service.id}>{service.label}</option>
+            <PresentationSidebar
+                isOpen={sidebarOpen}
+                setIsOpen={setSidebarOpen}
+                sections={currentSections}
+                currentSlideCode={currentSlide.section_code}
+                onJumpToSection={jumpToSection}
+                onSearch={() => { setSidebarOpen(false); setSearchOpen(true); }}
+                hideToggle={isMobile}
+                extras={
+                    <>
+                        {isPsalmodyRoute && (
+                            <div className="hos-psalmody-selects">
+                                <select
+                                    aria-label="نوع التسبحة"
+                                    value={psalmodyRite}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/psalmody?rite=${event.target.value}&day=${psalmodyDay}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                    )}
+                                >
+                                    <option value="annual">سنوي</option>
+                                    <option value="kiahk">كيهك</option>
+                                </select>
+                                <select
+                                    aria-label="يوم التسبحة"
+                                    value={String(psalmodyDay)}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/psalmody?rite=${psalmodyRite}&day=${event.target.value}&month=${psalmodyMonth}&dom=${psalmodyDayOfMonth}`
+                                    )}
+                                >
+                                    {PSALMODY_DAY_LABELS.map((label, index) => (
+                                        <option key={label} value={index}>{label}</option>
                                     ))}
-                            </select>
-                        </div>
-                    )}
-                </div>
-            ) : (
-                <PresentationSidebar
-                    isOpen={sidebarOpen}
-                    setIsOpen={setSidebarOpen}
-                    sections={currentSections}
-                    currentSlideCode={currentSlide.section_code}
-                    onJumpToSection={jumpToSection}
-                />
-            )}
+                                </select>
+                            </div>
+                        )}
+                        {isAgpeyaRoute && (
+                            <div className="hos-psalmody-selects">
+                                <select
+                                    aria-label="ساعة الأجبية"
+                                    value={agpeyaHourId}
+                                    onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
+                                >
+                                    {agpeyaHours.map((hour) => (
+                                        <option key={hour.id} value={hour.id}>
+                                            {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
+                                        </option>
+                                    ))}
+                                </select>
+                            </div>
+                        )}
+                        {isIncenseRoute && (
+                            <div className="hos-psalmody-selects">
+                                <select
+                                    aria-label="عشية أو باكر"
+                                    value={incenseKind}
+                                    onChange={(event) => router.visit(`/presentation/incense?kind=${event.target.value}`)}
+                                >
+                                    <option value="vespers">عشية</option>
+                                    <option value="matins">باكر</option>
+                                </select>
+                                <select
+                                    aria-label="الخدمة"
+                                    value={incenseServiceId}
+                                    onChange={(event) => router.visit(
+                                        `/presentation/incense?kind=${incenseKind}${event.target.value ? `&service=${event.target.value}` : ''}`
+                                    )}
+                                >
+                                    <option value="">المطابق لطقس اليوم</option>
+                                    {incenseServices
+                                        .filter((service) => service.kind === incenseKind)
+                                        .map((service) => (
+                                            <option key={service.id} value={service.id}>{service.label}</option>
+                                        ))}
+                                </select>
+                            </div>
+                        )}
+                    </>
+                }
+            />
 
             <SearchOverlay
                 open={searchOpen}
@@ -955,7 +914,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <main
                 ref={mainRef}
-                className={`relative flex min-h-0 flex-1 flex-col pb-20 ${scrollMode ? 'overflow-y-auto overscroll-contain' : 'overflow-hidden'}`}
+                className={`hos-reader-main relative flex min-h-0 flex-1 flex-col ${scrollMode ? 'overflow-y-auto overscroll-contain' : 'overflow-hidden'}`}
                 onTouchStart={onTouchStart}
                 onTouchEnd={onTouchEnd}
             >
@@ -981,64 +940,62 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 )}
             </main>
 
-            {/* ── Floating Navigation Controls ── */}
-            <div
-                className="fixed bottom-0 left-0 right-0 z-30 flex h-24 items-end justify-center pb-6 pointer-events-none"
-            >
-                <div
-                    className={`flex items-center gap-3 pointer-events-auto pres-nav-controls rounded-full px-4 py-2 transition-all duration-500 ${isFullscreen ? 'opacity-0 hover:opacity-100' : 'opacity-100'
-                        }`}
+            {/* ── Pager: one arrow on each edge, nothing between them ── */}
+            <div className="pointer-events-none fixed inset-y-0 start-0 z-30 flex items-center ps-1 sm:ps-2">
+                <Button
+                    size="icon"
+                    variant="ghost"
+                    className={`hos-pager pointer-events-auto h-9 w-9 rounded-full pres-nav-controls text-foreground hover:bg-muted disabled:opacity-30 md:h-12 md:w-12 ${isFullscreen ? 'opacity-0 hover:opacity-100' : ''}`}
+                    onClick={handleNextSlide}
+                    disabled={!pages || (currentSlideIndex === deck.length - 1 && pageIndex === pages.length - 1)}
+                    aria-label="الشريحة التالية"
                 >
-                    <Button
-                        size="icon"
-                        variant="ghost"
-                        className="h-10 w-10 md:h-12 md:w-12 rounded-full hover:bg-muted disabled:opacity-30 text-foreground"
-                        onClick={handleNextSlide}
-                        disabled={!pages || (currentSlideIndex === deck.length - 1 && pageIndex === pages.length - 1)}
-                        aria-label="الشريحة التالية"
-                    >
-                        <ChevronRight className="h-6 w-6 md:h-7 md:w-7" />
-                    </Button>
-                    <span className="flex items-center px-3 md:px-4 font-mono text-base md:text-lg text-muted-foreground select-none whitespace-nowrap">
-                        <span>{deck.length}</span>
-                        <span className="mx-1.5 text-border">/</span>
-                        <span className="text-foreground font-bold">{currentSlideIndex + 1}</span>
-                        {pageCount > 1 && <span className="mr-3 text-sm" dir="ltr" aria-label="صفحة القراءة">{pageIndex + 1}/{pageCount}</span>}
-                    </span>
-                    <Button
-                        size="icon"
-                        variant="ghost"
-                        className="h-10 w-10 md:h-12 md:w-12 rounded-full hover:bg-muted disabled:opacity-30 text-foreground"
-                        onClick={handlePrevSlide}
-                        disabled={!pages || (currentSlideIndex === 0 && pageIndex === 0)}
-                        aria-label="الشريحة السابقة"
-                    >
-                        <ChevronLeft className="h-6 w-6 md:h-7 md:w-7" />
-                    </Button>
-                    {isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
-                        <Button
-                            variant="ghost"
-                            className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-primary hover:bg-primary/10 md:h-12"
-                            onClick={continueToLiturgy}
-                            title="كمّل للقداس من أوله"
-                        >
-                            <span>كمّل للقداس</span>
-                            <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
-                        </Button>
-                    )}
-                    {isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0 && (
-                        <Button
-                            variant="ghost"
-                            className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-muted-foreground hover:bg-muted md:h-12"
-                            onClick={backToMatins}
-                            title="ارجع لرفع بخور باكر"
-                        >
-                            <ChevronRight className="h-5 w-5 rtl:rotate-0" />
-                            <span>ارجع لباكر</span>
-                        </Button>
-                    )}
-                </div>
+                    <ChevronRight className="h-6 w-6 md:h-7 md:w-7" />
+                </Button>
             </div>
+            <div className="pointer-events-none fixed inset-y-0 end-0 z-30 flex items-center pe-1 sm:pe-2">
+                <Button
+                    size="icon"
+                    variant="ghost"
+                    className={`hos-pager pointer-events-auto h-9 w-9 rounded-full pres-nav-controls text-foreground hover:bg-muted disabled:opacity-30 md:h-12 md:w-12 ${isFullscreen ? 'opacity-0 hover:opacity-100' : ''}`}
+                    onClick={handlePrevSlide}
+                    disabled={!pages || (currentSlideIndex === 0 && pageIndex === 0)}
+                    aria-label="الشريحة السابقة"
+                >
+                    <ChevronLeft className="h-6 w-6 md:h-7 md:w-7" />
+                </Button>
+            </div>
+
+            {/* The two hand-offs between incense and the mass stay at the foot of the page. */}
+            {((isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1)
+                || (isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0)) && (
+                <div className="pointer-events-none fixed inset-x-0 bottom-0 z-30 flex justify-center pb-4">
+                    <div className="pointer-events-auto flex items-center gap-2 rounded-full pres-nav-controls px-3 py-1.5">
+                        {isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
+                            <Button
+                                variant="ghost"
+                                className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-primary hover:bg-primary/10 md:h-11"
+                                onClick={continueToLiturgy}
+                                title="كمّل للقداس من أوله"
+                            >
+                                <span>كمّل للقداس</span>
+                                <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
+                            </Button>
+                        )}
+                        {isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0 && (
+                            <Button
+                                variant="ghost"
+                                className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-muted-foreground hover:bg-muted md:h-11"
+                                onClick={backToMatins}
+                                title="ارجع لرفع بخور باكر"
+                            >
+                                <ChevronRight className="h-5 w-5 rtl:rotate-0" />
+                                <span>ارجع لباكر</span>
+                            </Button>
+                        )}
+                    </div>
+                </div>
+            )}
 
             {/* ── Floating Zoom Controls (desktop only; a phone reads at the size that fits its columns) ── */}
             <div

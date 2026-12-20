@@ -12,9 +12,12 @@ PROV = 'content-staging/provenance'
 DEST = 'resources/content/liturgy'
 
 def referenced_ids():
-    import re
-    src = open('src/core/liturgy/configs/seasonOrders.ts', encoding='utf-8').read()
-    return set(re.findall(r'id: "([^"]+)"', src))
+    import glob, re
+    ids = set()
+    for path in glob.glob('src/core/liturgy/seasonOrders/s*.ts'):
+        src = open(path, encoding='utf-8').read()
+        ids.update(re.findall(r'id: "([^"]+)"', src))
+    return ids
 
 def main():
     apply = '--apply' in sys.argv

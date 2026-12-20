@@ -1,5 +1,5 @@
 import type { ReadingLine } from './ReadingLineAssembler';
-import type { LanguageColumns } from '../settings/settingsManager';
+import { LANGUAGE_COLUMNS, type LanguageColumn } from '../settings/settingsManager';
 
 export const scripts = ['arabic', 'coptic_arabized', 'coptic'] as const;
 export type Script = typeof scripts[number];
@@ -44,9 +44,22 @@ export function sourceRows(lines: readonly ReadingLine[], intonation?: string | 
     return result;
 }
 
-/** Columns the reader is allowed to show. 'ar_arco' drops native Coptic script only. */
-export function allowedScripts(mode: LanguageColumns | undefined): Script[] {
-    return mode === 'ar_arco' ? ['arabic', 'coptic_arabized'] : [...scripts];
+/** The script behind each language column. */
+export const SCRIPT_OF_LANGUAGE: Record<LanguageColumn, Script> = {
+    ar: 'arabic',
+    ar_co: 'coptic_arabized',
+    co: 'coptic',
+};
+
+/**
+ * Columns the reader is allowed to show, from the languages ticked in Settings.
+ * No tick means nothing is hidden — a slide never disappears because a setting
+ * was saved empty.
+ */
+export function allowedScripts(languages: readonly LanguageColumn[] | undefined): Script[] {
+    if (!languages || languages.length === 0) return [...scripts];
+    const picked = new Set(languages.map((language) => SCRIPT_OF_LANGUAGE[language]));
+    return scripts.filter((script) => picked.has(script));
 }
 
 export function pageTracks(page: readonly SourceRow[], allowed: readonly Script[] = scripts): Script[] {
@@ -138,4 +151,47 @@ export function pageForAnchor(pages: readonly VisiblePage[], anchor?: Pick<PageR
         if (first && (first.ordinal < anchor.ordinal || (first.ordinal === anchor.ordinal && first.offset <= anchor.offset))) return i;
     }
     return 0;
+}
+
+/**
+ * The widest word on the page, in em.
+ *
+ * A word never breaks mid-word in the reader, so a column has to be at least as
+ * wide as its longest word. The word is measured in the real stage classes and
+ * fonts at 100px, so the answer is in em and the caller can size the type to the
+ * column instead of squeezing the word.
+ */
+export function widestWordEm(rows: readonly SourceRow[], allowed: readonly Script[] = scripts): number {
+  if (typeof document === 'undefined') return 0;
+  const host = document.createElement('div');
+  host.className = 'hos-stage-measure';
+  host.setAttribute('aria-hidden', 'true');
+  document.body.append(host);
+  let widest = 0;
+  try {
+    for (const script of allowed) {
+      const words = new Set<string>();
+      for (const row of rows) {
+        if (row.cue) continue;
+        for (const word of (row.cells[script] ?? '').split(/\s+/)) {
+          if (word.length > 1) words.add(word);
+        }
+      }
+      if (words.size === 0) continue;
+      for (const word of words) {
+        const span = document.createElement('span');
+        span.className = `hos-stage-text ${script === 'coptic' ? 'pres-coptic-text' : 'pres-arabic-text'}`;
+        span.dir = script === 'coptic' ? 'ltr' : 'rtl';
+        span.style.fontSize = '100px';
+        span.style.whiteSpace = 'pre';
+        span.textContent = word;
+        host.append(span);
+        widest = Math.max(widest, span.getBoundingClientRect().width);
+        span.remove();
+      }
+    }
+  } finally {
+    host.remove();
+  }
+  return widest / 100;
 }

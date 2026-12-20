@@ -8,6 +8,7 @@ import { CopticDateService } from '../core/calendar/CopticDateService';
 import { ReadingResolverService } from '../core/readings/ReadingResolverService';
 import { LiturgyConfigService } from '../core/liturgy/LiturgyConfigService';
 import { ContentSearchService } from '../core/search/ContentSearchService';
+import { readLiturgyDir } from './helpers/units';
 
 describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
   const copticDateService = new CopticDateService();
@@ -17,14 +18,7 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
 
   const contentDir = path.join(process.cwd(), 'resources/content');
   const fileProvider = {
-    getLiturgyFiles: () => {
-      const dir = path.join(contentDir, 'liturgy');
-      if (!fs.existsSync(dir)) return [];
-      return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(filename => ({
-        filename,
-        content: JSON.parse(fs.readFileSync(path.join(dir, filename), 'utf-8'))
-      }));
-    },
+    getLiturgyFiles: () => readLiturgyDir(path.join(contentDir, 'liturgy')),
     getLectionaryFiles: () => {
       const dir = path.join(contentDir, 'lectionary');
       if (!fs.existsSync(dir)) return [];

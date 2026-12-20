@@ -173,19 +173,71 @@ export function hasPresentBishop(data: Record<string, unknown>): boolean {
 }
 
 /** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */
+/**
+ * One liturgy unit together with its text.
+ *
+ * A unit file carries the unit's own identity — code, title, style, the source it
+ * came from — and a `text` id. The words live once, in `liturgy/texts/<id>.json`,
+ * so twenty-three decks that chant the same hymn read the same file. Merging the
+ * two here keeps every caller on the shape the desktop build returns.
+ */
+async function readLiturgyUnit(name: string): Promise<Record<string, unknown> | null> {
+    const unit = await readJson(`liturgy/${encodeURIComponent(name)}.json`);
+    if (!unit) return null;
+    if (typeof unit.text !== 'string') return unit;
+    const text = await readJson(`liturgy/texts/${encodeURIComponent(unit.text)}.json`);
+    if (!text) {
+        // A unit whose text is missing is reported as a missing unit, not as an empty slide.
+        return { ...unit, content: [], missing: [name] };
+    }
+    return {
+        ...unit,
+        speaker: text.speaker ?? null,
+        intonation: text.intonation ?? null,
+        conclusion: text.conclusion ?? null,
+        content: text.content ?? [],
+    };
+}
+
+function isLectionaryEntry(entry: unknown): boolean {
+    return !!entry && typeof entry === 'object' && !Array.isArray(entry)
+        && (entry as Record<string, unknown>).type === 'lectionary';
+}
+
 export async function getLiturgy(data: Record<string, unknown>): Promise<Record<string, unknown> | null> {
     const season = typeof data.season === 'string' ? data.season : 'annual';
     const dayName = typeof data.dayName === 'string' ? data.dayName : '';
     const config = liturgyConfigService.getConfig(season, dayName, hasPresentBishop(data)) as Record<string, unknown>;
     if (!config) return null;
 
-    // مقدمة القداس: شرائح العرض المصدر التي تسبق «مجدا و اكراما».
-    const combined: Record<string, unknown> = await prologueSections(data);
+    // Every unit this mass needs, fetched at once instead of one after another:
+    // the mass used to open with one round trip per unit in deck order.
+    const names = new Set<string>();
+    for (const entry of Object.values(config)) {
+        if (Array.isArray(entry)) {
+            for (const alternative of entry as Array<Record<string, unknown>>) {
+                const fileName = String(alternative.file ?? '');
+                if (fileName) names.add(fileName);
+            }
+        } else if (typeof entry === 'string') {
+            names.add(entry);
+        }
+    }
+    const ordered = [...names];
+    const needsLectionary = Object.values(config).some(isLectionaryEntry);
+    const [prologue, lectionary, ...units] = await Promise.all([
+        prologueSections(data),
+        needsLectionary ? getLectionary(String(data.dayKey ?? ''), season) : Promise.resolve(null),
+        ...ordered.map(name => readLiturgyUnit(name)),
+    ]);
+    const byName = new Map<string, Record<string, unknown> | null>();
+    ordered.forEach((name, index) => byName.set(name, units[index]));
+
+    const combined: Record<string, unknown> = prologue;
     let counter = Object.keys(combined).length + 1;
 
     for (const [configKey, entry] of Object.entries(config)) {
-        if (entry && typeof entry === 'object' && !Array.isArray(entry) && (entry as Record<string, unknown>).type === 'lectionary') {
-            const lectionary = await getLectionary(String(data.dayKey ?? ''), season);
+        if (isLectionaryEntry(entry)) {
             for (const section of lectionarySections(lectionary, [configKey])) {
                 combined[`${counter}_${configKey}`] = section;
                 counter++;
@@ -198,8 +250,8 @@ export async function getLiturgy(data: Record<string, unknown>): Promise<Record<
             const missing: string[] = [];
             for (const alternative of entry as Array<Record<string, unknown>>) {
                 const fileName = String(alternative.file ?? '');
-                const file = await readJson(`liturgy/${encodeURIComponent(fileName)}.json`);
-                if (!file) {
+                const file = byName.get(fileName) ?? null;
+                if (!file || file.missing) {
                     missing.push(fileName);
                     continue;
                 }
@@ -227,8 +279,8 @@ export async function getLiturgy(data: Record<string, unknown>): Promise<Record<
         }
 
         if (typeof entry === 'string') {
-            const file = await readJson(`liturgy/${encodeURIComponent(entry)}.json`);
-            if (!file) {
+            const file = byName.get(entry) ?? null;
+            if (!file || file.missing) {
                 combined[`${counter}_${configKey}`] = { title: configKey, style: 1, has_alternatives: false, missing: [entry], content: [] };
                 counter++;
                 continue;
@@ -328,11 +380,15 @@ async function prologueSections(data: Record<string, unknown>): Promise<Record<s
     const resolution = serviceConfigService.prologue(index, context);
     if (!resolution.entry) return {};
 
+    // The prologue is a dozen or so units; they are read together, not one by one.
+    const files = await Promise.all(resolution.entry.files.map(
+        rel => readJson(`liturgy/prologue/${rel.split('/').map(encodeURIComponent).join('/')}`)
+    ));
+
     const out: Record<string, unknown> = {};
     let position = 1;
-    for (const rel of resolution.entry.files) {
-        const encoded = rel.split('/').map(encodeURIComponent).join('/');
-        const file = await readJson(`liturgy/prologue/${encoded}`);
+    for (const [index, rel] of resolution.entry.files.entries()) {
+        const file = files[index];
         if (!file) {
             out[`0_${position}_missing`] = {
                 title: `[ناقص] ${resolution.entry.label}`,

@@ -19,16 +19,26 @@ export function DateSelector({ currentDate, onDateChange }: DateSelectorProps) {
     return (
         <form onSubmit={handleSubmit} className="flex items-center gap-2">
             <div className="relative">
-                <Calendar className="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-zinc-400" />
+                <Calendar className="absolute end-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
                 <Input
                     type="date"
                     value={date}
                     onChange={(e) => setDate(e.target.value)}
-                    className="pl-3 pr-9 w-40"
+                    aria-label="تاريخ اليوم"
+                    className="w-[9.5rem] border-border bg-card pe-8 ps-2.5 text-sm"
                     required
                 />
             </div>
-            <Button type="submit" size="sm" variant="secondary">انتقال</Button>
+            <Button
+                type="submit"
+                size="sm"
+                variant="outline"
+                title="انتقال إلى التاريخ المختار"
+                aria-label="انتقال إلى التاريخ المختار"
+                className="h-9 shrink-0 rounded-[10px] px-4 text-sm font-semibold"
+            >
+                اعرض
+            </Button>
         </form>
     );
 }

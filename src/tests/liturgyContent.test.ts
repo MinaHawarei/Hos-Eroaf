@@ -2,8 +2,10 @@ import { describe, it, expect } from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
+import { readUnit } from './helpers/units';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../resources/content/liturgy');
+// The shared text pool is not a unit; every unit names its text with `text`.
 const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
 
 describe('liturgy content schema', () => {
@@ -12,7 +14,7 @@ describe('liturgy content schema', () => {
   });
   for (const f of files) {
     it(f, () => {
-      const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8'));
+      const d = readUnit(path.join(dir, f));
       expect(typeof d.code).toBe('string');
       expect(typeof d.title).toBe('string');
       expect(d.title.length).toBeGreaterThan(0);

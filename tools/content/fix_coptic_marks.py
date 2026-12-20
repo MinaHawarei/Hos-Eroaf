@@ -24,6 +24,7 @@ import json
 import os
 import re
 from collections import Counter
+from liturgy_store import load as load_unit, save as save_unit
 
 COPTIC_CLASS = r'\u2C80-\u2CFF\u03E2-\u03EF'
 COPTIC = re.compile(f'[{COPTIC_CLASS}]')
@@ -100,8 +101,7 @@ def main():
 
     for path in files:
         try:
-            with open(path, encoding='utf-8') as fh:
-                data = json.load(fh)
+            data = load_unit(path)
         except Exception as exc:
             print(f'skip {path}: {exc}')
             continue
@@ -113,9 +113,7 @@ def main():
             per_file[path] = 1
             stats['files_changed'] += 1
             if args.apply:
-                with open(path, 'w', encoding='utf-8') as fh:
-                    json.dump(fixed, fh, ensure_ascii=False, indent=2)
-                    fh.write('\n')
+                save_unit(path, fixed)
 
     print(json.dumps({
         'mode': 'apply' if args.apply else 'dry-run',

@@ -6,6 +6,7 @@ marker inside its text. Nothing is inferred from a neighbouring unit.
 Writes docs/bishop-inventory.md.
 """
 import json, glob, os, re, sys
+from liturgy_store import load as load_unit, save as save_unit
 
 # Two different things, kept apart on purpose.
 PRESENCE = ['حضور الأسقف', 'حضور الاسقف', 'عدم حضور', 'في حضور', 'حضور الأب', 'حضور الاب',
@@ -24,7 +25,7 @@ def texts(d):
 def main():
     rows = []
     for f in sorted(glob.glob(os.path.join(ROOT, '*.json'))):
-        d = json.load(open(f, encoding='utf-8'))
+        d = load_unit(f)
         name = os.path.basename(f)[:-5]
         title = d.get('title') or name
         src = d.get('source') or {}

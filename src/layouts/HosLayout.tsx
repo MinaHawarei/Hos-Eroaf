@@ -1,6 +1,7 @@
 import { version as appVersion } from '../../package.json';
 import { useAppearance, type Appearance } from '@/composables/useAppearance';
 import { Head, Link, usePage } from '@/lib/router';
+import { Segmented } from '@/components/ui/choice';
 import {
     BookOpen,
     ChevronLeft,
@@ -46,24 +47,22 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
 
             <div className="min-h-screen bg-background text-foreground" dir="rtl">
                 {/* Top Navigation Bar */}
-                <header className="sticky top-0 z-50 w-full border-b border-border bg-card/80 backdrop-blur-xl">
-                    <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+                <header className="sticky top-0 z-50 w-full border-b border-border bg-card/85 backdrop-blur-xl">
+                    <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
                         {/* Logo + Brand */}
-                        <div className="flex items-center gap-3">
-                            <Link href="/" className="flex items-center gap-2.5 transition-opacity hover:opacity-80">
-                                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm">
-                                    <BookOpen className="h-5 w-5" />
-                                </div>
-                                <div className="flex flex-col">
-                                    <span className="text-base font-bold leading-tight tracking-tight">
-                                        هوس إيروف
-                                    </span>
-                                    <span className="text-[10px] leading-none text-muted-foreground">
-                                        القراءات الكنسية
-                                    </span>
-                                </div>
-                            </Link>
-                        </div>
+                        <Link href="/" className="flex items-center gap-2.5 transition-opacity hover:opacity-80">
+                            <div className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-gradient-to-b from-primary to-primary/75 text-primary-foreground shadow-sm">
+                                <BookOpen className="h-5 w-5" />
+                            </div>
+                            <div className="flex flex-col">
+                                <span className="font-serif text-[19px] font-bold leading-tight">
+                                    هوس إيروف
+                                </span>
+                                <span className="text-[10px] leading-none tracking-wide text-muted-foreground">
+                                    القراءات الكنسية
+                                </span>
+                            </div>
+                        </Link>
 
                         {/* Desktop Navigation */}
                         <nav className="hidden items-center gap-1 md:flex">
@@ -71,12 +70,11 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
                                 <Link
                                     key={item.href}
                                     href={item.href}
-                                    className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${url === item.href
-                                            ? 'bg-primary/10 text-primary'
-                                            : 'text-muted-foreground hover:bg-muted hover:text-foreground'
+                                    className={`rounded-full px-3 py-1.5 text-sm transition-colors ${url === item.href
+                                        ? 'bg-secondary font-semibold text-foreground'
+                                        : 'text-muted-foreground hover:bg-secondary/60 hover:text-foreground'
                                         }`}
                                 >
-                                    <item.icon className="h-4 w-4" />
                                     {item.label}
                                 </Link>
                             ))}
@@ -84,27 +82,31 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
 
                         {/* Actions */}
                         <div className="flex items-center gap-2">
-                            {/* Theme Switcher */}
-                            <div className="hidden items-center gap-0.5 rounded-lg border border-border bg-muted/50 p-0.5 sm:flex">
-                                {themeOptions.map((opt) => (
-                                    <button
-                                        key={opt.value}
-                                        onClick={() => updateAppearance(opt.value)}
-                                        className={`rounded-md p-1.5 transition-all ${appearance === opt.value
-                                                ? 'bg-card text-foreground shadow-sm'
-                                                : 'text-muted-foreground hover:text-foreground'
-                                            }`}
-                                        title={opt.label}
-                                    >
-                                        <opt.icon className="h-4 w-4" />
-                                    </button>
-                                ))}
-                            </div>
+                            <Segmented<Appearance>
+                                label="مظهر التطبيق"
+                                value={appearance}
+                                onChange={updateAppearance}
+                                options={themeOptions.map((opt) => ({
+                                    value: opt.value,
+                                    label: '',
+                                    icon: <opt.icon className="h-3.5 w-3.5" />,
+                                }))}
+                                className="hidden sm:inline-flex"
+                            />
+
+                            <Link
+                                href="/settings"
+                                aria-label="الإعدادات"
+                                className="hidden h-9 w-9 items-center justify-center rounded-[10px] border border-border bg-card text-muted-foreground transition-colors hover:text-foreground sm:flex"
+                            >
+                                <Settings className="h-4 w-4" />
+                            </Link>
 
                             {/* Mobile Menu Toggle */}
                             <button
                                 onClick={toggleMobileMenu}
-                                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground md:hidden"
+                                aria-label="القائمة"
+                                className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground md:hidden"
                             >
                                 {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
                             </button>
@@ -121,8 +123,8 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
                                         href={item.href}
                                         onClick={() => setMobileMenuOpen(false)}
                                         className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${url === item.href
-                                                ? 'bg-primary/10 text-primary'
-                                                : 'text-muted-foreground hover:bg-muted hover:text-foreground'
+                                            ? 'bg-primary/10 text-primary'
+                                            : 'text-muted-foreground hover:bg-secondary hover:text-foreground'
                                             }`}
                                     >
                                         <item.icon className="h-4 w-4" />
@@ -130,25 +132,20 @@ export default function HosLayout({ title = '', breadcrumbs = [], children }: Pr
                                     </Link>
                                 ))}
                             </nav>
-
-                            {/* Mobile theme switcher */}
-                            <div className="mt-3 flex items-center gap-1 border-t border-border pt-3">
-                                <span className="ml-2 text-xs text-muted-foreground">المظهر:</span>
-                                <div className="flex items-center gap-0.5 rounded-lg border border-border bg-muted/50 p-0.5">
-                                    {themeOptions.map((opt) => (
-                                        <button
-                                            key={opt.value}
-                                            onClick={() => updateAppearance(opt.value)}
-                                            className={`rounded-md p-1.5 transition-all ${appearance === opt.value
-                                                    ? 'bg-card text-foreground shadow-sm'
-                                                    : 'text-muted-foreground hover:text-foreground'
-                                                }`}
-                                            title={opt.label}
-                                        >
-                                            <opt.icon className="h-3.5 w-3.5" />
-                                        </button>
-                                    ))}
-                                </div>
+                            <div className="mt-3 flex items-center gap-2">
+                                {themeOptions.map((opt) => (
+                                    <button
+                                        key={opt.value}
+                                        onClick={() => updateAppearance(opt.value)}
+                                        className={`flex flex-1 items-center justify-center gap-1.5 rounded-lg border px-2 py-2 text-xs transition-colors ${appearance === opt.value
+                                            ? 'border-primary/40 bg-primary/10 text-primary'
+                                            : 'border-border text-muted-foreground'
+                                            }`}
+                                    >
+                                        <opt.icon className="h-3.5 w-3.5" />
+                                        {opt.label}
+                                    </button>
+                                ))}
                             </div>
                         </div>
                     )}

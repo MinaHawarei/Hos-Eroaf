@@ -6,7 +6,7 @@ import {
 import { pentecostConfig } from './configs/pentecost';
 import { qismaFor, qismaIntroFor } from './qismaOptions';
 import { seasonForDay, type SeasonDayInput } from './seasons';
-import { SEASON_ORDERS, type SeasonOrder } from './configs/seasonOrders';
+import { loadSeasonOrder, seasonOrderLoader, type SeasonOrder } from './seasonOrders';
 
 const WEEKEND_DAYS = ['السبت', 'الأحد'];
 
@@ -28,9 +28,18 @@ export class LiturgyConfigService {
     return seasonForDay(day);
   }
 
-  /** The order taken from that season's own mass deck, when one was generated. */
-  public seasonOrder(key: string): SeasonOrder | undefined {
-    return SEASON_ORDERS[key];
+  /**
+   * The order taken from that season's own mass deck, when one was generated.
+   * Each season is its own file, and the file is only fetched when the season is
+   * actually asked for — the other 27 seasons stay out of the bundle.
+   */
+  public async seasonOrder(key: string): Promise<SeasonOrder | undefined> {
+    return loadSeasonOrder(key);
+  }
+
+  /** The loader for a season, for callers that want to start the fetch early. */
+  public seasonOrderLoader(key: string): (() => Promise<SeasonOrder>) | undefined {
+    return seasonOrderLoader(key);
   }
 
   public getConfig(season: string, dayName: string, bishopPresent = true, dayKey?: string): LiturgyConfigFile {

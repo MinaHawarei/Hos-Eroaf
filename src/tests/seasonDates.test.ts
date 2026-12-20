@@ -1,28 +1,34 @@
 import { describe, expect, it } from 'vitest';
 import { SEASON_DATE_RULES, PENDING_DATES, seasonForDay } from '../core/liturgy/seasons';
-import { SEASON_ORDERS, SEASON_KEYS } from '../core/liturgy/configs/seasonOrders';
+import { loadSeasonOrder, SEASON_KEYS } from '../core/liturgy/seasonOrders';
 
 describe('season orders generated from the decks', () => {
   it('has one entry per season folder of the library', () => {
     expect(SEASON_KEYS.length).toBe(28);
   });
 
-  it('gives a multi-day season one order per mass deck', () => {
-    expect(SEASON_ORDERS['s14-albskha'].orders.length).toBe(8);
-    expect(SEASON_ORDERS['s11-alswm-alkbyr-w-swm-nynwa'].orders.length).toBe(5);
+  it('gives a multi-day season one order per mass deck', async () => {
+    expect((await loadSeasonOrder('s14-albskha'))?.orders.length).toBe(8);
+    expect((await loadSeasonOrder('s11-alswm-alkbyr-w-swm-nynwa'))?.orders.length).toBe(5);
   });
 
-  it('every order carries its deck name and units in slide order', () => {
+  it('every order carries its deck name and units in slide order', async () => {
     for (const key of SEASON_KEYS) {
-      for (const order of SEASON_ORDERS[key].orders) {
+      const season = await loadSeasonOrder(key);
+      expect(season, key).toBeDefined();
+      for (const order of season!.orders) {
         expect(order.deck.length).toBeGreaterThan(0);
         expect(order.units.length).toBeGreaterThan(0);
       }
     }
   });
 
-  it('covers every season that has a mass deck by a date rule or a stated reason', () => {
-    const withMass = SEASON_KEYS.filter((k) => SEASON_ORDERS[k].orders.length > 0);
+  it('covers every season that has a mass deck by a date rule or a stated reason', async () => {
+    const withMass: string[] = [];
+    for (const key of SEASON_KEYS) {
+      const season = await loadSeasonOrder(key);
+      if (season && season.orders.length > 0) withMass.push(key);
+    }
     const covered = new Set(SEASON_DATE_RULES.map((r) => r.key));
     const pending = new Set(PENDING_DATES.map((p) => p.key));
     for (const key of withMass) {
@@ -80,7 +86,7 @@ describe('service entry points', () => {
     const { LiturgyConfigService } = await import('../core/liturgy/LiturgyConfigService');
     const svc = new LiturgyConfigService();
     expect(svc.seasonKeyFor({ copticMonth: 4, copticDay: 29, easterOffset: null })).toBe('s05-ayd-almylad');
-    const order = svc.seasonOrder('s05-ayd-almylad');
+    const order = await svc.seasonOrder('s05-ayd-almylad');
     expect(order?.label).toBe('عيد الميلاد');
     expect(order?.orders.length).toBe(1);
   });

@@ -3,13 +3,13 @@
 import json, glob, os, re, collections
 
 def season_blocks():
-    src = open('src/core/liturgy/configs/seasonOrders.ts', encoding='utf-8').read()
-    body = src.split('export const SEASON_ORDERS', 1)[1]
+    """One (key, label, unit ids) per season file in src/core/liturgy/seasonOrders."""
     out = []
-    for m in re.finditer(r'\n  "([^"]+)": \{\n    label: "([^"]*)"(.*?)\n  \},', body, re.S):
-        key, label, rest = m.group(1), m.group(2), m.group(3)
-        ids = re.findall(r'id: "([^"]+)"', rest)
-        out.append((key, label, ids))
+    for path in sorted(glob.glob('src/core/liturgy/seasonOrders/s*.ts')):
+        src = open(path, encoding='utf-8').read()
+        key = os.path.basename(path)[:-3]
+        label = (re.search(r'label: "([^"]*)"', src) or [None, ''])[1]
+        out.append((key, label, re.findall(r'id: "([^"]+)"', src)))
     return out
 
 def main():

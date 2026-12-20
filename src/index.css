@@ -76,9 +76,24 @@
     --font-serif:
         'Playfair Display', 'Amiri', serif;
 
-    --radius-lg: var(--radius);
-    --radius-md: calc(var(--radius) - 2px);
-    --radius-sm: calc(var(--radius) - 4px);
+    /* Radius scale: one shape language for cards, panels and inputs. */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-card: 12px;
+    --radius-panel: 18px;
+
+    /* Named surface and ink tokens: what Home, Settings, the reader and the
+       presentation all read instead of writing hex values into class names. */
+    --color-surface: var(--card);
+    --color-surface-2: var(--secondary);
+    --color-ink: var(--foreground);
+    --color-ink-soft: var(--muted-foreground);
+    --color-ink-faint: var(--muted-foreground);
+    --color-gold: var(--primary);
+    --color-line: var(--border);
+    --color-line-soft: var(--input);
 
     --color-background: var(--background);
     --color-foreground: var(--foreground);
@@ -153,29 +168,29 @@
  * ===================================
  */
 :root {
-    /* Core palette */
-    --background: #F5E6C8;
-    --foreground: #2B2B2B;
+    /* Core palette — paper, ink, deep gold, deep red */
+    --background: #F7ECD6;
+    --foreground: #2A2620;
 
-    --card: #FDF9ED;
-    --card-foreground: #2B2B2B;
+    --card: #FDF9EF;
+    --card-foreground: #2A2620;
 
-    --popover: #F5E6C8;
-    --popover-foreground: #2B2B2B;
+    --popover: #FDF9EF;
+    --popover-foreground: #2A2620;
 
     /* Deep Gold Coptic primary */
-    --primary: #C9A34E;
-    --primary-foreground: #2B2B2B;
+    --primary: #B98A2E;
+    --primary-foreground: #FFF9EA;
 
-    --secondary: #EAD7B0;
-    --secondary-foreground: #2B2B2B;
+    --secondary: #F0E2C4;
+    --secondary-foreground: #2A2620;
 
-    --muted: #EAD7B0;
-    --muted-foreground: #5C5C5C;
+    --muted: #F0E2C4;
+    --muted-foreground: #6B6156;
 
     /* Deep Red accent */
     --accent: #8B2E2E;
-    --accent-foreground: #F5E6C8;
+    --accent-foreground: #F7ECD6;
 
     --destructive: hsl(0 72% 51%);
     --destructive-foreground: hsl(0 0% 98%);
@@ -186,9 +201,9 @@
     --warning: hsl(38 92% 50%);
     --warning-foreground: #2B2B2B;
 
-    --border: #E0CFA9;
-    --input: #EAD7B0;
-    --ring: #C9A34E;
+    --border: #E2D3B2;
+    --input: #F2E6CB;
+    --ring: #B98A2E;
 
     --chart-1: #C9A34E;
     --chart-2: #8B2E2E;
@@ -198,40 +213,40 @@
 
     --radius: 0.625rem;
 
-    --sidebar-background: #F5E6C8;
-    --sidebar-foreground: #2B2B2B;
-    --sidebar-primary: #C9A34E;
-    --sidebar-primary-foreground: #2B2B2B;
-    --sidebar-accent: #EAD7B0;
-    --sidebar-accent-foreground: #2B2B2B;
-    --sidebar-border: #E0CFA9;
-    --sidebar-ring: #C9A34E;
-    --sidebar: #F5E6C8;
+    --sidebar-background: #F7ECD6;
+    --sidebar-foreground: #2A2620;
+    --sidebar-primary: #B98A2E;
+    --sidebar-primary-foreground: #FFF9EA;
+    --sidebar-accent: #F0E2C4;
+    --sidebar-accent-foreground: #2A2620;
+    --sidebar-border: #E2D3B2;
+    --sidebar-ring: #B98A2E;
+    --sidebar: #F7ECD6;
 
     --texture-opacity: 0.25;
 }
 
 .dark {
-    --background: #121212;
-    --foreground: #EDE6D6;
+    --background: #14110D;
+    --foreground: #EFE7D6;
 
-    --card: #1E1A16;
-    --card-foreground: #EDE6D6;
+    --card: #1C1813;
+    --card-foreground: #EFE7D6;
 
-    --popover: #121212;
-    --popover-foreground: #EDE6D6;
+    --popover: #1C1813;
+    --popover-foreground: #EFE7D6;
 
-    --primary: #D4AF37;
-    --primary-foreground: #121212;
+    --primary: #D9B45A;
+    --primary-foreground: #14110D;
 
-    --secondary: #2B2B2B;
-    --secondary-foreground: #EDE6D6;
+    --secondary: #221D16;
+    --secondary-foreground: #EFE7D6;
 
-    --muted: #1E1A16;
-    --muted-foreground: #A09786;
+    --muted: #221D16;
+    --muted-foreground: #B3A894;
 
-    --accent: #A94442;
-    --accent-foreground: #EDE6D6;
+    --accent: #C0605A;
+    --accent-foreground: #14110D;
 
     --destructive: hsl(0 72% 55%);
     --destructive-foreground: hsl(0 0% 98%);
@@ -242,9 +257,9 @@
     --warning: hsl(38 92% 55%);
     --warning-foreground: #121212;
 
-    --border: #3B332B;
-    --input: #2B2B2B;
-    --ring: #D4AF37;
+    --border: #322A21;
+    --input: #221D16;
+    --ring: #D9B45A;
 
     --chart-1: #D4AF37;
     --chart-2: #A94442;
@@ -252,15 +267,15 @@
     --chart-4: hsl(280 60% 60%);
     --chart-5: hsl(340 70% 55%);
 
-    --sidebar-background: #121212;
-    --sidebar-foreground: #EDE6D6;
-    --sidebar-primary: #D4AF37;
-    --sidebar-primary-foreground: #121212;
-    --sidebar-accent: #1E1A16;
-    --sidebar-accent-foreground: #EDE6D6;
-    --sidebar-border: #3B332B;
-    --sidebar-ring: #D4AF37;
-    --sidebar: #121212;
+    --sidebar-background: #14110D;
+    --sidebar-foreground: #EFE7D6;
+    --sidebar-primary: #D9B45A;
+    --sidebar-primary-foreground: #14110D;
+    --sidebar-accent: #221D16;
+    --sidebar-accent-foreground: #EFE7D6;
+    --sidebar-border: #322A21;
+    --sidebar-ring: #D9B45A;
+    --sidebar: #14110D;
 
     --texture-opacity: 0.05;
 }
@@ -894,7 +909,11 @@
     margin: 0;
     min-width: 0;
     white-space: pre-wrap;
-    overflow-wrap: anywhere;
+    /* Arabic never breaks inside a word: a word that does not fit moves whole
+       to the next line, and the type is sized so that it does fit. */
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
     text-align: start;
 }
 .hos-stage-text, .hos-stage-space { padding: 0.05em 0.4em; }
@@ -991,3 +1010,203 @@
     .hos-show-tools > button { width: 28px; }
     .hos-show-tools [role="radiogroup"] > button { padding-inline: 0.25rem; }
 }
+
+/* =========================================
+ *  DESIGN SYSTEM — layout primitives
+ *  One page width, one band, one grid, one rule.
+ * ========================================= */
+
+@layer components {
+    /* Every page shares the same measure and gutters. */
+    .page-wrap {
+        margin-inline: auto;
+        width: 100%;
+        max-width: 1080px;
+        padding-block: 1.5rem 3rem;
+    }
+
+    @media (min-width: 641px) {
+        .page-wrap {
+            padding-block: 2rem 3rem;
+        }
+    }
+
+    /* The day band at the top of Home: paper, one gold wash, one red bloom. */
+    .hero-band {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-panel);
+        background:
+            radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 60%),
+            var(--card);
+        padding: 1.125rem;
+        box-shadow: 0 1px 2px rgb(42 38 32 / 0.04), 0 8px 24px -12px rgb(42 38 32 / 0.18);
+    }
+
+    .hero-band::after {
+        content: '';
+        position: absolute;
+        inset-inline-start: -60px;
+        bottom: -70px;
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        background: radial-gradient(circle, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+        pointer-events: none;
+    }
+
+    @media (min-width: 641px) {
+        .hero-band {
+            padding: 1.625rem 1.75rem;
+        }
+    }
+
+    /* A hairline rule with a label in the middle. */
+    .rule-label {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        color: var(--muted-foreground);
+    }
+
+    .rule-label::before,
+    .rule-label::after {
+        content: '';
+        height: 1px;
+        flex: 1;
+        background: var(--border);
+    }
+
+    .rule-label span {
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+    }
+
+    /* Home's service grid: three across, two on a phone, the feature card first. */
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.625rem;
+    }
+
+    .service-grid > :first-child {
+        grid-column: 1 / -1;
+    }
+
+    @media (min-width: 641px) {
+        .service-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.75rem;
+        }
+    }
+
+    /* The one filled action and the one outlined action, on Home and Settings. */
+    .btn-heritage,
+    .btn-heritage-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: var(--radius-card);
+        padding: 0.7rem 1rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+        transition: filter 150ms ease, background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-heritage {
+        border: 1px solid transparent;
+        background: linear-gradient(180deg, var(--primary), color-mix(in srgb, var(--primary) 78%, #6b4a12));
+        color: var(--primary-foreground);
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22);
+    }
+
+    .btn-heritage:hover {
+        filter: brightness(1.06);
+    }
+
+    .btn-heritage-outline {
+        border: 1px solid var(--border);
+        background: var(--card);
+        color: var(--foreground);
+    }
+
+    .btn-heritage-outline:hover {
+        border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+    }
+
+    /* Settings: the section rail on desktop, gone on a phone. */
+    .settings-rail {
+        position: sticky;
+        top: 5.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .settings-rail a {
+        border-inline-start: 2px solid transparent;
+        border-radius: 10px;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8125rem;
+        color: var(--muted-foreground);
+    }
+
+    .settings-rail a[aria-current='true'] {
+        border-inline-start-color: var(--primary);
+        background: var(--card);
+        color: var(--foreground);
+        font-weight: 600;
+    }
+}
+
+/* The phone's section menu sits where the title sits, and looks like the title. */
+.hos-title-select {
+    max-width: min(100%, 22rem);
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: inherit;
+    text-align: center;
+    text-align-last: center;
+    padding: 0 0.25rem;
+    appearance: none;
+    cursor: pointer;
+}
+.hos-title-select:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* The pager arrows live on the edges; the reading keeps clear of them at every width. */
+.hos-reader-main {
+    padding-inline: 2.5rem;
+}
+@media (min-width: 768px) {
+    .hos-reader-main {
+        padding-inline: 3.25rem;
+    }
+}
+
+/* The pager keeps its place at the edge but stays quiet until it is needed. */
+.hos-pager {
+    opacity: 0.45;
+    transition: opacity 160ms ease;
+}
+.hos-pager:hover,
+.hos-pager:focus-visible {
+    opacity: 1;
+}
+
+/* Off-screen ruler for the longest word in a column. */
+.hos-stage-measure {
+    position: fixed;
+    inset: auto auto auto -20000px;
+    visibility: hidden;
+    pointer-events: none;
+    width: max-content;
+}
+.hos-stage-measure > * { display: block; }

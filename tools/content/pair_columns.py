@@ -43,6 +43,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools/psalmody'))
 from script_classifier import phonetic_similarity, script_of  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, 'tools/content'))
 from lexicon import lexical_vote  # noqa: E402
+from liturgy_store import load as load_unit, save as save_unit
 
 COLUMNS = ('text_ar', 'text_ar_co', 'text_co')
 
@@ -235,8 +236,7 @@ def main():
     band_resolved = 0
 
     for path in files:
-        with open(path, encoding='utf-8') as fh:
-            unit = json.load(fh)
+        unit = load_unit(path)
         if not isinstance(unit, dict) or 'content' not in unit:
             continue
         units += 1
@@ -272,9 +272,7 @@ def main():
         if changed:
             units_changed += 1
             if args.write:
-                with open(path, 'w', encoding='utf-8') as fh:
-                    json.dump(unit, fh, ensure_ascii=False, indent=2)
-                    fh.write('\n')
+                save_unit(path, unit)
 
     print(f'units={units} blocks={blocks} paired_blocks={paired} no_coptic_blocks={no_coptic} '
           f'unresolved_blocks={unresolved} resolved_by_band={band_resolved} units_changed={units_changed}')

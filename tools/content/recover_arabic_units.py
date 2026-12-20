@@ -35,8 +35,10 @@ ROWS = 'content-staging/row-v2-source'
 SHIPPED = 'resources/content/liturgy'
 
 def referenced_ids():
-    src = open('src/core/liturgy/configs/seasonOrders.ts', encoding='utf-8').read()
-    return set(re.findall(r'id: "([^"]+)"', src))
+    ids = set()
+    for path in glob.glob('src/core/liturgy/seasonOrders/s*.ts'):
+        ids.update(re.findall(r'id: "([^"]+)"', open(path, encoding='utf-8').read()))
+    return ids
 
 def is_coptic(t):
     return any('\u2c80' <= c <= '\u2cff' for c in t or '')

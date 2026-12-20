@@ -571,6 +571,28 @@ export class ContentManager {
     return result;
   }
 
+
+  /**
+   * One liturgy unit with its text. The unit file names its text with `text`; the
+   * words live once in liturgy/texts, so twenty decks chant the same file.
+   */
+  private readLiturgyUnit(fileName: string): Record<string, unknown> | null {
+    const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
+    if (!fs.existsSync(p)) return null;
+    const unit = JSON.parse(fs.readFileSync(p, 'utf-8'));
+    if (!unit || typeof unit.text !== 'string') return unit;
+    const poolPath = path.join(this.contentDir, 'liturgy', 'texts', `${unit.text}.json`);
+    if (!fs.existsSync(poolPath)) return { ...unit, content: [], missing: [fileName] };
+    const text = JSON.parse(fs.readFileSync(poolPath, 'utf-8'));
+    return {
+      ...unit,
+      speaker: text.speaker ?? null,
+      intonation: text.intonation ?? null,
+      conclusion: text.conclusion ?? null,
+      content: text.content ?? [],
+    };
+  }
+
   public getLiturgy(data: LiturgyRequestData): Record<string, unknown> | null {
     this.ensureContentSeeded();
     const day = data.dayKey;
@@ -630,18 +652,18 @@ export class ContentManager {
         for (const altConfig of entry) {
           const fileName = altConfig.file;
           const label = altConfig.label;
-          const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
 
-          if (!fs.existsSync(p)) missingAlts.push(String(fileName));
-          if (fs.existsSync(p)) {
+          const loaded = this.readLiturgyUnit(String(fileName));
+          if (!loaded || loaded.missing) missingAlts.push(String(fileName));
+          if (loaded && !loaded.missing) {
             try {
-              const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
+              const fileContent = loaded;
               if (!phpEmpty(fileContent)) {
                 const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
                 const altData = {
                   label,
-                  title: fileContent.title ?? '',
-                  style: fileContent.style ?? 1,
+                  title: (fileContent.title as string) ?? '',
+                  style: (fileContent.style as number) ?? 1,
                   content: processedContent ?? [],
                 };
                 alternativesArr.push(altData);
@@ -679,19 +701,19 @@ export class ContentManager {
       // 3. Single file
       if (typeof entry === 'string') {
         const fileName = entry;
-        const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
+        const loaded = this.readLiturgyUnit(String(fileName));
 
-        if (fs.existsSync(p)) {
+        if (loaded && !loaded.missing) {
           try {
-            const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
+            const fileContent = loaded;
             if (!phpEmpty(fileContent)) {
               const processedContent = this.replaceVariables(fileContent.content ?? [], variables);
-              const slug = fileContent.code ?? configKey;
+              const slug = (fileContent.code as string) ?? configKey;
               const newKey = `${counter}_${slug}`;
 
               combinedData[newKey] = {
-                title: fileContent.title ?? '',
-                style: fileContent.style ?? 1,
+                title: (fileContent.title as string) ?? '',
+                style: (fileContent.style as number) ?? 1,
                 has_alternatives: false,
                 content: processedContent ?? [],
               };
@@ -1013,6 +1035,14 @@ export class ContentManager {
             const rawText = fs.readFileSync(full, 'utf-8');
             let content = JSON.parse(rawText);
             if (!content) continue;
+            // A liturgy unit names its text; the words live once in liturgy/texts.
+            if (typeof content.text === 'string') {
+              const poolPath = path.join(this.contentDir, 'liturgy', 'texts', `${content.text}.json`);
+              if (fs.existsSync(poolPath)) {
+                const text = JSON.parse(fs.readFileSync(poolPath, 'utf-8'));
+                content = { ...content, content: text.content ?? [] };
+              }
+            }
             // New lectionary day files wrap sections in "parts": unwrap for search.
             if (content.parts && typeof content.parts === 'object') {
               content = { ...content.parts };
