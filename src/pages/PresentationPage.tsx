@@ -96,12 +96,63 @@ const EMPTY_SLIDES: Slide[] = [];
 
 const EMPTY_LINES: ReadingLine[] = [];
 
-function alternativeIndex(slide: Slide, preferences: Record<string, number>) {
+export type Anaphora = 'basil' | 'gregory' | 'cyril';
+
+/**
+ * A label names its anaphora when it carries the anaphora's own name — «باسيلي»,
+ * «غريغوري», «كيرلسي» — as a whole label («باسيلي») or inside one
+ * («صلاة الصلح باسيلي», «صلاة صلح للابن(القداس الغريغوري)»,
+ * «كيرلسي - الأنافورا كاملة بالترتيب»). Labels naming no anaphora (the fraction
+ * prayers, the patriarchs' peace prayers) carry nothing over.
+ */
+const ANAPHORA_WORDS: Array<[string, Anaphora]> = [
+    ['كيرلسي', 'cyril'],
+    ['غريغوري', 'gregory'],
+    ['باسيلي', 'basil'],
+];
+
+export function anaphoraOf(label?: string): Anaphora | undefined {
+    if (!label) return undefined;
+    return ANAPHORA_WORDS.find(([word]) => label.includes(word))?.[1];
+}
+
+/**
+ * Choice for one part. Keyed by the part itself, so changing one part never
+ * changes another; a part the priest never touched opens on its first
+ * alternative (Basil), and a part he changed stays changed until he changes it.
+ */
+export function alternativeIndex(slide: Slide, preferences: Record<string, number>) {
     const alternatives = slide.alternatives;
     if (!slide.has_alternatives || !alternatives?.length) return 0;
-    const signature = alternatives.map(alt => alt.label).join('|');
-    const next = preferences[signature] ?? slide.active_index ?? 0;
-    return alternatives[next] ? next : 0;
+    const chosen = preferences[slide.section_code || slide.id];
+    return chosen !== undefined && alternatives[chosen] ? chosen : 0;
+}
+
+/**
+ * Picking Gregory (or Cyril) for one part carries that anaphora into the parts
+ * that follow, so the priest keeps going in it without re-picking each part.
+ * Only the parts after the one he touched are affected; Basil stays in the same
+ * slot on every one of them, so he can switch back the same way.
+ */
+export function carryAnaphora(
+    deck: Slide[],
+    fromIndex: number,
+    preferences: Record<string, number>,
+): Record<string, number> {
+    const current = deck[fromIndex];
+    if (!current?.has_alternatives || !current.alternatives?.length) return preferences;
+    const chosen = preferences[current.section_code || current.id] ?? 0;
+    const anaphora = anaphoraOf(current.alternatives[chosen]?.label);
+    if (!anaphora) return preferences;
+
+    const next = { ...preferences };
+    for (let i = fromIndex + 1; i < deck.length; i++) {
+        const slide = deck[i];
+        if (!slide.has_alternatives || !slide.alternatives?.length) continue;
+        const match = slide.alternatives.findIndex(alt => anaphoraOf(alt.label) === anaphora);
+        if (match >= 0) next[slide.section_code || slide.id] = match;
+    }
+    return next;
 }
 
 export default function PresentationPage(props: Partial<PresentationPageProps>) {
@@ -289,6 +340,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     // Phones scroll a whole reading instead of paging it, unless an external display needs pages.
     const isMobile = useIsMobile();
     const [languageMode] = useState(() => settingsManager.getSettings().languageColumns);
+    // Arabic reads right-to-left, so the finger gestures that flip a page are mirrored from the English ones.
+    const [appLanguage] = useState(() => settingsManager.getSettings().language);
     const allowed = useMemo(() => allowedScripts(languageMode), [languageMode]);
 
     const mainRef = useRef<HTMLElement>(null);
@@ -484,9 +537,10 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         const dx = touch.clientX - start.x;
         const dy = touch.clientY - start.y;
         if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.4 || Date.now() - start.t > 900) return;
-        if (dx < 0) handleNextSlide();
+        const forward = appLanguage === 'ar' ? dx > 0 : dx < 0;
+        if (forward) handleNextSlide();
         else handlePrevSlide();
-    }, [handleNextSlide, handlePrevSlide]);
+    }, [appLanguage, handleNextSlide, handlePrevSlide]);
 
     useLayoutEffect(() => {
         window.scrollTo(0, 0);
@@ -929,9 +983,11 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             alternatives: currentSlide.alternatives,
                         } satisfies SlideAlternativeSection}
                         onSelect={index => {
-                            const signature = currentSlide.alternatives!.map(item => item.label).join('|');
-                            setCursor(undefined);
-                            setAltPreferences(prev => ({ ...prev, [signature]: index }));
+                            const partKey = currentSlide.section_code || currentSlide.id;
+                            setAltPreferences(prev => {
+                                const picked = { ...prev, [partKey]: index };
+                                return carryAnaphora(deck, currentSlideIndex, picked);
+                            });
                         }} />
                     </div>
                 )}

@@ -149,11 +149,34 @@ function lectionarySections(data: Record<string, unknown> | null, keys: string[]
     return sections;
 }
 
+/**
+ * A bishop counts as present when the diocesan bishop's name or any visiting
+ * bishop's name is set. Mirrors `ContentManager.hasPresentBishop` in the desktop
+ * path; before this, the web path called `getConfig` without the flag and so
+ * always included مارو إتشاسف and ني صافيف, even with no bishop named.
+ */
+export function hasPresentBishop(data: Record<string, unknown>): boolean {
+    const names: unknown[] = [];
+    const diocesan = data.diocesan_bishop;
+    if (diocesan && typeof diocesan === 'object') {
+        names.push((diocesan as Record<string, unknown>).name);
+    }
+    names.push(data.bishopname);
+    if (Array.isArray(data.visiting_bishops)) {
+        for (const bishop of data.visiting_bishops) {
+            if (bishop && typeof bishop === 'object') {
+                names.push((bishop as Record<string, unknown>).name);
+            }
+        }
+    }
+    return names.some((n) => typeof n === 'string' && n.trim().length > 0);
+}
+
 /** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */
 export async function getLiturgy(data: Record<string, unknown>): Promise<Record<string, unknown> | null> {
     const season = typeof data.season === 'string' ? data.season : 'annual';
     const dayName = typeof data.dayName === 'string' ? data.dayName : '';
-    const config = liturgyConfigService.getConfig(season, dayName) as Record<string, unknown>;
+    const config = liturgyConfigService.getConfig(season, dayName, hasPresentBishop(data)) as Record<string, unknown>;
     if (!config) return null;
 
     // مقدمة القداس: شرائح العرض المصدر التي تسبق «مجدا و اكراما».

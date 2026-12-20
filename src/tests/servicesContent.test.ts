@@ -123,6 +123,30 @@ describe('column assignment', () => {
     ...prologueIndex.prologues.flatMap(entry => entry.files.map(rel => ['liturgy/prologue', rel] as const)),
   ];
 
+
+  it('keeps «الليلويا» out of the Arabic column and «هلليلويا» out of the arabized one', () => {
+    // «الليلويا» معرّب و«هلليلويا» عربي (مينا، ٢٠ ديسمبر). الجملة العربية اللي فيها
+    // الكلمة المعرّبة جوه سياق عربي تفضل عربية، فبنفحص الكلمة لوحدها.
+    const wrong: string[] = [];
+    for (const [category, rel] of sample) {
+      const unit = readUnit(category, rel);
+      for (const block of unit.content ?? []) {
+        for (const line of block.text_ar ?? []) {
+          if (/^الليلويا[.،!\s]*$/.test(String(line).trim())) {
+            wrong.push(`${category}/${rel} arabic: ${String(line).slice(0, 40)}`);
+          }
+        }
+        for (const line of block.text_ar_co ?? []) {
+          const text = String(line);
+          if (/هلليلويا|هللويا/.test(text) && !/الليلويا/.test(text)) {
+            wrong.push(`${category}/${rel} arabized: ${text.slice(0, 40)}`);
+          }
+        }
+      }
+    }
+    expect(wrong).toEqual([]);
+  });
+
   it('never leaves an Arabic-only line in the Coptic column, or a Coptic line in the Arabic column', () => {
     let checked = 0;
     for (const [category, rel] of sample) {

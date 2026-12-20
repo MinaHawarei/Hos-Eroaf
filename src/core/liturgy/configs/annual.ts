@@ -118,9 +118,13 @@ export const annualConfig: LiturgyConfigFile = {
   altalba_alawla: [
     { file: 'نعم نسألك أيها المسيح', label: 'الطلبة الاولي' },
     { file: 'لكي يكونا لنا', label: 'كيرلسي' },
+    { file: 'الطلبة الأولى - غريغوري', label: 'غريغوري' },
   ],
   agelna_mostahkeen_kolna: 'اجعلنا مستحقين كلنا',
-  erhamna_thoma_erhamna: 'ارحمنا ثم اررحمنا',
+  erhamna_thoma_erhamna: [
+    { file: 'ارحمنا ثم اررحمنا', label: 'باسيلي' },
+    { file: 'ارحمنا - كيرلسي', label: 'كيرلسي' },
+  ],
   althlath_awashy_alsoghar: [
     { file: 'اوشية اهوية السماء', label: 'اهوية السماء' },
     { file: 'الاواشي الصغار', label: 'الثلاث اواشي معا' },
@@ -131,21 +135,29 @@ export const annualConfig: LiturgyConfigFile = {
     { file: 'المجمع الغريغوري', label: 'غريغوري' },
     { file: 'كيرلسي 012 - مجمع القديسين', label: 'كيرلسي' },
   ],
-  marad_alqareouan: 'مرد القارئون',
+  marad_alqareouan: [
+    { file: 'مرد القارئون', label: 'باسيلي' },
+    { file: 'مرد القارئون - كيرلسي', label: 'كيرلسي' },
+  ],
   traheam: 'تراحيم',
   barakathom_al_mpkadasa: 'مرد بركاتهم المقدسة',
   intro_qisma: [
     { file: 'مقدمة القسمة باسيلي', label: 'باسيلي' },
+    { file: 'مقدمة القسمة غريغوري', label: 'غريغوري' },
   ],
   el_qisma: [
     { file: 'قسمة للآب سنوي 1', label: 'قسمة للآب سنوي (أيها الرب إلهنا العظيم)' },
     { file: 'قسمة للآب سنوي 2', label: 'قسمة للآب سنوي (اللهم والد النور)' },
     { file: 'قسمة للإبن سنوي 1', label: 'قسمة للإبن سنوي (أنت هو كلمة الآب)' },
     { file: 'قسمة للإبن سنوي 2', label: 'قسمة للإبن سنوي (أيها الكائن الذي كان)' },
+    { file: 'قسمة للابن - غريغوري', label: 'قسمة للابن (القداس الغريغوري)' },
   ],
   salat_khodoaa_llab: 'صلاة خضوع للاب',
   alqodsat_llqediseen: 'القدسات للقديسين',
-  alaatraaf: 'الاعتراف',
+  alaatraaf: [
+    { file: 'الاعتراف', label: 'باسيلي' },
+    { file: 'الاعتراف - غريغوري', label: 'غريغوري' },
+  ],
 };
 
 /**

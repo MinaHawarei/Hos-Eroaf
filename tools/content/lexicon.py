@@ -1,38 +1,64 @@
-"""Shared word lists for column placement.
+#!/usr/bin/env python3
+"""Word pairs that tell an arabized Coptic line from an Arabic one.
 
-One rule set, used by every content family: the psalmody sorter
-(tools/psalmody/script_classifier.py) and the liturgy / Agpeya / incense rules
-(tools/content/column_rules.py) both read their evidence from here.
+Some words exist in both shapes and mean the same thing, and which shape a line
+uses settles its column even when the script cannot: «هلليلويا» is Arabic,
+«الليلويا» is the arabized Coptic (Mina, 20 Dec 2026). The same goes for the
+Coptic vocables that only ever appear in a transliteration.
 
-The pairs below are words that exist in two forms, an Arabic one and an arabized
-Coptic one. Because the two spellings never cross, a single one of them decides a
-line's column on its own, which is what the script alone cannot do.
-
-«هلليلويا» is Arabic. «الليلويا» is the arabized Coptic form: it carries the
-Coptic article, not the Arabic «ال». (Rule from Mina, 20 Dec 2026.)
+`lexical_vote` returns +1 for a line that reads as arabized Coptic, -1 for a
+line that reads as Arabic, and 0 when the words say nothing.
 """
+import re
 
-# The hallelujah pair: strong on its own, a line carrying one belongs in its column.
-ARABIC_HALLELUYA = {'هلليلويا', 'هليلويا', 'هللويا'}
-ARABIZED_HALLELUYA = {'الليلويا', 'الليللويا', 'الليليويا', 'لليلويا', 'بالليلويا', 'بالليللويا'}
+# Arabized Coptic only: these words never appear in an Arabic translation.
+ARABIZED = set('''
+الليلويا إفنوتي افنوتي إبشويس ابشويس إبتشويس شيريه شيرى مارين إثؤواب اثؤواب
+إيسوس ايسوس إخرستوس اخرستوس بخرستوس ذوكسا ذوكصاصي أنون انون خين إيفول ايفول
+تيرو إمموس امموس أووه اووه نيم نان نيه بيه بي إنتيه انتيه إنتي إنج إن إم
+إيرون ايرون ناى ناي كيريي كيرياليسون إفميه إستشيسي إنكيه إڤهوس باندوكراطور
+أوميثمي أوميت ثيؤطوكوس ثيوتوكوس بارثينوس إبنيڤما إبنيفما بيإبنيڤما
+'''.split())
 
-# The same kind of pair in proper names: the arabized form keeps the Coptic
-# prosthetic «إم/إ» that the Arabic spelling drops. Weaker evidence on its own,
-# because name spelling varies.
-ARABIC_NAMES = {'عمانوئيل', 'عمانويل', 'أكؤواب'}
-ARABIZED_NAMES = {'إممانوئيل', 'إمانوئيل', 'إمبيسرائيل', 'إثؤواب', 'إفنوتي'}
+# Arabic only: the same sense written as a translation.
+ARABIC = set('''
+هلليلويا المجد للآب والإبن والروح القدس الرب الله المسيح يسوع الآب الابن الروح
+القدس القدوس السلام آمين ارحمنا إرحمني أبانا السماء والأرض الدهور
+'''.split())
 
-ARABIC_FORMS = ARABIC_HALLELUYA | ARABIC_NAMES
-ARABIZED_FORMS = ARABIZED_HALLELUYA | ARABIZED_NAMES
+# كلمات عربية لا تظهر في نقل قبطي؛ اتنين منهم معناه إن السطر جملة عربية.
+ARABIC_STRONG = set('''
+المجد الآب الابن الرب الله المسيح يسوع السلام آمين أبانا السماء والأرض
+'''.split())
 
-# Forms that start with «ال» but are not the Arabic definite article, so the
-# "starts with ال" Arabic-prose test must not count them.
-NOT_ARABIC_AL = set(ARABIZED_FORMS)
+# «الليلويا» و«هلليلويا» هما الزوج اللي مينا حدده؛ الباقي كلمات قبطية لا تظهر
+# في ترجمة عربية، أو كلمات عربية لا تظهر في نقل قبطي.
+PAIRS = {
+    'هلليلويا': 'الليلويا',
+    'هللويا': 'الليلويا',
+}
 
-# Words that read as Arabic prose and never appear as a standalone token in a
-# Coptic transliteration. Kept here so every family uses the same list.
-ARABIC_PROSE = set("""
-من في على إلى الى الذي التي الذين ما لا كل هذا هذه هو هي كان كانت قد ثم لأن كما بين عن مع لم لن أو او و
-الرب الله المجد المسيح يسوع ابن الآب الابن الروح القدس القدوس أبانا لأنك أنت نحن أنا له لها به بها
-عليه عليها إليه فيه فيها ذلك تلك كذلك أيضا ايضا آمين قائلا قال وقال ولما فلما حين إذ إذا
-""".split())
+
+def _tokens(line):
+    return [w.strip('.,،؛:()«»"\'!؟') for w in str(line).split() if w.strip()]
+
+
+def lexical_vote(line):
+    text = str(line)
+    tokens = _tokens(text)
+    if not tokens:
+        return 0
+    arabized = sum(1 for w in tokens if w in ARABIZED)
+    arabic = sum(1 for w in tokens if w in ARABIC)
+    # جملة عربية فيها كلمة معرّبة تفضل عربية: علامتين عربيتين واضحتين بيكفّوا.
+    arabic += sum(1 for w in tokens if w in ARABIC_STRONG)
+    # The pair Mina named overrides everything else in the line.
+    if re.search(r'الليلويا', text):
+        arabized += 2
+    if re.search(r'هلليلويا|هللويا', text):
+        arabic += 2
+    if arabized > arabic:
+        return 1
+    if arabic > arabized:
+        return -1
+    return 0

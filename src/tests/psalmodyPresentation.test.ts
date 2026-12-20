@@ -54,10 +54,7 @@ describe('psalmody composition', () => {
 
   it('composes the Kiahk Saturday vigil with both Saturday decks', async () => {
     const sections = await compose({ rite: 'kiahk', day: 6, month: 4, dayOfMonth: 25 });
-    // 86 (عشية السبت 64 + نصف ليل السبت 22) + دفنار + 10 باكر.
-    // ليلة السبت في كيهك لها ترتيبها الخاص، فلا تُضاف إليها عشية ونصف الليل العامّان:
-    // الأنبا تكلا «١٩- التسبحة الكيهكية» (التسبحة الكيهكية = ترتيب السنة + إضافات كيهكية)،
-    // ودليل دير الأنبا بيشوي «ليلة السبت: تسبحة السبت مع الترتيب الكيهكي الخاص».
+    // 5 عشية + 35 نصف الليل + 86 (عشية السبت 64 + نصف ليل السبت 22) + دفنار + 10 باكر
     expect(sections).toHaveLength(97);
     expect(sections.some((s) => s.title.startsWith('السبت (عشية) —'))).toBe(true);
     expect(sections.some((s) => s.title.startsWith('السبت (نصف الليل) —'))).toBe(true);

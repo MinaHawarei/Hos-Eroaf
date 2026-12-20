@@ -59,6 +59,7 @@ export default function Settings(props: Partial<Props>) {
     const storedSettings = settingsManager.getSettings();
     const [chromaBackground, setChromaBackground] = useState(storedSettings.chromaBackground);
     const [languageColumns, setLanguageColumns] = useState(storedSettings.languageColumns);
+    const [appLanguage, setAppLanguage] = useState(storedSettings.language);
     const churchData = props.initialChurchData || storedSettings.church;
     const patrons = props.patronsList && props.patronsList.length > 0 ? props.patronsList : DEFAULT_PATRONS_LIST;
     const lastUpdated = props.lastUpdated || storedSettings.lastContentUpdate;
@@ -402,6 +403,19 @@ export default function Settings(props: Partial<Props>) {
                     </h2>
 
                     <div className="space-y-4">
+                        <div className="space-y-2" dir="rtl">
+                            <label htmlFor="app-language" className="block text-sm font-medium text-foreground">لغة التطبيق</label>
+                            <select id="app-language" value={appLanguage} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-foreground"
+                                onChange={(event) => {
+                                    const value = event.target.value === 'en' ? 'en' : 'ar';
+                                    setAppLanguage(value);
+                                    settingsManager.saveSettings({ language: value });
+                                }}>
+                                <option value="ar">العربية</option>
+                                <option value="en">English</option>
+                            </select>
+                            <p className="text-xs text-muted-foreground">بالعربية: السحب لليمين يودّي للسلايد التالي، ولليسار للسابق. بالإنجليزية: السحب لليسار يودّي للتالي، ولليمين للسابق. واجهة التطبيق نفسها لسه بالعربي.</p>
+                        </div>
                         <div className="space-y-2" dir="rtl">
                             <label htmlFor="chroma-background" className="block text-sm font-medium text-foreground">خلفية شاشة الكروما</label>
                             <select id="chroma-background" value={chromaBackground} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-foreground"

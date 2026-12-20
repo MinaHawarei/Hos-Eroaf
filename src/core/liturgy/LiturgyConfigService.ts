@@ -4,6 +4,7 @@ import {
   LiturgyConfigFile,
 } from './configs/annual';
 import { pentecostConfig } from './configs/pentecost';
+import { qismaFor, qismaIntroFor } from './qismaOptions';
 
 const WEEKEND_DAYS = ['السبت', 'الأحد'];
 
@@ -35,6 +36,11 @@ export class LiturgyConfigService {
       fileConfigs = { ...annualConfig };
     }
 
+    // Fractions: only the prayers the day's rite allows, the day's own first.
+    // Which ones those are comes from the titles in the deck القسم.pptx.
+    fileConfigs.intro_qisma = qismaIntroFor(season, dayKey).map(({ file, label }) => ({ file, label }));
+    fileConfigs.el_qisma = qismaFor(season, dayKey).map(({ file, label }) => ({ file, label }));
+
     // Bishop-presence hymns (a user setting, not derived from the season). Two hymns
     // are chanted only when a bishop attends: Maro Etshasf (st-takla.org,
     // St-Basilious-Mass-016: «ما يقال عند حضور أحد الآباء») and Ni Saviv
@@ -42,8 +48,20 @@ export class LiturgyConfigService {
     // With no bishop present both sections are omitted. Every other text keeps its
     // bishop clause; an empty bishop name renders as a placeholder, handled in
     // electron/contentManager.ts.
+    // صلاة الشكر: St-Takla's Khoulagy (St-Basilious-Mass-006) and the Coptic Wave
+    // taks print the prayer with no commemoration of the pope or the bishop, and
+    // the deck's second form adds exactly those three lines under the label
+    // «حضور الاسقف». So the plain form is the ordinary one and the bishop form is
+    // for when a bishop serves — the app used to show the bishop form either way.
+    fileConfigs.Salat_AlShoakr = bishopPresent ? 'صلاة الشكر - حضور الاسقف' : 'صلاة الشكر';
+
+    // مارو إتشاسف is the psalm's conclusion, said year-round; only its ending
+    // changes. St-Takla St-Basilious-Mass-016 prints the bishop form («الرب يحفظ
+    // حياتكما», patriarch and bishop) and, as «تنسيق مختلف», the form with no
+    // bishop («الرب يحفظ حياتك», singular) — which is the file that ships as
+    // «مارو اتشاسف - عدم حضور الاسقف». It is not omitted; the app used to delete it.
     if (!bishopPresent) {
-      delete fileConfigs.maro_etshasf;
+      fileConfigs.maro_etshasf = 'مارو اتشاسف - عدم حضور الاسقف';
       delete fileConfigs.ne_saviv;
     }
 

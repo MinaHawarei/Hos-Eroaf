@@ -180,11 +180,13 @@ describe('LiturgyConfigService', () => {
       expect(withBishop.ne_saviv).toBe('ني صافيف');
       expect(withBishop.Salat_AlShoakr).toBe('صلاة الشكر - حضور الاسقف');
       const withoutBishop = service.getConfig(season, 'الأحد', false);
-      expect('maro_etshasf' in withoutBishop).toBe(false);
+      // مارو إتشاسف is said either way; only the ending changes (St-Takla
+      // St-Basilious-Mass-016 prints both forms), and ني صافيف is omitted.
+      expect(withoutBishop.maro_etshasf).toBe('مارو اتشاسف - عدم حضور الاسقف');
       expect('ne_saviv' in withoutBishop).toBe(false);
-      // The thanksgiving prayer keeps its bishop clause; an empty name
-      // renders as a placeholder at display time (contentManager).
-      expect(withoutBishop.Salat_AlShoakr).toBe('صلاة الشكر - حضور الاسقف');
+      // صلاة الشكر: St-Takla Mass-006 and the Coptic Wave taks print the plain
+      // form; the pope/bishop commemoration belongs to the bishop form.
+      expect(withoutBishop.Salat_AlShoakr).toBe('صلاة الشكر');
     }
   });
 

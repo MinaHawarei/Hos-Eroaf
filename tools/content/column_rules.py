@@ -33,6 +33,9 @@ from script_classifier import (  # noqa: E402
     transliteration_score,
 )
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lexicon import lexical_vote  # noqa: E402
+
 COLUMNS = ('text_ar', 'text_ar_co', 'text_co')
 KEYS = {'ar': 'text_ar', 'ar_co': 'text_ar_co', 'co': 'text_co'}
 
@@ -66,6 +69,12 @@ def choose_column(coptic_lines, line, source_column):
         return KEYS[source_column]
 
     source = KEYS[source_column]
+    # كلمات بعينها بتحكم العمود: «الليلويا» معرّب، «هلليلويا» عربي.
+    vote = lexical_vote(line)
+    if vote > 0 and source != 'text_co':
+        return 'text_ar_co'
+    if vote < 0 and source != 'text_co':
+        return 'text_ar'
     if len(str(line).strip()) <= 2:
         # A lone letter is a deck marker, not a line of text: leave it where the
         # source put it.

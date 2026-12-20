@@ -18,10 +18,14 @@ export interface ChurchSettings {
 /** Which language columns the reader may show: Arabic and Coptic-in-Arabic only, or those plus native Coptic. */
 export type LanguageColumns = 'ar_arco' | 'all';
 
+/** The app's interface language. Arabic is the default; it also decides the swipe direction in the presentation. */
+export type AppLanguage = 'ar' | 'en';
+
 export interface AppSettings {
   version: number;
   church: ChurchSettings;
   appearance: 'light' | 'dark' | 'system';
+  language: AppLanguage;
   baseFontSize: number;
   zoomScale: number;
   chromaBackground: ChromaBackground;
@@ -43,6 +47,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   version: CURRENT_SETTINGS_VERSION,
   church: DEFAULT_CHURCH_SETTINGS,
   appearance: 'system',
+  language: 'ar',
   baseFontSize: 28,
   zoomScale: 1.0,
   chromaBackground: 'green',
@@ -69,6 +74,7 @@ export class SettingsManager {
         ...DEFAULT_SETTINGS,
         ...parsed,
         chromaBackground: normalizeChromaBackground(parsed.chromaBackground),
+        language: parsed.language === 'en' ? 'en' : 'ar',
         languageColumns: parsed.languageColumns === 'ar_arco' ? 'ar_arco' : 'all',
         church: {
           ...DEFAULT_SETTINGS.church,

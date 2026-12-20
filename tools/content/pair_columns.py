@@ -41,6 +41,8 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'tools/psalmody'))
 
 from script_classifier import phonetic_similarity, script_of  # noqa: E402
+sys.path.insert(0, os.path.join(ROOT, 'tools/content'))
+from lexicon import lexical_vote  # noqa: E402
 
 COLUMNS = ('text_ar', 'text_ar_co', 'text_co')
 
@@ -85,10 +87,27 @@ def pair_block(block):
 
     scores = {line: similarity(line, coptic_lines) for line in arabic_pool}
 
+    # الكلمات بتحكم الأول: سطر فيه «الليلويا» معرّب، وسطر فيه «هلليلويا» عربي.
+    voted_arabized = [line for line in arabic_pool if lexical_vote(line) > 0]
+    voted_arabic = [line for line in arabic_pool if lexical_vote(line) < 0]
+    if len(voted_arabized) == 1:
+        arabized = voted_arabized
+        translated = [line for line in arabic_pool if line not in arabized]
+        # الكلمات بتحكم في الآخر: أي سطر بيقول إنه عربي مايفضلش في عمود المعرّب.
+        arabized = [line for line in arabized if lexical_vote(line) >= 0]
+        translated = [line for line in arabic_pool if line not in arabized]
+        new_block['text_ar'] = others_ar + translated
+        new_block['text_ar_co'] = others_ac + arabized
+        new_block['text_co'] = co
+        return new_block, 'paired'
+
     if len(coptic_lines) == 1 and len(arabic_pool) == 2:
         ranked = sorted(arabic_pool, key=lambda line: -scores[line])
         best, other = ranked
         if scores[best] >= MIN_SIMILARITY and scores[best] - scores[other] >= MIN_MARGIN:
+            arabized, translated = [best], [other]
+        elif lexical_vote(best) > 0 and lexical_vote(other) <= 0:
+            # الكلمات بتحكم لما الصوت مايفصلش: «الليلويا» معرّب و«هلليلويا» عربي.
             arabized, translated = [best], [other]
         else:
             new_block['text_ar'] = ar
@@ -118,6 +137,10 @@ def pair_block(block):
             arabized, translated = [line], []
         elif scores[line] <= TRANSLATION_MAX:
             arabized, translated = [], [line]
+        elif lexical_vote(line) > 0:
+            arabized, translated = [line], []
+        elif lexical_vote(line) < 0:
+            arabized, translated = [], [line]
         else:
             new_block['text_ar'] = ar
             new_block['text_ar_co'] = ac
@@ -125,7 +148,8 @@ def pair_block(block):
             return new_block, 'unresolved'
     else:
         # Counts do not line up: pair what is clearly an arabization, leave the rest.
-        arabized = [line for line in arabic_pool if scores[line] >= MIN_SIMILARITY]
+        arabized = [line for line in arabic_pool
+                    if scores[line] >= MIN_SIMILARITY or line in voted_arabized]
         translated = [line for line in arabic_pool if line not in arabized]
         if not arabized:
             new_block['text_ar'] = ar
@@ -133,6 +157,9 @@ def pair_block(block):
             new_block['text_co'] = co
             return new_block, 'unresolved'
 
+    # الكلمات بتحكم في الآخر: أي سطر بيقول إنه عربي مايفضلش في عمود المعرّب.
+    arabized = [line for line in arabized if lexical_vote(line) >= 0]
+    translated = [line for line in arabic_pool if line not in arabized]
     new_block['text_ar'] = others_ar + translated
     new_block['text_ar_co'] = others_ac + arabized
     new_block['text_co'] = co
