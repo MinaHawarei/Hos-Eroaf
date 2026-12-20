@@ -36,6 +36,24 @@ function allRefs(): UnitRef[] {
   });
 }
 
+const corrections = new Map<string, string>();
+{
+  const correctionsPath = path.join(psalmodyDir, 'CORRECTIONS.tsv');
+  if (fs.existsSync(correctionsPath)) {
+    const stripKey = (line: string) => [...line]
+      .filter((ch) => !'\u0300\u0301\u0304\u0305'.includes(ch))
+      .join('')
+      .replace(/\s+/g, ' ')
+      .trim();
+    for (const raw of fs.readFileSync(correctionsPath, 'utf-8').split('\n').slice(1)) {
+      if (!raw.trim()) continue;
+      const [relPath, oldLine, newLine] = raw.split('\t');
+      if (!relPath || !newLine) continue;
+      corrections.set(stripKey(newLine), stripKey(oldLine ?? ''));
+    }
+  }
+}
+
 function readUnit(rel: string) {
   return JSON.parse(fs.readFileSync(path.join(psalmodyDir, rel), 'utf-8'));
 }
@@ -125,7 +143,14 @@ describe('psalmody content index', () => {
         .join('')
         .replace(/\s+/g, ' ')
         .trim();
-      const mine = unit.content.flatMap((part: any) => partLines(part)).map(strip).sort();
+      // Documented corrections (from the Kiahk reference, with page and crop) are folded
+      // back to the shipped wording before the comparison, so anything NOT in that file
+      // still has to match the source deck letter for letter.
+      const mine = unit.content
+        .flatMap((part: any) => partLines(part))
+        .map(strip)
+        .map((line: string) => corrections.get(line) ?? line)
+        .sort();
       const theirs = (staging.content ?? []).flatMap((part: any) => partLines(part)).map(strip).sort();
       if (JSON.stringify(mine) !== JSON.stringify(theirs)) {
         mismatched.push(`${ref.path} (text differs)`);

@@ -28,20 +28,15 @@ def api_refs(text):
 
 def main():
     by_date = {}
-    for path in ('/tmp/apiall.jsonl', '/tmp/apic.jsonl'):
-        try:
-            fh = open(path)
-        except FileNotFoundError:
+    for line in open('/tmp/apiall.jsonl'):
+        rec = json.loads(line)
+        m = re.search(r'/gregorian/(\d{2}-\d{2}-\d{4})', rec['url'])
+        if not m:
             continue
-        for line in fh:
-            rec = json.loads(line)
-            m = re.search(r'/readings/(gregorian|coptic)/(\d{2}-\d{2}-\d{4})', rec['url'])
-            if not m:
-                continue
-            refs = api_refs(rec['text'])
-            if refs is None:
-                continue
-            by_date[f'{m.group(1)}:{m.group(2)}'] = refs
+        refs = api_refs(rec['text'])
+        if refs is None:
+            continue
+        by_date[m.group(1)] = refs
 
     rows, same, diff, nodata = [], 0, [], 0
     for f in sorted(glob.glob('resources/content/lectionary/**/*.json', recursive=True)):
@@ -54,27 +49,23 @@ def main():
         if not isinstance(d, dict) or 'parts' not in d:
             continue
         url = d.get('source_url') or ''
-        m = re.search(r'/readings/(gregorian|coptic)/(\d{2}-\d{2}-\d{4})', url)
-        key = f'{m.group(1)}:{m.group(2)}' if m else None
-        if not key or key not in by_date:
+        m = re.search(r'(\d{2}-\d{2}-\d{4})', url)
+        if not m or m.group(1) not in by_date:
             nodata += 1
             continue
-        api = set(by_date[key])
+        api = set(by_date[m.group(1)])
         local = set()
         for v in d['parts'].values():
             for e in (v if isinstance(v, list) else [v]):
-                # a reference may name two passages, joined by the Arabic comma;
-                # a Latin comma inside one reference is a verse list, not a split
-                for part in (e.get('reference') or '').replace('،', '|').split('|'):
-                    part = norm(part)
-                    if part:
-                        local.add(part)
+                for part in norm(e.get('reference')).split(','):
+                    if part.strip():
+                        local.add(part.strip())
         # a local reference may itself be "book ch:v,v2" — keep both joined and split forms
-        joined = set(local)
+        joined = {norm(e.get('reference')) for v in d['parts'].values() for e in (v if isinstance(v, list) else [v])}
         if local == api or joined == api:
             same += 1
         else:
-            diff.append((f, key, sorted(api - local - joined), sorted(local - api)))
+            diff.append((f, m.group(1), sorted(api - local - joined), sorted(local - api)))
     print('files compared:', same + len(diff), 'matched:', same, 'differing:', len(diff), 'no api data:', nodata)
     for f, dt, a, l in diff[:20]:
         print('DIFF', f, dt, 'api-only:', a[:4], 'local-only:', l[:4])
