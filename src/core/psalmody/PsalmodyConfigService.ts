@@ -103,12 +103,23 @@ export class PsalmodyConfigService {
       });
     }
 
-    for (const key of ['vespers', 'midnight'] as const) {
-      const book = pick(key);
-      if (book) entries.push(...book.units);
+    const dayBook = own.days?.[String(selection.day)] ?? fallback.days?.[String(selection.day)];
+    // كتاب اليوم قد يحمل الليلة كلها بنفسه: عرض السبت في كيهك فيه عشية السبت ونصف ليل السبت
+    // (٨٦ وحدة). في هذه الحالة لا تُضاف عشية ونصف الليل العامّان قبله.
+    // المصدر: الأنبا تكلا «١٩- التسبحة الكيهكية» — التسبحة الكيهكية هي ترتيب السنة نفسه
+    // بإضافات كيهكية، لا عشية ثانية؛ ودليل دير الأنبا بيشوي يجعل «ليلة السبت: تسبحة السبت
+    // مع الترتيب الكيهكي الخاص» بندًا مستقلًا، ويقول إن الأصل توزيع التسابيح على الأيام.
+    const dayBookCarriesWholeNight = Boolean(dayBook
+        && dayBook.units.some((u) => u.path.includes('ashyh'))
+        && dayBook.units.some((u) => u.path.includes('nsf-allyl')));
+
+    if (!dayBookCarriesWholeNight) {
+      for (const key of ['vespers', 'midnight'] as const) {
+        const book = pick(key);
+        if (book) entries.push(...book.units);
+      }
     }
 
-    const dayBook = own.days?.[String(selection.day)] ?? fallback.days?.[String(selection.day)];
     let difnarPlaced = false;
     if (dayBook) {
       for (const unit of dayBook.units) {

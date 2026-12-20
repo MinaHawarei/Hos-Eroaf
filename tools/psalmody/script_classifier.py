@@ -47,6 +47,41 @@ ARABIC_WORDS = set("""
 """.split())
 
 
+# The same word in its two forms decides a line on its own, because the two
+# spellings never cross: «هلليلويا» is the Arabic word, «الليلويا» is the
+# arabized Coptic one (it carries the Coptic article, not the Arabic «ال»).
+# The lists live in tools/content/lexicon.py so the psalmody and the liturgy
+# rules share one vocabulary. Both forms occur glued to punctuation
+# («آمين.هلليلويا», «هلليلويا،هلليلويا»), so tokens are cut on non-Arabic letters.
+try:
+    from lexicon import (ARABIC_HALLELUYA, ARABIZED_HALLELUYA,
+                         ARABIC_NAMES, ARABIZED_NAMES, NOT_ARABIC_AL)
+except ImportError:  # imported from the psalmody side, where tools/content is not on the path
+    import os as _os
+    import sys as _sys
+    _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'content'))
+    from lexicon import (ARABIC_HALLELUYA, ARABIZED_HALLELUYA,
+                         ARABIC_NAMES, ARABIZED_NAMES, NOT_ARABIC_AL)
+
+ARABIC_NAME_FORMS = ARABIC_NAMES
+ARABIZED_NAME_FORMS = ARABIZED_NAMES
+
+
+def _tokens(line):
+    """Arabic-letter tokens, with tashkeel and alef variants flattened."""
+    out = []
+    for raw in re.findall(r'[\u0600-\u06FF]+', re.sub(r'[،؛؟٪\u060c]', ' ', line or '')):
+        t = ''.join(c for c in raw if c not in TASHKEEL and c != '\u0640')
+        t = t.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ٱ', 'ا')
+        if t:
+            out.append(t)
+    return out
+
+
+def _norm_form(word):
+    return (word or '').replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ٱ', 'ا')
+
+
 def _coptic_chars(t):
     return sum(1 for c in t if '\u2c80' <= c <= '\u2cff' or '\u03e2' <= c <= '\u03ef')
 
@@ -131,7 +166,12 @@ def arabic_evidence(line):
     score = 0
     if any(c in TASHKEEL for c in t):
         score += 1
-    if any(w.startswith('ال') and len(w) > 4 for w in words):
+    toks = [_norm_form(x) for x in _tokens(t)]
+    if any(x in {_norm_form(w) for w in ARABIC_HALLELUYA} for x in toks):
+        score += 2
+    if any(x in {_norm_form(w) for w in ARABIC_NAME_FORMS} for x in toks):
+        score += 1
+    if any(x.startswith('ال') and len(x) > 4 and x not in ARABIZED_HALLELUYA for x in toks):
         score += 1
     score += min(2, sum(1 for w in words if w in ARABIC_WORDS))
     return score
@@ -141,6 +181,11 @@ def arabized_evidence(line):
     words = [w.strip('.,،؛:()') for w in line.split()]
     words = [w for w in words if w]
     score = sum(1 for w in words if w in ARABIZED_WORDS)
+    toks = [_norm_form(x) for x in _tokens(line)]
+    if any(x in {_norm_form(w) for w in ARABIZED_HALLELUYA} for x in toks):
+        score += 2
+    if any(x in {_norm_form(w) for w in ARABIZED_NAME_FORMS} for x in toks):
+        score += 1
     if any(c in 'چڤپگ' for c in line):
         score += 2
     return score
