@@ -23,6 +23,7 @@ import {
     Minimize,
     ChevronLeft,
     ChevronRight,
+    ChevronDown,
     Monitor,
     MonitorX,
     LogOut,
@@ -656,6 +657,12 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         return null;
     }
 
+    // What the phone's title box shows: the hour for the Agpeya, the section name in its place for everything else.
+    const sectionIndex = currentSections.findIndex(section => section.code === currentSlide.section_code);
+    const mobileTitleLabel = isAgpeyaRoute
+        ? (agpeyaHours.find(hour => hour.id === agpeyaHourId)?.label ?? 'الأجبية')
+        : `${sectionIndex >= 0 ? `${sectionIndex + 1}. ` : ''}${currentSlide.section_name || currentSlide.section_code}`;
+
     return (
         <div
             className="presentation-bg relative h-screen overflow-hidden selection:bg-primary/30 flex flex-col font-sans"
@@ -670,43 +677,43 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <PresentationHeader
                 title={currentSlide.section_name}
-                titleSlot={isMobile && isAgpeyaRoute ? (
-                    // The hour sits above the section title, in the title's own style.
-                    <span className="hos-show-title-stack">
-                        <select
-                            aria-label="ساعة الأجبية"
-                            value={agpeyaHourId}
-                            onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
-                            className="hos-title-select hos-title-select-lead"
-                        >
-                            {agpeyaHours.map((hour) => (
-                                <option key={hour.id} value={hour.id}>
-                                    {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
-                                </option>
-                            ))}
-                        </select>
-                        <span className="hos-show-title-text">{currentSlide.section_name}</span>
+                titleSlot={isMobile ? (
+                    // On a phone the section menu (or the Agpeya hour) sits between the two buttons. The visible label
+                    // wraps onto a second line instead of cutting the name short; the select under it opens the list.
+                    <span className="hos-title-select-wrap">
+                        <span className="hos-title-select-label" aria-hidden="true">{mobileTitleLabel}</span>
+                        {isAgpeyaRoute ? (
+                            <select
+                                aria-label="ساعة الأجبية"
+                                value={agpeyaHourId}
+                                onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
+                                className="hos-title-select"
+                            >
+                                {agpeyaHours.map((hour) => (
+                                    <option key={hour.id} value={hour.id}>
+                                        {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
+                                    </option>
+                                ))}
+                            </select>
+                        ) : (
+                            <select
+                                aria-label="فهرس الصلاة"
+                                value={currentSlide.section_code}
+                                onChange={event => jumpToSection(event.target.value)}
+                                className="hos-title-select"
+                            >
+                                {currentSections.map((section, index) => (
+                                    <option key={section.id} value={section.code}>
+                                        {index + 1}. {section.name_ar || section.code}
+                                    </option>
+                                ))}
+                            </select>
+                        )}
+                        <ChevronDown className="hos-title-select-caret" aria-hidden="true" />
                     </span>
-                ) : isMobile ? (
-                    <select
-                        aria-label="فهرس الصلاة"
-                        value={currentSlide.section_code}
-                        onChange={event => jumpToSection(event.target.value)}
-                        className="hos-title-select"
-                    >
-                        {currentSections.map((section, index) => {
-                            const name = section.name_ar || section.code;
-                            // A section title can be a whole sentence; the menu shows its opening.
-                            const short = name.length > 34 ? `${name.slice(0, 34)}…` : name;
-                            return (
-                                <option key={section.id} value={section.code} title={name}>
-                                    {index + 1}. {short}
-                                </option>
-                            );
-                        })}
-                    </select>
                 ) : undefined}
                 hideControls={isFullscreen}
+                inlineTitle={isMobile}
                 startControls={
                     <div className="hos-show-meta flex min-w-0 items-center gap-2 pres-toolbar px-3 py-1.5 rounded-full">
                         {isMobile && (
@@ -733,15 +740,18 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 }
                 endControls={
                     <div className="hos-show-tools flex items-center gap-1 pres-toolbar px-2 py-1.5 rounded-full">
-                        <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={() => setSearchOpen(true)}
-                            title="بحث (Ctrl+K)"
-                            className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
-                        >
-                            <Search className="h-4 w-4" />
-                        </Button>
+                        {/* On a phone the index panel already holds the search, so the header keeps no search button. */}
+                        {!isMobile && (
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={() => setSearchOpen(true)}
+                                title="بحث (Ctrl+K)"
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            >
+                                <Search className="h-4 w-4" />
+                            </Button>
+                        )}
                         {/* Preparing the display belongs to the desktop app; a phone reads, it does not present. */}
                         {!isMobile && (
                             <div

@@ -7,12 +7,14 @@ interface PresentationHeaderProps {
     startControls: ReactNode;
     endControls: ReactNode;
     hideControls?: boolean;
+    /** Phone Agpeya: the title slot sits on the controls' row, between the two buttons. */
+    inlineTitle?: boolean;
 }
 
 /** The in-flow controller heading keeps the stage below the actual header, including when the title wraps. */
-export function PresentationHeader({ title, titleSlot, startControls, endControls, hideControls }: PresentationHeaderProps) {
+export function PresentationHeader({ title, titleSlot, startControls, endControls, hideControls, inlineTitle }: PresentationHeaderProps) {
     return (
-        <header className="hos-show-header" data-hide-controls={hideControls || undefined}>
+        <header className="hos-show-header" data-hide-controls={hideControls || undefined} data-title-inline={inlineTitle || undefined}>
             <div className="hos-show-controls hos-show-start">{startControls}</div>
             <h1 className="slide-section-header hos-show-title text-center">
                 <span className="ornament" aria-hidden="true" />
