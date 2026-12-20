@@ -1171,6 +1171,16 @@
     appearance: none;
     cursor: pointer;
 }
+/* Agpeya on a phone: the hour line above the section title, both in the title's style. */
+.hos-show-title-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    gap: 0.05rem;
+}
+.hos-title-select-lead { font-size: 0.95em; font-weight: 600; }
+
 .hos-title-select:focus-visible {
     outline: 2px solid var(--ring);
     outline-offset: 2px;

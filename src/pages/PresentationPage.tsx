@@ -668,7 +668,24 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             <PresentationHeader
                 title={currentSlide.section_name}
-                titleSlot={isMobile ? (
+                titleSlot={isMobile && isAgpeyaRoute ? (
+                    // The hour sits above the section title, in the title's own style.
+                    <span className="hos-show-title-stack">
+                        <select
+                            aria-label="ساعة الأجبية"
+                            value={agpeyaHourId}
+                            onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
+                            className="hos-title-select hos-title-select-lead"
+                        >
+                            {agpeyaHours.map((hour) => (
+                                <option key={hour.id} value={hour.id}>
+                                    {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
+                                </option>
+                            ))}
+                        </select>
+                        <span className="hos-show-title-text">{currentSlide.section_name}</span>
+                    </span>
+                ) : isMobile ? (
                     <select
                         aria-label="فهرس الصلاة"
                         value={currentSlide.section_code}
@@ -690,16 +707,18 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 hideControls={isFullscreen}
                 startControls={
                     <div className="hos-show-meta flex min-w-0 items-center gap-2 pres-toolbar px-3 py-1.5 rounded-full">
-                        <Button
-                            variant="ghost"
-                            size="sm"
-                            className="h-8 gap-1.5 text-muted-foreground hover:text-foreground hover:bg-muted"
-                            onClick={() => router.visit('/')}
-                        >
-                            <LogOut className="h-4 w-4 rtl-flip" />
-                            <span className="hidden sm:inline">الخروج</span>
-                        </Button>
-                        {!isMobile && <div className="h-4 w-px shrink-0 bg-border" />}
+                        {isMobile && (
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={() => setSidebarOpen(true)}
+                                title="الفهرس والبحث"
+                                aria-label="الفهرس والبحث"
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            >
+                                <PanelRightOpen className="h-4 w-4 rtl-flip" />
+                            </Button>
+                        )}
                         {!isMobile && (copticDate ? (
                             <>
                                 <span className="text-sm font-bold text-primary truncate">{copticDate}</span>
@@ -712,18 +731,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 }
                 endControls={
                     <div className="hos-show-tools flex items-center gap-1 pres-toolbar px-2 py-1.5 rounded-full">
-                        {isMobile && (
-                            <Button
-                                variant="ghost"
-                                size="icon"
-                                onClick={() => setSidebarOpen(true)}
-                                title="الفهرس والبحث"
-                                aria-label="الفهرس والبحث"
-                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
-                            >
-                                <PanelRightOpen className="h-4 w-4" />
-                            </Button>
-                        )}
                         <Button
                             variant="ghost"
                             size="icon"
@@ -801,14 +808,25 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 <Tv className="h-4 w-4" />
                             </Button>
                         </>)}
+                        {!isMobile && (
+                            <Button
+                                variant="ghost"
+                                size="icon"
+                                onClick={toggleFullscreen}
+                                title="ملء الشاشة (F)"
+                                className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            >
+                                {isFullscreen ? <Minimize className="h-4 w-4" /> : <Maximize className="h-4 w-4" />}
+                            </Button>
+                        )}
                         <Button
                             variant="ghost"
-                            size="icon"
-                            onClick={toggleFullscreen}
-                            title="ملء الشاشة (F)"
-                            className="h-9 w-9 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            size="sm"
+                            className="h-8 gap-1.5 text-muted-foreground hover:text-foreground hover:bg-muted"
+                            onClick={() => router.visit('/')}
                         >
-                            {isFullscreen ? <Minimize className="h-4 w-4" /> : <Maximize className="h-4 w-4" />}
+                            <LogOut className="h-4 w-4 rtl-flip" />
+                            <span className="hidden sm:inline">الخروج</span>
                         </Button>
                     </div>
                 }
@@ -845,21 +863,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                                 >
                                     {PSALMODY_DAY_LABELS.map((label, index) => (
                                         <option key={label} value={index}>{label}</option>
-                                    ))}
-                                </select>
-                            </div>
-                        )}
-                        {isAgpeyaRoute && (
-                            <div className="hos-psalmody-selects">
-                                <select
-                                    aria-label="ساعة الأجبية"
-                                    value={agpeyaHourId}
-                                    onChange={(event) => router.visit(`/presentation/agpeya?hour=${event.target.value}`)}
-                                >
-                                    {agpeyaHours.map((hour) => (
-                                        <option key={hour.id} value={hour.id}>
-                                            {hour.group === 'liturgy' ? `للقداس: ${hour.label}` : hour.label}
-                                        </option>
                                     ))}
                                 </select>
                             </div>
