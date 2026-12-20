@@ -1022,7 +1022,8 @@ export class ContentManager {
               const joined = content.entries
                 .map((e: any) => `${e?.title_ar ?? ''}\n${(e?.text_ar ?? []).join('\n')}`)
                 .join('\n\n');
-              content = { content: joined };
+              // Keep the Coptic date so a search result can say which day the story belongs to.
+              content = { content: joined, coptic_month: content.coptic_month, coptic_day: content.coptic_day };
             }
             const key = [...relParts, entry.name.replace(/\.json$/, '')].join('-');
             list.push({ filename: key, content });

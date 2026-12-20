@@ -5,6 +5,8 @@ import {
 } from './configs/annual';
 import { pentecostConfig } from './configs/pentecost';
 import { qismaFor, qismaIntroFor } from './qismaOptions';
+import { seasonForDay, type SeasonDayInput } from './seasons';
+import { SEASON_ORDERS, type SeasonOrder } from './configs/seasonOrders';
 
 const WEEKEND_DAYS = ['السبت', 'الأحد'];
 
@@ -16,6 +18,20 @@ export class LiturgyConfigService {
     'jonah_fast',
     'great_lent',
   ];
+
+  /**
+   * Which season's mass applies on a day. The rule table and its evidence live
+   * in `seasons.ts`; this is the entry point the presentation path calls once it
+   * has the Coptic date and the Easter offset.
+   */
+  public seasonKeyFor(day: SeasonDayInput): string {
+    return seasonForDay(day);
+  }
+
+  /** The order taken from that season's own mass deck, when one was generated. */
+  public seasonOrder(key: string): SeasonOrder | undefined {
+    return SEASON_ORDERS[key];
+  }
 
   public getConfig(season: string, dayName: string, bishopPresent = true, dayKey?: string): LiturgyConfigFile {
     const isWeekend = WEEKEND_DAYS.includes(dayName);

@@ -696,6 +696,30 @@ export default function ContentManager(props: Partial<ManagerProps>) {
         return <FileText className="h-3.5 w-3.5" />;
     };
 
+    // The browser cannot write to the disk, so editing is switched off with a reason instead of
+    // leaving buttons that quietly do nothing.
+    const canWriteFiles = typeof window === 'undefined' || !!window.electronAPI?.content?.saveFile;
+    if (!canWriteFiles) {
+        return (
+            <div className="mx-auto max-w-xl px-6 py-16 text-center" dir="rtl">
+                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-muted">
+                    <AlertTriangle className="h-6 w-6 text-muted-foreground" />
+                </div>
+                <h1 className="text-lg font-bold text-foreground">تحرير المحتوى متاح في نسخة سطح المكتب فقط</h1>
+                <p className="mt-2 text-sm text-muted-foreground">
+                    الصفحة دي بتحفظ الملفات على القرص، والمتصفح مبيقدرش يكتب ملفات. القراءات والعرض شغالين عادي في المتصفح.
+                </p>
+                <button
+                    type="button"
+                    onClick={() => router.visit('/')}
+                    className="mt-6 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground"
+                >
+                    رجوع للرئيسية
+                </button>
+            </div>
+        );
+    }
+
     return (
         <>
             {/* Utility CSS injected in head via style tag */}

@@ -228,18 +228,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const psalmodyMonth = Number(searchParams.get('month')) || psalmodyDefaults.month;
     const psalmodyDayOfMonth = Number(searchParams.get('dom')) || psalmodyDefaults.dayOfMonth;
 
-    // ختام التسبحة: المصلي يبدأ باكر القداس (رفع بخور باكر) بنفس اليوم القبطي الذي فُتحت
-    // عليه التسبحة، لا بيوم الجهاز؛ ومن آخره زر «كمّل للقداس» يوديه القداس.
-    const psalmodyToMatins = useCallback(() => {
-        const params = new URLSearchParams();
-        params.set('kind', 'matins');
-        params.set('season', serviceDay.season || 'annual');
-        params.set('month', String(psalmodyMonth));
-        params.set('day', String(psalmodyDayOfMonth));
-        params.set('dayName', PSALMODY_DAY_LABELS[psalmodyDay]);
-        router.visit(`/presentation/incense?${params.toString()}`);
-    }, [serviceDay.season, psalmodyMonth, psalmodyDayOfMonth, psalmodyDay]);
-
     const [loadedData, setLoadedData] = useState<PresentationData | null>(null);
     const [isLoadingData, setIsLoadingData] = useState(!props.slides);
 
@@ -1033,17 +1021,6 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-primary hover:bg-primary/10 md:h-12"
                             onClick={continueToLiturgy}
                             title="كمّل للقداس من أوله"
-                        >
-                            <span>كمّل للقداس</span>
-                            <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
-                        </Button>
-                    )}
-                    {isPsalmodyRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
-                        <Button
-                            variant="ghost"
-                            className="h-10 gap-1.5 rounded-full px-3 text-sm font-bold text-primary hover:bg-primary/10 md:h-12"
-                            onClick={psalmodyToMatins}
-                            title="التسبحة انتهت — ابدأ باكر القداس"
                         >
                             <span>كمّل للقداس</span>
                             <ChevronLeft className="h-5 w-5 rtl:rotate-0" />

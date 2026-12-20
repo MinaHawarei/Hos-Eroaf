@@ -3,6 +3,7 @@ import { Search, X, Loader2, BookOpen, Library } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { SearchService } from '@/services/SearchService';
+import { usesWebSearch, webSearch } from '@/services/webSearchService';
 import { cn } from '@/lib/utils';
 
 export type SearchMode = 'local' | 'global';
@@ -90,6 +91,8 @@ export function SearchOverlay({
     const [localGrouped, setLocalGrouped] = useState<Record<string, any[]>>({});
     const [globalResults, setGlobalResults] = useState<GlobalSearchResult[]>([]);
     const [loading, setLoading] = useState(false);
+    const [indexProgress, setIndexProgress] = useState<{ loaded: number; total: number } | null>(null);
+    const [globalError, setGlobalError] = useState<string | null>(null);
     const [searchScope, setSearchScope] = useState<'all' | 'liturgy' | 'lectionary' | 'synaxarium'>('all');
 
     useEffect(() => {
@@ -181,17 +184,24 @@ export function SearchOverlay({
 
         const timeoutId = setTimeout(async () => {
             setLoading(true);
+            setGlobalError(null);
             try {
-                if (typeof window !== 'undefined' && window.electronAPI?.content?.search) {
-                    const results = await window.electronAPI.content.search(query, searchScope);
-                    setGlobalResults((results as GlobalSearchResult[]) || []);
+                if (!usesWebSearch()) {
+                    const results = await window.electronAPI!.content!.search!(query, searchScope);
+                    setGlobalResults((results as unknown as GlobalSearchResult[]) || []);
                 } else {
-                    setGlobalResults([]);
+                    // Browser: the content files ship as a prebuilt index that downloads on the
+                    // first search, so the same search service runs on the same data.
+                    const results = await webSearch(query, searchScope, 60, setIndexProgress);
+                    setGlobalResults((results as unknown as GlobalSearchResult[]) || []);
                 }
-            } catch {
+            } catch (error) {
+                console.error('Global search failed:', error);
                 setGlobalResults([]);
+                setGlobalError('تعذّر تحميل فهرس البحث. تأكد إن الاتصال بالشبكة شغال وجرّب تاني.');
             } finally {
                 setLoading(false);
+                setIndexProgress(null);
             }
         }, 350);
 
@@ -282,6 +292,24 @@ export function SearchOverlay({
                     )}
                 </div>
 
+                {mode === 'global' && indexProgress && (
+                    <div className="px-4 pb-2">
+                        <div className="flex items-center justify-between text-xs text-muted-foreground">
+                            <span>بيت حمّل فهرس البحث…</span>
+                            <span>{indexProgress.total ? `${Math.min(100, Math.round((indexProgress.loaded / indexProgress.total) * 100))}%` : `${Math.round(indexProgress.loaded / 1024)} ك.ب`}</span>
+                        </div>
+                        <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-muted">
+                            <div
+                                className="h-full rounded-full bg-primary transition-all duration-200"
+                                style={{ width: indexProgress.total ? `${Math.min(100, Math.round((indexProgress.loaded / indexProgress.total) * 100))}%` : '35%' }}
+                            />
+                        </div>
+                    </div>
+                )}
+                {mode === 'global' && globalError && (
+                    <p className="px-4 pb-2 text-xs text-destructive">{globalError}</p>
+                )}
+
                 <div className="max-h-[60vh] overflow-y-auto p-2">
                     {mode === 'local' && (
                         <>
@@ -354,7 +382,13 @@ export function SearchOverlay({
                                             />
                                         )}
                                         <span className="text-[11px] text-muted-foreground">
-                                            {row.source === 'lectionary' ? 'قطمارس' : 'قداس'} · {row.file}
+                                            {row.source === 'lectionary'
+                                                ? 'قطمارس'
+                                                : row.source === 'synaxarium'
+                                                    ? 'السنكسار'
+                                                    : row.label.startsWith('تسبحة')
+                                                        ? 'تسبحة'
+                                                        : 'قداس'} · {row.file}
                                         </span>
                                     </button>
                                 );

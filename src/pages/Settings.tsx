@@ -62,6 +62,8 @@ export default function Settings(props: Partial<Props>) {
     const [appLanguage, setAppLanguage] = useState(storedSettings.language);
     const churchData = props.initialChurchData || storedSettings.church;
     const patrons = props.patronsList && props.patronsList.length > 0 ? props.patronsList : DEFAULT_PATRONS_LIST;
+    // Writing the downloaded content needs the desktop app; the browser keeps a published copy.
+    const canSyncContent = typeof window === 'undefined' || !!window.electronAPI?.content?.saveFile;
     const lastUpdated = props.lastUpdated || storedSettings.lastContentUpdate;
     const currentReadingsVersion = props.currentReadingsVersion || storedSettings.readingsVersion;
 
@@ -512,12 +514,18 @@ export default function Settings(props: Partial<Props>) {
 
                         <button
                             onClick={checkForUpdates}
-                            disabled={checkingUpdates || updateResult === 'syncing'}
+                            disabled={!canSyncContent || checkingUpdates || updateResult === 'syncing'}
                             className="flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:opacity-90 disabled:opacity-60 active:scale-[0.98]"
                         >
                             <RefreshCw className={`h-4 w-4 ${checkingUpdates || updateResult === 'syncing' ? 'animate-spin' : ''}`} />
                             {updateResult === 'syncing' ? 'Syncing...' : checkingUpdates ? 'Checking...' : 'Check for Updates'}
                         </button>
+
+                        {!canSyncContent && (
+                            <p className="rounded-xl bg-muted/50 px-4 py-3 text-xs text-muted-foreground" dir="rtl">
+                                تحديث المحتوى بينزّل الملفات ويحفظها على القرص، وده متاح في نسخة سطح المكتب فقط. المحتوى اللي بيتعرض في المتصفح هو نسخة ثابتة من وقت النشر.
+                            </p>
+                        )}
 
                         {updateResult === 'syncing' && (
                             <div className="space-y-2 rounded-xl bg-blue-50 px-4 py-3 dark:bg-blue-950/20 animate-in fade-in slide-in-from-top-1 duration-200">

@@ -63,8 +63,8 @@ describe('psalmody composition', () => {
 
   it('composes a Kiahk weekday night from the Kiahk midnight deck', async () => {
     const sections = await compose({ rite: 'kiahk', day: 3, month: 4, dayOfMonth: 12 });
-    // 5 عشية + 35 نصف الليل + 18 الأربعاء + دفنار + 10 باكر
-    expect(sections).toHaveLength(69);
+    // 5 عشية + 64 نصف الليل + 18 الأربعاء + دفنار + 10 باكر
+    expect(sections).toHaveLength(98);
     expect(sections[5].title.startsWith('نصف الليل كيهك —')).toBe(true);
     expect(sections.some((s) => s.title === 'الدفنار — كيهك 12')).toBe(true);
   });

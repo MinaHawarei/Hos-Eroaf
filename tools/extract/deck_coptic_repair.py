@@ -195,7 +195,7 @@ def repair_slide_xml(xml, stats, unmapped):
             stats['converted_chars'] += len(text)
 
         if touched:
-            new_block = set_fonts(new_block, UNICODE_COPTIC_FONT)
+            new_block = set_fonts(new_block, FONT_NAME)
             stats['refonted_runs'] += 1
             changed = True
             return '<a:r>' + new_block + '</a:r>'
@@ -226,6 +226,9 @@ def repair_deck(src_path, out_path, stats, unmapped):
     return slides_changed
 
 
+FONT_NAME = 'Antinoou'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True, help='root folder of the extracted decks')
@@ -233,7 +236,11 @@ def main():
     ap.add_argument('--report', help='write a JSON report here')
     ap.add_argument('--dry-run', action='store_true', help='only count, write nothing')
     ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--font', default=UNICODE_COPTIC_FONT,
+                    help='Unicode Coptic font name to set on repaired runs (default: %(default)s)')
+    global FONT_NAME
     args = ap.parse_args()
+    FONT_NAME = args.font
 
     decks = []
     for dirpath, _, filenames in os.walk(args.src):
