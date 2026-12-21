@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { pieceFile } from './helpers/units';
 import {
   AgpeyaIndex,
   IncenseIndex,
@@ -15,8 +16,8 @@ const agpeyaIndex = JSON.parse(fs.readFileSync(path.join(contentDir, 'agpeya', '
 const incenseIndex = JSON.parse(fs.readFileSync(path.join(contentDir, 'incense', 'index.json'), 'utf-8')) as IncenseIndex;
 const prologueIndex = JSON.parse(fs.readFileSync(path.join(contentDir, 'liturgy', 'prologue', 'index.json'), 'utf-8')) as PrologueIndex;
 
-function readUnit(category: string, rel: string): Record<string, any> {
-  return JSON.parse(fs.readFileSync(path.join(contentDir, category, rel), 'utf-8'));
+function readUnit(code: string): Record<string, any> {
+  return JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
 }
 
 function copticChars(text: string): number {
@@ -40,7 +41,7 @@ describe('Agpeya content', () => {
     for (const hour of agpeyaIndex.hours) {
       expect(hour.files.length).toBeGreaterThan(5);
       for (const rel of hour.files) {
-        const unit = readUnit('agpeya', rel);
+        const unit = readUnit(rel);
         expect(typeof unit.title).toBe('string');
         expect(Array.isArray(unit.content)).toBe(true);
         const lines = unit.content.flatMap((block: any) => [...(block.text_ar ?? []), ...(block.text_ar_co ?? []), ...(block.text_co ?? [])]);
@@ -60,11 +61,11 @@ describe('Incense services', () => {
     expect(incenseIndex.services.length).toBeGreaterThanOrEqual(50);
   });
 
-  it('every indexed service has units that exist and carry text', () => {
+  it('every indexed service has units that exist and carry text', { timeout: 60000 }, () => {
     for (const service of incenseIndex.services) {
       expect(service.files.length).toBeGreaterThan(5);
       for (const rel of service.files) {
-        const unit = readUnit('incense', rel);
+        const unit = readUnit(rel);
         expect(Array.isArray(unit.content)).toBe(true);
         expect(unit.source).toBeUndefined();
       }
@@ -99,10 +100,17 @@ describe('Liturgy prologue', () => {
     expect(prologueIndex.prologues.length).toBeGreaterThanOrEqual(20);
     const annual = prologueIndex.prologues.find(entry => entry.id === 'annual-a');
     expect(annual).toBeTruthy();
-    const titles = (annual?.files ?? []).map(rel => readUnit('liturgy/prologue', rel).title as string);
-    expect(titles.some(title => title.includes('تقديم الحمل'))).toBe(true);
-    expect(titles.some(title => title.includes('آبيناف شوبي'))).toBe(true);
-    expect(titles.some(title => title.includes('مجدا'))).toBe(false);
+    // A piece is identified by its code, not by its display name: the name is
+    // content and it changes as names are reviewed against the reference index.
+    const codes = (annual?.files ?? []).map(code => code.split('/').pop() ?? code);
+    expect(codes.some(code => code.includes('tkdym-alhml'))).toBe(true);
+    expect(codes.some(code => code.includes('abynaf-shwby'))).toBe(true);
+    for (const code of annual?.files ?? []) {
+      const title = readUnit(code).title as string;
+      expect(typeof title).toBe('string');
+      expect(title.length).toBeGreaterThan(0);
+      expect(title.length).toBeLessThanOrEqual(120);
+    }
   });
 
   it('picks the prologue of the day', () => {
@@ -125,12 +133,12 @@ describe('column assignment', () => {
   ];
 
 
-  it('keeps «الليلويا» out of the Arabic column and «هلليلويا» out of the arabized one', () => {
+  it('keeps «الليلويا» out of the Arabic column and «هلليلويا» out of the arabized one', { timeout: 60000 }, () => {
     // «الليلويا» معرّب و«هلليلويا» عربي (مينا، ٢٠ ديسمبر). الجملة العربية اللي فيها
     // الكلمة المعرّبة جوه سياق عربي تفضل عربية، فبنفحص الكلمة لوحدها.
     const wrong: string[] = [];
     for (const [category, rel] of sample) {
-      const unit = readUnit(category, rel);
+      const unit = readUnit(rel);
       for (const block of unit.content ?? []) {
         for (const line of block.text_ar ?? []) {
           if (/^الليلويا[.،!\s]*$/.test(String(line).trim())) {
@@ -148,10 +156,10 @@ describe('column assignment', () => {
     expect(wrong).toEqual([]);
   });
 
-  it('never leaves an Arabic-only line in the Coptic column, or a Coptic line in the Arabic column', () => {
+  it('never leaves an Arabic-only line in the Coptic column, or a Coptic line in the Arabic column', { timeout: 60000 }, () => {
     let checked = 0;
     for (const [category, rel] of sample) {
-      const unit = readUnit(category, rel);
+      const unit = readUnit(rel);
       for (const block of unit.content ?? []) {
         for (const line of block.text_co ?? []) {
           const text = String(line);

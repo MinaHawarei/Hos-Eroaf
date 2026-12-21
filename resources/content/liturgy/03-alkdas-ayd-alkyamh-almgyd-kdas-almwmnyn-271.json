@@ -1,21 +1,32 @@
 {
-    "code": "03-alkdas-ayd-alkyamh-almgyd-kdas-almwmnyn-271",
-    "title": "03-alkdas-ayd-alkyamh-almgyd-kdas-almwmnyn-271",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "قداس المؤمنين",
-                "توزيع عيد القيامة",
-                "عند دخول الأب الأسقف البيعة",
-                "عودة للصلاة"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-alkdas-ayd-alkyamh-almgyd-kdas-almwmnyn-271",
+ "title": "03-alkdas-ayd-alkyamh-almgyd-kdas-almwmnyn-271",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "قداس المؤمنين",
+    "توزيع عيد القيامة",
+    "عند دخول الأب الأسقف البيعة",
+    "عودة للصلاة"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+  "slides": [
+   271,
+   271
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

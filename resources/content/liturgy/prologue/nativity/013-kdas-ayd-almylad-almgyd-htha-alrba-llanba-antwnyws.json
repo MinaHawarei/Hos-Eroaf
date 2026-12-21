@@ -1,26 +1,33 @@
 {
-    "code": "05-kdas-ayd-almylad-almgyd-htha-alrba-llanba-antwnyws-20",
-    "title": "هذا الرُبع للأنبا أنطونيوس",
-    "section_label": "عيد الميلاد",
-    "service": "nativity",
-    "order": 13,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة أبينا الصديق العظيم أنبا أنطونيوس."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس ."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ."
-            ]
-        }
-    ]
+ "code": "05-kdas-ayd-almylad-almgyd-htha-alrba-llanba-antwnyws-20",
+ "title": "هذا الرُبع للأنبا أنطونيوس",
+ "section_label": "عيد الميلاد",
+ "service": "nativity",
+ "order": 13,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+  "slides": [
+   20,
+   20
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة أبينا الصديق العظيم أنبا أنطونيوس."
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس ."
+   ]
+  }
+ ]
 }

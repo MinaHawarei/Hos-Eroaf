@@ -1,56 +1,63 @@
 {
-    "code": "03-kdas-ayd-ars-kana-alglyl-bda-kdas-alklmh-kdas-almwawzyn-18",
-    "title": "بدء قداس الكلمة (قداس الموعوظين)",
-    "section_label": "عرس قانا الجليل",
-    "service": "cana",
-    "order": 5,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": false,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية: ثم تبدأ صلوات الأجبية"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "لحن البركة"
-            ],
-            "text_ar_co": [
-                "(تين أوأوشت)"
-            ],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "شيريه ماريا"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "السلامُ لمريم الملكة"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "ثالثة و سادسة"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-ayd-ars-kana-alglyl-bda-kdas-alklmh-kdas-almwawzyn-18",
+ "title": "بدء قداس الكلمة (قداس الموعوظين)",
+ "section_label": "عرس قانا الجليل",
+ "service": "cana",
+ "order": 5,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": false,
+ "source": {
+  "deck": "10 عيد عرس قانا الجليل 13 طوبه/03 قداس عيد عرس قانا الجليل.pptx",
+  "slides": [
+   18,
+   18
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "يرتدي الكهنة و الشمامسة ملابس الخدمة (التونية) و يمكن أن تُرتَّل الألحان التالية: ثم تبدأ صلوات الأجبية"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "لحن البركة"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "(تين أوأوشت)"
+   ]
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "شيريه ماريا"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "السلامُ لمريم الملكة"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "ثالثة و سادسة"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ]
 }

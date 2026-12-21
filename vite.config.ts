@@ -27,14 +27,6 @@ function readCategoryFiles(contentDir: string, subDir: string): SearchFile[] {
         try {
           let content: any = JSON.parse(readFileSync(full, 'utf-8'));
           if (!content) continue;
-          // A liturgy unit names its text; the words live once in liturgy/texts.
-          if (typeof content.text === 'string') {
-            const pool = path.join(contentDir, 'liturgy', 'texts', `${content.text}.json`);
-            if (existsSync(pool)) {
-              const text = JSON.parse(readFileSync(pool, 'utf-8'));
-              content = { ...content, content: text.content ?? [], speaker: text.speaker ?? null };
-            }
-          }
           if (content.parts && typeof content.parts === 'object') content = { ...content.parts };
           if (Array.isArray(content.entries)) {
             const joined = content.entries

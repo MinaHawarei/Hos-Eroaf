@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { dayPsalm } from '../src/core/liturgy/incenseDayPsalm';
+import { ReadingResolverService } from '../src/core/readings/ReadingResolverService';
+import { lectionaryPath } from '../src/core/readings/lectionaryPath';
 import { LiturgyConfigService } from '../src/core/liturgy/LiturgyConfigService';
 import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '../src/core/psalmody/PsalmodyConfigService';
 import {
@@ -50,6 +53,7 @@ const ALLOWED_CATEGORIES = new Set([
 
 export class ContentManager {
   private contentDir: string;
+  private pieceFiles: Record<string, string> | null = null;
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
   private psalmodyConfigService = new PsalmodyConfigService();
@@ -128,14 +132,14 @@ export class ContentManager {
 
   public getCategoryBaseDir(category: string): string {
     if (category === 'synaxarium') {
-      return path.join(this.contentDir, 'lectionary', 'synaxarium');
+      return path.join(this.contentDir, 'synaxarium');
     }
     return path.join(this.contentDir, category);
   }
 
   public getBundledCategoryBaseDir(category: string): string {
     if (category === 'synaxarium') {
-      return path.join(this.bundledDir, 'lectionary', 'synaxarium');
+      return path.join(this.bundledDir, 'synaxarium');
     }
     return path.join(this.bundledDir, category);
   }
@@ -308,7 +312,7 @@ export class ContentManager {
     fs.copyFileSync(bundledPath, tempPath);
     fs.renameSync(tempPath, userPath);
 
-    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+    const relKey = category === 'synaxarium' ? `synaxarium/${filename}` : `${category}/${filename}`;
     const bundledHash = this.computeHash(bundledPath);
     this.manifest.files[relKey] = { bundledHash, userModified: false };
     this.saveManifest();
@@ -334,7 +338,7 @@ export class ContentManager {
           .filter((f) => f.endsWith('.json') && !f.startsWith('.'))
           .sort()
           .map((name) => {
-            const relKey = cat === 'synaxarium' ? `lectionary/synaxarium/${name}` : `${cat}/${name}`;
+            const relKey = cat === 'synaxarium' ? `synaxarium/${name}` : `${cat}/${name}`;
             return {
               name,
               userModified: this.manifest.files[relKey]?.userModified ?? false,
@@ -383,7 +387,7 @@ export class ContentManager {
     fs.writeFileSync(tempPath, jsonString, 'utf-8');
     fs.renameSync(tempPath, filePath);
 
-    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${safeName}` : `${category}/${safeName}`;
+    const relKey = category === 'synaxarium' ? `synaxarium/${safeName}` : `${category}/${safeName}`;
     this.manifest.files[relKey] = { bundledHash: '', userModified: true };
     this.saveManifest();
 
@@ -409,7 +413,7 @@ export class ContentManager {
     fs.writeFileSync(tempPath, jsonString, 'utf-8');
     fs.renameSync(tempPath, filePath);
 
-    const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+    const relKey = category === 'synaxarium' ? `synaxarium/${filename}` : `${category}/${filename}`;
     const prev = this.manifest.files[relKey] || { bundledHash: '', userModified: true };
     this.manifest.files[relKey] = { ...prev, userModified: true };
     this.saveManifest();
@@ -422,7 +426,7 @@ export class ContentManager {
     const filePath = this.resolveSecureFilePath(category, filename);
     if (fs.existsSync(filePath)) {
       fs.unlinkSync(filePath);
-      const relKey = category === 'synaxarium' ? `lectionary/synaxarium/${filename}` : `${category}/${filename}`;
+      const relKey = category === 'synaxarium' ? `synaxarium/${filename}` : `${category}/${filename}`;
       delete this.manifest.files[relKey];
       this.saveManifest();
       return true;
@@ -577,9 +581,26 @@ export class ContentManager {
    * owner specified: code, title, style and a content array.
    */
   private readLiturgyUnit(fileName: string): Record<string, unknown> | null {
-    const p = path.join(this.contentDir, 'liturgy', `${fileName}.json`);
+    const p = this.piecePath(fileName);
     if (!fs.existsSync(p)) return null;
     return JSON.parse(fs.readFileSync(p, 'utf-8'));
+  }
+
+  /** The file that holds a piece: the pieces index maps its code to its name. */
+  private piecePath(code: string): string {
+    if (!this.pieceFiles) {
+      const indexPath = path.join(this.contentDir, 'pieces', 'index.json');
+      this.pieceFiles = fs.existsSync(indexPath)
+        ? (JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as Record<string, string>)
+        : {};
+    }
+    // A reference can be a code, an order id, a config value or a psalmody path.
+    const stem = code.replace(/\.json$/, '').split('/').pop() ?? code;
+    const file = this.pieceFiles[code]
+      ?? this.pieceFiles[code.replace(/\.json$/, '')]
+      ?? this.pieceFiles[stem]
+      ?? `${code}.json`;
+    return path.join(this.contentDir, 'pieces', file);
   }
 
   public getLiturgy(data: LiturgyRequestData): Record<string, unknown> | null {
@@ -732,8 +753,23 @@ export class ContentManager {
 
     const out: Record<string, unknown> = {};
     let position = 1;
+    // The mass opens with the Agpeya hours the day calls for: الأحد ثالثة وسادسة,
+    // وكل يوم آخر ثالثة وسادسة وتاسعة. The order says so; the hours are the pieces.
+    const hours = (resolution.entry as { hours?: string }).hours;
+    if (hours) {
+      const agpeya = this.getAgpeyaIndex();
+      const hourId = data.dayName === 'الأحد' ? 'liturgy-3-6' : 'liturgy-3-6-9';
+      const hour = agpeya?.hours.find((entry) => entry.id === hourId);
+      if (hour) {
+        const sections = this.readServiceUnits('agpeya', hour.files) ?? {};
+        for (const section of Object.values(sections)) {
+          out[`0_${position}_hours`] = section;
+          position++;
+        }
+      }
+    }
     for (const rel of resolution.entry.files) {
-      const p = path.join(this.contentDir, 'liturgy', 'prologue', rel);
+      const p = this.piecePath(rel);
       if (!fs.existsSync(p)) {
         out[`0_${position}_missing`] = this.missingPlaceholder('liturgy/prologue', [rel]);
         position++;
@@ -815,12 +851,108 @@ export class ContentManager {
   }
 
   /** خدمة رفع بخور واحدة بوحداتها بترتيب العرض المصدر. */
-  public getIncense(serviceId: string): Record<string, unknown> | null {
+  public getIncense(serviceId: string, dateISO: string): Record<string, unknown> | null {
     this.ensureContentSeeded();
     const index = this.getIncenseIndex();
     const service = (index?.services ?? []).find(entry => entry.id === serviceId);
     if (!service) return null;
-    return this.readServiceUnits('incense', service.files);
+    const units = this.readServiceUnits('incense', service.files);
+    if (!units) return null;
+    // مزمور اليوم من القطمارس، قبل الإنجيل كما في الترتيب.
+    const psalm = this.incensePsalm(service, dateISO);
+    const gospel = this.incenseGospel(service, dateISO);
+    return psalm || gospel ? ContentManager.withPsalmBeforeGospel(units, psalm, gospel) : units;
+  }
+
+  /** مزمور اليوم: المناسبة -> تاريخها القبطي -> يوم القطمارس -> مزموره. */
+  /** يوم القطمارس الذي يخدم هذا التاريخ، أو null إن لم يوجد ملفه. */
+  private lectionaryDay(dateISO: string): Record<string, unknown> | null {
+    try {
+      const resolver = new ReadingResolverService();
+      const day = resolver.resolveForDate(new Date(dateISO));
+      const rel = lectionaryPath(day.lectionaryRoute);
+      if (!rel) return null;
+      const file = path.join(this.contentDir, 'lectionary', rel);
+      if (!fs.existsSync(file)) return null;
+      return JSON.parse(fs.readFileSync(file, 'utf-8')) as Record<string, unknown>;
+    } catch {
+      return null;
+    }
+  }
+
+  /** مزمور اليوم من القطمارس، بالتاريخ لا بالمناسبة. */
+  private incensePsalm(service: { kind?: string }, dateISO: string): Record<string, unknown> | null {
+    const day = this.lectionaryDay(dateISO);
+    if (!day) return null;
+    const kind = service.kind === 'vespers' ? 'vespers' : 'matins';
+    const psalm = dayPsalm(day as never, kind);
+    if (!psalm) return null;
+    return {
+      title: psalm.title_ar ?? (kind === 'vespers' ? 'مزمور عشية' : 'مزمور باكر'),
+      style: 1,
+      has_alternatives: false,
+      intonation: null,
+      conclusion: null,
+      reference: psalm.reference ?? '',
+      content: [{
+        speaker: null,
+        text_ar: psalm.text_ar ?? [],
+        text_ar_co: psalm.text_ar_co ?? [],
+        text_co: psalm.text_co ?? [],
+      }],
+    };
+  }
+
+  /** إنجيل اليوم من القطمارس: وحدة «الإنجيل» عنوانٌ فقط، والقراءة تأتي بالتاريخ. */
+  private incenseGospel(service: { kind?: string }, dateISO: string): Record<string, unknown> | null {
+    const day = this.lectionaryDay(dateISO);
+    if (!day) return null;
+    const kind = service.kind === 'vespers' ? 'vespers' : 'matins';
+    const parts = (day.parts ?? {}) as Record<string, unknown>;
+    const reading = parts[`${kind}_gospel`];
+    const entry = Array.isArray(reading) ? reading[0] as Record<string, unknown> : null;
+    if (!entry) return null;
+    return {
+      title: entry.title_ar ?? 'الإنجيل',
+      style: 1,
+      has_alternatives: false,
+      intonation: entry.intonation ?? null,
+      conclusion: entry.conclusion ?? null,
+      reference: entry.reference ?? '',
+      content: [{
+        speaker: null,
+        text_ar: entry.text_ar ?? [],
+        text_ar_co: entry.text_ar_co ?? [],
+        text_co: entry.text_co ?? [],
+      }],
+    };
+  }
+
+  private static withPsalmBeforeGospel(
+    units: Record<string, unknown>,
+    psalm: Record<string, unknown> | null,
+    gospel: Record<string, unknown> | null,
+  ): Record<string, unknown> {
+    const out: Record<string, unknown> = {};
+    let placed = false;
+    let counter = 1;
+    for (const section of Object.values(units)) {
+      const title = String((section as { title?: string }).title ?? '');
+      if (/الإنجيل|الأنجيل|الانجيل/.test(title)) {
+        if (!placed && psalm) {
+          out[`${counter}_day_psalm`] = psalm;
+          counter++;
+        }
+        placed = true;
+        out[`${counter}_${counter}`] = gospel ?? section;
+        counter++;
+        continue;
+      }
+      out[`${counter}_${counter}`] = section;
+      counter++;
+    }
+    if (!placed && psalm) out[`${counter}_day_psalm`] = psalm;
+    return out;
   }
 
   /** قراءة وحدات خدمة (أجبية أو رفع بخور) وردّها بنفس شكل getPsalmody. */
@@ -828,7 +960,7 @@ export class ContentManager {
     const combined: Record<string, unknown> = {};
     let counter = 1;
     for (const rel of files) {
-      const p = path.join(this.contentDir, category, rel);
+      const p = this.piecePath(rel);
       if (!fs.existsSync(p)) {
         combined[`${counter}_missing`] = this.missingPlaceholder(category, [rel]);
         counter++;
@@ -887,7 +1019,7 @@ export class ContentManager {
     let counter = 1;
 
     for (const entry of plan.entries) {
-      const p = path.join(this.contentDir, 'psalmody', entry.path);
+      const p = this.piecePath(entry.path);
       let fileContent: Record<string, unknown> | null = null;
       if (fs.existsSync(p)) {
         try {
@@ -902,9 +1034,13 @@ export class ContentManager {
         continue;
       }
       const code = typeof fileContent.code === 'string' ? fileContent.code : `psalmody-${counter}`;
-      const title = typeof fileContent.section_label === 'string'
-        ? fileContent.section_label
-        : typeof fileContent.title === 'string' ? fileContent.title : '';
+      // The label belongs to the slot: one text can appear under two day labels.
+      const slotLabel = entry.label_ar;
+      const title = typeof slotLabel === 'string' && slotLabel.trim()
+        ? slotLabel
+        : typeof fileContent.section_label === 'string'
+          ? fileContent.section_label
+          : typeof fileContent.title === 'string' ? fileContent.title : '';
       combinedData[`${counter}_${code}`] = {
         title,
         style: typeof fileContent.style === 'number' ? fileContent.style : 1,
@@ -1000,9 +1136,9 @@ export class ContentManager {
       query,
       type,
       {
-        getLiturgyFiles: () => [...this.readCategoryFiles('liturgy'), ...this.readCategoryFiles('psalmody')],
+        getLiturgyFiles: () => this.readCategoryFiles('pieces'),
         getLectionaryFiles: () => this.readCategoryFiles('lectionary'),
-        getSynaxariumFiles: () => this.readCategoryFiles('lectionary/synaxarium'),
+        getSynaxariumFiles: () => this.readCategoryFiles('synaxarium'),
       },
       limit
     );

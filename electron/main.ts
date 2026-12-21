@@ -169,8 +169,8 @@ app.whenReady().then(async () => {
     return contentManager.getIncenseIndex();
   });
 
-  ipcMain.handle('content:getIncense', (_event, serviceId: string) => {
-    return contentManager.getIncense(serviceId);
+  ipcMain.handle('content:getIncense', (_event, serviceId: string, dateISO: string) => {
+    return contentManager.getIncense(serviceId, dateISO);
   });
 
   ipcMain.handle('content:search', (_event, query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => {

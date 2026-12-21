@@ -1,30 +1,37 @@
 {
-    "code": "03-kdas-mn-ayd-almylad-layd-al-tkdym-alhml-19",
-    "title": "تقديم الحمل",
-    "section_label": "من عيد الميلاد إلى الختان",
-    "service": "christmas-octave",
-    "order": 6,
-    "style": 1,
-    "speaker": "الكاهن",
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": false,
-    "content": [
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (أل القربان )"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (آبيناف شوبي)"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-mn-ayd-almylad-layd-al-tkdym-alhml-19",
+ "title": "تقديم الحمل",
+ "section_label": "من عيد الميلاد إلى الختان",
+ "service": "christmas-octave",
+ "order": 6,
+ "style": 1,
+ "speaker": "الكاهن",
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": false,
+ "source": {
+  "deck": "06 من عيد الميلاد لعيد الختان/03 قداس من عيد الميلاد لعيد الختان.pptx",
+  "slides": [
+   19,
+   19
+  ]
+ },
+ "content": [
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (أل القربان )"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (آبيناف شوبي)"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ]
 }

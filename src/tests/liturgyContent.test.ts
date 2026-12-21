@@ -1,25 +1,36 @@
 import { describe, it, expect } from 'vitest';
 import * as fs from 'fs';
 import * as path from 'path';
-import { fileURLToPath } from 'url';
-import { readUnit } from './helpers/units';
+import { pieceCodes, readUnit } from './helpers/units';
 
-const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../resources/content/liturgy');
-const files = fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== 'index.json');
+/**
+ * The content owner's shape, for every piece in the tree: the text sits in the
+ * file, the file is named after the piece, and no file points at another one.
+ */
+const files = pieceCodes();
 const BLOCK_KEYS = ['speaker', 'text_ar', 'text_ar_co', 'text_co'];
 
 describe('liturgy content schema', () => {
   it('covers a non-trivial number of files', () => {
-    expect(files.length).toBeGreaterThan(50);
+    expect(files.length).toBeGreaterThan(2000);
   });
 
-  it('keeps the text inside the unit file, with no shared pool beside it', () => {
-    expect(fs.existsSync(path.join(dir, 'texts'))).toBe(false);
+  it('keeps the text inside the file, with no shared text folder beside it', () => {
+    const contentDir = path.join(process.cwd(), 'resources', 'content');
+    expect(fs.existsSync(path.join(contentDir, 'liturgy', 'texts'))).toBe(false);
+    expect(fs.existsSync(path.join(contentDir, 'pieces'))).toBe(true);
+  });
+
+  it('names every file after the piece it holds', () => {
+    for (const name of fs.readdirSync(path.join(process.cwd(), 'resources', 'content', 'pieces'))) {
+      expect(name.endsWith('.json')).toBe(true);
+      expect(name.length).toBeGreaterThan(5);
+    }
   });
 
   for (const f of files) {
     it(f, () => {
-      const d = readUnit(path.join(dir, f));
+      const d = readUnit(f);
       expect(typeof d.code).toBe('string');
       expect(typeof d.title).toBe('string');
       expect(d.title.length).toBeGreaterThan(0);

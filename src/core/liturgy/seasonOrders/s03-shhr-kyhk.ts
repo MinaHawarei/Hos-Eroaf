@@ -13,7 +13,6 @@ export const seasonOrder: SeasonOrder = {
         { id: "03-alkdas-shhr-kyhk-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4", title: "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي", type: "prayer", ready: true },
         { id: "03-alkdas-shhr-kyhk-khtam-allhn-13", title: "ختام اللحن", type: "hymn", ready: true },
         { id: "03-alkdas-shhr-kyhk-baralks-arby-llsydh-alathraa-mrym-15", title: "بارالِكس عربي للسيدة العذراء مريم", type: "prayer", ready: true },
-        { id: "03-alkdas-shhr-kyhk-bda-kdas-alklmh-kdas-almwawzyn-18", title: "بدء قداس الكلمة (قداس الموعوظين)", type: "prayer", ready: true },
         { id: "03-alkdas-shhr-kyhk-tkdym-alhml-19", title: "تقديم الحمل", type: "prayer", ready: true },
         { id: "03-alkdas-shhr-kyhk-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20", title: "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان", type: "prayer", ready: true },
         { id: "03-alkdas-shhr-kyhk-abynaf-shwby-22", title: "آبيناف شوبي", type: "prayer", ready: true },

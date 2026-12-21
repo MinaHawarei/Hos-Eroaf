@@ -1,26 +1,33 @@
 {
-    "code": "alkdas-alsnwa-abyb-msra-w-nsy-rba-llsydh-alathraa-24",
-    "title": "رُبع للسيدة العذراء",
-    "section_label": "السنوي (أبيب – النسيء)",
-    "service": "annual-c",
-    "order": 9,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة والدة الإله مريم، أم يسوع المسيح."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس."
-            ],
-            "text_co": [
-                "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ."
-            ]
-        }
-    ]
+ "code": "alkdas-alsnwa-abyb-msra-w-nsy-rba-llsydh-alathraa-24",
+ "title": "رُبع للسيدة العذراء",
+ "section_label": "السنوي (أبيب – النسيء)",
+ "service": "annual-c",
+ "order": 9,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+  "slides": [
+   24,
+   24
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة والدة الإله مريم، أم يسوع المسيح."
+   ],
+   "text_co": [
+    "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲐ ⲉⲟ̀ⲧⲟⲕⲟⲥ : Ⲙⲁⲣⲓⲁ Ⲑ̀ ⲙⲁⲩ ̀ ⲛⲒ ̅ⲏ̅ⲥ Ⲡ̅ϧ̅ⲥ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتي ثيؤطوكوس ماريا : إثماﭫ إن إيسوس بي خريستوس."
+   ]
+  }
+ ]
 }

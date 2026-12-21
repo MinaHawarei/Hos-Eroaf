@@ -1,38 +1,45 @@
 {
-    "code": "03-kdas-ahd-alrfaa-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20",
-    "title": "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان",
-    "section_label": "أحد الرفاع",
-    "service": "prep-week",
-    "order": 7,
-    "style": 1,
-    "speaker": "الكاهن",
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [],
-            "text_ar_co": [
-                "الليلويا"
-            ],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "هلليلويا"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": null,
-            "text_ar": [],
-            "text_ar_co": [],
-            "text_co": [
-                "Ⲁ ⲗⲗⲍⲗⲟⲩⲓ̀ⲁ"
-            ]
-        }
-    ]
+ "code": "03-kdas-ahd-alrfaa-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20",
+ "title": "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان",
+ "section_label": "أحد الرفاع",
+ "service": "prep-week",
+ "order": 7,
+ "style": 1,
+ "speaker": "الكاهن",
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": true,
+ "source": {
+  "deck": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/03 قداس أحد الرفاع.pptx",
+  "slides": [
+   20,
+   21
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [],
+   "text_co": [],
+   "text_ar_co": [
+    "الليلويا"
+   ]
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "هلليلويا"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": null,
+   "text_ar": [],
+   "text_co": [
+    "Ⲁ ⲗⲗⲍⲗⲟⲩⲓ̀ⲁ"
+   ],
+   "text_ar_co": []
+  }
+ ]
 }

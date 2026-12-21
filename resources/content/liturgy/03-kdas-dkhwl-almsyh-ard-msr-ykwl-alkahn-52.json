@@ -1,30 +1,41 @@
 {
-    "code": "03-kdas-dkhwl-almsyh-ard-msr-ykwl-alkahn-52",
-    "title": "03-kdas-dkhwl-almsyh-ard-msr-ykwl-alkahn-52",
-    "style": 1,
-    "speaker": "الشعب",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "يقول الكاهن",
-                "صــــــل",
-                "يقول الشماس",
-                "للصلاة قفوا",
-                "ويرشم الكاهن الشعب غربا قائلا",
-                "السلام للكل",
-                "يجاوبه الشعب قائلين",
-                "ولروحِك (أيضاً)"
-            ],
-            "text_ar_co": [
-                "إشليل",
-                "إبي بروس إڤشي إسطاثيتى",
-                "إيريني باسي",
-                "كيطو إبنيڤما تي سو"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-dkhwl-almsyh-ard-msr-ykwl-alkahn-52",
+ "title": "03-kdas-dkhwl-almsyh-ard-msr-ykwl-alkahn-52",
+ "style": 1,
+ "speaker": "الشعب",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "يقول الكاهن",
+    "صــــــل",
+    "يقول الشماس",
+    "للصلاة قفوا",
+    "ويرشم الكاهن الشعب غربا قائلا",
+    "السلام للكل",
+    "يجاوبه الشعب قائلين",
+    "ولروحِك (أيضاً)"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "إشليل",
+    "إبي بروس إڤشي إسطاثيتى",
+    "إيريني باسي",
+    "كيطو إبنيڤما تي سو"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+  "slides": [
+   52,
+   52
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

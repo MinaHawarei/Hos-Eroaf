@@ -1,26 +1,37 @@
 {
-    "code": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31",
-    "title": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31",
-    "style": 1,
-    "speaker": "الشعب",
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "content": [
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "بركة رئيسي الملائكة المقدسين، ميخائيل وغبريال.",
-                "ختام اللحن (إڤ إيه إي إهري)",
-                "رُبع لرئيسى الملائكة",
-                "ثم يرتل الشعب من الأرباع الآتية",
-                "ما يلائم شفيع البِيَعَة و قديسي اليوم"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه ني آرشي آنجيلوس إثوؤاب : ميخائيل نيم غابرييل."
-            ],
-            "text_co": [
-                "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲁⲣ,ⲏⲁⲅⲅⲉⲗⲟⲥ ̅ⲉ̅;̅ⲩ: Ⲙⲓ,ⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ."
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31",
+ "title": "03-kdas-ayd-alsawd-thm-yrtl-alshab-mn-alarbaa-alatyh-ma-yla-31",
+ "style": 1,
+ "speaker": "الشعب",
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "content": [
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "بركة رئيسي الملائكة المقدسين، ميخائيل وغبريال.",
+    "ختام اللحن (إڤ إيه إي إهري)",
+    "رُبع لرئيسى الملائكة",
+    "ثم يرتل الشعب من الأرباع الآتية",
+    "ما يلائم شفيع البِيَعَة و قديسي اليوم"
+   ],
+   "text_co": [
+    "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲁⲣ,ⲏⲁⲅⲅⲉⲗⲟⲥ ̅ⲉ̅;̅ⲩ: Ⲙⲓ,ⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه ني آرشي آنجيلوس إثوؤاب : ميخائيل نيم غابرييل."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+  "slides": [
+   31,
+   31
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

@@ -1,27 +1,38 @@
 {
-    "code": "04-alkdas-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-225",
-    "title": "04-alkdas-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-225",
-    "style": 1,
-    "speaker": "الشعب",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "القدس المُحيى المساوى لك.",
-                "الآن و كل أوانٍ ...",
-                "هلليلويا",
-                "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية",
-                "يقول الشعب مرد المزمور",
-                "مزمور العيد قبطياً"
-            ],
-            "text_ar_co": [
-                "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ...",
-                "الليلويا",
-                "ماروتشاسف)"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "04-alkdas-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-225",
+ "title": "04-alkdas-ayd-alrsl-alkds-almhya-almsawa-lk-alan-w-kl-awan-225",
+ "style": 1,
+ "speaker": "الشعب",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "القدس المُحيى المساوى لك.",
+    "الآن و كل أوانٍ ...",
+    "هلليلويا",
+    "ثم يُطرح ( يُرتل ) مزمور القداس باللحن باللغة القبطية",
+    "يقول الشعب مرد المزمور",
+    "مزمور العيد قبطياً"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ...",
+    "الليلويا",
+    "ماروتشاسف)"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "21 عيد الرسل/04 القداس عيد الرسل .pptx",
+  "slides": [
+   225,
+   225
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

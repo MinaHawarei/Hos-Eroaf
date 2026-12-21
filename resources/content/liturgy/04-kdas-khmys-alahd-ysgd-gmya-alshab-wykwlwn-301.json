@@ -1,58 +1,67 @@
 {
-    "code": "04-kdas-khmys-alahd-ysgd-gmya-alshab-wykwlwn-301",
-    "title": "يسجد جميع الشعب ويقولون",
-    "style": 1,
-    "speaker": "الشماس",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "اووه بأى أويك مين إنتيف آيف إنسوما إفؤواب إنتاف."
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "وهذا الخبز يجعله جسداً مقدساً له"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "تينهوس إيروك تين إزمو إيروك تين شمشي إمموك تين أوأوشت إمموك ."
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "نسبحك نباركك نخدمك يارب ونسجد لك"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشماس",
-            "text_ar": [],
-            "text_ar_co": [
-                "إبروس خومين آمين"
-            ],
-            "text_co": []
-        },
-        {
-            "speaker": "الشماس",
-            "text_ar": [],
-            "text_ar_co": [
-                "ننصت آمين"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "04-kdas-khmys-alahd-ysgd-gmya-alshab-wykwlwn-301",
+ "title": "يسجد جميع الشعب ويقولون",
+ "style": 1,
+ "speaker": "الشماس",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "اووه بأى أويك مين إنتيف آيف إنسوما إفؤواب إنتاف."
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "وهذا الخبز يجعله جسداً مقدساً له"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "تينهوس إيروك تين إزمو إيروك تين شمشي إمموك تين أوأوشت إمموك ."
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "نسبحك نباركك نخدمك يارب ونسجد لك"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشماس",
+   "text_ar": [],
+   "text_co": [],
+   "text_ar_co": [
+    "إبروس خومين آمين"
+   ]
+  },
+  {
+   "speaker": "الشماس",
+   "text_ar": [],
+   "text_co": [],
+   "text_ar_co": [
+    "ننصت آمين"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+  "slides": [
+   301,
+   301
+  ],
+  "kind": "prayer"
+ }
 }

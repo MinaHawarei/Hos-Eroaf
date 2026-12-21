@@ -15,6 +15,7 @@ function makeContentDir() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hos-psalmody-'));
   tempDirs.push(dir);
   fs.cpSync(psalmodySource, path.join(dir, 'psalmody'), { recursive: true });
+  fs.cpSync(path.join(repoRoot, 'resources/content/pieces'), path.join(dir, 'pieces'), { recursive: true });
   fs.mkdirSync(path.join(dir, 'empty'), { recursive: true });
   return dir;
 }

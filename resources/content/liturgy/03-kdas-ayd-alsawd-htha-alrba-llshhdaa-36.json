@@ -1,25 +1,36 @@
 {
-    "code": "03-kdas-ayd-alsawd-htha-alrba-llshhdaa-36",
-    "title": "03-kdas-ayd-alsawd-htha-alrba-llshhdaa-36",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة الشهداء المجاهدين، كل واحد وواحد باسمه.",
-                "هذا الرُبع للشهداء",
-                "ختام اللحن (إڤ إيه إي إهري)"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطابيفران."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
-                "ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ:  ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ."
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-alsawd-htha-alrba-llshhdaa-36",
+ "title": "03-kdas-ayd-alsawd-htha-alrba-llshhdaa-36",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة الشهداء المجاهدين، كل واحد وواحد باسمه.",
+    "هذا الرُبع للشهداء",
+    "ختام اللحن (إڤ إيه إي إهري)"
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
+    "ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ:  ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطابيفران."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+  "slides": [
+   36,
+   36
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

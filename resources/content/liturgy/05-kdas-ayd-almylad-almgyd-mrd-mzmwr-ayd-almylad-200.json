@@ -1,22 +1,33 @@
 {
-    "code": "05-kdas-ayd-almylad-almgyd-mrd-mzmwr-ayd-almylad-200",
-    "title": "05-kdas-ayd-almylad-almgyd-mrd-mzmwr-ayd-almylad-200",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "هلليلويا، هلليلويا، يسوع المسيح ابن الله ولد من العذراء، في بيت لحم اليهودية كالأصوات النبوية، هلليلويا، هلليلويا."
-            ],
-            "text_ar_co": [
-                "الليلويا الليلويا: إيسوس بي إخرستوس إبشيري إم إفنوتي أسماسف إنجي تي بارثينوس: خين فيثليئيم إنتي تي يوذيئا كاتا ني إزمي إم إبروفيتيكون: الليلويا الليلويا."
-            ],
-            "text_co": [
-                "̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ̀ⲡϣⲏⲣⲓ ⲙ̀Ⲫ) ⲁⲥⲙⲁⲥϥ ̀ⲛϫⲉ )ⲡⲁⲣ;ⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏ;ⲗⲉⲉⲙ ̀ⲛⲧⲉ )Ⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ. ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ"
-            ]
-        }
-    ]
+ "code": "05-kdas-ayd-almylad-almgyd-mrd-mzmwr-ayd-almylad-200",
+ "title": "05-kdas-ayd-almylad-almgyd-mrd-mzmwr-ayd-almylad-200",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "هلليلويا، هلليلويا، يسوع المسيح ابن الله ولد من العذراء، في بيت لحم اليهودية كالأصوات النبوية، هلليلويا، هلليلويا."
+   ],
+   "text_co": [
+    "̅ⲁ̅ⲗ ̅ⲁ̅ⲗ: Ⲓ̅ⲏ̅ⲥ Ⲡ̅,̅ⲥ ̀ⲡϣⲏⲣⲓ ⲙ̀Ⲫ) ⲁⲥⲙⲁⲥϥ ̀ⲛϫⲉ )ⲡⲁⲣ;ⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏ;ⲗⲉⲉⲙ ̀ⲛⲧⲉ )Ⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ̀ⲙⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ. ̅ⲁ̅ⲗ ̅ⲁ̅ⲗ"
+   ],
+   "text_ar_co": [
+    "الليلويا الليلويا: إيسوس بي إخرستوس إبشيري إم إفنوتي أسماسف إنجي تي بارثينوس: خين فيثليئيم إنتي تي يوذيئا كاتا ني إزمي إم إبروفيتيكون: الليلويا الليلويا."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+  "slides": [
+   200,
+   200
+  ],
+  "kind": "reading",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

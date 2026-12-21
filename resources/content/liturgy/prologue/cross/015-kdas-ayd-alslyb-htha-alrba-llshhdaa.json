@@ -1,26 +1,33 @@
 {
-    "code": "03-kdas-ayd-alslyb-htha-alrba-llshhdaa-30",
-    "title": "هذا الرُبع للشهداء",
-    "section_label": "عيد الصليب",
-    "service": "cross",
-    "order": 15,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة الشهداء المجاهدين، كل واحد وواحد باسمه ."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطا بيفران."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁ̀ⲑⲗⲟⲫⲟⲣⲟⲥ ̀ ⲙⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ ."
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-alslyb-htha-alrba-llshhdaa-30",
+ "title": "هذا الرُبع للشهداء",
+ "section_label": "عيد الصليب",
+ "service": "cross",
+ "order": 15,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+  "slides": [
+   30,
+   30
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة الشهداء المجاهدين، كل واحد وواحد باسمه ."
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲛⲓⲁ̀ⲑⲗⲟⲫⲟⲣⲟⲥ ̀ ⲙⲙⲁⲣⲧⲩⲣⲟⲥ : ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطا بيفران."
+   ]
+  }
+ ]
 }

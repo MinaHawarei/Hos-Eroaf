@@ -1,25 +1,36 @@
 {
-    "code": "03-kdas-ayd-ars-kana-alglyl-yrd-alshab-211",
-    "title": "03-kdas-ayd-ars-kana-alglyl-yrd-alshab-211",
-    "style": 1,
-    "speaker": "الشعب",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "ثم يقول القارئ:",
-                "يرد الشعب",
-                "المجد لكَ يا رب",
-                "قِفُوا بخوفِ الله و انصِتُوا  لسماعِ الإنجيلِ المقدَّس. فصلٌ من بشارةِ الانجيلِ لِمُعلِّمِنا ( ... ) البشير، التلميذ الطاهر بركاته",
-                "على جميعنا",
-                "مقدمة الإنجيل فى حضور الأسقف"
-            ],
-            "text_ar_co": [
-                "ذوكصاسي كيريه"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-ayd-ars-kana-alglyl-yrd-alshab-211",
+ "title": "03-kdas-ayd-ars-kana-alglyl-yrd-alshab-211",
+ "style": 1,
+ "speaker": "الشعب",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "ثم يقول القارئ:",
+    "يرد الشعب",
+    "المجد لكَ يا رب",
+    "قِفُوا بخوفِ الله و انصِتُوا  لسماعِ الإنجيلِ المقدَّس. فصلٌ من بشارةِ الانجيلِ لِمُعلِّمِنا ( ... ) البشير، التلميذ الطاهر بركاته",
+    "على جميعنا",
+    "مقدمة الإنجيل فى حضور الأسقف"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "ذوكصاسي كيريه"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "10 عيد عرس قانا الجليل 13 طوبه/03 قداس عيد عرس قانا الجليل.pptx",
+  "slides": [
+   211,
+   211
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

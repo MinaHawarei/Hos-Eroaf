@@ -1,27 +1,34 @@
 {
-    "code": "03-kdas-mn-ayd-almylad-layd-al-htha-alrba-llab-albtryrk-39",
-    "title": "هذا الرُبع للأب البطريرك",
-    "section_label": "من عيد الميلاد إلى الختان",
-    "service": "christmas-octave",
-    "order": 19,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
-                "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
-            ]
-        }
-    ]
+ "code": "03-kdas-mn-ayd-almylad-layd-al-htha-alrba-llab-albtryrk-39",
+ "title": "هذا الرُبع للأب البطريرك",
+ "section_label": "من عيد الميلاد إلى الختان",
+ "service": "christmas-octave",
+ "order": 19,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "06 من عيد الميلاد لعيد الختان/03 قداس من عيد الميلاد لعيد الختان.pptx",
+  "slides": [
+   39,
+   39
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
+    "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
+   ]
+  }
+ ]
 }

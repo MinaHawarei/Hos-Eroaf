@@ -1,21 +1,32 @@
 {
-    "code": "03-alkdas-ayd-alkyamh-almgyd-ykwl-alshmas-42",
-    "title": "03-alkdas-ayd-alkyamh-almgyd-ykwl-alshmas-42",
-    "style": 1,
-    "speaker": "الشماس",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الشماس",
-            "text_ar": [
-                "يقول الشماس:",
-                "صلوا من أجل هذه القرابين المُقَدَّسة الكريمة وتقدماتنا والذين قدموها(يا رب ارحَمْ)"
-            ],
-            "text_ar_co": [
-                "بروس إڤكصاستيه إيبيرتون آجيون تيميون ذورون طوطون كيه ثي سيئون إيمون كيه بروس فيه روندون (كيريه ليسون)"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "03-alkdas-ayd-alkyamh-almgyd-ykwl-alshmas-42",
+ "title": "03-alkdas-ayd-alkyamh-almgyd-ykwl-alshmas-42",
+ "style": 1,
+ "speaker": "الشماس",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الشماس",
+   "text_ar": [
+    "يقول الشماس:",
+    "صلوا من أجل هذه القرابين المُقَدَّسة الكريمة وتقدماتنا والذين قدموها(يا رب ارحَمْ)"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "بروس إڤكصاستيه إيبيرتون آجيون تيميون ذورون طوطون كيه ثي سيئون إيمون كيه بروس فيه روندون (كيريه ليسون)"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+  "slides": [
+   42,
+   42
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

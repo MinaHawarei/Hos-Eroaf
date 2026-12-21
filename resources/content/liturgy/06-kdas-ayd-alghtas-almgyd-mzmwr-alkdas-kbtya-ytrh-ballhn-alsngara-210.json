@@ -1,26 +1,37 @@
 {
-    "code": "06-kdas-ayd-alghtas-almgyd-mzmwr-alkdas-kbtya-ytrh-ballhn-alsngara-210",
-    "title": "06-kdas-ayd-alghtas-almgyd-mzmwr-alkdas-kbtya-ytrh-ballhn-alsngara-210",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "مزمــور لداود",
-                "هلليلويا (3)",
-                "اللحن السنجاري : هو لحن فرايحي ، يسمي كذلك نسبة إلى مدينة \" سنجار \" المصرية التى تم تأليف اللحن فيها"
-            ],
-            "text_ar_co": [
-                "إبصالموس تو داڤيد",
-                "الليلويا (3)"
-            ],
-            "text_co": [
-                "Ⲍⲁⲗⲙⲟϣ ⲧⲟ Ⲇⲁⲩⲓⲇ",
-                "Ⲁⲗⲗⲍⲗⲟⲩⲓ̀ⲁ  (ⲅ/)"
-            ]
-        }
-    ]
+  "code": "06-kdas-ayd-alghtas-almgyd-mzmwr-alkdas-kbtya-ytrh-ballhn-alsngara-210",
+  "title": "06-kdas-ayd-alghtas-almgyd-mzmwr-alkdas-kbtya-ytrh-ballhn-alsngara-210",
+  "style": 1,
+  "speaker": null,
+  "intonation": null,
+  "conclusion": null,
+  "content": [
+    {
+      "speaker": null,
+      "text_ar": [
+        "مزمــور لداود",
+        "هلليلويا (3)",
+        "اللحن السنجاري : هو لحن فرايحي ، يسمي كذلك نسبة إلى مدينة \" سنجار \" المصرية التى تم تأليف اللحن فيها"
+      ],
+      "text_co": [
+        "Ⲍⲁⲗⲙⲟϣ ⲧⲟ Ⲇⲁⲩⲓⲇ",
+        "Ⲁⲗⲗⲍⲗⲟⲩⲓ̀ⲁ  (ⲅ/)"
+      ],
+      "text_ar_co": [
+        "إبصالموس تو داڤيد",
+        "الليلويا (3)"
+      ]
+    }
+  ],
+  "source": {
+    "repo": "MinaHawarei/Hos-Eroaf",
+    "path": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+    "slides": [
+      210,
+      210
+    ],
+    "kind": "reading",
+    "recovered": "row-v2-source",
+    "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+  }
 }

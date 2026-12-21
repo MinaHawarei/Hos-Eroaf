@@ -1,24 +1,35 @@
 {
-    "code": "03-kdas-ayd-alsawd-thm-alkhtam-40",
-    "title": "03-kdas-ayd-alsawd-thm-alkhtam-40",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "ثم الختام",
-                "تحل على هذا الشعب كله ، معافين من الرب ،أمين يكون.",
-                "ربع الأب البطريرك"
-            ],
-            "text_ar_co": [
-                "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي."
-            ],
-            "text_co": [
-                "Ⲉⲩⲓ̀ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ: ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ⲟⲥ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ."
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-alsawd-thm-alkhtam-40",
+ "title": "03-kdas-ayd-alsawd-thm-alkhtam-40",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "ثم الختام",
+    "تحل على هذا الشعب كله ، معافين من الرب ،أمين يكون.",
+    "ربع الأب البطريرك"
+   ],
+   "text_co": [
+    "Ⲉⲩⲓ̀ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ: ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ⲟⲥ: ϫⲉ ⲁ̀ⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ."
+   ],
+   "text_ar_co": [
+    "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+  "slides": [
+   40,
+   40
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

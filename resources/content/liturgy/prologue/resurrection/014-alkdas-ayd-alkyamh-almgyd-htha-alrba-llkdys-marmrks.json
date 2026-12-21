@@ -1,26 +1,33 @@
 {
-    "code": "03-alkdas-ayd-alkyamh-almgyd-htha-alrba-llkdys-marmrks-33",
-    "title": "هذا الرُبع للقديس مارمرقس",
-    "section_label": "عيد القيامة",
-    "service": "resurrection",
-    "order": 14,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة ناظر الإله الإنجيلي، مرقس الرسول."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بي ثيؤريموس : إن إڤ أنجيليستيس: ماركوس بي آبوسطولوس."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ̀ ⲛⲉ̀ⲩⲁ̀ⲅⲅⲉⲗⲓⲥⲧⲏⲥ : Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ."
-            ]
-        }
-    ]
+ "code": "03-alkdas-ayd-alkyamh-almgyd-htha-alrba-llkdys-marmrks-33",
+ "title": "هذا الرُبع للقديس مارمرقس",
+ "section_label": "عيد القيامة",
+ "service": "resurrection",
+ "order": 14,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+  "slides": [
+   33,
+   33
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة ناظر الإله الإنجيلي، مرقس الرسول."
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ̀ ⲛⲉ̀ⲩⲁ̀ⲅⲅⲉⲗⲓⲥⲧⲏⲥ : Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بي ثيؤريموس : إن إڤ أنجيليستيس: ماركوس بي آبوسطولوس."
+   ]
+  }
+ ]
 }

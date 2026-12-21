@@ -11,7 +11,7 @@ export const seasonOrder: SeasonOrder = {
       units: [
         { id: "03-kdas-alahad-w-gmah-khtam-al-w-ykwlwn-ma-ynasb-kdys-alywm-thm-alrba-a-97", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-thm-tkhtm-alhytynyat-100", title: "", type: "", ready: true },
-        { id: "03-kdas-alahad-w-gmah-khtam-al-mkdmh-albwls-kbtya-101", title: "", type: "", ready: true },
+        { id: "03-kdas-alahad-w-gmah-khtam-al-mkdmh-albwls-kbtya-101", title: "", type: "", ready: false },
         { id: "03-kdas-alahad-w-gmah-khtam-al-thm-khtam-albwls-kbtya-103", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-alalhan-alta-trtl-fa-hdwr-alaskfbad-kraa-104", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-lhn-by-ahmwt-ghar-alsghyr-yrtl-fa-hdwr-a-105", title: "", type: "", ready: true },
@@ -23,7 +23,7 @@ export const seasonOrder: SeasonOrder = {
         { id: "03-kdas-alahad-w-gmah-khtam-al-thm-ykra-ahd-alshmamsh-altfsyr-ballghh-a-140", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-141", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-yrd-alshab-bkhtam-allhn-kalaty-143", title: "", type: "", ready: true },
-        { id: "03-kdas-alahad-w-gmah-khtam-al-bwls-kathwlykwn-abrksyssksar-146", title: "", type: "", ready: true },
+        { id: "03-kdas-alahad-w-gmah-khtam-al-bwls-kathwlykwn-abrksyssksar-146", title: "", type: "", ready: false },
         { id: "03-kdas-alahad-w-gmah-khtam-al-alsnksar-147", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-lhn-myghalw-148", title: "", type: "", ready: true },
         { id: "03-kdas-alahad-w-gmah-khtam-al-almhyr-149", title: "", type: "", ready: true },

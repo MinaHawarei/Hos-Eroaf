@@ -1,24 +1,35 @@
 {
-    "code": "06-kdas-ayd-alghtas-almgyd-alkds-almhya-almsawa-lk-alan-w-kl-awan-208",
-    "title": "06-kdas-ayd-alghtas-almgyd-alkds-almhya-almsawa-lk-alan-w-kl-awan-208",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "القدس المُحيى المساوى لك.",
-                "الآن و كل أوانٍ ...",
-                "ثم يُطرح ( يُرتل ) مزمور القداس باللحن السنجارى باللغة القبطية",
-                "المزمور قبطياً باللحن السنجارى"
-            ],
-            "text_ar_co": [
-                "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ...",
-                "ماروتشاسف)"
-            ],
-            "text_co": []
-        }
-    ]
+ "code": "06-kdas-ayd-alghtas-almgyd-alkds-almhya-almsawa-lk-alan-w-kl-awan-208",
+ "title": "06-kdas-ayd-alghtas-almgyd-alkds-almhya-almsawa-lk-alan-w-kl-awan-208",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "القدس المُحيى المساوى لك.",
+    "الآن و كل أوانٍ ...",
+    "ثم يُطرح ( يُرتل ) مزمور القداس باللحن السنجارى باللغة القبطية",
+    "المزمور قبطياً باللحن السنجارى"
+   ],
+   "text_co": [],
+   "text_ar_co": [
+    "إبنيڤما إثؤواب إنريف طانخو أووه إن أوموسيوس نيماك.تينو نيم إنسيو ...",
+    "ماروتشاسف)"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "09 عيد الغطاس/06 قداس عيد الغطاس المجيد.pptx",
+  "slides": [
+   208,
+   208
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

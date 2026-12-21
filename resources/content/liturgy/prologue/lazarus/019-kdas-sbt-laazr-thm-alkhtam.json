@@ -1,34 +1,41 @@
 {
-    "code": "03-kdas-sbt-laazr-thm-alkhtam-34",
-    "title": "ثم الختام",
-    "section_label": "سبت لعازر",
-    "service": "lazarus",
-    "order": 19,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "تحل على هذا الشعب كله ، معافين من الرب ، أمين يكون."
-            ],
-            "text_ar_co": [
-                "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي."
-            ],
-            "text_co": [
-                "Ⲉⲩⲓ̀ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ : ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ ⲟⲥ : ϫⲉ ̀ ⲁⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ ."
-            ]
-        },
-        {
-            "speaker": null,
-            "text_ar": [
-                "ربع الأب البطريرك"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-sbt-laazr-thm-alkhtam-34",
+ "title": "ثم الختام",
+ "section_label": "سبت لعازر",
+ "service": "lazarus",
+ "order": 19,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": true,
+ "source": {
+  "deck": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+  "slides": [
+   34,
+   34
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "تحل على هذا الشعب كله ، معافين من الرب ، أمين يكون."
+   ],
+   "text_co": [
+    "Ⲉⲩⲓ̀ ̀ ⲉϩ̀ⲣⲏⲓ ̀ ⲉϫⲉⲛ ⲡⲁⲓⲗⲁⲟⲥ ⲧⲏⲣϥ : ⲉⲩⲟⲩϫⲁⲓ ϧⲉⲛ Ⲡ̅ ⲟⲥ : ϫⲉ ̀ ⲁⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ ."
+   ],
+   "text_ar_co": [
+    "إڤ إيه إي إيه إهري إيچين باى لاؤس تيرف: إڤ أوجاى خين إبتشويس: چيه آمين إس إيه شوبي."
+   ]
+  },
+  {
+   "speaker": null,
+   "text_ar": [
+    "ربع الأب البطريرك"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ]
 }

@@ -1,26 +1,33 @@
 {
-    "code": "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llanba-antwnyws-31",
-    "title": "هذا الرُبع للأنبا أنطونيوس",
-    "section_label": "السنوي (طوبة – أمشير)",
-    "service": "annual-b",
-    "order": 16,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة أبينا الصديق العظيم أنبا أنطونيوس."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس ."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ."
-            ]
-        }
-    ]
+ "code": "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llanba-antwnyws-31",
+ "title": "هذا الرُبع للأنبا أنطونيوس",
+ "section_label": "السنوي (طوبة – أمشير)",
+ "service": "annual-b",
+ "order": 16,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "00 القداس السنوى/شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+  "slides": [
+   31,
+   31
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة أبينا الصديق العظيم أنبا أنطونيوس."
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̀ ⲛⲇⲓⲕⲉⲟⲥ : ⲡⲓⲛⲓϣ ϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بينيوت إن ذيكيئوس : بي نيشتي أ ڤا أنطونيوس ."
+   ]
+  }
+ ]
 }

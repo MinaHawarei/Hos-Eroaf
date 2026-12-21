@@ -11,7 +11,8 @@ import { SEASON_KEYS, loadSeasonOrder, seasonOrderLoader } from '../core/liturgy
  * order — nothing added, nothing dropped, nothing reordered.
  */
 describe('one config file per season', () => {
-  const contentDir = path.join(process.cwd(), 'resources', 'content', 'liturgy');
+  const piecesDir = path.join(process.cwd(), 'resources', 'content', 'pieces');
+  const pieceIndex = JSON.parse(fs.readFileSync(path.join(piecesDir, 'index.json'), 'utf-8')) as Record<string, string>;
 
   it('has a file for every season in the recorded table', () => {
     expect([...SEASON_KEYS].sort()).toEqual(Object.keys(golden).sort());
@@ -40,7 +41,8 @@ describe('one config file per season', () => {
       const season = await loadSeasonOrder(key);
       for (const order of season!.orders) {
         for (const unit of order.units) {
-          const ships = fs.existsSync(path.join(contentDir, `${unit.id}.json`));
+          const file = pieceIndex[unit.id];
+          const ships = Boolean(file) && fs.existsSync(path.join(piecesDir, file));
           expect(unit.ready, `${key} ${unit.id}`).toBe(ships);
         }
       }

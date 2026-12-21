@@ -1,30 +1,37 @@
 {
-    "code": "03-alkdas-alsnwa-twbh-w-amshyr-tkdym-alhml-19",
-    "title": "تقديم الحمل",
-    "section_label": "السنوي (طوبة – أمشير)",
-    "service": "annual-b",
-    "order": 6,
-    "style": 1,
-    "speaker": "الكاهن",
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": false,
-    "content": [
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (أل القربان )"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (آبيناف شوبي)"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-alkdas-alsnwa-twbh-w-amshyr-tkdym-alhml-19",
+ "title": "تقديم الحمل",
+ "section_label": "السنوي (طوبة – أمشير)",
+ "service": "annual-b",
+ "order": 6,
+ "style": 1,
+ "speaker": "الكاهن",
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": false,
+ "source": {
+  "deck": "00 القداس السنوى/شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+  "slides": [
+   19,
+   19
+  ]
+ },
+ "content": [
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (أل القربان )"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (آبيناف شوبي)"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ]
 }

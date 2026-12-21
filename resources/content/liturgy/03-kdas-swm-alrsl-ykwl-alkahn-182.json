@@ -1,50 +1,59 @@
 {
-    "code": "03-kdas-swm-alrsl-ykwl-alkahn-182",
-    "title": "يقول الكاهن",
-    "style": 1,
-    "speaker": "الشعب",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "بين تشويس أ ووه بيننوت ي أ ووه بين سوتير أ ووه بين أ ورو تيرين إيسوس بخرستوس إ بشير ي إ م إ فنوت ي إ تؤنخ ب ي ا وؤوناف شا إينيه"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "ربنا و إلهنا و مخلصنا و ملكنا كلنا يسوع المسيح ابن الل ـ ه الحى له المجد إلى الأبد"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشعب",
-            "text_ar": [],
-            "text_ar_co": [
-                "ذوكصاسي كيريى"
-            ],
-            "text_co": []
-        },
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "المجد لك يا رب"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشعب",
-            "text_ar": [
-                "ثم يُقرأ الإنجيل باللغة القبطية و بعدها"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-swm-alrsl-ykwl-alkahn-182",
+ "title": "يقول الكاهن",
+ "style": 1,
+ "speaker": "الشعب",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "بين تشويس أ ووه بيننوت ي أ ووه بين سوتير أ ووه بين أ ورو تيرين إيسوس بخرستوس إ بشير ي إ م إ فنوت ي إ تؤنخ ب ي ا وؤوناف شا إينيه"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "ربنا و إلهنا و مخلصنا و ملكنا كلنا يسوع المسيح ابن الل ـ ه الحى له المجد إلى الأبد"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشعب",
+   "text_ar": [],
+   "text_co": [],
+   "text_ar_co": [
+    "ذوكصاسي كيريى"
+   ]
+  },
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "المجد لك يا رب"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشعب",
+   "text_ar": [
+    "ثم يُقرأ الإنجيل باللغة القبطية و بعدها"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "20 صوم الرسل/03 قداس صوم الرسل.pptx",
+  "slides": [
+   182,
+   182
+  ],
+  "kind": "prayer"
+ }
 }

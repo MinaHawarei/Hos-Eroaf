@@ -16,7 +16,7 @@ export interface ElectronAPI {
     getAgpeyaIndex: () => Promise<unknown>;
     getAgpeya: (hourId: string) => Promise<Record<string, unknown> | null>;
     getIncenseIndex: () => Promise<unknown>;
-    getIncense: (serviceId: string) => Promise<Record<string, unknown> | null>;
+    getIncense: (serviceId: string, dateISO: string) => Promise<Record<string, unknown> | null>;
     search: (query: string, type?: 'all' | 'liturgy' | 'lectionary' | 'synaxarium') => Promise<unknown[]>;
   };
   window: {
@@ -51,7 +51,7 @@ const api: ElectronAPI = {
     getAgpeyaIndex: () => ipcRenderer.invoke('content:getAgpeyaIndex'),
     getAgpeya: (hourId) => ipcRenderer.invoke('content:getAgpeya', hourId),
     getIncenseIndex: () => ipcRenderer.invoke('content:getIncenseIndex'),
-    getIncense: (serviceId) => ipcRenderer.invoke('content:getIncense', serviceId),
+    getIncense: (serviceId, dateISO) => ipcRenderer.invoke('content:getIncense', serviceId, dateISO),
     search: (query, type) => ipcRenderer.invoke('content:search', query, type),
   },
   window: {

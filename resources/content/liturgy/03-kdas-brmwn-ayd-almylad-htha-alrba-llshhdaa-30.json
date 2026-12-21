@@ -1,24 +1,35 @@
 {
-    "code": "03-kdas-brmwn-ayd-almylad-htha-alrba-llshhdaa-30",
-    "title": "03-kdas-brmwn-ayd-almylad-htha-alrba-llshhdaa-30",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة الشهداء المجاهدين، كل واحد وواحد باسمه.",
-                "ختام اللحن (إڤ إيه إي إهري)"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطابيفران."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲛⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
-                "̀ⲙⲙⲁⲣⲧⲩⲣⲟⲥ:  ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ."
-            ]
-        }
-    ]
+ "code": "03-kdas-brmwn-ayd-almylad-htha-alrba-llshhdaa-30",
+ "title": "03-kdas-brmwn-ayd-almylad-htha-alrba-llshhdaa-30",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة الشهداء المجاهدين، كل واحد وواحد باسمه.",
+    "ختام اللحن (إڤ إيه إي إهري)"
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲛⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
+    "̀ⲙⲙⲁⲣⲧⲩⲣⲟⲥ:  ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه ني آثلوڤوروس إممارتيروس : بي أوواي بي أوواي كاطابيفران."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "04 برمون عيد الميلاد/03 قداس برمون عيد الميلاد.pptx",
+  "slides": [
+   30,
+   30
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

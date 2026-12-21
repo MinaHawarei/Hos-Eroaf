@@ -76,10 +76,15 @@ describe('legacy content reseeding', () => {
     const { ContentManager } = await import('../../electron/contentManager');
     const userData = makeTempDir();
     const bundled = makeTempDir();
+    // The config names the piece; the file is found through the pieces index, and
+    // falls back to a file named after the reference when no index ships.
+    const { annualConfig } = await import('../core/liturgy/configs/annual');
+    const magdan = String(annualConfig.magdan_w_ekraman);
+    const alts = (annualConfig.esbatir_agious as Array<{ file: string }>).map((alt) => String(alt.file));
     const block = { speaker: '', text_ar: ['$popename|$patron|$flag|$cash|$enabled|$zero'] };
-    write(bundled, 'liturgy/مجدا و اكراما.json', JSON.stringify({ title: 'مجدا', content: [block] }));
-    write(bundled, 'liturgy/اسباتير اجيوس.json', JSON.stringify({ title: '0', style: 2, content: [block] }));
-    write(bundled, 'liturgy/اسباتير الكبيرة.json', JSON.stringify({ title: 'الثاني', style: 3, content: [block] }));
+    write(bundled, `pieces/${magdan}.json`, JSON.stringify({ code: magdan, title: 'مجدا', content: [block] }));
+    write(bundled, `pieces/${alts[0]}.json`, JSON.stringify({ code: alts[0], title: '0', style: 2, content: [block] }));
+    write(bundled, `pieces/${alts[1]}.json`, JSON.stringify({ code: alts[1], title: 'الثاني', style: 3, content: [block] }));
 
     const liturgy = new ContentManager(userData, bundled).getLiturgy({
       dayKey: 1,
@@ -93,9 +98,9 @@ describe('legacy content reseeding', () => {
       zero: 0,
     }) as Record<string, any>;
 
-    // Keys are "<position>_<configKey>"; the position moves as the rite config grows, so match on the key.
-    const section = (key: string) => liturgy[Object.keys(liturgy).find(name => name.endsWith(`_${key}`)) ?? ''];
-    expect(section('magdan_w_ekraman').content[0].text_ar[0]).toBe('P|M||$&|1|0');
+    // Keys are "<position>_<code>"; the position moves as the rite config grows, so match on the code.
+    const section = (code: string) => liturgy[Object.keys(liturgy).find(name => name.endsWith(`_${code}`)) ?? ''];
+    expect(section(magdan).content[0].text_ar[0]).toBe('P|M||$&|1|0');
     expect(section('esbatir_agious')).toMatchObject({
       title: 'الثاني',
       style: 3,

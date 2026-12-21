@@ -1,27 +1,34 @@
 {
-    "code": "03-alkdas-ayd-alkyamh-almgyd-htha-alrba-llab-albtryrk-38",
-    "title": "هذا الرُبع للأب البطريرك",
-    "section_label": "عيد القيامة",
-    "service": "resurrection",
-    "order": 19,
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "has_coptic": true,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
-                "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
-            ]
-        }
-    ]
+ "code": "03-alkdas-ayd-alkyamh-almgyd-htha-alrba-llab-albtryrk-38",
+ "title": "هذا الرُبع للأب البطريرك",
+ "section_label": "عيد القيامة",
+ "service": "resurrection",
+ "order": 19,
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "has_coptic": true,
+ "source": {
+  "deck": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+  "slides": [
+   38,
+   38
+  ]
+ },
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة أبينا القديس البطريرك، البابا أنبا (...) رئيس الكهنة"
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ ⲛⲧⲉ ⲡⲉⲛⲓⲱⲧ ̅ⲉ̅ⲑ̅ⲩ ̀ ⲙⲡⲁⲧⲣⲓⲁⲣϧⲏⲥ : ⲁⲃⲃⲁ (...) ⲡⲓⲁⲣϧⲏ ̀ ⲉⲣⲉⲩⲥ ."
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بينيوت إثوؤاب",
+    "إمباتريارشيس : آﭬا ( ... ) بي آرشي إيريڤس."
+   ]
+  }
+ ]
 }

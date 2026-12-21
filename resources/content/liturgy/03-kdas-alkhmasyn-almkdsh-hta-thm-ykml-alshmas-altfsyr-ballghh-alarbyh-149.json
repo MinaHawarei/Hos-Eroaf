@@ -1,32 +1,43 @@
 {
-    "code": "03-kdas-alkhmasyn-almkdsh-hta-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-149",
-    "title": "03-kdas-alkhmasyn-almkdsh-hta-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-149",
-    "style": 1,
-    "speaker": "الشماس",
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": "الشماس",
-            "text_ar": [
-                "الرابعة الطهارة.الخامسة البتولية.السادسة السلام. آمين",
-                "هذه الفضائل تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين",
-                "يرد الشعب ( آمين )"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الشماس",
-            "text_ar": [
-                "السابعة الحكمة.الثامنة البر التاسعة الوداعة. آمين",
-                "هذه الفضائل تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين",
-                "يرد الشعب ( آمين )",
-                "العاشرة الصبر. الحادية عشر طول الروح. الثانية عشر النسك.",
-                "هذه الإثنتا عشر فضيلة تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-alkhmasyn-almkdsh-hta-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-149",
+ "title": "03-kdas-alkhmasyn-almkdsh-hta-thm-ykml-alshmas-altfsyr-ballghh-alarbyh-149",
+ "style": 1,
+ "speaker": "الشماس",
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": "الشماس",
+   "text_ar": [
+    "الرابعة الطهارة.الخامسة البتولية.السادسة السلام. آمين",
+    "هذه الفضائل تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين",
+    "يرد الشعب ( آمين )"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الشماس",
+   "text_ar": [
+    "السابعة الحكمة.الثامنة البر التاسعة الوداعة. آمين",
+    "هذه الفضائل تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين",
+    "يرد الشعب ( آمين )",
+    "العاشرة الصبر. الحادية عشر طول الروح. الثانية عشر النسك.",
+    "هذه الإثنتا عشر فضيلة تحل علي رأس السيد المُكرَّم الآب البطريرك المعظَّم أنبا  (...) آمين"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+  "slides": [
+   149,
+   150
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

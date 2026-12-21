@@ -1,24 +1,35 @@
 {
-    "code": "03-kdas-ayd-albsharh-htha-alrba-llshhyd-margrgs-29",
-    "title": "03-kdas-ayd-albsharh-htha-alrba-llshhyd-margrgs-29",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "بركة الشهيد المجاهد، سيدي الملك جاورجيوس.",
-                "ختام اللحن (إڤ إيه إي إهري)"
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه بي أثلوڤوروس إممارتيروس : باتشويس إبؤرو جيؤرجيوس."
-            ],
-            "text_co": [
-                "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
-                "̀ⲙⲙⲁⲣⲧⲩⲣⲟⲥ: ⲡⲁ̅ⲟ̅ⲥ ̀ⲡⲟⲩⲣⲟ Ⲅⲉⲱ̀ⲣⲅⲓⲟⲥ"
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-albsharh-htha-alrba-llshhyd-margrgs-29",
+ "title": "03-kdas-ayd-albsharh-htha-alrba-llshhyd-margrgs-29",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "بركة الشهيد المجاهد، سيدي الملك جاورجيوس.",
+    "ختام اللحن (إڤ إيه إي إهري)"
+   ],
+   "text_co": [
+    "Ⲉⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ̀ⲛⲧⲉ ⲡⲓⲁ̀;ⲗⲟⲫⲟⲣⲟⲥ",
+    "̀ⲙⲙⲁⲣⲧⲩⲣⲟⲥ: ⲡⲁ̅ⲟ̅ⲥ ̀ⲡⲟⲩⲣⲟ Ⲅⲉⲱ̀ⲣⲅⲓⲟⲥ"
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه بي أثلوڤوروس إممارتيروس : باتشويس إبؤرو جيؤرجيوس."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+  "slides": [
+   29,
+   29
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

@@ -1,24 +1,35 @@
 {
-    "code": "05-kdas-ayd-almylad-almgyd-ambyn-ywt-66",
-    "title": "05-kdas-ayd-almylad-almgyd-ambyn-ywt-66",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": null,
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "أبينا المُكرَّم رئيس الكهنة ابابا أنبا (...) و أبانا الأسقف أنبا (...) أحباء المسيح.",
-                "خَلُصتَ حقاً ومع روحك (أيضاً)"
-            ],
-            "text_ar_co": [
-                "إمبين يوت إت طايوت إن أرشي إيريڤس بابا أڤا (...) نيم بين يوت إن إيبسكوبوس أڤا (...) ني مين راتي إنتيه بي خرستوس.",
-                "ســـوتيس آمين كيه طو إبنيڤما تي سوو"
-            ],
-            "text_co": [
-                "Ⲙⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ̀ⲛⲁⲣ,ⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (...) : ⲛⲉⲙ ⲡⲉⲛⲱⲓⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ̀ⲁⲃⲃⲁ (...) ⲛⲓⲙⲉⲛⲣⲁ) ̀ⲛⲧⲉ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ."
-            ]
-        }
-    ]
+ "code": "05-kdas-ayd-almylad-almgyd-ambyn-ywt-66",
+ "title": "05-kdas-ayd-almylad-almgyd-ambyn-ywt-66",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": null,
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "أبينا المُكرَّم رئيس الكهنة ابابا أنبا (...) و أبانا الأسقف أنبا (...) أحباء المسيح.",
+    "خَلُصتَ حقاً ومع روحك (أيضاً)"
+   ],
+   "text_co": [
+    "Ⲙⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ̀ⲛⲁⲣ,ⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (...) : ⲛⲉⲙ ⲡⲉⲛⲱⲓⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ̀ⲁⲃⲃⲁ (...) ⲛⲓⲙⲉⲛⲣⲁ) ̀ⲛⲧⲉ Ⲡⲓ,̀ⲣⲓⲥⲧⲟⲥ."
+   ],
+   "text_ar_co": [
+    "إمبين يوت إت طايوت إن أرشي إيريڤس بابا أڤا (...) نيم بين يوت إن إيبسكوبوس أڤا (...) ني مين راتي إنتيه بي خرستوس.",
+    "ســـوتيس آمين كيه طو إبنيڤما تي سوو"
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+  "slides": [
+   66,
+   66
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

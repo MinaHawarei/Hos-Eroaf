@@ -1,24 +1,35 @@
 {
-    "code": "03-kdas-ayd-alsawd-htha-alrba-llmlaykh-32",
-    "title": "03-kdas-ayd-alsawd-htha-alrba-llmlaykh-32",
-    "style": 1,
-    "speaker": null,
-    "intonation": null,
-    "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
-    "content": [
-        {
-            "speaker": null,
-            "text_ar": [
-                "هذا الرُبع للملائكة",
-                "ختام اللحن (إڤ إيه إي إهري)",
-                "بركة العساكر الملائكية، والطغمات السمائية."
-            ],
-            "text_ar_co": [
-                "إيريه بي إسمو إنتيه ني ستراتيا إن آنجيليكون : نيم ني طاغما إن إيه بورانيون."
-            ],
-            "text_co": [
-                "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛ̀ⲁ̀ⲅⲅⲉⲗⲓⲕⲟⲛ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ"
-            ]
-        }
-    ]
+ "code": "03-kdas-ayd-alsawd-htha-alrba-llmlaykh-32",
+ "title": "03-kdas-ayd-alsawd-htha-alrba-llmlaykh-32",
+ "style": 1,
+ "speaker": null,
+ "intonation": null,
+ "conclusion": "ختام اللحن (إڤ إيه إي إهري)",
+ "content": [
+  {
+   "speaker": null,
+   "text_ar": [
+    "هذا الرُبع للملائكة",
+    "ختام اللحن (إڤ إيه إي إهري)",
+    "بركة العساكر الملائكية، والطغمات السمائية."
+   ],
+   "text_co": [
+    "Ⲉ̀ⲣⲉ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛ̀ⲁ̀ⲅⲅⲉⲗⲓⲕⲟⲛ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ"
+   ],
+   "text_ar_co": [
+    "إيريه بي إسمو إنتيه ني ستراتيا إن آنجيليكون : نيم ني طاغما إن إيه بورانيون."
+   ]
+  }
+ ],
+ "source": {
+  "repo": "MinaHawarei/Hos-Eroaf",
+  "path": "17 عيد الصعود إلى العنصرة/عيد دخول المسيح أرض مصر وقت الخماسين/03 قداس عيد الصعود.ppt",
+  "slides": [
+   32,
+   32
+  ],
+  "kind": "prayer",
+  "recovered": "row-v2-source",
+  "arabicEvidence": "deck column similarity (docs/arabic-recovery.md)"
+ }
 }

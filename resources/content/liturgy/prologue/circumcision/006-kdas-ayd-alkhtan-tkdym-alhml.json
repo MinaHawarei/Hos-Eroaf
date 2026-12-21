@@ -1,30 +1,37 @@
 {
-    "code": "03-kdas-ayd-alkhtan-tkdym-alhml-19",
-    "title": "تقديم الحمل",
-    "section_label": "عيد الختان",
-    "service": "circumcision",
-    "order": 6,
-    "style": 1,
-    "speaker": "الكاهن",
-    "intonation": null,
-    "conclusion": null,
-    "has_coptic": false,
-    "content": [
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (أل القربان )"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        },
-        {
-            "speaker": "الكاهن",
-            "text_ar": [
-                "لـــحن (آبيناف شوبي)"
-            ],
-            "text_ar_co": [],
-            "text_co": []
-        }
-    ]
+ "code": "03-kdas-ayd-alkhtan-tkdym-alhml-19",
+ "title": "تقديم الحمل",
+ "section_label": "عيد الختان",
+ "service": "circumcision",
+ "order": 6,
+ "style": 1,
+ "speaker": "الكاهن",
+ "intonation": null,
+ "conclusion": null,
+ "has_coptic": false,
+ "source": {
+  "deck": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+  "slides": [
+   19,
+   19
+  ]
+ },
+ "content": [
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (أل القربان )"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  },
+  {
+   "speaker": "الكاهن",
+   "text_ar": [
+    "لـــحن (آبيناف شوبي)"
+   ],
+   "text_co": [],
+   "text_ar_co": []
+  }
+ ]
 }
