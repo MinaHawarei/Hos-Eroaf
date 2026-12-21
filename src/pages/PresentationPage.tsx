@@ -11,6 +11,7 @@ import { useSync } from '@/hooks/useSync';
 import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
 import { PresentationHeader } from '@/components/PresentationHeader';
 import { AGPEYA_STACK, allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
+import { hoursBeforeMassId, isMassStartSection, isPreparationSection } from '@/core/liturgy/massSegments';
 import { useIsMobile } from '@/hooks/use-mobile';
 import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
 import { PresentationSidebar } from '@/components/PresentationSidebar';
@@ -170,6 +171,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const incenseKind: 'vespers' | 'matins' = searchParams.get('kind') === 'matins' ? 'matins' : 'vespers';
     const incenseServiceId = searchParams.get('service') || '';
     const agpeyaHourId = searchParams.get('hour') || '';
+    // The mass splits into segments: the hours open from لحن البركة and the mass resumes at مجداً وإكراماً.
+    const cameFromMass = searchParams.get('from') === 'mass';
+    const resumeMass = searchParams.get('start') === 'mass';
     // التاريخ الميلادي الذي تُقرأ به قراءات اليوم من القطمارس.
     const dateParam = searchParams.get('date') || new Date().toISOString().slice(0, 10);
     // طقس اليوم لاختيار خدمة رفع البخور المطابقة (عيد بعينه أو صوم أو الشهر).
@@ -215,6 +219,23 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         params.set('kind', 'matins');
         router.visit(`/presentation/incense?${params.toString()}`);
     }, [serviceDay]);
+    // لحن البركة → صلوات السواعي: the hours of the day, carrying the day and the way back.
+    const openHoursBeforeMass = useCallback(() => {
+        const params = dayQuery();
+        params.set('hour', hoursBeforeMassId(serviceDay.season, serviceDay.dayName));
+        params.set('from', 'mass');
+        router.visit(`/presentation/agpeya?${params.toString()}`);
+    }, [serviceDay]);
+    // آخر ساعة → قداس الكلمة: back to the mass, at مجداً وإكراماً.
+    const resumeMassAtWord = useCallback(() => {
+        const params = dayQuery();
+        params.set('dayKey', serviceDay.dayKey && serviceDay.dayKey !== '0'
+            ? serviceDay.dayKey
+            : `day-${serviceDay.month}-${serviceDay.day}`);
+        params.set('start', 'mass');
+        router.visit(`/presentation/liturgy?${params.toString()}`);
+    }, [serviceDay]);
+
 
     const [agpeyaHours, setAgpeyaHours] = useState<AgpeyaHour[]>([]);
     const [incenseServices, setIncenseServices] = useState<IncenseService[]>([]);
@@ -432,6 +453,13 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
         setCurrentSlideIndex(0);
         setCursor(undefined);
     }, [slidesProp]);
+
+    // Coming back from the hours: the mass resumes at مجداً وإكراماً, not at its first slide.
+    useEffect(() => {
+        if (!resumeMass || !isLiturgyRoute || deck.length === 0) return;
+        const index = deck.findIndex((slide) => isMassStartSection(slide.section_name));
+        if (index > 0) setCurrentSlideIndex(index);
+    }, [resumeMass, isLiturgyRoute, deck]);
 
     useEffect(() => {
         settingsManager.saveSettings({ zoomScale });
@@ -658,6 +686,28 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     if (!currentSlide) {
         return null;
     }
+
+    // The button on a hand-off slide is the default action: Enter, Space, PageDown
+    // and a presenter's clicker all do what the button does, without aiming at it.
+    const activeCta = useMemo<'hours' | 'word' | null>(() => {
+        if (presentationMode !== 'normal') return null;
+        if (isLiturgyRoute && pageIndex === 0 && isPreparationSection(currentSlide?.section_name)) return 'hours';
+        if (isAgpeyaRoute && cameFromMass && deck.length > 0
+            && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1) return 'word';
+        return null;
+    }, [presentationMode, isLiturgyRoute, isAgpeyaRoute, cameFromMass, currentSlide?.section_name, pageIndex, currentSlideIndex, deck.length, pages?.length]);
+    useEffect(() => {
+        if (!activeCta) return;
+        const onKey = (event: KeyboardEvent) => {
+            if (event.key !== 'Enter' && event.key !== ' ' && event.key !== 'PageDown' && event.key !== 'ArrowLeft') return;
+            event.preventDefault();
+            event.stopPropagation();
+            if (activeCta === 'hours') openHoursBeforeMass();
+            else resumeMassAtWord();
+        };
+        window.addEventListener('keydown', onKey, true);
+        return () => window.removeEventListener('keydown', onKey, true);
+    }, [activeCta, openHoursBeforeMass, resumeMassAtWord]);
 
     // What the phone's title box shows: the hour for the Agpeya, the section name in its place for everything else.
     const sectionIndex = currentSections.findIndex(section => section.code === currentSlide.section_code);
@@ -975,7 +1025,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
 
             {/* The two hand-offs between incense and the mass stay at the foot of the page. */}
             {((isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1)
-                || (isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0)) && (
+                || (isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0)
+                || (isLiturgyRoute && isPreparationSection(currentSlide.section_name) && pageIndex === 0)
+                || (isAgpeyaRoute && cameFromMass && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1)) && (
                 <div className="pointer-events-none fixed inset-x-0 bottom-0 z-30 flex justify-center pb-4">
                     <div className="pointer-events-auto flex items-center gap-2 rounded-full pres-nav-controls px-3 py-1.5">
                         {isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
@@ -987,6 +1039,26 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                             >
                                 <span>كمّل للقداس</span>
                                 <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
+                            </Button>
+                        )}
+                        {presentationMode === 'normal' && isLiturgyRoute && isPreparationSection(currentSlide.section_name) && pageIndex === 0 && (
+                            <Button
+                                className="h-12 gap-2 rounded-full bg-primary px-6 text-base font-bold text-primary-foreground shadow-lg hover:bg-primary/90 md:h-14 md:px-8 md:text-lg"
+                                onClick={openHoursBeforeMass}
+                                title="صلوات السواعي لهذا اليوم"
+                            >
+                                <span>صلوات السواعي</span>
+                                <ChevronLeft className="h-5 w-5 md:h-6 md:w-6" />
+                            </Button>
+                        )}
+                        {presentationMode === 'normal' && isAgpeyaRoute && cameFromMass && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
+                            <Button
+                                className="h-12 gap-2 rounded-full bg-[#C9A34E] px-6 text-base font-bold text-[#4A2418] shadow-lg hover:bg-[#C9A34E]/90 md:h-14 md:px-8 md:text-lg"
+                                onClick={resumeMassAtWord}
+                                title="يبدأ القداس من مجداً وإكراماً"
+                            >
+                                <span>قداس الكلمة</span>
+                                <ChevronLeft className="h-5 w-5 md:h-6 md:w-6" />
                             </Button>
                         )}
                         {isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0 && (

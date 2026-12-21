@@ -1,0 +1,346 @@
+diff --git a/src/core/liturgy/massSegments.ts b/src/core/liturgy/massSegments.ts
+new file mode 100644
+index 000000000..01183245d
+--- /dev/null
++++ b/src/core/liturgy/massSegments.ts
+@@ -0,0 +1,49 @@
++/**
++ * The two hand-offs that split the mass presentation into segments.
++ *
++ * The mass used to be one long flow. It now runs as three segments: the
++ * preparation (لحن البركة), the hours of the day (صلوات السواعي), and the mass
++ * itself from مجداً وإكراماً. This module owns the rule that decides which
++ * hours belong to the day, and the label the mass resumes at.
++ */
++
++/** The agpeya hours the app ships for "before the mass", by the day's rite. */
++export const HOURS_BEFORE_MASS = {
++  /** Ordinary day: the third and the sixth. */
++  ordinary: 'liturgy-3-6',
++  /** Fasting day: the third, the sixth and the ninth. */
++  fasting: 'liturgy-3-6-9',
++  /** Great Lent: the third with vespers and compline. */
++  greatLent: 'liturgy-3-compline',
++} as const;
++
++const FASTING_SEASONS = ['apostles_fast', 'nativity_fast', 'jonah_fast', 'great_lent'];
++const FASTING_WEEKDAYS = ['الأربعاء', 'الجمعة'];
++
++/**
++ * Which hours are said before the mass on this day.
++ * Ordinary: third and sixth. Fasting: third, sixth and ninth.
++ * Great Lent: third with vespers and compline. Feasts: third and sixth.
++ */
++export function hoursBeforeMassId(season: string, dayName: string): string {
++  if (season === 'great_lent') return HOURS_BEFORE_MASS.greatLent;
++  const fasting = FASTING_SEASONS.includes(season) || FASTING_WEEKDAYS.includes(dayName);
++  return fasting ? HOURS_BEFORE_MASS.fasting : HOURS_BEFORE_MASS.ordinary;
++}
++
++/** The section the mass resumes at, after the hours. */
++export const MASS_START_SECTION = 'مجدا و اكراما';
++
++/** True for the مجداً وإكراماً section, whatever its diacritics. */
++export function isMassStartSection(name: string | undefined): boolean {
++  const plain = (name ?? '')
++    .replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]/g, '')
++    .replace(/\s+/g, ' ')
++    .trim();
++  return plain.startsWith('مجدا') && plain.includes('اكراما');
++}
++
++/** True for the لحن البركة section that opens the mass. */
++export function isPreparationSection(name: string | undefined): boolean {
++  return (name ?? '').replace(/\s+/g, ' ').includes('لحن البركة');
++}
+diff --git a/src/core/liturgy/seasonOrders/s00-alkdas-alsnwa.ts b/src/core/liturgy/seasonOrders/s00-alkdas-alsnwa.ts
+index 61850ea50..834a4c7d2 100644
+--- a/src/core/liturgy/seasonOrders/s00-alkdas-alsnwa.ts
++++ b/src/core/liturgy/seasonOrders/s00-alkdas-alsnwa.ts
+@@ -9,24 +9,8 @@ export const seasonOrder: SeasonOrder = {
+     {
+       deck: "شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+       units: [
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة يُرتَل قبل صلاة السواعي\u000bعند ارتداء الكهنة و الشمامسة لتونهم", type: "hymn", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4", title: "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-khtam-allhn-13", title: "ختام اللحن", type: "hymn", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-baralks-arby-llsydh-alathraa-mrym-15", title: "بارالِكس عربي للسيدة العذراء مريم", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-tkdym-alhml-19", title: "تقديم الحمل", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20", title: "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-abynaf-shwby-22", title: "آبيناف شوبي", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-rba-llsydh-alathraa-24", title: "رُبع للسيدة العذراء", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-rba-lryysa-almlaykh-25", title: "رُبع لرئيسى الملائكة", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llmlaykh-26", title: "هذا الرُبع للملائكة", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llabaa-alrsl-27", title: "هذا الرُبع للآباء الرسل", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llkdys-marmrks-28", title: "هذا الرُبع للقديس مارمرقس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhyd-margrgs-29", title: "هذا الرُبع للشهيد مارجرجس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhdaa-30", title: "هذا الرُبع للشهداء", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llanba-antwnyws-31", title: "هذا الرُبع للأنبا أنطونيوس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-labaa-albryh-32", title: "هذا الرُبع لآباء البرية", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llab-albtryrk-33", title: "هذا الرُبع للأب البطريرك", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twbh-w-amshyr-thm-alkhtam-34", title: "ثم الختام", type: "prayer", ready: true },
++        { id: "03-alkdas-alsnwa-twbh-w-amshyr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة", type: "hymn", ready: true },
++        { id: "arbaa_alnaqws", title: "أرباع الناقوس", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twbh-w-amshyr-mgda-w-akrama-35", title: "مجدا و اكراما", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twbh-w-amshyr-ykwl-alshmas-37", title: "يقول الشماس:", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twbh-w-amshyr-allylwya-faa-ba-ba-38", title: "الليلويا فاى بى بى", type: "prayer", ready: true },
+@@ -91,24 +75,8 @@ export const seasonOrder: SeasonOrder = {
+     {
+       deck: "أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+       units: [
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة يُرتَل قبل صلاة السواعي\u000bعند ارتداء الكهنة و الشمامسة لتونهم", type: "hymn", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4", title: "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-khtam-allhn-13", title: "ختام اللحن", type: "hymn", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-baralks-arby-llsydh-alathraa-mrym-15", title: "بارالِكس عربي للسيدة العذراء مريم", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-tkdym-alhml-19", title: "تقديم الحمل", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20", title: "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-abynaf-shwby-22", title: "آبيناف شوبي", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-rba-llsydh-alathraa-24", title: "رُبع للسيدة العذراء", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-rba-lryysa-almlaykh-25", title: "رُبع لرئيسى الملائكة", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llmlaykh-26", title: "هذا الرُبع للملائكة", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llabaa-alrsl-27", title: "هذا الرُبع للآباء الرسل", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llkdys-marmrks-28", title: "هذا الرُبع للقديس مارمرقس", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhyd-margrgs-29", title: "هذا الرُبع للشهيد مارجرجس", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhdaa-30", title: "هذا الرُبع للشهداء", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31", title: "هذا الرُبع للأنبا أنطونيوس", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-labaa-albryh-32", title: "هذا الرُبع لآباء البرية", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llab-albtryrk-33", title: "هذا الرُبع للأب البطريرك", type: "prayer", ready: true },
+-        { id: "alkdas-alsnwa-abyb-msra-w-nsy-thm-alkhtam-34", title: "ثم الختام", type: "prayer", ready: true },
++        { id: "alkdas-alsnwa-abyb-msra-w-nsy-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة", type: "hymn", ready: true },
++        { id: "arbaa_alnaqws", title: "أرباع الناقوس", type: "prayer", ready: true },
+         { id: "alkdas-alsnwa-abyb-msra-w-nsy-mgda-w-akrama-35", title: "مجدا و اكراما", type: "prayer", ready: true },
+         { id: "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alshmas-37", title: "يقول الشماس:", type: "prayer", ready: true },
+         { id: "alkdas-alsnwa-abyb-msra-w-nsy-allylwya-faa-ba-ba-38", title: "الليلويا فاى بى بى", type: "prayer", ready: true },
+@@ -173,24 +141,8 @@ export const seasonOrder: SeasonOrder = {
+     {
+       deck: "توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+       units: [
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة يُرتَل قبل صلاة السواعي\u000bعند ارتداء الكهنة و الشمامسة لتونهم", type: "hymn", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4", title: "بارالِكس للسيدة العذراء يُرتَل قبل صلاة السواعي", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-khtam-allhn-13", title: "ختام اللحن", type: "hymn", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-baralks-arby-llsydh-alathraa-mrym-15", title: "بارالِكس عربي للسيدة العذراء مريم", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-tkdym-alhml-19", title: "تقديم الحمل", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20", title: "ثم يُرتَل لـــحن ( أل الـحمل ) المعروف\u000bبـ أللي القــربـــان", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-abynaf-shwby-22", title: "آبيناف شوبي", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-rba-llsydh-alathraa-24", title: "رُبع للسيدة العذراء", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-rba-lryysa-almlaykh-25", title: "رُبع لرئيسى الملائكة", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llmlaykh-26", title: "هذا الرُبع للملائكة", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llabaa-alrsl-27", title: "هذا الرُبع للآباء الرسل", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llkdys-marmrks-28", title: "هذا الرُبع للقديس مارمرقس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhyd-margrgs-29", title: "هذا الرُبع للشهيد مارجرجس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhdaa-30", title: "هذا الرُبع للشهداء", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llanba-antwnyws-31", title: "هذا الرُبع للأنبا أنطونيوس", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-labaa-albryh-32", title: "هذا الرُبع لآباء البرية", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llab-albtryrk-33", title: "هذا الرُبع للأب البطريرك", type: "prayer", ready: true },
+-        { id: "03-alkdas-alsnwa-twt-babh-hatw-thm-alkhtam-34", title: "ثم الختام", type: "prayer", ready: true },
++        { id: "03-alkdas-alsnwa-twt-babh-hatw-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2", title: "لحن البركة", type: "hymn", ready: true },
++        { id: "arbaa_alnaqws", title: "أرباع الناقوس", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twt-babh-hatw-mgda-w-akrama-35", title: "مجدا و اكراما", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twt-babh-hatw-ykwl-alshmas-37", title: "يقول الشماس:", type: "prayer", ready: true },
+         { id: "03-alkdas-alsnwa-twt-babh-hatw-allylwya-faa-ba-ba-38", title: "الليلويا فاى بى بى", type: "prayer", ready: true },
+diff --git a/src/pages/PresentationPage.tsx b/src/pages/PresentationPage.tsx
+index d6a7fb87b..104a31ad7 100644
+--- a/src/pages/PresentationPage.tsx
++++ b/src/pages/PresentationPage.tsx
+@@ -11,6 +11,7 @@ import { useSync } from '@/hooks/useSync';
+ import { PresentationStage, createStageMeasure } from '@/components/PresentationStage';
+ import { PresentationHeader } from '@/components/PresentationHeader';
+ import { AGPEYA_STACK, allowedScripts, pageForAnchor, paginatePresentation, sourceRows, stageFont, type PageRow, type StageSize, type VisiblePage } from '@/core/presentation/presentationPages';
++import { hoursBeforeMassId, isMassStartSection, isPreparationSection } from '@/core/liturgy/massSegments';
+ import { useIsMobile } from '@/hooks/use-mobile';
+ import type { ReadingLine } from '@/core/presentation/ReadingLineAssembler';
+ import { PresentationSidebar } from '@/components/PresentationSidebar';
+@@ -170,6 +171,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+     const incenseKind: 'vespers' | 'matins' = searchParams.get('kind') === 'matins' ? 'matins' : 'vespers';
+     const incenseServiceId = searchParams.get('service') || '';
+     const agpeyaHourId = searchParams.get('hour') || '';
++    // The mass splits into segments: the hours open from لحن البركة and the mass resumes at مجداً وإكراماً.
++    const cameFromMass = searchParams.get('from') === 'mass';
++    const resumeMass = searchParams.get('start') === 'mass';
+     // التاريخ الميلادي الذي تُقرأ به قراءات اليوم من القطمارس.
+     const dateParam = searchParams.get('date') || new Date().toISOString().slice(0, 10);
+     // طقس اليوم لاختيار خدمة رفع البخور المطابقة (عيد بعينه أو صوم أو الشهر).
+@@ -215,6 +219,23 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+         params.set('kind', 'matins');
+         router.visit(`/presentation/incense?${params.toString()}`);
+     }, [serviceDay]);
++    // لحن البركة → صلوات السواعي: the hours of the day, carrying the day and the way back.
++    const openHoursBeforeMass = useCallback(() => {
++        const params = dayQuery();
++        params.set('hour', hoursBeforeMassId(serviceDay.season, serviceDay.dayName));
++        params.set('from', 'mass');
++        router.visit(`/presentation/agpeya?${params.toString()}`);
++    }, [serviceDay]);
++    // آخر ساعة → قداس الكلمة: back to the mass, at مجداً وإكراماً.
++    const resumeMassAtWord = useCallback(() => {
++        const params = dayQuery();
++        params.set('dayKey', serviceDay.dayKey && serviceDay.dayKey !== '0'
++            ? serviceDay.dayKey
++            : `day-${serviceDay.month}-${serviceDay.day}`);
++        params.set('start', 'mass');
++        router.visit(`/presentation/liturgy?${params.toString()}`);
++    }, [serviceDay]);
++
+ 
+     const [agpeyaHours, setAgpeyaHours] = useState<AgpeyaHour[]>([]);
+     const [incenseServices, setIncenseServices] = useState<IncenseService[]>([]);
+@@ -433,6 +454,13 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+         setCursor(undefined);
+     }, [slidesProp]);
+ 
++    // Coming back from the hours: the mass resumes at مجداً وإكراماً, not at its first slide.
++    useEffect(() => {
++        if (!resumeMass || !isLiturgyRoute || deck.length === 0) return;
++        const index = deck.findIndex((slide) => isMassStartSection(slide.section_name));
++        if (index > 0) setCurrentSlideIndex(index);
++    }, [resumeMass, isLiturgyRoute, deck]);
++
+     useEffect(() => {
+         settingsManager.saveSettings({ zoomScale });
+     }, [zoomScale]);
+@@ -659,6 +687,28 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+         return null;
+     }
+ 
++    // The button on a hand-off slide is the default action: Enter, Space, PageDown
++    // and a presenter's clicker all do what the button does, without aiming at it.
++    const activeCta = useMemo<'hours' | 'word' | null>(() => {
++        if (presentationMode !== 'normal') return null;
++        if (isLiturgyRoute && pageIndex === 0 && isPreparationSection(currentSlide?.section_name)) return 'hours';
++        if (isAgpeyaRoute && cameFromMass && deck.length > 0
++            && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1) return 'word';
++        return null;
++    }, [presentationMode, isLiturgyRoute, isAgpeyaRoute, cameFromMass, currentSlide?.section_name, pageIndex, currentSlideIndex, deck.length, pages?.length]);
++    useEffect(() => {
++        if (!activeCta) return;
++        const onKey = (event: KeyboardEvent) => {
++            if (event.key !== 'Enter' && event.key !== ' ' && event.key !== 'PageDown' && event.key !== 'ArrowLeft') return;
++            event.preventDefault();
++            event.stopPropagation();
++            if (activeCta === 'hours') openHoursBeforeMass();
++            else resumeMassAtWord();
++        };
++        window.addEventListener('keydown', onKey, true);
++        return () => window.removeEventListener('keydown', onKey, true);
++    }, [activeCta, openHoursBeforeMass, resumeMassAtWord]);
++
+     // What the phone's title box shows: the hour for the Agpeya, the section name in its place for everything else.
+     const sectionIndex = currentSections.findIndex(section => section.code === currentSlide.section_code);
+     const mobileTitleLabel = isAgpeyaRoute
+@@ -975,7 +1025,9 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+ 
+             {/* The two hand-offs between incense and the mass stay at the foot of the page. */}
+             {((isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1)
+-                || (isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0)) && (
++                || (isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0)
++                || (isLiturgyRoute && isPreparationSection(currentSlide.section_name) && pageIndex === 0)
++                || (isAgpeyaRoute && cameFromMass && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1)) && (
+                 <div className="pointer-events-none fixed inset-x-0 bottom-0 z-30 flex justify-center pb-4">
+                     <div className="pointer-events-auto flex items-center gap-2 rounded-full pres-nav-controls px-3 py-1.5">
+                         {isIncenseRoute && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
+@@ -989,6 +1041,26 @@ export default function PresentationPage(props: Partial<PresentationPageProps>)
+                                 <ChevronLeft className="h-5 w-5 rtl:rotate-0" />
+                             </Button>
+                         )}
++                        {presentationMode === 'normal' && isLiturgyRoute && isPreparationSection(currentSlide.section_name) && pageIndex === 0 && (
++                            <Button
++                                className="h-12 gap-2 rounded-full bg-primary px-6 text-base font-bold text-primary-foreground shadow-lg hover:bg-primary/90 md:h-14 md:px-8 md:text-lg"
++                                onClick={openHoursBeforeMass}
++                                title="صلوات السواعي لهذا اليوم"
++                            >
++                                <span>صلوات السواعي</span>
++                                <ChevronLeft className="h-5 w-5 md:h-6 md:w-6" />
++                            </Button>
++                        )}
++                        {presentationMode === 'normal' && isAgpeyaRoute && cameFromMass && currentSlideIndex === deck.length - 1 && pageIndex === (pages?.length ?? 1) - 1 && (
++                            <Button
++                                className="h-12 gap-2 rounded-full bg-[#C9A34E] px-6 text-base font-bold text-[#4A2418] shadow-lg hover:bg-[#C9A34E]/90 md:h-14 md:px-8 md:text-lg"
++                                onClick={resumeMassAtWord}
++                                title="يبدأ القداس من مجداً وإكراماً"
++                            >
++                                <span>قداس الكلمة</span>
++                                <ChevronLeft className="h-5 w-5 md:h-6 md:w-6" />
++                            </Button>
++                        )}
+                         {isLiturgyRoute && currentSlideIndex === 0 && pageIndex === 0 && (
+                             <Button
+                                 variant="ghost"
+diff --git a/src/tests/fixtures/seasonOrders.golden.json b/src/tests/fixtures/seasonOrders.golden.json
+index a12eae0c4..261162e4a 100644
+--- a/src/tests/fixtures/seasonOrders.golden.json
++++ b/src/tests/fixtures/seasonOrders.golden.json
+@@ -6,23 +6,7 @@
+         "deck": "شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+         "units": [
+           "03-alkdas-alsnwa-twbh-w-amshyr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-khtam-allhn-13",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-baralks-arby-llsydh-alathraa-mrym-15",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-tkdym-alhml-19",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-abynaf-shwby-22",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-rba-llsydh-alathraa-24",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-rba-lryysa-almlaykh-25",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llmlaykh-26",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llabaa-alrsl-27",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llkdys-marmrks-28",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhyd-margrgs-29",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhdaa-30",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llanba-antwnyws-31",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-labaa-albryh-32",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llab-albtryrk-33",
+-          "03-alkdas-alsnwa-twbh-w-amshyr-thm-alkhtam-34",
++          "arbaa_alnaqws",
+           "03-alkdas-alsnwa-twbh-w-amshyr-mgda-w-akrama-35",
+           "03-alkdas-alsnwa-twbh-w-amshyr-ykwl-alshmas-37",
+           "03-alkdas-alsnwa-twbh-w-amshyr-allylwya-faa-ba-ba-38",
+@@ -88,23 +72,7 @@
+         "deck": "أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+         "units": [
+           "alkdas-alsnwa-abyb-msra-w-nsy-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-khtam-allhn-13",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-baralks-arby-llsydh-alathraa-mrym-15",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-tkdym-alhml-19",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-abynaf-shwby-22",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-rba-llsydh-alathraa-24",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-rba-lryysa-almlaykh-25",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llmlaykh-26",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llabaa-alrsl-27",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llkdys-marmrks-28",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhyd-margrgs-29",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhdaa-30",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws-31",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-labaa-albryh-32",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llab-albtryrk-33",
+-          "alkdas-alsnwa-abyb-msra-w-nsy-thm-alkhtam-34",
++          "arbaa_alnaqws",
+           "alkdas-alsnwa-abyb-msra-w-nsy-mgda-w-akrama-35",
+           "alkdas-alsnwa-abyb-msra-w-nsy-ykwl-alshmas-37",
+           "alkdas-alsnwa-abyb-msra-w-nsy-allylwya-faa-ba-ba-38",
+@@ -170,23 +138,7 @@
+         "deck": "توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+         "units": [
+           "03-alkdas-alsnwa-twt-babh-hatw-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd-2",
+-          "03-alkdas-alsnwa-twt-babh-hatw-baralks-llsydh-alathraa-yrtl-kbl-slah-al-4",
+-          "03-alkdas-alsnwa-twt-babh-hatw-khtam-allhn-13",
+-          "03-alkdas-alsnwa-twt-babh-hatw-baralks-arby-llsydh-alathraa-mrym-15",
+-          "03-alkdas-alsnwa-twt-babh-hatw-tkdym-alhml-19",
+-          "03-alkdas-alsnwa-twt-babh-hatw-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr-20",
+-          "03-alkdas-alsnwa-twt-babh-hatw-abynaf-shwby-22",
+-          "03-alkdas-alsnwa-twt-babh-hatw-rba-llsydh-alathraa-24",
+-          "03-alkdas-alsnwa-twt-babh-hatw-rba-lryysa-almlaykh-25",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llmlaykh-26",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llabaa-alrsl-27",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llkdys-marmrks-28",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhyd-margrgs-29",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhdaa-30",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llanba-antwnyws-31",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-labaa-albryh-32",
+-          "03-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llab-albtryrk-33",
+-          "03-alkdas-alsnwa-twt-babh-hatw-thm-alkhtam-34",
++          "arbaa_alnaqws",
+           "03-alkdas-alsnwa-twt-babh-hatw-mgda-w-akrama-35",
+           "03-alkdas-alsnwa-twt-babh-hatw-ykwl-alshmas-37",
+           "03-alkdas-alsnwa-twt-babh-hatw-allylwya-faa-ba-ba-38",
