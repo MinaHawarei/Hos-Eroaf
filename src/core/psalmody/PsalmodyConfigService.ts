@@ -12,11 +12,15 @@ export type PsalmodyRite = 'annual' | 'kiahk';
 export interface PsalmodyUnitRef {
   path: string;
   slot?: 'difnar';
+  /** The label this slot shows, which can differ from the piece's own title. */
+  label_ar?: string;
 }
 
 export interface PsalmodyBook {
   label_ar: string;
   units: PsalmodyUnitRef[];
+  /** A day book that already holds the whole night (vespers and midnight). */
+  carries_whole_night?: boolean;
 }
 
 export type PsalmodyDayBook = PsalmodyBook;
@@ -109,9 +113,9 @@ export class PsalmodyConfigService {
     // المصدر: الأنبا تكلا «١٩- التسبحة الكيهكية» (التسبحة الكيهكية = ترتيب السنة + إضافات
     // كيهكية، لا عشية ثانية)، ودليل دير الأنبا بيشوي «ليلة السبت: تسبحة السبت مع الترتيب
     // الكيهكي الخاص»، وأن الأصل توزيع التسابيح على أيام الأسبوع.
-    const dayBookCarriesWholeNight = Boolean(dayBook
-        && dayBook.units.some((u) => u.path.includes('ashyh'))
-        && dayBook.units.some((u) => u.path.includes('nsf-allyl')));
+    const dayBookCarriesWholeNight = Boolean(dayBook && (dayBook.carries_whole_night
+        || (dayBook.units.some((u) => u.path.includes('ashyh'))
+            && dayBook.units.some((u) => u.path.includes('nsf-allyl')))));
 
     if (!dayBookCarriesWholeNight) {
       for (const key of ['vespers', 'midnight'] as const) {

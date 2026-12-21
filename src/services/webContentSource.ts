@@ -7,6 +7,9 @@
  * rite order and the variable replacement are the same.
  */
 import { LiturgyConfigService } from '@/core/liturgy/LiturgyConfigService';
+import { dayPsalm } from '@/core/liturgy/incenseDayPsalm';
+import { ReadingResolverService } from '@/core/readings/ReadingResolverService';
+import { lectionaryPath as lectionaryRoutePath } from '@/core/readings/lectionaryPath';
 import { PsalmodyConfigService, PsalmodyIndex, PsalmodySelection } from '@/core/psalmody/PsalmodyConfigService';
 import {
     AgpeyaIndex,
@@ -113,7 +116,7 @@ export async function getLectionary(day: string | number, season?: string): Prom
     const month = Number(file.coptic_month);
     const dom = Number(file.coptic_day);
     if (month >= 1 && month <= 13 && dom >= 1) {
-        const synaxarium = await readJson(`lectionary/synaxarium/${month}/${dom}.json`);
+        const synaxarium = await readJson(`synaxarium/${month}/${dom}.json`);
         const entries = Array.isArray((synaxarium as any)?.entries) ? (synaxarium as any).entries : [];
         const textAr: string[] = [];
         for (const entry of entries) {
@@ -172,31 +175,27 @@ export function hasPresentBishop(data: Record<string, unknown>): boolean {
     return names.some((n) => typeof n === 'string' && n.trim().length > 0);
 }
 
+
+/** The file that holds a piece: the pieces index maps its code to its name. */
+let pieceFiles: Record<string, string> | null = null;
+async function piecePath(code: string): Promise<string> {
+    pieceFiles ??= (await readJson('pieces/index.json')) as Record<string, string> | null;
+    // A reference can be a code, an order id, a config value or a psalmody path.
+    const stem = code.replace(/\.json$/, '').split('/').pop() ?? code;
+    const file = pieceFiles?.[code]
+        ?? pieceFiles?.[code.replace(/\.json$/, '')]
+        ?? pieceFiles?.[stem]
+        ?? `${code}.json`;
+    return `pieces/${encodeURIComponent(file)}`;
+}
+
 /** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */
 /**
- * One liturgy unit together with its text.
- *
- * A unit file carries the unit's own identity — code, title, style, the source it
- * came from — and a `text` id. The words live once, in `liturgy/texts/<id>.json`,
- * so twenty-three decks that chant the same hymn read the same file. Merging the
- * two here keeps every caller on the shape the desktop build returns.
+ * One liturgy unit. The text sits in the unit file itself: code, title, style
+ * and a content array, the shape the content owner works in.
  */
 async function readLiturgyUnit(name: string): Promise<Record<string, unknown> | null> {
-    const unit = await readJson(`liturgy/${encodeURIComponent(name)}.json`);
-    if (!unit) return null;
-    if (typeof unit.text !== 'string') return unit;
-    const text = await readJson(`liturgy/texts/${encodeURIComponent(unit.text)}.json`);
-    if (!text) {
-        // A unit whose text is missing is reported as a missing unit, not as an empty slide.
-        return { ...unit, content: [], missing: [name] };
-    }
-    return {
-        ...unit,
-        speaker: text.speaker ?? null,
-        intonation: text.intonation ?? null,
-        conclusion: text.conclusion ?? null,
-        content: text.content ?? [],
-    };
+    return readJson(await piecePath(name));
 }
 
 function isLectionaryEntry(entry: unknown): boolean {
@@ -314,7 +313,7 @@ export async function getPsalmody(selection: PsalmodySelection): Promise<Record<
     if (!index) return null;
 
     const plan = psalmodyConfigService.plan(index, selection);
-    const files = await Promise.all(plan.entries.map(entry => readJson(`psalmody/${entry.path}`)));
+    const files = await Promise.all(plan.entries.map(async entry => readJson(await piecePath(entry.path))));
 
     const combined: Record<string, unknown> = {};
     let counter = 1;
@@ -331,9 +330,13 @@ export async function getPsalmody(selection: PsalmodySelection): Promise<Record<
             return;
         }
         const code = typeof file.code === 'string' ? file.code : `psalmody-${counter}`;
-        const title = typeof file.section_label === 'string'
-            ? file.section_label
-            : typeof file.title === 'string' ? file.title : '';
+        // The label belongs to the slot: one text can appear under two day labels.
+        const slotLabel = plan.entries[position].label_ar;
+        const title = typeof slotLabel === 'string' && slotLabel.trim()
+            ? slotLabel
+            : typeof file.section_label === 'string'
+                ? file.section_label
+                : typeof file.title === 'string' ? file.title : '';
         combined[`${counter}_${code}`] = {
             title,
             style: typeof file.style === 'number' ? file.style : 1,
@@ -382,11 +385,34 @@ async function prologueSections(data: Record<string, unknown>): Promise<Record<s
 
     // The prologue is a dozen or so units; they are read together, not one by one.
     const files = await Promise.all(resolution.entry.files.map(
-        rel => readJson(`liturgy/prologue/${rel.split('/').map(encodeURIComponent).join('/')}`)
+        async rel => readJson(await piecePath(rel))
     ));
 
     const out: Record<string, unknown> = {};
     let position = 1;
+    // The mass opens with the Agpeya hours the day calls for: الأحد ثالثة وسادسة,
+    // وكل يوم آخر ثالثة وسادسة وتاسعة.
+    const hours = (resolution.entry as { hours?: string }).hours;
+    if (hours) {
+        const agpeya = await getAgpeyaIndex();
+        const hourId = data.dayName === 'الأحد' ? 'liturgy-3-6' : 'liturgy-3-6-9';
+        const hour = agpeya?.hours.find(entry => entry.id === hourId);
+        if (hour) {
+            for (const code of hour.files) {
+                const file = await readJson(await piecePath(code));
+                if (!file) continue;
+                out[`0_${position}_hours`] = {
+                    title: (file.title as string) ?? '',
+                    style: (file.style as number) ?? 1,
+                    has_alternatives: false,
+                    intonation: file.intonation ?? null,
+                    conclusion: file.conclusion ?? null,
+                    content: file.content ?? [],
+                };
+                position++;
+            }
+        }
+    }
     for (const [index, rel] of resolution.entry.files.entries()) {
         const file = files[index];
         if (!file) {
@@ -431,15 +457,87 @@ export async function getIncenseIndex(): Promise<IncenseIndex | null> {
     return (file as unknown as IncenseIndex) ?? null;
 }
 
-export async function getIncense(serviceId: string): Promise<Record<string, unknown> | null> {
+export async function getIncense(serviceId: string, dateISO: string): Promise<Record<string, unknown> | null> {
     const index = await getIncenseIndex();
     const service = (index?.services ?? []).find(entry => entry.id === serviceId);
     if (!service) return null;
-    return readServiceUnits('incense', service.files);
+    const units = await readServiceUnits('incense', service.files);
+    if (!units) return null;
+    // مزمور اليوم وإنجيله من القطمارس، بالتاريخ لا بالمناسبة.
+    const day = await incenseDay(dateISO);
+    if (!day) return units;
+    const kind = service.kind === 'vespers' ? 'vespers' : 'matins';
+    const psalm = dayPsalm(day, kind);
+    const reading = (day?.parts ?? {})[`${kind}_gospel`];
+    const entry = Array.isArray(reading) ? reading[0] : null;
+    const gospel = entry ? {
+        title: entry.title_ar ?? 'الإنجيل',
+        style: 1,
+        has_alternatives: false,
+        intonation: entry.intonation ?? null,
+        conclusion: entry.conclusion ?? null,
+        reference: entry.reference ?? '',
+        content: [{
+            speaker: null,
+            text_ar: entry.text_ar ?? [],
+            text_ar_co: entry.text_ar_co ?? [],
+            text_co: entry.text_co ?? [],
+        }],
+    } : null;
+    return withPsalmAndGospel(units, psalm ? {
+        title: psalm.title_ar ?? (kind === 'vespers' ? 'مزمور عشية' : 'مزمور باكر'),
+        style: 1,
+        has_alternatives: false,
+        intonation: null,
+        conclusion: null,
+        reference: psalm.reference ?? '',
+        content: [{
+            speaker: null,
+            text_ar: psalm.text_ar ?? [],
+            text_ar_co: psalm.text_ar_co ?? [],
+            text_co: psalm.text_co ?? [],
+        }],
+    } : null, gospel);
+}
+
+async function incenseDay(dateISO: string): Promise<any | null> {
+    try {
+        const resolver = new ReadingResolverService();
+        const resolved = resolver.resolveForDate(new Date(dateISO));
+        const rel = lectionaryRoutePath(resolved.lectionaryRoute);
+        if (!rel) return null;
+        return readJson(`lectionary/${rel}`);
+    } catch {
+        return null;
+    }
+}
+
+function withPsalmAndGospel(
+    units: Record<string, unknown>,
+    psalm: Record<string, unknown> | null,
+    gospel: Record<string, unknown> | null,
+): Record<string, unknown> {
+    const out: Record<string, unknown> = {};
+    let placed = false;
+    let counter = 1;
+    for (const section of Object.values(units)) {
+        const title = String((section as { title?: string }).title ?? '');
+        if (/الإنجيل|الأنجيل|الانجيل/.test(title)) {
+            if (!placed && psalm) { out[`${counter}_day_psalm`] = psalm; counter++; }
+            placed = true;
+            out[`${counter}_${counter}`] = gospel ?? section;
+            counter++;
+            continue;
+        }
+        out[`${counter}_${counter}`] = section;
+        counter++;
+    }
+    if (!placed && psalm) out[`${counter}_day_psalm`] = psalm;
+    return out;
 }
 
 async function readServiceUnits(category: 'agpeya' | 'incense', files: string[]): Promise<Record<string, unknown> | null> {
-    const loaded = await Promise.all(files.map(rel => readJson(`${category}/${rel.split('/').map(encodeURIComponent).join('/')}`)));
+    const loaded = await Promise.all(files.map(async code => readJson(await piecePath(code))));
     const combined: Record<string, unknown> = {};
     let counter = 1;
     loaded.forEach((file, position) => {

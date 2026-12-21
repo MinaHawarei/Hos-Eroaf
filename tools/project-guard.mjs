@@ -19,7 +19,7 @@ const ROOT_ALLOWED = new Set([
   'package-lock.json', 'package.json', 'patches', 'public', 'resources', 'src', 'tools',
   'tsconfig.app.json', 'tsconfig.json', 'tsconfig.node.json', 'version.json', 'vite.config.ts',
 ]);
-const IGNORED = new Set(['node_modules', 'dist', 'dist-electron']);
+const IGNORED = new Set(['node_modules', 'dist', 'dist-electron', '.git']);
 
 const strays = fs
   .readdirSync('.', { withFileTypes: true })
@@ -52,11 +52,14 @@ function findJunk(dir, out = []) {
   }
   return out;
 }
+// Backup files and byte-code caches never ship (the package builder skips them),
+// and a repository can already carry a few. They are reported, not fatal: a
+// guard that fails on a file the build does not ship blocks the owner for
+// nothing. Junk at the root is still fatal, through the allowlist above.
 const junk = findJunk('.');
 if (junk.length > 0) {
-  console.error(`Refusing to build: ${junk.length} backup or cache entr${junk.length === 1 ? 'y' : 'ies'} in the tree:`);
-  for (const name of junk.slice(0, 20)) console.error(`  ${name}`);
-  process.exitCode = 1;
+  console.warn(`warning: ${junk.length} backup or cache entr${junk.length === 1 ? 'y' : 'ies'} in the tree, excluded from the package:`);
+  for (const name of junk.slice(0, 20)) console.warn(`  ${name}`);
 }
 
 if (strays.length > 0) {

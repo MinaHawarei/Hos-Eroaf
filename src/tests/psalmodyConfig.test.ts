@@ -85,10 +85,15 @@ describe('PsalmodyConfigService', () => {
     ) as PsalmodyIndex;
     const plan = service.plan(index, { rite: 'annual', day: 6, month: 1, dayOfMonth: 5 });
     const paths = plan.entries.map((e) => e.path);
-    const slot = paths.findIndex((p) => p.endsWith('-aldfnar.json'));
+    const books = index.rites.annual.books;
+    const slotRef = (books.days['6'].units as Array<{ path: string; slot?: string }>).find((u) => u.slot === 'difnar');
+    const difnarRef = books.difnar['1'].days['5'] as unknown as { path: string };
+    const morning = (books.morning?.units ?? []) as Array<{ path: string }>;
+    const slot = paths.indexOf(slotRef!.path);
     expect(slot).toBeGreaterThan(0);
-    expect(paths[slot + 1]).toContain('difnar/1/05-');
-    expect(paths[paths.length - 1]).toContain('annual/morning');
+    // The difnar of the day sits right after the slot the source prints for it.
+    expect(paths[slot + 1]).toBe(difnarRef.path);
+    expect(paths[paths.length - 1]).toBe(morning[morning.length - 1].path);
     expect(plan.missing).toEqual([]);
   });
 });

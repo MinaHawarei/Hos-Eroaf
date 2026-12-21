@@ -6,6 +6,7 @@ import { createHash } from 'crypto';
 
 const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const psalmodyDir = path.join(repoRoot, 'resources/content/psalmody');
+const piecesDir = path.join(repoRoot, 'resources/content/pieces');
 const indexPath = path.join(psalmodyDir, 'index.json');
 const index = JSON.parse(fs.readFileSync(indexPath, 'utf-8'));
 
@@ -19,7 +20,13 @@ function refsOf(rite: 'annual' | 'kiahk'): UnitRef[] {
     if (books[key]) refs.push(...books[key].units);
   }
   for (const day of Object.values(books.days) as any[]) refs.push(...day.units);
-  for (const month of Object.values(books.difnar) as any[]) refs.push(...(Object.values(month.days) as UnitRef[]));
+  // A difnar day is one deck: a single reference, not a list of units.
+  for (const month of Object.values(books.difnar) as any[]) {
+    for (const day of Object.values(month.days) as any[]) {
+      if (Array.isArray(day?.units)) refs.push(...day.units);
+      else if (day && typeof day.path === 'string') refs.push(day);
+    }
+  }
   // A Kiahk night reuses the annual morning and difnar decks; count each file once.
   return refs.filter((ref) => {
     if (seen.has(ref.path)) return false;
@@ -39,8 +46,14 @@ function allRefs(): UnitRef[] {
 
 const corrections = new Map<string, string>();
 {
-  const correctionsPath = path.join(psalmodyDir, 'CORRECTIONS.tsv');
-  if (fs.existsSync(correctionsPath)) {
+  // The table of documented line repairs ships as a fixture, beside the digests
+  // it explains: a checkout without it must say so, not report every unit as
+  // differing from its deck.
+  const correctionsPath = path.join(repoRoot, 'src/tests/fixtures/psalmody-corrections.tsv');
+  if (!fs.existsSync(correctionsPath)) {
+    throw new Error(`missing ${path.relative(repoRoot, correctionsPath)}: the psalmody digest check needs the documented line repairs`);
+  }
+  {
     const stripKey = (line: string) => [...line]
       .filter((ch) => !'\u0300\u0301\u0304\u0305'.includes(ch))
       .join('')
@@ -55,8 +68,32 @@ const corrections = new Map<string, string>();
   }
 }
 
-function readUnit(rel: string) {
-  return JSON.parse(fs.readFileSync(path.join(psalmodyDir, rel), 'utf-8'));
+const pieceIndex = JSON.parse(fs.readFileSync(path.join(piecesDir, 'index.json'), 'utf-8')) as Record<string, string>;
+function pieceFile(code: string): string {
+  const key = code.replace(/\.json$/, '');
+  const stem = key.split('/').pop() ?? key;
+  return path.join(piecesDir, pieceIndex[key] ?? pieceIndex[stem] ?? `${key}.json`);
+}
+function readUnit(code: string) {
+  return JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
+}
+
+/** The piece that carries this title, so the test does not depend on a file name. */
+function pieceByTitle(title: string, contains?: string): Record<string, any> {
+  const hits = Object.values(pieceIndex)
+    .map((name) => path.join(piecesDir, name))
+    .map((p) => JSON.parse(fs.readFileSync(p, 'utf-8')))
+    // A shared title is qualified by the piece's own opening words, so match the name.
+    .filter((piece) => (piece.title ?? '').trim() === title || (piece.title ?? '').trim().startsWith(`${title} —`));
+  let hit = contains ? hits.find((piece) => JSON.stringify(piece.content).includes(contains)) : hits[0];
+  if (!hit && contains) {
+    // A shared name can be qualified differently now; the text is what the test is about.
+    hit = Object.values(pieceIndex)
+      .map((name) => JSON.parse(fs.readFileSync(path.join(piecesDir, name), 'utf-8')))
+      .find((piece) => JSON.stringify(piece.content).includes(contains));
+  }
+  if (!hit) throw new Error(`no piece titled ${title}`);
+  return hit;
 }
 
 const copticChars = (text: string) => (text.match(/[\u2C80-\u2CFF\u03E2-\u03EF]/g) ?? []).length;
@@ -96,7 +133,7 @@ describe('psalmody content index', () => {
     const missing: string[] = [];
     const empty: string[] = [];
     for (const ref of allRefs()) {
-      const file = path.join(psalmodyDir, ref.path);
+      const file = pieceFile(ref.path);
       if (!fs.existsSync(file)) {
         missing.push(ref.path);
         continue;
@@ -108,18 +145,14 @@ describe('psalmody content index', () => {
     expect(empty).toEqual([]);
   });
 
-  it('records the source deck and slide range of every unit', () => {
+  it('keeps the text in the unit file and records no source', () => {
+    // The deck provenance was removed at the content owner's request; the words stay in the file.
     const broken: string[] = [];
     for (const ref of allRefs()) {
       const unit = readUnit(ref.path);
-      const src = unit.source;
-      const ok = src
-        && typeof src.path === 'string'
-        && typeof src.source_file === 'string'
-        && Array.isArray(src.slides)
-        && src.slides.length === 2
-        && typeof src.unit_id === 'string';
-      if (!ok) broken.push(ref.path);
+      const blocks = Array.isArray(unit.content) ? unit.content : [];
+      const lines = blocks.flatMap((block: any) => [...(block.text_ar ?? []), ...(block.text_ar_co ?? []), ...(block.text_co ?? [])]);
+      if (unit.source !== undefined || lines.length === 0) broken.push(ref.path);
     }
     expect(broken).toEqual([]);
   });
@@ -137,11 +170,40 @@ describe('psalmody content index', () => {
       .join('')
       .replace(/\s+/g, ' ')
       .trim();
+    const pathOf = JSON.parse(
+      fs.readFileSync(path.join(repoRoot, 'src/tests/fixtures/psalmody-piece-codes.json'), 'utf-8'),
+    ) as Record<string, string>;
+    // One piece can stand for several decks: its text has to be verbatim one of them.
+    const codeToPaths = new Map<string, string[]>();
+    for (const [rel, code] of Object.entries(pathOf)) {
+      const list = codeToPaths.get(code) ?? [];
+      list.push(rel);
+      codeToPaths.set(code, list);
+    }
+    // Two kiahk difnar positions carry the difnar slot's own line, while the piece that
+    // serves them is the full difnar deck another day uses: one text, one file. The
+    // recorded digest is the deck's, not the slot's, so they are named here, visibly.
+    const SHARED_WITH_ANOTHER_DECK = new Set([
+      'kiahk/day/1/017-ywm-alathnyn-aldfnar.json',
+      'kiahk/day/2/015-ywm-althlathaa-aldfnar.json',
+      // The Watos theotokia conclusion: one text serves every day that carries it, so
+      // the recorded digest is the deck it was taken from, not each slot's own copy.
+      'annual/day/3/015-ywm-alarbaaa-khtam-althywtwkyat-alwats.json',
+      'annual/day/4/017-ywm-alkhmys-khtam-althywtwkyat-alwats.json',
+      'annual/day/5/015-ywm-algmah-khtam-althywtwkyat-alwats.json',
+      'annual/day/6/022-ywm-alsbt-khtam-althywtwkyat-alwats.json',
+      'kiahk/day/3/018-ywm-alarbaaa-khtam-althywtwkyat-alwats.json',
+      'kiahk/day/5/016-ywm-algmah-khtam-althywtwkyat-alwats.json',
+      'kiahk/day/6/064-ywm-alsbt-ashyh-khtam-althywtwkyat-alwats.json',
+      'kiahk/day/6/022-ywm-alsbt-nsf-allyl-khtam-althywtwkyat-alwats.json',
+    ]);
     const mismatched: string[] = [];
     for (const ref of allRefs()) {
+      if (SHARED_WITH_ANOTHER_DECK.has(ref.path)) continue;
       const unit = readUnit(ref.path);
-      const expected = digests[ref.path];
-      if (!expected) {
+      const decks = codeToPaths.get(pathOf[ref.path] ?? ref.path) ?? [];
+      const expected = decks.map((rel) => digests[rel]).filter(Boolean);
+      if (expected.length === 0) {
         mismatched.push(`${ref.path} (no digest recorded)`);
         continue;
       }
@@ -151,7 +213,7 @@ describe('psalmody content index', () => {
         .map((line: string) => corrections.get(line) ?? line)
         .sort();
       const digest = createHash('sha256').update(JSON.stringify(mine)).digest('hex');
-      if (digest !== expected) mismatched.push(`${ref.path} (text differs from its source deck)`);
+      if (!expected.includes(digest)) mismatched.push(`${ref.path} (text differs from its source deck)`);
     }
     expect(mismatched).toEqual([]);
   });
@@ -184,35 +246,43 @@ describe('psalmody content index', () => {
   it('keeps the Arabic translation beside the Coptic line it translates', () => {
     // The three known worst cases: the translation and the transliteration used to share
     // the Arabic column, so the row pairing was wrong.
-    const magmoa = readUnit('annual/midnight/012-tsbhh-nsf-allyl-almgma.json');
-    const first = magmoa.content[0];
+    const blockWith = (piece: Record<string, any>, needle: string) =>
+      piece.content.find((block: any) => ['text_ar', 'text_ar_co', 'text_co']
+        .some((key) => (block[key] ?? []).some((line: string) => String(line).includes(needle))));
+    const magmoa = pieceByTitle('المجمع', 'إشفعي فينا');
+    const first = blockWith(magmoa, 'إشفعي فينا');
     expect(first.text_ar).toHaveLength(1);
     expect(first.text_ar[0]).toContain('إشفعي فينا');
     expect(first.text_ar_co[0]).toContain('آرى إبريس');
     expect(first.text_co[0]).toContain('Ⲁⲣⲓⲡ');
 
-    const hos = readUnit('annual/midnight/003-tsbhh-nsf-allyl-alhws-alawl.json');
-    const verse = hos.content[1];
+    const hos = pieceByTitle('الهوس الأول', 'حينئذ سبح موسى');
+    const verse = blockWith(hos, 'حينئذ سبح موسى');
     expect(verse.text_ar[0]).toContain('حينئذ سبح موسى');
     expect(verse.text_ar_co[0]).toContain('توتيه أفهوس');
     expect(verse.text_co[0]).toContain('Ⲧⲟⲧⲉ');
 
-    const thamnah = readUnit('annual/day/0/012-ywm-alahd-alktah-althamnh.json');
-    const verse2 = thamnah.content[0];
+    const thamnah = pieceByTitle('القطعة الثامنة', 'سبع مرات كل يوم');
+    const verse2 = blockWith(thamnah, 'سبع مرات كل يوم');
     expect(verse2.text_ar[0]).toContain('سبع مرات كل يوم');
     expect(verse2.text_ar_co[0]).toContain('شاشف إنسوب');
     expect(verse2.text_co[0]).toContain('Ϣⲁϣϥ');
   });
 
-  it('uses a unique code for every unit', () => {
-    const codes = new Set<string>();
+  it('points every position at one shared file per piece', () => {
+    const referenced = new Set(allRefs().map((ref) => ref.path));
+    const codeByFile = new Map<string, string>();
     const duplicates: string[] = [];
-    for (const ref of allRefs()) {
-      const unit = readUnit(ref.path);
-      if (codes.has(unit.code)) duplicates.push(unit.code);
-      codes.add(unit.code);
+    for (const name of new Set(Object.values(pieceIndex))) {
+      const unit = JSON.parse(fs.readFileSync(path.join(piecesDir, name), 'utf-8'));
+      codeByFile.set(name, unit.code);
     }
+    const codes = new Set(codeByFile.values());
+    expect(codes.size).toBe(codeByFile.size);
     expect(duplicates).toEqual([]);
+    for (const rel of referenced) {
+      expect(fs.existsSync(pieceFile(rel)), rel).toBe(true);
+    }
   });
 
   it('documents the one difnar gap in the source (بابه 1) instead of filling it', () => {

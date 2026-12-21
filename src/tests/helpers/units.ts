@@ -2,32 +2,39 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 /**
- * A liturgy unit with its text, for tests that read the shipped content.
+ * A piece, as it sits on disk.
  *
- * A unit file carries its identity and a `text` id; the words live once in
- * `resources/content/liturgy/texts/<id>.json`. Tests that care about the words
- * read through here so they see what the app sees.
+ * Every reading, prayer and hymn is one file under resources/content/pieces,
+ * named after the piece, with the text inside; the four service families point
+ * at it by code. The lectionary and the synaxarium keep their own day files.
  */
-export function readUnit(unitPath: string, textsDir?: string): Record<string, any> {
-  const unit = JSON.parse(fs.readFileSync(unitPath, 'utf-8'));
-  if (!unit || typeof unit.text !== 'string') return unit;
-  const pool = textsDir ?? path.join(path.dirname(unitPath), 'texts');
-  const text = JSON.parse(fs.readFileSync(path.join(pool, `${unit.text}.json`), 'utf-8'));
-  return {
-    ...unit,
-    speaker: text.speaker ?? null,
-    intonation: text.intonation ?? null,
-    conclusion: text.conclusion ?? null,
-    content: text.content ?? [],
-  };
+export const piecesDir = path.join(process.cwd(), 'resources', 'content', 'pieces');
+
+let cachedIndex: Record<string, string> | null = null;
+
+/** The pieces index: code, order id, config value or psalmody path -> file name. */
+export function pieceIndex(): Record<string, string> {
+  cachedIndex ??= JSON.parse(fs.readFileSync(path.join(piecesDir, 'index.json'), 'utf-8')) as Record<string, string>;
+  return cachedIndex;
 }
 
-/** Every liturgy unit in a directory, already carrying its text. */
-export function readLiturgyDir(dir: string): Array<{ filename: string; content: Record<string, any> }> {
+export function pieceFile(code: string): string {
+  const key = code.replace(/\.json$/, '');
+  const stem = key.split('/').pop() ?? key;
+  const index = pieceIndex();
+  return path.join(piecesDir, index[key] ?? index[stem] ?? `${key}.json`);
+}
+
+export function readUnit(code: string): Record<string, any> {
+  return JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
+}
+
+export function pieceCodes(): string[] {
+  return Object.keys(pieceIndex()).sort();
+}
+
+/** Every piece as a search provider sees it: a file name and its content. */
+export function readLiturgyDir(dir: string = piecesDir): Array<{ filename: string; content: Record<string, any> }> {
   if (!fs.existsSync(dir)) return [];
-  const textsDir = path.join(dir, 'texts');
-  return fs.readdirSync(dir)
-    .filter((name) => name.endsWith('.json'))
-    .sort()
-    .map((filename) => ({ filename, content: readUnit(path.join(dir, filename), textsDir) }));
+  return pieceCodes().map((code) => ({ filename: `${code}.json`, content: readUnit(code) }));
 }

@@ -170,6 +170,8 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
     const incenseKind: 'vespers' | 'matins' = searchParams.get('kind') === 'matins' ? 'matins' : 'vespers';
     const incenseServiceId = searchParams.get('service') || '';
     const agpeyaHourId = searchParams.get('hour') || '';
+    // التاريخ الميلادي الذي تُقرأ به قراءات اليوم من القطمارس.
+    const dateParam = searchParams.get('date') || new Date().toISOString().slice(0, 10);
     // طقس اليوم لاختيار خدمة رفع البخور المطابقة (عيد بعينه أو صوم أو الشهر).
     // أي طلب بيقدر يحدد تاريخ اليوم القبطي صراحةً (?month=&day=&season=&dayName=)
     // بدل ما نعتمد على تاريخ الجهاز، زي ما التسبحة بتعمل مع الدفنار.
@@ -248,7 +250,7 @@ export default function PresentationPage(props: Partial<PresentationPageProps>) 
                 if (isAgpeyaRoute) {
                     res = await loadAgpeyaPresentation(agpeyaHourId || undefined);
                 } else if (isIncenseRoute) {
-                    res = await loadIncensePresentation(incenseKind, serviceDay, incenseServiceId || undefined);
+                    res = await loadIncensePresentation(incenseKind, serviceDay, dateParam, incenseServiceId || undefined);
                 } else if (isPsalmodyRoute) {
                     res = await loadPsalmodyPresentation({
                         rite: psalmodyRite,
