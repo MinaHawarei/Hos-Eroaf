@@ -115,7 +115,6 @@ export async function loadAgpeyaPresentation(hourId?: string): Promise<Presentat
 export async function loadIncensePresentation(
   kind: 'vespers' | 'matins',
   context: ServiceDayContext,
-  dateISO: string,
   serviceId?: string,
 ): Promise<PresentationData> {
   const index = await loadIncenseIndex();
@@ -133,7 +132,7 @@ export async function loadIncensePresentation(
   }
 
   const content = electronContent();
-  const units = content?.getIncense ? await content.getIncense(entry.id, dateISO) : await webGetIncense(entry.id, dateISO);
+  const units = content?.getIncense ? await content.getIncense(entry.id) : await webGetIncense(entry.id);
 
   const label = entry.label || kindLabel;
   const seasonLabel = resolution.note || (resolution.exact ? 'الطقس المطابق لتاريخ اليوم' : '');

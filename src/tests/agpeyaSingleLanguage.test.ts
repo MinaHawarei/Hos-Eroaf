@@ -2,7 +2,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ReadingLineAssembler, type ReadingLine } from '../core/presentation/ReadingLineAssembler';
-import { pieceFile } from './helpers/units';
 import {
     AGPEYA_STACK,
     allowedScripts,
@@ -18,21 +17,22 @@ import {
  * and every Coptic line keeps its Arabic-letters line.
  */
 
-const contentDir = path.join(process.cwd(), 'resources', 'content');
-const agpeyaIndex = JSON.parse(fs.readFileSync(path.join(contentDir, 'agpeya', 'index.json'), 'utf-8'));
+const contentDir = path.join(process.cwd(), 'resources', 'content', 'agpeya');
 const COPTIC = /[\u2c80-\u2cff\u03e2-\u03ef]/;
 
 interface Unit {
     content?: { speaker?: string | null; text_ar?: unknown[]; text_co?: unknown[]; text_ar_co?: unknown[] }[];
 }
 
-/** Every piece the Agpeya points at, by code: the hours are the only index of the Agpeya. */
 function unitFiles(): string[] {
-    const codes = new Set<string>();
-    for (const hour of agpeyaIndex.hours as Array<{ files: string[] }>) {
-        for (const code of hour.files) codes.add(code);
+    const out: string[] = [];
+    for (const entry of fs.readdirSync(contentDir, { withFileTypes: true })) {
+        if (!entry.isDirectory()) continue;
+        for (const file of fs.readdirSync(path.join(contentDir, entry.name))) {
+            if (file.endsWith('.json')) out.push(path.join(entry.name, file));
+        }
     }
-    return [...codes].sort();
+    return out.sort();
 }
 
 function linesOf(data: Unit): ReadingLine[] {
@@ -42,11 +42,11 @@ function linesOf(data: Unit): ReadingLine[] {
 }
 
 const files = unitFiles();
-const units = files.map(rel => ({ rel, data: JSON.parse(fs.readFileSync(pieceFile(rel), 'utf-8')) as Unit }));
+const units = files.map(rel => ({ rel, data: JSON.parse(fs.readFileSync(path.join(contentDir, rel), 'utf-8')) as Unit }));
 
 describe('Agpeya single column', () => {
     it('finds the agpeya content', () => {
-        expect(files.length).toBeGreaterThan(200);
+        expect(files.length).toBeGreaterThan(290);
     });
 
     it('stacks the Coptic line first, then the Arabic, then the Arabic letters', () => {
@@ -85,20 +85,11 @@ describe('Agpeya single column', () => {
 
 describe('Other services keep their columns', () => {
     it('still draws the Coptic script column in the psalmody when Settings asks for it', () => {
-        const index = JSON.parse(fs.readFileSync(path.join(contentDir, 'psalmody', 'index.json'), 'utf-8'));
-        const codes = new Set<string>();
-        const walk = (node: unknown): void => {
-            if (Array.isArray(node)) { node.forEach(walk); return; }
-            if (node && typeof node === 'object') {
-                const record = node as Record<string, unknown>;
-                if (typeof record.path === 'string') codes.add(record.path);
-                Object.values(record).forEach(walk);
-            }
-        };
-        walk(index.rites);
+        const dir = path.join(process.cwd(), 'resources', 'content', 'psalmody');
+        const psalmody = (fs.readdirSync(dir, { recursive: true }) as string[]).filter(rel => rel.endsWith('.json'));
         const all = allowedScripts(['ar', 'ar_co', 'co']);
-        const withCoptic = [...codes].filter(code => {
-            const data = JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8')) as Unit;
+        const withCoptic = psalmody.filter(rel => {
+            const data = JSON.parse(fs.readFileSync(path.join(dir, rel), 'utf-8')) as Unit;
             return pageTracks(sourceRows(linesOf(data)), all).includes('coptic');
         });
         expect(withCoptic.length).toBeGreaterThan(50);

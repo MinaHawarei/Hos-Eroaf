@@ -29,7 +29,7 @@ describe('Golden Fixtures (PHP vs TypeScript parity)', () => {
     },
     // Synaxarium lives at synaxarium/<month>/<day>.json; older drops used flat NNN.json files.
     getSynaxariumFiles: () => {
-      const dir = path.join(contentDir, 'synaxarium');
+      const dir = path.join(contentDir, 'lectionary', 'synaxarium');
       if (!fs.existsSync(dir)) return [];
       const files: string[] = [];
       for (const entry of fs.readdirSync(dir).sort()) {

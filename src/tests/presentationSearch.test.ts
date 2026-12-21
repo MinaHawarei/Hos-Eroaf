@@ -23,7 +23,7 @@ describe('PresentationSearch', () => {
         }));
     },
     getSynaxariumFiles() {
-      const dir = path.join(contentDir, 'synaxarium');
+      const dir = path.join(contentDir, 'lectionary', 'synaxarium');
       if (!fs.existsSync(dir)) return [];
       return fs.readdirSync(dir)
         .filter((f) => f.endsWith('.json'))
@@ -42,7 +42,7 @@ describe('PresentationSearch', () => {
     expect(emptyResults).toEqual([]);
   });
 
-  it('presentation search returns matches from lectionary json files for query "راعي"', { timeout: 60000 }, () => {
+  it('presentation search returns matches from lectionary json files for query "راعي"', () => {
     const results = searchService.search('راعي', 'all', provider, 20);
     expect(Array.isArray(results)).toBe(true);
     expect(results.length).toBeGreaterThan(0);
