@@ -83,7 +83,9 @@ def psalmody_corrections():
     A deck whose line the corrections log fixes does not carry the same text as a
     deck that still has the old line, so the two are not one piece.
     """
-    path = os.path.join('docs', 'content-notes', 'psalmody', 'CORRECTIONS.tsv')
+    path = os.path.join('src', 'tests', 'fixtures', 'psalmody-corrections.tsv')
+    if not os.path.exists(path):
+        path = os.path.join('docs', 'content-notes', 'psalmody', 'CORRECTIONS.tsv')
     out = {}
     if not os.path.exists(path):
         return out

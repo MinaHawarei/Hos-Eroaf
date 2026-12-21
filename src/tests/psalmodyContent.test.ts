@@ -46,8 +46,14 @@ function allRefs(): UnitRef[] {
 
 const corrections = new Map<string, string>();
 {
-  const correctionsPath = path.join(repoRoot, 'docs/content-notes/psalmody/CORRECTIONS.tsv');
-  if (fs.existsSync(correctionsPath)) {
+  // The table of documented line repairs ships as a fixture, beside the digests
+  // it explains: a checkout without it must say so, not report every unit as
+  // differing from its deck.
+  const correctionsPath = path.join(repoRoot, 'src/tests/fixtures/psalmody-corrections.tsv');
+  if (!fs.existsSync(correctionsPath)) {
+    throw new Error(`missing ${path.relative(repoRoot, correctionsPath)}: the psalmody digest check needs the documented line repairs`);
+  }
+  {
     const stripKey = (line: string) => [...line]
       .filter((ch) => !'\u0300\u0301\u0304\u0305'.includes(ch))
       .join('')
