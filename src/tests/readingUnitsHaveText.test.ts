@@ -7,12 +7,13 @@ import { SEASON_KEYS, loadSeasonOrder } from '../core/liturgy/seasonOrders';
  * A second guard beside «marks a unit ready exactly when its text ships».
  *
  * That test checks the authored ready flag against the pool. This one checks
- * reality on its own terms: the text a reading unit promises must exist
- * somewhere the app can serve it from — the pieces pool, or the content family
- * that owns it (liturgy for the liturgy readings, psalmody, agpeya, incense).
+ * reality on its own terms: a reading unit marked ready must resolve to a piece
+ * the app can serve, and that piece must carry text.
  *
- * It can go red without any flag being wrong: a piece whose text is not in the
- * pool and not in its family fails here even when `ready` is honest about it.
+ * The families (liturgy, agpeya, incense) no longer hold their own copies: their
+ * texts live once in the pieces pool and every unit is resolved through
+ * pieces/index.json, so the pool is the only place a line can come from. What is
+ * still worth catching is a ready unit whose piece is missing or empty.
  */
 
 const contentDir = path.join(process.cwd(), 'resources', 'content');
@@ -54,10 +55,10 @@ function walkJson(dir: string, out: string[] = []): string[] {
   return out;
 }
 
-/** Every line the content families can serve, keyed by the family that holds it. */
+/** Every line the psalmody family still serves from its own files. */
 function familyCorpus(): Set<string> {
   const corpus = new Set<string>();
-  for (const family of ['liturgy', 'psalmody', 'agpeya', 'incense']) {
+  for (const family of ['psalmody']) {
     const dir = path.join(contentDir, family);
     if (!fs.existsSync(dir)) continue;
     for (const file of walkJson(dir)) {
@@ -95,12 +96,8 @@ describe('reading units have text somewhere the app can serve', () => {
             continue;
           }
           const lines = textLines(JSON.parse(fs.readFileSync(piece, 'utf-8')));
-          const missing = lines.filter((line) => {
-            const norm = normalise(line);
-            return norm.length > 0 && !corpus.has(norm);
-          });
-          if (missing.length === lines.length && lines.length > 0) {
-            problems.push(`${key} ${unit.id}: none of its ${lines.length} lines is in a family`);
+          if (lines.length === 0) {
+            problems.push(`${key} ${unit.id}: ready but its piece carries no text`);
           }
         }
       }

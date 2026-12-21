@@ -36,10 +36,56 @@ const bare = [];
 for (const family of families) {
   const dir = path.join(contentDir, family);
   const count = countFiles(dir);
-  const hasIndex = fs.existsSync(path.join(dir, 'index.json'));
+  const hasIndex = familyIndexes(family).length > 0;
   console.log(`${String(count).padStart(5)}  ${family}${hasIndex ? '' : '  (no index)'}`);
-  if (count === 0 && hasIndex) hollow.push(family);
+  if (count === 0 && hasIndex && !servedFromPool(family)) hollow.push(family);
+  else if (count === 0 && hasIndex) console.log(`      ${family}: served from the pieces pool`);
   else if (count === 0) bare.push(family);
+}
+
+// A family whose texts now live in the pieces pool keeps only its index: the
+// index names the pieces, and the app resolves them through pieces/index.json.
+// That is only safe when every reference in the index does resolve, so it is
+// checked rather than assumed.
+//
+// An index can sit at the family root (agpeya, incense) or one level down
+// (liturgy keeps its prologue index under liturgy/prologue/index.json).
+function familyIndexes(family) {
+  const out = [];
+  const walk = (dir, depth) => {
+    if (depth > 2) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.isDirectory()) walk(path.join(dir, entry.name), depth + 1);
+      else if (entry.name === 'index.json') out.push(path.join(dir, entry.name));
+    }
+  };
+  walk(path.join(contentDir, family), 0);
+  return out;
+}
+
+function servedFromPool(family) {
+  const indexes = familyIndexes(family);
+  const poolIndexPath = path.join(contentDir, 'pieces', 'index.json');
+  if (indexes.length === 0 || !fs.existsSync(poolIndexPath)) return false;
+  const pool = JSON.parse(fs.readFileSync(poolIndexPath, 'utf-8'));
+  const refs = [];
+  const walk = (value) => {
+    if (typeof value === 'string') refs.push(value);
+    else if (Array.isArray(value)) value.forEach(walk);
+    else if (value && typeof value === 'object') Object.values(value).forEach(walk);
+  };
+  for (const indexPath of indexes) walk(JSON.parse(fs.readFileSync(indexPath, 'utf-8')));
+  const unresolved = refs.filter((ref) => {
+    if (!ref.endsWith('.json') && !pool[ref]) return false;
+    const stem = ref.replace(/\.json$/, '').split('/').pop();
+    const file = pool[ref] ?? pool[ref.replace(/\.json$/, '')] ?? pool[stem];
+    return !file || !fs.existsSync(path.join(contentDir, 'pieces', file));
+  });
+  if (unresolved.length > 0) {
+    console.error(`Refusing to build: ${family} keeps only its index but ${unresolved.length} of its references do not resolve to a piece, e.g. ${unresolved[0]}`);
+    return false;
+  }
+  return true;
 }
 
 if (bare.length > 0) console.warn(`Empty family directories without an index: ${bare.join(', ')}`);
