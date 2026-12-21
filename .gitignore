@@ -12,6 +12,12 @@ dist
 dist-electron
 release
 dist-ssr
+.vercel
+.netlify
+.turbo
+.next
+.cache
+coverage
 *.local
 *.tsbuildinfo
 

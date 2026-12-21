@@ -1,12 +1,16 @@
 #!/usr/bin/env node
 /**
- * Refuse a build whose project root holds anything that is not a project file.
+ * Refuse a package whose project root holds anything that is not a project file.
  *
  * package-verify compares a package with the working tree, so a stray file in
  * the tree passes that check. This guard compares the tree with a fixed list
- * instead: the root holds these entries and nothing else. Generated
- * directories (node_modules, dist, dist-electron) and *.tsbuildinfo are
- * ignored.
+ * instead: the root holds these entries and nothing else.
+ *
+ * This is a packaging check, not a build step. It runs from `npm run
+ * guard:root` and from `package:verify`, never from `prebuild`: a normal build
+ * happens in folders a tool owns (.git, .vercel, release, editor state), and
+ * the guard must not decide whether those folders may build. Unknown names at
+ * the root are still fatal, which is the whole point of the allowlist.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,7 +23,14 @@ const ROOT_ALLOWED = new Set([
   'package-lock.json', 'package.json', 'patches', 'public', 'resources', 'src', 'tools',
   'tsconfig.app.json', 'tsconfig.json', 'tsconfig.node.json', 'version.json', 'vite.config.ts',
 ]);
-const IGNORED = new Set(['node_modules', 'dist', 'dist-electron', '.git']);
+// Tooling state: a checkout, a deploy and an editor leave these behind, and none
+// of them is a project file. They are ignored by name, not by pattern, so a
+// stray that nobody recognises is still caught.
+const IGNORED = new Set([
+  'node_modules', 'dist', 'dist-electron', 'release',
+  '.git', '.vercel', '.netlify', '.turbo', '.next', '.cache', 'coverage',
+  '.idea', '.vscode', '.DS_Store',
+]);
 
 const strays = fs
   .readdirSync('.', { withFileTypes: true })

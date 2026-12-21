@@ -9,7 +9,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node tools/content/family-guard.mjs && node tools/project-guard.mjs",
+    "prebuild": "node tools/content/family-guard.mjs",
     "build": "tsc -b && vite build",
     "lint": "eslint src/core && oxlint",
     "lint:eslint": "eslint src/core",
@@ -24,7 +24,8 @@
     "package:win:dir": "npm run build && electron-builder --config electron-builder.yml --win --x64 --dir",
     "package:linux": "npm run build && electron-builder --config electron-builder.yml --linux --x64",
     "package:mac": "npm run build && electron-builder --config electron-builder.yml --mac",
-    "package:verify": "node tools/package-verify.mjs"
+    "package:verify": "node tools/project-guard.mjs && node tools/package-verify.mjs",
+    "guard:root": "node tools/project-guard.mjs"
   },
   "dependencies": {
     "@fontsource/amiri": "^5.3.0",
