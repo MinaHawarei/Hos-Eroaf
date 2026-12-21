@@ -38,6 +38,27 @@ if (nonJson.length > 0) {
   process.exitCode = 1;
 }
 
+// Editor backups and Python byte-code caches are not project files, anywhere.
+function findJunk(dir, out = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (IGNORED.has(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      if (entry.name === '__pycache__') out.push(full);
+      else findJunk(full, out);
+    } else if (entry.name.endsWith('.orig') || entry.name.endsWith('.pyc')) {
+      out.push(full);
+    }
+  }
+  return out;
+}
+const junk = findJunk('.');
+if (junk.length > 0) {
+  console.error(`Refusing to build: ${junk.length} backup or cache entr${junk.length === 1 ? 'y' : 'ies'} in the tree:`);
+  for (const name of junk.slice(0, 20)) console.error(`  ${name}`);
+  process.exitCode = 1;
+}
+
 if (strays.length > 0) {
   console.error(`Refusing to build: ${strays.length} entr${strays.length === 1 ? 'y' : 'ies'} outside the project root allowlist:`);
   for (const name of strays.slice(0, 40)) console.error(`  ${name}`);
