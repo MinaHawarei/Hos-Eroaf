@@ -22,7 +22,16 @@ describe('liturgy content schema', () => {
   });
 
   it('names every file after the piece it holds', () => {
-    for (const name of fs.readdirSync(path.join(process.cwd(), 'resources', 'content', 'pieces'))) {
+    const poolDir = path.join(process.cwd(), 'resources', 'content', 'pieces');
+    const poolNames: string[] = [];
+    const walkPool = (dir: string) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.isDirectory()) walkPool(path.join(dir, entry.name));
+        else poolNames.push(entry.name);
+      }
+    };
+    walkPool(poolDir);
+    for (const name of poolNames) {
       expect(name.endsWith('.json')).toBe(true);
       expect(name.length).toBeGreaterThan(5);
     }

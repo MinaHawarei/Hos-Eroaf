@@ -38,11 +38,20 @@ const strays = fs
   .filter((name) => !IGNORED.has(name) && !name.endsWith('.tsbuildinfo'))
   .filter((name) => !ROOT_ALLOWED.has(name));
 
-// The pieces pool is flat: one JSON file per piece, nothing else.
+// The pieces pool holds one JSON file per piece, in category folders: files are
+// .json, folders are folders, and nothing else may sit in there.
 const piecesDir = path.join('resources', 'content', 'pieces');
-const nonJson = fs.existsSync(piecesDir)
-  ? fs.readdirSync(piecesDir, { withFileTypes: true }).filter((entry) => !entry.isFile() || !entry.name.endsWith('.json')).map((entry) => entry.name)
-  : [];
+const nonJson = [];
+if (fs.existsSync(piecesDir)) {
+  const walkPool = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkPool(full);
+      else if (!entry.name.endsWith('.json')) nonJson.push(path.relative(piecesDir, full));
+    }
+  };
+  walkPool(piecesDir);
+}
 if (nonJson.length > 0) {
   console.error(`Refusing to build: ${nonJson.length} non-JSON entr${nonJson.length === 1 ? 'y' : 'ies'} in resources/content/pieces:`);
   for (const name of nonJson.slice(0, 20)) console.error(`  ${name}`);

@@ -281,7 +281,10 @@ export class ContentManager {
 
     // Verify resolved path stays strictly within the category folder using path.relative
     const rel = path.relative(canonicalBase, resolvedPath);
-    if (rel.startsWith('..') || path.isAbsolute(rel) || rel.includes(path.sep)) {
+    // A piece lives at pieces/<category>/<file>.json or pieces/<category>/<section>/<file>.json,
+    // so two levels below the category folder are allowed and nothing deeper.
+    const depth = rel.split(path.sep).filter(Boolean).length;
+    if (rel.startsWith('..') || path.isAbsolute(rel) || depth > 2) {
       throw new Error('Access denied: path escaped content directory boundary');
     }
 

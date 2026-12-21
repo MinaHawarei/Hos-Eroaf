@@ -22,6 +22,7 @@ export function pieceFile(code: string): string {
   const key = code.replace(/\.json$/, '');
   const stem = key.split('/').pop() ?? key;
   const index = pieceIndex();
+  // The index value carries the category folder, e.g. "مزامير/المزمور الخمسون.json".
   return path.join(piecesDir, index[key] ?? index[stem] ?? `${key}.json`);
 }
 

@@ -186,7 +186,8 @@ async function piecePath(code: string): Promise<string> {
         ?? pieceFiles?.[code.replace(/\.json$/, '')]
         ?? pieceFiles?.[stem]
         ?? `${code}.json`;
-    return `pieces/${encodeURIComponent(file)}`;
+    // The file can sit in a category folder, so encode segment by segment and keep the slashes.
+    return `pieces/${file.split('/').map(encodeURIComponent).join('/')}`;
 }
 
 /** Same shape `contentManager.getLiturgy` returns: "<position>_<configKey>" -> section. */

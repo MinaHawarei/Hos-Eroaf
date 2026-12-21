@@ -21,9 +21,16 @@ import path from 'node:path';
 const piecesDir = path.join(process.cwd(), 'resources', 'content', 'pieces');
 const indexFile = path.join(piecesDir, 'index.json');
 const index = JSON.parse(fs.readFileSync(indexFile, 'utf-8'));
-const pieceFiles = fs
-  .readdirSync(piecesDir)
-  .filter((name) => name.endsWith('.json') && name !== 'index.json');
+// The pool is grouped in category folders; a piece is identified by its file name.
+const pieceFiles = [];
+const walkPool = (dir) => {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkPool(full);
+    else if (entry.name.endsWith('.json') && entry.name !== 'index.json') pieceFiles.push(entry.name);
+  }
+};
+walkPool(piecesDir);
 
 const args = process.argv.slice(2);
 

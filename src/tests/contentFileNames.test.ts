@@ -9,7 +9,14 @@ const INVALID = /[<>:"/\\|?*]/;
 
 describe('piece file names', () => {
   it('holds no character Windows rejects, and no name over 60', () => {
-    const names = fs.readdirSync(piecesDir).filter((name) => name.endsWith('.json') && name !== 'index.json');
+    const names: string[] = [];
+    const walk = (dir: string) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.isDirectory()) walk(path.join(dir, entry.name));
+        else if (entry.name.endsWith('.json') && entry.name !== 'index.json') names.push(entry.name);
+      }
+    };
+    walk(piecesDir);
     const bad = names.filter((name) => INVALID.test(name) || name.length - 5 > 60 || name !== name.trim());
     expect(bad).toEqual([]);
   });
