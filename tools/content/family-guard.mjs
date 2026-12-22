@@ -75,11 +75,27 @@ function servedFromPool(family) {
     else if (value && typeof value === 'object') Object.values(value).forEach(walk);
   };
   for (const indexPath of indexes) walk(JSON.parse(fs.readFileSync(indexPath, 'utf-8')));
+  // A reference resolves to a piece file, and may name one entry of a piece:
+  // "<file>#<entry>". The entry has to exist, so a reference that names a missing
+  // entry fails here rather than at runtime.
+  const entryCache = new Map();
+  const hasEntry = (file, entry) => {
+    if (!entry) return true;
+    if (!entryCache.has(file)) {
+      const full = path.join(contentDir, 'pieces', file);
+      entryCache.set(file, fs.existsSync(full)
+        ? Object.keys(JSON.parse(fs.readFileSync(full, 'utf-8')).entries ?? {})
+        : []);
+    }
+    return entryCache.get(file).includes(entry);
+  };
   const unresolved = refs.filter((ref) => {
     if (!ref.endsWith('.json') && !pool[ref]) return false;
     const stem = ref.replace(/\.json$/, '').split('/').pop();
-    const file = pool[ref] ?? pool[ref.replace(/\.json$/, '')] ?? pool[stem];
-    return !file || !fs.existsSync(path.join(contentDir, 'pieces', file));
+    const value = pool[ref] ?? pool[ref.replace(/\.json$/, '')] ?? pool[stem];
+    if (!value) return true;
+    const [file, entry] = value.split('#');
+    return !fs.existsSync(path.join(contentDir, 'pieces', file)) || !hasEntry(file, entry);
   });
   if (unresolved.length > 0) {
     console.error(`Refusing to build: ${family} keeps only its index but ${unresolved.length} of its references do not resolve to a piece, e.g. ${unresolved[0]}`);

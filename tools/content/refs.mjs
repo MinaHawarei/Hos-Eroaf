@@ -35,13 +35,15 @@ walkPool(piecesDir);
 const args = process.argv.slice(2);
 
 if (args[0] === '--dangling') {
+  // A value may name one entry of a piece: "<file>#<entry>".
   const missing = Object.entries(index).filter(
-    ([, value]) => !fs.existsSync(path.join(piecesDir, value)),
+    ([, value]) => !fs.existsSync(path.join(piecesDir, value.split('#')[0])),
   );
   console.log(`${missing.length} dangling index values`);
   for (const [key, value] of missing) console.log(`  ${key} -> ${value}`);
 } else if (args[0] === '--orphans') {
-  const named = new Set(Object.values(index));
+  // The pool is grouped in folders, so a piece is compared by its file name.
+  const named = new Set(Object.values(index).map((value) => value.split('#')[0].split('/').pop()));
   const orphans = pieceFiles.filter((name) => !named.has(name));
   console.log(`${orphans.length} pieces with 0 keys (of ${pieceFiles.length})`);
   for (const name of orphans) console.log(`  ${name}`);
@@ -52,7 +54,7 @@ if (args[0] === '--dangling') {
   for (const name of args) {
     const file = name.endsWith('.json') ? name : `${name}.json`;
     const keys = Object.entries(index)
-      .filter(([, value]) => value === file)
+      .filter(([, value]) => value.split('#')[0] === file)
       .map(([key]) => key);
     const exists = fs.existsSync(path.join(piecesDir, file));
     console.log(`${file}${exists ? '' : ' [FILE MISSING]'}: ${keys.length} key${keys.length === 1 ? '' : 's'}`);
