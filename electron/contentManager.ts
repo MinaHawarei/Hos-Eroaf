@@ -54,6 +54,9 @@ const ALLOWED_CATEGORIES = new Set([
 export class ContentManager {
   private contentDir: string;
   private pieceFiles: Record<string, string> | null = null;
+
+  /** The bundled pool has been synced into the user's folder for this manager. */
+  private seeded = false;
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
   private psalmodyConfigService = new PsalmodyConfigService();
@@ -144,12 +147,24 @@ export class ContentManager {
     return path.join(this.bundledDir, category);
   }
 
+  /**
+   * Bring the user's content folder up to the bundled one.
+   *
+   * It walks the whole bundled pool and hashes every file, so it runs once per
+   * manager: the app keeps one manager for its whole life, which makes this a
+   * startup cost instead of a cost paid on every liturgy, agpeya or psalmody open.
+   */
   public ensureContentSeeded(): void {
+    if (this.seeded) return;
+
     if (!fs.existsSync(this.contentDir)) {
       fs.mkdirSync(this.contentDir, { recursive: true });
     }
 
-    if (!fs.existsSync(this.bundledDir) || !this.hasBundledContent()) return;
+    if (!fs.existsSync(this.bundledDir) || !this.hasBundledContent()) {
+      this.seeded = true;
+      return;
+    }
 
     this.loadManifest();
     this.manifest.version = '2.0.0';
@@ -164,6 +179,8 @@ export class ContentManager {
         fs.copyFileSync(bundledVersionFile, userVersionFile);
       } catch {}
     }
+
+    this.seeded = true;
   }
 
   private hasBundledContent(): boolean {
@@ -579,18 +596,10 @@ export class ContentManager {
   }
 
 
-  /**
-   * One liturgy unit. Its text sits in the file itself, in the shape the content
-   * owner specified: code, title, style and a content array.
-   */
-  private readLiturgyUnit(fileName: string): Record<string, unknown> | null {
-    const p = this.piecePath(fileName);
-    if (!fs.existsSync(p)) return null;
-    return JSON.parse(fs.readFileSync(p, 'utf-8'));
-  }
-
   /** The file that holds a piece: the pieces index maps its code to its name. */
-  private piecePath(code: string): string {
+  private pieceRef(code: string): { file: string; entry?: string } {
+    // A reference may name one entry of a multi-entry piece: "<file>#<entry>".
+    const [input, inputEntry] = code.split('#');
     if (!this.pieceFiles) {
       const indexPath = path.join(this.contentDir, 'pieces', 'index.json');
       this.pieceFiles = fs.existsSync(indexPath)
@@ -598,12 +607,53 @@ export class ContentManager {
         : {};
     }
     // A reference can be a code, an order id, a config value or a psalmody path.
-    const stem = code.replace(/\.json$/, '').split('/').pop() ?? code;
-    const file = this.pieceFiles[code]
-      ?? this.pieceFiles[code.replace(/\.json$/, '')]
+    const stem = input.replace(/\.json$/, '').split('/').pop() ?? input;
+    const value = this.pieceFiles[input]
+      ?? this.pieceFiles[input.replace(/\.json$/, '')]
       ?? this.pieceFiles[stem]
-      ?? `${code}.json`;
-    return path.join(this.contentDir, 'pieces', file);
+      ?? `${input}.json`;
+    const [file, entryFromIndex] = value.split('#');
+    return { file, entry: inputEntry ?? entryFromIndex };
+  }
+
+  private piecePath(code: string): string {
+    return path.join(this.contentDir, 'pieces', this.pieceRef(code).file);
+  }
+
+  /**
+   * One piece, or one named entry of a piece.
+   *
+   * A piece that holds several entries (`entries`) is read whole when the
+   * reference names no entry, and read as that entry when it does. The entry
+   * inherits the piece's code and anything it does not set itself, so a caller
+   * always receives the same shape it receives for a single-entry piece.
+   */
+  private readPiece(reference: string): Record<string, unknown> | null {
+    const { file, entry: entryName } = this.pieceRef(reference);
+    const p = path.join(this.contentDir, 'pieces', file);
+    if (!fs.existsSync(p)) return null;
+    const piece = JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, unknown>;
+    if (!entryName) return piece;
+    const entries = piece.entries as Record<string, Record<string, unknown>> | undefined;
+    const entry = entries?.[entryName];
+    if (!entry) return null;
+    return {
+      code: piece.code,
+      style: piece.style,
+      speaker: piece.speaker,
+      intonation: piece.intonation,
+      conclusion: piece.conclusion,
+      ...entry,
+      title: entry.title ?? entryName,
+    };
+  }
+
+  /**
+   * One liturgy unit. Its text sits in the file itself, in the shape the content
+   * owner specified: code, title, style and a content array.
+   */
+  private readLiturgyUnit(fileName: string): Record<string, unknown> | null {
+    return this.readPiece(fileName);
   }
 
   public getLiturgy(data: LiturgyRequestData): Record<string, unknown> | null {
@@ -772,14 +822,13 @@ export class ContentManager {
       }
     }
     for (const rel of resolution.entry.files) {
-      const p = this.piecePath(rel);
-      if (!fs.existsSync(p)) {
+      const fileContent = this.readPiece(rel);
+      if (!fileContent) {
         out[`0_${position}_missing`] = this.missingPlaceholder('liturgy/prologue', [rel]);
         position++;
         continue;
       }
       try {
-        const fileContent = JSON.parse(fs.readFileSync(p, 'utf-8'));
         const slug = typeof fileContent.code === 'string' ? fileContent.code : `prologue-${position}`;
         out[`0_${position}_${slug}`] = {
           title: fileContent.title ?? '',
@@ -963,16 +1012,13 @@ export class ContentManager {
     const combined: Record<string, unknown> = {};
     let counter = 1;
     for (const rel of files) {
-      const p = this.piecePath(rel);
-      if (!fs.existsSync(p)) {
-        combined[`${counter}_missing`] = this.missingPlaceholder(category, [rel]);
-        counter++;
-        continue;
-      }
-      let fileContent: Record<string, unknown>;
+      let fileContent: Record<string, unknown> | null;
       try {
-        fileContent = JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, unknown>;
+        fileContent = this.readPiece(rel);
       } catch {
+        fileContent = null;
+      }
+      if (!fileContent) {
         combined[`${counter}_missing`] = this.missingPlaceholder(category, [rel]);
         counter++;
         continue;
@@ -1022,14 +1068,11 @@ export class ContentManager {
     let counter = 1;
 
     for (const entry of plan.entries) {
-      const p = this.piecePath(entry.path);
       let fileContent: Record<string, unknown> | null = null;
-      if (fs.existsSync(p)) {
-        try {
-          fileContent = JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, unknown>;
-        } catch {
-          fileContent = null;
-        }
+      try {
+        fileContent = this.readPiece(entry.path);
+      } catch {
+        fileContent = null;
       }
       if (!fileContent) {
         combinedData[`${counter}_missing`] = this.missingPlaceholder('psalmody', [entry.path]);

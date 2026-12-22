@@ -72,25 +72,32 @@ const pieceIndex = JSON.parse(fs.readFileSync(path.join(piecesDir, 'index.json')
 function pieceFile(code: string): string {
   const key = code.replace(/\.json$/, '');
   const stem = key.split('/').pop() ?? key;
-  return path.join(piecesDir, pieceIndex[key] ?? pieceIndex[stem] ?? `${key}.json`);
+  const value = pieceIndex[key] ?? pieceIndex[stem] ?? `${key}.json`;
+  return path.join(piecesDir, value.split('#')[0]);
 }
 function readUnit(code: string) {
   return JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
 }
 
 /** The piece that carries this title, so the test does not depend on a file name. */
+// The pool is read once and kept: this test asks for three pieces, and reading
+// 2,255 files three times is what pushed it against the default timeout on a
+// slower disk. What it asserts is unchanged.
+let poolCache: Record<string, any>[] | null = null;
+function allPieces(): Record<string, any>[] {
+  if (!poolCache) {
+    poolCache = [...new Set(Object.values(pieceIndex).map(name => name.split('#')[0]))].map((name) => JSON.parse(fs.readFileSync(path.join(piecesDir, name), 'utf-8')));
+  }
+  return poolCache;
+}
 function pieceByTitle(title: string, contains?: string): Record<string, any> {
-  const hits = Object.values(pieceIndex)
-    .map((name) => path.join(piecesDir, name))
-    .map((p) => JSON.parse(fs.readFileSync(p, 'utf-8')))
+  const hits = allPieces()
     // A shared title is qualified by the piece's own opening words, so match the name.
     .filter((piece) => (piece.title ?? '').trim() === title || (piece.title ?? '').trim().startsWith(`${title} —`));
   let hit = contains ? hits.find((piece) => JSON.stringify(piece.content).includes(contains)) : hits[0];
   if (!hit && contains) {
     // A shared name can be qualified differently now; the text is what the test is about.
-    hit = Object.values(pieceIndex)
-      .map((name) => JSON.parse(fs.readFileSync(path.join(piecesDir, name), 'utf-8')))
-      .find((piece) => JSON.stringify(piece.content).includes(contains));
+    hit = allPieces().find((piece) => JSON.stringify(piece.content).includes(contains));
   }
   if (!hit) throw new Error(`no piece titled ${title}`);
   return hit;
@@ -267,13 +274,13 @@ describe('psalmody content index', () => {
     expect(verse2.text_ar[0]).toContain('سبع مرات كل يوم');
     expect(verse2.text_ar_co[0]).toContain('شاشف إنسوب');
     expect(verse2.text_co[0]).toContain('Ϣⲁϣϥ');
-  });
+  }, 30_000);
 
   it('points every position at one shared file per piece', () => {
     const referenced = new Set(allRefs().map((ref) => ref.path));
     const codeByFile = new Map<string, string>();
     const duplicates: string[] = [];
-    for (const name of new Set(Object.values(pieceIndex))) {
+    for (const name of new Set(Object.values(pieceIndex).map(value => value.split('#')[0]))) {
       const unit = JSON.parse(fs.readFileSync(path.join(piecesDir, name), 'utf-8'));
       codeByFile.set(name, unit.code);
     }

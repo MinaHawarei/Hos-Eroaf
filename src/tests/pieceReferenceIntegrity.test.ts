@@ -19,7 +19,7 @@ const index = JSON.parse(
 describe('piece reference integrity', () => {
   it('has no index key pointing at a missing piece file', () => {
     const dangling = Object.entries(index).filter(
-      ([, value]) => !fs.existsSync(path.join(piecesDir, value)),
+      ([, value]) => !fs.existsSync(path.join(piecesDir, value.split('#')[0])),
     );
     expect(dangling).toEqual([]);
   });

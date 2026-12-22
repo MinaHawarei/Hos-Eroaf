@@ -47,6 +47,8 @@ export interface PrologueEntry {
   months?: number[];
   deck: string;
   files: string[];
+  /** «auto» opens the mass with the day's Agpeya hours; null leaves the hours to the button. */
+  hours?: string | null;
 }
 
 export interface PrologueIndex {

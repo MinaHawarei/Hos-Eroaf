@@ -178,14 +178,22 @@ export function hasPresentBishop(data: Record<string, unknown>): boolean {
 
 /** The file that holds a piece: the pieces index maps its code to its name. */
 let pieceFiles: Record<string, string> | null = null;
-async function piecePath(code: string): Promise<string> {
+async function pieceRef(code: string): Promise<{ file: string; entry?: string }> {
+    // A reference may name one entry of a multi-entry piece: "<file>#<entry>".
+    const [input, inputEntry] = code.split('#');
     pieceFiles ??= (await readJson('pieces/index.json')) as Record<string, string> | null;
     // A reference can be a code, an order id, a config value or a psalmody path.
-    const stem = code.replace(/\.json$/, '').split('/').pop() ?? code;
-    const file = pieceFiles?.[code]
-        ?? pieceFiles?.[code.replace(/\.json$/, '')]
+    const stem = input.replace(/\.json$/, '').split('/').pop() ?? input;
+    const value = pieceFiles?.[input]
+        ?? pieceFiles?.[input.replace(/\.json$/, '')]
         ?? pieceFiles?.[stem]
-        ?? `${code}.json`;
+        ?? `${input}.json`;
+    const [file, entryFromIndex] = value.split('#');
+    return { file, entry: inputEntry ?? entryFromIndex };
+}
+
+async function piecePath(code: string): Promise<string> {
+    const { file } = await pieceRef(code);
     // The file can sit in a category folder, so encode segment by segment and keep the slashes.
     return `pieces/${file.split('/').map(encodeURIComponent).join('/')}`;
 }
@@ -195,8 +203,27 @@ async function piecePath(code: string): Promise<string> {
  * One liturgy unit. The text sits in the unit file itself: code, title, style
  * and a content array, the shape the content owner works in.
  */
+/** One piece, or one named entry of a piece, in the same shape a single-entry piece has. */
+async function readPiece(reference: string): Promise<Record<string, unknown> | null> {
+    const { entry: entryName } = await pieceRef(reference);
+    const piece = await readJson(await piecePath(reference));
+    if (!piece || !entryName) return piece;
+    const entries = piece.entries as Record<string, Record<string, unknown>> | undefined;
+    const entry = entries?.[entryName];
+    if (!entry) return null;
+    return {
+        code: piece.code,
+        style: piece.style,
+        speaker: piece.speaker,
+        intonation: piece.intonation,
+        conclusion: piece.conclusion,
+        ...entry,
+        title: entry.title ?? entryName,
+    };
+}
+
 async function readLiturgyUnit(name: string): Promise<Record<string, unknown> | null> {
-    return readJson(await piecePath(name));
+    return readPiece(name);
 }
 
 function isLectionaryEntry(entry: unknown): boolean {
@@ -314,7 +341,7 @@ export async function getPsalmody(selection: PsalmodySelection): Promise<Record<
     if (!index) return null;
 
     const plan = psalmodyConfigService.plan(index, selection);
-    const files = await Promise.all(plan.entries.map(async entry => readJson(await piecePath(entry.path))));
+    const files = await Promise.all(plan.entries.map(entry => readPiece(entry.path)));
 
     const combined: Record<string, unknown> = {};
     let counter = 1;
@@ -386,7 +413,7 @@ async function prologueSections(data: Record<string, unknown>): Promise<Record<s
 
     // The prologue is a dozen or so units; they are read together, not one by one.
     const files = await Promise.all(resolution.entry.files.map(
-        async rel => readJson(await piecePath(rel))
+        rel => readPiece(rel)
     ));
 
     const out: Record<string, unknown> = {};
@@ -400,7 +427,7 @@ async function prologueSections(data: Record<string, unknown>): Promise<Record<s
         const hour = agpeya?.hours.find(entry => entry.id === hourId);
         if (hour) {
             for (const code of hour.files) {
-                const file = await readJson(await piecePath(code));
+                const file = await readPiece(code);
                 if (!file) continue;
                 out[`0_${position}_hours`] = {
                     title: (file.title as string) ?? '',
@@ -538,7 +565,7 @@ function withPsalmAndGospel(
 }
 
 async function readServiceUnits(category: 'agpeya' | 'incense', files: string[]): Promise<Record<string, unknown> | null> {
-    const loaded = await Promise.all(files.map(async code => readJson(await piecePath(code))));
+    const loaded = await Promise.all(files.map(code => readPiece(code)));
     const combined: Record<string, unknown> = {};
     let counter = 1;
     loaded.forEach((file, position) => {

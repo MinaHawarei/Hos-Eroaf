@@ -103,8 +103,14 @@ describe('Liturgy prologue', () => {
     // A piece is identified by its code, not by its display name: the name is
     // content and it changes as names are reviewed against the reference index.
     const codes = (annual?.files ?? []).map(code => code.split('/').pop() ?? code);
-    expect(codes.some(code => code.includes('tkdym-alhml'))).toBe(true);
-    expect(codes.some(code => code.includes('abynaf-shwby'))).toBe(true);
+    // The annual mass opens at لحن البركة and carries its quarters; the seven parts the
+    // content owner took out of the annual order are not here any more.
+    expect(codes.some(code => code.includes('lhn-albrkh'))).toBe(true);
+    expect(codes.filter(code => code.includes('-rba-') || code.includes('-htha-alrba-')).length).toBe(10);
+    for (const gone of ['baralks-llsydh', 'khtam-allhn', 'baralks-arby', 'tkdym-alhml', 'thm-yrtl-lhn-al-alhml', 'abynaf-shwby', 'thm-alkhtam']) {
+      expect(codes.some(code => code.includes(gone))).toBe(false);
+    }
+    expect(annual?.hours ?? null).toBeNull();
     for (const code of annual?.files ?? []) {
       const title = readUnit(code).title as string;
       expect(typeof title).toBe('string');

@@ -42,7 +42,7 @@ describe('one config file per season', () => {
       for (const order of season!.orders) {
         for (const unit of order.units) {
           const file = pieceIndex[unit.id];
-          const ships = Boolean(file) && fs.existsSync(path.join(piecesDir, file));
+          const ships = Boolean(file) && fs.existsSync(path.join(piecesDir, file.split('#')[0]));
           expect(unit.ready, `${key} ${unit.id}`).toBe(ships);
         }
       }

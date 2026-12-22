@@ -22,12 +22,29 @@ export function pieceFile(code: string): string {
   const key = code.replace(/\.json$/, '');
   const stem = key.split('/').pop() ?? key;
   const index = pieceIndex();
-  // The index value carries the category folder, e.g. "مزامير/المزمور الخمسون.json".
-  return path.join(piecesDir, index[key] ?? index[stem] ?? `${key}.json`);
+  // The index value carries the category folder, e.g. "مزامير/المزمور الخمسون.json",
+  // and may name one entry of a multi-entry piece: "<file>#<entry>".
+  const value = index[key] ?? index[stem] ?? `${key}.json`;
+  return path.join(piecesDir, value.split('#')[0]);
 }
 
+/** The entry a reference selects inside a multi-entry piece, if it names one. */
+export function pieceEntryName(code: string): string | undefined {
+  const key = code.replace(/\.json$/, '');
+  const stem = key.split('/').pop() ?? key;
+  const index = pieceIndex();
+  const value = index[key] ?? index[stem] ?? `${key}.json`;
+  return value.split('#')[1];
+}
+
+/** A piece as a caller sees it: whole, or the one entry the reference selects. */
 export function readUnit(code: string): Record<string, any> {
-  return JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
+  const piece = JSON.parse(fs.readFileSync(pieceFile(code), 'utf-8'));
+  const entryName = pieceEntryName(code);
+  if (!entryName) return piece;
+  const entry = (piece.entries ?? {})[entryName];
+  if (!entry) throw new Error(`no entry «${entryName}» in ${pieceFile(code)}`);
+  return { code: piece.code, style: piece.style, ...entry, title: entry.title ?? entryName };
 }
 
 export function pieceCodes(): string[] {
