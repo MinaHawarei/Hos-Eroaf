@@ -57,6 +57,9 @@ export class ContentManager {
 
   /** The bundled pool has been synced into the user's folder for this manager. */
   private seeded = false;
+
+  /** The mass order, read once per manager and dropped when the studio writes it. */
+  private orderCache: Record<string, any> | null = null;
   private bundledDir: string;
   private liturgyConfigService = new LiturgyConfigService();
   private psalmodyConfigService = new PsalmodyConfigService();
@@ -338,6 +341,318 @@ export class ContentManager {
     this.saveManifest();
 
     return true;
+  }
+
+  // ── The content studio: the pieces pool and the mass order ───────────────────
+  //
+  // Everything below works on the same files the presentation reads: a piece is
+  // resources/content/pieces/<path>, named by pieces/index.json, and the mass
+  // order is resources/content/liturgy/order/index.json. A rename or a delete
+  // moves the file and the index together, so the two can never disagree.
+
+  /** The pool's folders with how many pieces each holds, straight off the disk. */
+  public pieceTree(): Array<{ path: string; count: number }> {
+    const root = path.join(this.contentDir, 'pieces');
+    const out: Array<{ path: string; count: number }> = [];
+    const walk = (dir: string, rel: string) => {
+      if (!fs.existsSync(dir)) return;
+      let count = 0;
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.isDirectory()) walk(path.join(dir, entry.name), rel ? `${rel}/${entry.name}` : entry.name);
+        else if (entry.name.endsWith('.json') && entry.name !== 'index.json') count += 1;
+      }
+      if (rel) out.push({ path: rel, count });
+    };
+    walk(root, '');
+    return out.sort((a, b) => a.path.localeCompare(b.path));
+  }
+
+  /** The pieces that sit directly in one folder. */
+  public piecesInFolder(folder: string): Array<{ path: string; title: string; entries: number }> {
+    const dir = this.pieceDir(folder);
+    if (!fs.existsSync(dir)) return [];
+    return fs
+      .readdirSync(dir, { withFileTypes: true })
+      .filter((entry) => entry.isFile() && entry.name.endsWith('.json'))
+      .map((entry) => {
+        const rel = folder ? `${folder}/${entry.name}` : entry.name;
+        let title = entry.name.replace(/\.json$/, '');
+        let entries = 0;
+        try {
+          const piece = JSON.parse(fs.readFileSync(path.join(dir, entry.name), 'utf-8'));
+          if (typeof piece.title === 'string' && piece.title.trim()) title = piece.title;
+          if (piece.entries && typeof piece.entries === 'object') entries = Object.keys(piece.entries).length;
+        } catch {
+          // A file that does not parse is still listed, so it can be opened and fixed.
+        }
+        return { path: rel, title, entries };
+      })
+      .sort((a, b) => a.path.localeCompare(b.path));
+  }
+
+  /** One piece file, as it sits on disk. */
+  public readPieceFile(relPath: string): unknown {
+    const full = this.pieceFile(relPath);
+    if (!fs.existsSync(full)) throw new Error(`No such piece: ${relPath}`);
+    return JSON.parse(fs.readFileSync(full, 'utf-8'));
+  }
+
+  /** Write a piece file, atomically, and keep the pool index in step. */
+  public savePieceFile(relPath: string, content: unknown): boolean {
+    this.writeJsonAtomic(this.pieceFile(relPath), content);
+    return true;
+  }
+
+  /** A new piece, with the key that names it. */
+  public createPieceFile(relPath: string, content: unknown, code: string): boolean {
+    const full = this.pieceFile(relPath);
+    if (fs.existsSync(full)) throw new Error(`A piece already exists at ${relPath}`);
+    if (!code || typeof code !== 'string') throw new Error('A piece needs a key');
+    this.writeJsonAtomic(full, content);
+    const index = this.pieceIndexFile();
+    index[code] = relPath;
+    this.writeJsonAtomic(path.join(this.contentDir, 'pieces', 'index.json'), index);
+    this.pieceFiles = null;
+    return true;
+  }
+
+  /** Rename a piece: the file moves and every key that named it follows. */
+  public renamePieceFile(fromRel: string, toRel: string): boolean {
+    const from = this.pieceFile(fromRel);
+    const to = this.pieceFile(toRel);
+    if (!fs.existsSync(from)) throw new Error(`No such piece: ${fromRel}`);
+    if (fs.existsSync(to)) throw new Error(`A piece already exists at ${toRel}`);
+    fs.mkdirSync(path.dirname(to), { recursive: true });
+    fs.renameSync(from, to);
+    const index = this.pieceIndexFile();
+    for (const [key, value] of Object.entries(index)) {
+      const [file, entry] = value.split('#');
+      if (file === fromRel) index[key] = entry ? `${toRel}#${entry}` : toRel;
+    }
+    this.writeJsonAtomic(path.join(this.contentDir, 'pieces', 'index.json'), index);
+    this.pieceFiles = null;
+    return true;
+  }
+
+  /** The keys that name a piece: the receipt shown before it is deleted. */
+  public pieceKeys(relPath: string): string[] {
+    const index = this.pieceIndexFile();
+    return Object.entries(index)
+      .filter(([, value]) => value.split('#')[0] === relPath)
+      .map(([key]) => key)
+      .sort();
+  }
+
+  /** Delete a piece, only when nothing names it any more. */
+  public deletePieceFile(relPath: string, force = false): { deleted: boolean; keys: string[] } {
+    const keys = this.pieceKeys(relPath);
+    if (keys.length > 0 && !force) return { deleted: false, keys };
+    const index = this.pieceIndexFile();
+    for (const key of keys) delete index[key];
+    this.writeJsonAtomic(path.join(this.contentDir, 'pieces', 'index.json'), index);
+    const full = this.pieceFile(relPath);
+    if (fs.existsSync(full)) fs.rmSync(full);
+    this.pieceFiles = null;
+    return { deleted: true, keys };
+  }
+
+  /**
+   * Rename a piece's key, and take every reference to it along.
+   *
+   * A key is called from the pool index, from the piece's own `code`, and from
+   * content that names it: the mass order, the prologue list, the psalmody and
+   * Agpeya manifests and the psalmody units. Those are all content files and are
+   * rewritten here. Source code is not content and cannot be rewritten from the
+   * running app, so when a file under src/ still quotes the old key the old key
+   * stays as an alias and the receipt says which files those are.
+   */
+  public renamePieceKey(relPath: string, oldKey: string, newKey: string): {
+    renamed: boolean;
+    updated: Array<{ file: string; count: number }>;
+    aliasKept: boolean;
+    sourceReferences: string[];
+  } {
+    const from = String(oldKey ?? '').trim();
+    const to = String(newKey ?? '').trim();
+    const full = this.pieceFile(relPath);
+    if (!fs.existsSync(full)) throw new Error(`No such piece: ${relPath}`);
+    if (!from || !to) throw new Error('A key needs a name');
+    if (from === to) return { renamed: false, updated: [], aliasKept: false, sourceReferences: [] };
+    if (/[\\/#]/.test(to)) throw new Error('A key cannot contain / \\ or #');
+    const index = this.pieceIndexFile();
+    const owner = index[from];
+    if (owner !== undefined && owner.split('#')[0] !== relPath) throw new Error(`The key ${from} names another piece`);
+    const taken = index[to];
+    if (taken !== undefined && taken.split('#')[0] !== relPath) throw new Error(`The key ${to} is already used by ${taken}`);
+
+    // 1. the piece carries its own key
+    const piece = JSON.parse(fs.readFileSync(full, 'utf-8'));
+    piece.code = to;
+    this.writeJsonAtomic(full, piece);
+
+    // 2. every content file that calls the key
+    const updated: Array<{ file: string; count: number }> = [];
+    const rename = (node: unknown): [unknown, number] => {
+      if (typeof node === 'string') {
+        if (node === from) return [to, 1];
+        if (node.startsWith(`${from}#`)) return [`${to}${node.slice(from.length)}`, 1];
+        return [node, 0];
+      }
+      if (Array.isArray(node)) {
+        let count = 0;
+        const out = node.map((value) => {
+          const [next, hits] = rename(value);
+          count += hits;
+          return next;
+        });
+        return [out, count];
+      }
+      if (node && typeof node === 'object') {
+        let count = 0;
+        const out: Record<string, unknown> = {};
+        for (const [key, value] of Object.entries(node as Record<string, unknown>)) {
+          const [next, hits] = rename(value);
+          count += hits;
+          out[key] = next;
+        }
+        return [out, count];
+      }
+      return [node, 0];
+    };
+    for (const file of this.referenceFiles()) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(fs.readFileSync(file, 'utf-8'));
+      } catch {
+        continue;
+      }
+      const [next, count] = rename(parsed);
+      if (count > 0) {
+        this.writeJsonAtomic(file, next);
+        updated.push({ file: path.relative(this.contentDir, file), count });
+      }
+    }
+
+    // 3. the pool index: the old key becomes the new one, and nothing else moves
+    const sourceReferences = this.sourceReferences(from);
+    if (index[from] !== undefined) {
+      index[to] = index[from];
+      if (sourceReferences.length === 0) delete index[from];
+    } else {
+      index[to] = relPath;
+    }
+    this.writeJsonAtomic(path.join(this.contentDir, 'pieces', 'index.json'), index);
+    this.pieceFiles = null;
+    this.orderCache = null;
+    return { renamed: true, updated, aliasKept: sourceReferences.length > 0, sourceReferences };
+  }
+
+  /** Every content JSON that can name a piece key, other than the pool itself. */
+  private referenceFiles(): string[] {
+    const out: string[] = [];
+    const walk = (dir: string) => {
+      if (!fs.existsSync(dir)) return;
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          if (path.basename(full) === 'pieces') continue;
+          walk(full);
+        } else if (entry.name.endsWith('.json')) {
+          out.push(full);
+        }
+      }
+    };
+    walk(this.contentDir);
+    return out;
+  }
+
+  /** Files under src/ that still quote a key in code, where a rename cannot follow. */
+  private sourceReferences(key: string): string[] {
+    const roots = [
+      path.join(this.contentDir, '..', '..', 'src'),
+      path.join(this.contentDir, '..', 'src'),
+      path.join(process.cwd(), 'src'),
+    ].map((dir) => path.resolve(dir));
+    const quoted = [`'${key}'`, `"${key}"`, `\`${key}\``];
+    const found: string[] = [];
+    const seen = new Set<string>();
+    for (const root of roots) {
+      if (seen.has(root) || !fs.existsSync(root)) continue;
+      seen.add(root);
+      const walk = (dir: string) => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) {
+            if (entry.name === 'node_modules') continue;
+            walk(full);
+          } else if (/\.(ts|tsx|js|mjs)$/.test(entry.name)) {
+            let text = '';
+            try {
+              text = fs.readFileSync(full, 'utf-8');
+            } catch {
+              continue;
+            }
+            if (quoted.some((form) => text.includes(form))) found.push(path.relative(root, full));
+          }
+        }
+      };
+      walk(root);
+    }
+    return found.sort();
+  }
+
+  /** The mass order, read once per manager: the same file the studio writes. */
+  private order(): Record<string, any> | null {
+    if (this.orderCache) return this.orderCache;
+    const full = path.join(this.contentDir, 'liturgy', 'order', 'index.json');
+    if (!fs.existsSync(full)) return null;
+    try {
+      this.orderCache = JSON.parse(fs.readFileSync(full, 'utf-8')) as Record<string, any>;
+      return this.orderCache;
+    } catch {
+      return null;
+    }
+  }
+
+  /** The mass order: one file, the same one the presentation reads. */
+  public readOrder(): unknown {
+    const full = path.join(this.contentDir, 'liturgy', 'order', 'index.json');
+    if (!fs.existsSync(full)) return null;
+    return JSON.parse(fs.readFileSync(full, 'utf-8'));
+  }
+
+  public saveOrder(order: unknown): boolean {
+    this.writeJsonAtomic(path.join(this.contentDir, 'liturgy', 'order', 'index.json'), order);
+    this.orderCache = null;
+    return true;
+  }
+
+  private pieceDir(folder: string): string {
+    const root = path.join(this.contentDir, 'pieces');
+    const rel = folder.replace(/^\.?\/?/, '');
+    const full = path.resolve(root, rel);
+    if (full !== root && !full.startsWith(root + path.sep)) throw new Error('A folder outside the pool');
+    return full;
+  }
+
+  private pieceFile(relPath: string): string {
+    const root = path.join(this.contentDir, 'pieces');
+    const full = path.resolve(root, relPath);
+    if (!full.startsWith(root + path.sep)) throw new Error('A piece outside the pool');
+    if (!full.endsWith('.json')) throw new Error('A piece is a .json file');
+    return full;
+  }
+
+  private pieceIndexFile(): Record<string, string> {
+    const p = path.join(this.contentDir, 'pieces', 'index.json');
+    return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, 'utf-8')) as Record<string, string>) : {};
+  }
+
+  private writeJsonAtomic(file: string, content: unknown): void {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    const temp = `${file}.tmp.${process.pid}.${Date.now()}`;
+    fs.writeFileSync(temp, typeof content === 'string' ? content : JSON.stringify(content, null, 2), 'utf-8');
+    fs.renameSync(temp, file);
   }
 
   public listFiles(): Record<string, Array<{ name: string; userModified: boolean }>> {
@@ -663,7 +978,13 @@ export class ContentManager {
     const season = data.season;
 
     const bishopPresent = ContentManager.hasPresentBishop(data);
-    const fileConfigs = this.liturgyConfigService.getConfig(season, dayName, bishopPresent, String(day));
+    // The order comes from the order file; the built-in configs are only the fallback
+    // for a tree that does not carry one yet.
+    const orderSections = this.order()?.seasons?.[season]?.sections as Record<string, unknown> | undefined;
+    const fileConfigs = this.liturgyConfigService.getConfig(
+      season, dayName, bishopPresent, String(day),
+      orderSections as never
+    );
 
     const variables: Record<string, unknown> = { ...data };
     delete variables.dayKey;
@@ -799,7 +1120,10 @@ export class ContentManager {
    * resources/content/liturgy/prologue، وتُعاد بمفاتيح قبل باقي أقسام القداس.
    */
   private prologueSections(data: LiturgyRequestData, variables: Record<string, unknown>): Record<string, unknown> {
-    const index = this.getPrologueIndex();
+    const fromOrder = this.order()?.prologues;
+    const index = Array.isArray(fromOrder) && fromOrder.length > 0
+      ? ({ schemaVersion: '1', prologues: fromOrder } as never)
+      : this.getPrologueIndex();
     if (!index) return {};
     const resolution = this.serviceConfigService.prologue(index, ContentManager.dayContext(data));
     if (!resolution.entry) return {};

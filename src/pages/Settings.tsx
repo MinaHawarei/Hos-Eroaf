@@ -20,7 +20,7 @@ import {
   Plus,
 } from 'lucide-react';
 import { useState, useEffect, useMemo } from 'react';
-import { useForm } from '@/lib/router';
+import { router, useForm } from '@/lib/router';
 import { GitHubSyncService, SyncProgress } from '@/services/GitHubSyncService';
 import { settingsManager } from '@/services/settingsService';
 import { DEFAULT_PATRONS_LIST } from '@/core/settings/defaultChurchConfig';
@@ -70,6 +70,7 @@ const LANGUAGE_SAMPLES: Record<LanguageColumn, string> = {
 const SECTIONS = [
   { id: 'church', label: 'الكنيسة والكهنوت' },
   { id: 'display', label: 'العرض واللغة' },
+  { id: 'studio', label: 'استوديو المحتوى' },
   { id: 'updates', label: 'تحديث المحتوى' },
   { id: 'about', label: 'عن التطبيق' },
 ];
@@ -492,6 +493,21 @@ export default function Settings(props: Partial<Props>) {
               >
                 نسجد لآب النور، وإبنه الوحيد، والروح المعزي
               </div>
+            </Panel>
+
+            {/* استوديو المحتوى */}
+            <Panel id="studio">
+                <PanelHeader
+                    icon={<Pencil className="h-5 w-5" />}
+                    title="استوديو المحتوى"
+                    hint="تعديل كل قطعة وترتيب القداس من غير كود"
+                />
+                <p className="mb-3 text-sm text-muted-foreground">
+                    شجرة فولدرات القطع زي ما هي على الديسك، ومحرّر لكل قطعة، وشاشة ترتيب القداس لكل موسم. كل تعديل بيتحفظ في نفس الملفات اللي العرض بيقرأها.
+                </p>
+                <Button className="rounded-full" onClick={() => router.visit('/studio')}>
+                    افتح الاستوديو
+                </Button>
             </Panel>
 
             {/* تحديث المحتوى */}

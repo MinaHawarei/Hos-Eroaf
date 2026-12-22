@@ -10,6 +10,7 @@ import Dashboard from '@/pages/Dashboard';
  */
 const PresentationPage = lazy(() => import('@/pages/PresentationPage'));
 const ContentManager = lazy(() => import('@/pages/ContentManager'));
+const ContentStudio = lazy(() => import('@/pages/ContentStudio'));
 const Settings = lazy(() => import('@/pages/Settings'));
 const Appearance = lazy(() => import('@/pages/settings/Appearance'));
 const Reader = lazy(() => import('@/pages/Reader'));
@@ -43,6 +44,7 @@ export default function App() {
             <Route path="/presentation/:dayKey" element={<PresentationPage />} />
             <Route path="/presentation/mirror" element={<MirrorComponent />} />
             <Route path="/presentation/croma" element={<ChromaMirror />} />
+            <Route path="/studio" element={<ContentStudio />} />
             <Route path="/admin/content" element={<ContentManager />} />
             <Route path="/admin/content/:category/:filename" element={<ContentManager />} />
             <Route path="/settings" element={<Settings />} />

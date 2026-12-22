@@ -117,6 +117,19 @@ app.whenReady().then(async () => {
   contentManager.ensureContentSeeded();
 
   // IPC Handlers
+  // The content studio: the pool tree, one piece, and the mass order.
+  ipcMain.handle('studio:tree', () => contentManager.pieceTree());
+  ipcMain.handle('studio:pieces', (_e, folder: string) => contentManager.piecesInFolder(folder));
+  ipcMain.handle('studio:readPiece', (_e, relPath: string) => contentManager.readPieceFile(relPath));
+  ipcMain.handle('studio:savePiece', (_e, relPath: string, content: unknown) => contentManager.savePieceFile(relPath, content));
+  ipcMain.handle('studio:createPiece', (_e, relPath: string, content: unknown, code: string) => contentManager.createPieceFile(relPath, content, code));
+  ipcMain.handle('studio:renamePiece', (_e, fromRel: string, toRel: string) => contentManager.renamePieceFile(fromRel, toRel));
+  ipcMain.handle('studio:renameKey', (_e, relPath: string, oldKey: string, newKey: string) => contentManager.renamePieceKey(relPath, oldKey, newKey));
+  ipcMain.handle('studio:pieceKeys', (_e, relPath: string) => contentManager.pieceKeys(relPath));
+  ipcMain.handle('studio:deletePiece', (_e, relPath: string, force?: boolean) => contentManager.deletePieceFile(relPath, force));
+  ipcMain.handle('studio:readOrder', () => contentManager.readOrder());
+  ipcMain.handle('studio:saveOrder', (_e, order: unknown) => contentManager.saveOrder(order));
+
   ipcMain.handle('content:listFiles', () => {
     return contentManager.listFiles();
   });

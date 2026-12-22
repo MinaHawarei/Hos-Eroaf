@@ -9,6 +9,24 @@ export interface ElectronAPI {
     saveFile: (category: string, filename: string, content: unknown) => Promise<boolean>;
     deleteFile: (category: string, filename: string) => Promise<boolean>;
     restoreDefault: (category: string, filename: string) => Promise<boolean>;
+    studio: {
+      tree: () => Promise<Array<{ path: string; count: number }>>;
+      pieces: (folder: string) => Promise<Array<{ path: string; title: string; entries: number }>>;
+      readPiece: (relPath: string) => Promise<unknown>;
+      savePiece: (relPath: string, content: unknown) => Promise<boolean>;
+      createPiece: (relPath: string, content: unknown, code: string) => Promise<boolean>;
+      renamePiece: (fromRel: string, toRel: string) => Promise<boolean>;
+      renameKey: (relPath: string, oldKey: string, newKey: string) => Promise<{
+        renamed: boolean;
+        updated: Array<{ file: string; count: number }>;
+        aliasKept: boolean;
+        sourceReferences: string[];
+      }>;
+      pieceKeys: (relPath: string) => Promise<string[]>;
+      deletePiece: (relPath: string, force?: boolean) => Promise<{ deleted: boolean; keys: string[] }>;
+      readOrder: () => Promise<unknown>;
+      saveOrder: (order: unknown) => Promise<boolean>;
+    };
     getLectionary: (dayKey: string | number, season?: string) => Promise<Record<string, unknown> | null>;
     getLiturgy: (data: Record<string, unknown>) => Promise<Record<string, unknown> | null>;
     getPsalmodyIndex: () => Promise<unknown>;
@@ -44,6 +62,19 @@ const api: ElectronAPI = {
     saveFile: (category, filename, content) => ipcRenderer.invoke('content:saveFile', category, filename, content),
     deleteFile: (category, filename) => ipcRenderer.invoke('content:deleteFile', category, filename),
     restoreDefault: (category, filename) => ipcRenderer.invoke('content:restoreDefault', category, filename),
+    studio: {
+      tree: () => ipcRenderer.invoke('studio:tree'),
+      pieces: (folder) => ipcRenderer.invoke('studio:pieces', folder),
+      readPiece: (relPath) => ipcRenderer.invoke('studio:readPiece', relPath),
+      savePiece: (relPath, content) => ipcRenderer.invoke('studio:savePiece', relPath, content),
+      createPiece: (relPath, content, code) => ipcRenderer.invoke('studio:createPiece', relPath, content, code),
+      renamePiece: (fromRel, toRel) => ipcRenderer.invoke('studio:renamePiece', fromRel, toRel),
+      renameKey: (relPath, oldKey, newKey) => ipcRenderer.invoke('studio:renameKey', relPath, oldKey, newKey),
+      pieceKeys: (relPath) => ipcRenderer.invoke('studio:pieceKeys', relPath),
+      deletePiece: (relPath, force) => ipcRenderer.invoke('studio:deletePiece', relPath, force),
+      readOrder: () => ipcRenderer.invoke('studio:readOrder'),
+      saveOrder: (order) => ipcRenderer.invoke('studio:saveOrder', order),
+    },
     getLectionary: (dayKey, season) => ipcRenderer.invoke('content:getLectionary', dayKey, season),
     getLiturgy: (data) => ipcRenderer.invoke('content:getLiturgy', data),
     getPsalmodyIndex: () => ipcRenderer.invoke('content:getPsalmodyIndex'),

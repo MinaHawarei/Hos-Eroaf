@@ -234,7 +234,11 @@ function isLectionaryEntry(entry: unknown): boolean {
 export async function getLiturgy(data: Record<string, unknown>): Promise<Record<string, unknown> | null> {
     const season = typeof data.season === 'string' ? data.season : 'annual';
     const dayName = typeof data.dayName === 'string' ? data.dayName : '';
-    const config = liturgyConfigService.getConfig(season, dayName, hasPresentBishop(data)) as Record<string, unknown>;
+    // The order comes from the order file the studio writes; the built-in configs
+    // are only the fallback for a tree that does not carry one yet.
+    const order = (await readJson('liturgy/order/index.json')) as Record<string, any> | null;
+    const sections = order?.seasons?.[season]?.sections as Record<string, unknown> | undefined;
+    const config = liturgyConfigService.getConfig(season, dayName, hasPresentBishop(data), undefined, sections as never) as Record<string, unknown>;
     if (!config) return null;
 
     // Every unit this mass needs, fetched at once instead of one after another:
@@ -397,7 +401,11 @@ export async function getPsalmody(selection: PsalmodySelection): Promise<Record<
  * مقدمة القداس: كل وحدة تُقرأ من content/liturgy/prologue بنفس ترتيب الفهرس.
  */
 async function prologueSections(data: Record<string, unknown>): Promise<Record<string, unknown>> {
-    const index = (await readJson('liturgy/prologue/index.json')) as unknown as PrologueIndex | null;
+    const order = (await readJson('liturgy/order/index.json')) as Record<string, any> | null;
+    const fromOrder = order?.prologues;
+    const index = (Array.isArray(fromOrder) && fromOrder.length > 0
+        ? { schemaVersion: '1', prologues: fromOrder }
+        : await readJson('liturgy/prologue/index.json')) as unknown as PrologueIndex | null;
     if (!index) return {};
     const rawDayKey = String(data.dayKey ?? '');
     const match = rawDayKey.match(/^day-(\d{1,2})-(\d{1,2})$/);

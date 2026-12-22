@@ -1,0 +1,1775 @@
+{
+  "schemaVersion": 1,
+  "note": "ترتيب القداس: مصدر واحد يقرأه العرض ويكتبه الداشبورد. كل موسم قائمة أقسام بالترتيب، والمقدمة معها.",
+  "seasons": {
+    "annual": {
+      "label": "السنوي",
+      "sections": {
+        "magdan_w_ekraman": "مجدا و اكراما",
+        "aliloia_fay_be": "الليلويا فاي بي",
+        "kean_evran": "رشومات الحمل",
+        "esbatir_agious": [
+          {
+            "file": "اسباتير اجيوس",
+            "label": "اسباتير اجيوس"
+          },
+          {
+            "file": "اسباتير الكبيرة",
+            "label": "اسباتير الكبيرة"
+          }
+        ],
+        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+        "sotis_amin": "سوتيس امين",
+        "ne_saviv": "ني صافيف",
+        "naiv_santy": "نيف سنتي",
+        "tahlil_alkhodam": "تحليل الخدام",
+        "te_shory": [
+          {
+            "file": "طاي شوري",
+            "label": "طاي شوري (للأعياد وأيام الإفطار)"
+          },
+          {
+            "file": "تي شوري",
+            "label": "تي شوري (لأعياد الصليب والأكاليل)"
+          }
+        ],
+        "hetaniat": [
+          {
+            "file": "الهيتنيات",
+            "label": "الهيتنيات"
+          },
+          {
+            "file": "الهيتنيات مجمعة",
+            "label": "الهيتنيات مجمعة"
+          }
+        ],
+        "be_ehmot_ghar": "بي اهموت غار الصغير",
+        "pauline": {
+          "type": "lectionary"
+        },
+        "catholic": {
+          "type": "lectionary"
+        },
+        "marad_praxis": [
+          {
+            "file": "شيري ني ماريا",
+            "label": "شيري ني ماريا (سنوي)"
+          },
+          {
+            "file": "اري باميفي",
+            "label": "اري باميفي"
+          }
+        ],
+        "praxis": {
+          "type": "lectionary"
+        },
+        "synaxarium": {
+          "type": "lectionary"
+        },
+        "mohaier_abenshoais": "محير ابنشويس",
+        "agyous": "اجيوس",
+        "oshait_al_angeal": "اوشية الانجيل",
+        "maro_etshasf": "مارو اتشاسف",
+        "liturgy_psalm": {
+          "type": "lectionary"
+        },
+        "liturgy_gospel": {
+          "type": "lectionary"
+        },
+        "marad_alangel": "مرد انجيل سنوي",
+        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+        "osheait_alsalam": "اوشية السلام",
+        "osheait_alabaa": "اوشية الاباء",
+        "osheait_alagtmaat": "اوشية الاجتماعات",
+        "an_sofia": "ان صوفيا",
+        "kanon_al_eman": "قانون الايمان",
+        "into_alsoalh": "الثلاث أواشي الكبار",
+        "salat_alsoalh": [
+          {
+            "file": "يا الله العظيم الابدي",
+            "label": "صلاة الصلح باسيلي"
+          },
+          {
+            "file": "عال فوق كل قوة",
+            "label": "صلاة الصلح اخري"
+          },
+          {
+            "file": "ايها الكائن",
+            "label": "صلاة صلح للابن(القداس الغريغوري)"
+          },
+          {
+            "file": "ايها المسيح الهنا",
+            "label": "صلاة صلح للابن للبطريرك ساويرس"
+          },
+          {
+            "file": "يا رئيس الحياة وملك الدهور",
+            "label": "صلاة صلح للاب للبطريرك ساويرس"
+          },
+          {
+            "file": "يا إله المحبة",
+            "label": "صلاة صلح ليوحنا المثلث الطوبي"
+          }
+        ],
+        "esbasmos_adam": "اسبسمس ادام سنوي",
+        "khatemat_alsoalh": "قبلو بعضكم بعضا",
+        "falnaqif_hasanan": "فلنقف حسنا",
+        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+        "mostahiq_w_adeel": [
+          {
+            "file": "مستحق و عادل",
+            "label": "باسيلي"
+          },
+          {
+            "file": "محبة الله الآب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 006 - مستحق وعادل",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+            "label": "كيرلسي كامل بالترتيب"
+          }
+        ],
+        "alaazy_yakif_amamh": [
+          {
+            "file": "الذي يقف أمامه الملائكة",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أيها الكائن السيد الرب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "أنت الذي يقوم أمامك",
+            "label": "كيرلسي"
+          }
+        ],
+        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+        "asbasmos_wates": "اسبسمس واطس سنوي",
+        "agioas_agioas": [
+          {
+            "file": "اجيوس اجيوس اجيوس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - غريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "tagasad_w_tanas": [
+          {
+            "file": "تجسد و تأنس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أتيت إلى الذبح مثل حمل",
+            "label": "غريغوري"
+          }
+        ],
+        "alrshomat": [
+          {
+            "file": "الرشومات",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الرشومات-غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "amen_amen_amen": "امين امين امين",
+        "ffima_nahno_aidan": [
+          {
+            "file": "ففيما نحن أيضا نصنع",
+            "label": "باسيلي"
+          },
+          {
+            "file": "فإذا يا سيدنا",
+            "label": "غريغوري"
+          }
+        ],
+        "altalba_alawla": [
+          {
+            "file": "نعم نسألك أيها المسيح",
+            "label": "الطلبة الاولي"
+          },
+          {
+            "file": "لكي يكونا لنا",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "الطلبة الأولى - غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+        "erhamna_thoma_erhamna": [
+          {
+            "file": "ارحمنا ثم اررحمنا",
+            "label": "باسيلي"
+          },
+          {
+            "file": "ارحمنا - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "althlath_awashy_alsoghar": [
+          {
+            "file": "اوشية اهوية السماء",
+            "label": "اهوية السماء"
+          },
+          {
+            "file": "الاواشي الصغار",
+            "label": "الثلاث اواشي معا"
+          }
+        ],
+        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+        "el_magmaa": [
+          {
+            "file": "المجمع الباسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "المجمع الغريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 012 - مجمع القديسين",
+            "label": "كيرلسي"
+          }
+        ],
+        "marad_alqareouan": [
+          {
+            "file": "مرد القارئون",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مرد القارئون - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "traheam": "تراحيم",
+        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+        "intro_qisma": [
+          {
+            "file": "مقدمة القسمة باسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مقدمة القسمة غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "el_qisma": [
+          {
+            "file": "قسمة للآب سنوي 1",
+            "label": "قسمة للآب سنوي (أيها الرب إلهنا العظيم)"
+          },
+          {
+            "file": "قسمة للآب سنوي 2",
+            "label": "قسمة للآب سنوي (اللهم والد النور)"
+          },
+          {
+            "file": "قسمة للإبن سنوي 1",
+            "label": "قسمة للإبن سنوي (أنت هو كلمة الآب)"
+          },
+          {
+            "file": "قسمة للإبن سنوي 2",
+            "label": "قسمة للإبن سنوي (أيها الكائن الذي كان)"
+          },
+          {
+            "file": "قسمة للابن - غريغوري",
+            "label": "قسمة للابن (القداس الغريغوري)"
+          }
+        ],
+        "salat_khodoaa_llab": "صلاة خضوع للاب",
+        "alqodsat_llqediseen": "القدسات للقديسين",
+        "alaatraaf": [
+          {
+            "file": "الاعتراف",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الاعتراف - غريغوري",
+            "label": "غريغوري"
+          }
+        ]
+      }
+    },
+    "pentecost": {
+      "label": "الخمسين",
+      "sections": {
+        "magdan_w_ekraman": "مجدا و اكراما",
+        "aliloia_fay_be": "الليلويا فاي بي",
+        "kean_evran": "رشومات الحمل",
+        "esbatir_agious": [
+          {
+            "file": "اسباتير اجيوس",
+            "label": "اسباتير اجيوس"
+          },
+          {
+            "file": "اسباتير الكبيرة",
+            "label": "اسباتير الكبيرة"
+          }
+        ],
+        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+        "sotis_amin": "سوتيس امين",
+        "ne_saviv": "ني صافيف",
+        "tahlil_alkhodam": "تحليل الخدام",
+        "te_shory": "طاي شوري",
+        "hetaniat": [
+          {
+            "file": "الهيتنيات",
+            "label": "الهيتنيات"
+          },
+          {
+            "file": "الهيتنيات مجمعة",
+            "label": "الهيتنيات مجمعة"
+          }
+        ],
+        "be_ehmot_ghar": "بي اهموت غار الصغير",
+        "pauline": {
+          "type": "lectionary"
+        },
+        "catholic": {
+          "type": "lectionary"
+        },
+        "marad_praxis": "شيري تيف انسطاسيس",
+        "praxis": {
+          "type": "lectionary"
+        },
+        "katany_khoros": "كاطاني خوروس",
+        "oanem_nay": "اونيم ناي",
+        "yakol_alsefof": "يا كل الصفوف",
+        "ekhristos_alfabira": "اخرسيتوس الكبيرة",
+        "ekhristos_alsaghira": "اخرسيتوس الصغيرة",
+        "toan_sina": "طون سينا",
+        "toalisos": "طوليثوس",
+        "tain_anastasin": "تين اناسطاسين",
+        "bikhristos_aftonf": "بخريستوس افطونف",
+        "mohaier_batshoais": "محير باتشويس",
+        "agyous": "اجيوس",
+        "oshait_al_angeal": "اوشية الانجيل",
+        "maro_etshasf": "مارو اتشاسف",
+        "marad_almazmor": "مرد المزمور",
+        "liturgy_psalm": {
+          "type": "lectionary"
+        },
+        "liturgy_gospel": {
+          "type": "lectionary"
+        },
+        "marad_alangel": "مرد انجيل الخماسين",
+        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+        "osheait_alsalam": "اوشية السلام",
+        "osheait_alabaa": "اوشية الاباء",
+        "osheait_alagtmaat": "اوشية الاجتماعات",
+        "an_sofia": "ان صوفيا",
+        "kanon_al_eman": "قانون الايمان",
+        "into_alsoalh": "الثلاث أواشي الكبار",
+        "salat_alsoalh": [
+          {
+            "file": "يا الله العظيم الابدي",
+            "label": "صلاة الصلح باسيلي"
+          },
+          {
+            "file": "عال فوق كل قوة",
+            "label": "صلاة الصلح اخري"
+          },
+          {
+            "file": "ايها الكائن",
+            "label": "صلاة صلح للابن(القداس الغريغوري)"
+          },
+          {
+            "file": "ايها المسيح الهنا",
+            "label": "صلاة صلح للابن للبطريرك ساويرس"
+          },
+          {
+            "file": "يا رئيس الحياة وملك الدهور",
+            "label": "صلاة صلح للاب للبطريرك ساويرس"
+          },
+          {
+            "file": "يا إله المحبة",
+            "label": "صلاة صلح ليوحنا المثلث الطوبي"
+          }
+        ],
+        "esbasmos_adam": [
+          {
+            "file": "بخريستوس بينوتي",
+            "label": "اسبسمس ادام"
+          },
+          {
+            "file": "مارين هوس",
+            "label": "اسبسمس ادام الثاني"
+          },
+          {
+            "file": "ابينشويس ايسوس",
+            "label": "اسبسمس ادام الثالث"
+          }
+        ],
+        "khatemat_alsoalh": "قبلو بعضكم بعضا",
+        "falnaqif_hasanan": "فلنقف حسنا",
+        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+        "mostahiq_w_adeel": [
+          {
+            "file": "مستحق و عادل",
+            "label": "باسيلي"
+          },
+          {
+            "file": "محبة الله الآب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 006 - مستحق وعادل",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+            "label": "كيرلسي كامل بالترتيب"
+          }
+        ],
+        "alaazy_yakif_amamh": [
+          {
+            "file": "الذي يقف أمامه الملائكة",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أيها الكائن السيد الرب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "أنت الذي يقوم أمامك",
+            "label": "كيرلسي"
+          }
+        ],
+        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+        "asbasmos_wates": "ليبون افكاف",
+        "agioas_agioas": [
+          {
+            "file": "اجيوس اجيوس اجيوس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - غريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "tagasad_w_tanas": [
+          {
+            "file": "تجسد و تأنس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أتيت إلى الذبح مثل حمل",
+            "label": "غريغوري"
+          }
+        ],
+        "alrshomat": [
+          {
+            "file": "الرشومات",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الرشومات-غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "amen_amen_amen": "امين امين امين",
+        "ffima_nahno_aidan": [
+          {
+            "file": "ففيما نحن أيضا نصنع",
+            "label": "باسيلي"
+          },
+          {
+            "file": "فإذا يا سيدنا",
+            "label": "غريغوري"
+          }
+        ],
+        "altalba_alawla": [
+          {
+            "file": "نعم نسألك أيها المسيح",
+            "label": "الطلبة الاولي"
+          },
+          {
+            "file": "لكي يكونا لنا",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "الطلبة الأولى - غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+        "erhamna_thoma_erhamna": [
+          {
+            "file": "ارحمنا ثم اررحمنا",
+            "label": "باسيلي"
+          },
+          {
+            "file": "ارحمنا - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "althlath_awashy_alsoghar": [
+          {
+            "file": "اوشية اهوية السماء",
+            "label": "اهوية السماء"
+          },
+          {
+            "file": "الاواشي الصغار",
+            "label": "الثلاث اواشي معا"
+          }
+        ],
+        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+        "el_magmaa": [
+          {
+            "file": "المجمع الباسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "المجمع الغريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 012 - مجمع القديسين",
+            "label": "كيرلسي"
+          }
+        ],
+        "marad_alqareouan": [
+          {
+            "file": "مرد القارئون",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مرد القارئون - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "traheam": "تراحيم",
+        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+        "intro_qisma": [
+          {
+            "file": "مقدمة القسمة باسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مقدمة القسمة غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "el_qisma": [
+          {
+            "file": "قسمة القيامة",
+            "label": "قسمة القيامة"
+          },
+          {
+            "file": "قسمة الخماسين",
+            "label": "قسمة الخماسين"
+          },
+          {
+            "file": "قسمة للابن - غريغوري",
+            "label": "قسمة للابن (القداس الغريغوري)"
+          }
+        ],
+        "salat_khodoaa_llab": "صلاة خضوع للاب",
+        "alqodsat_llqediseen": "القدسات للقديسين",
+        "alaatraaf": [
+          {
+            "file": "الاعتراف",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الاعتراف - غريغوري",
+            "label": "غريغوري"
+          }
+        ]
+      }
+    },
+    "great_lent": {
+      "label": "الصوم الكبير",
+      "sections": {
+        "magdan_w_ekraman": "مجدا و اكراما",
+        "aliloia_ei_e": "الليلويا إي إ",
+        "aliloia_fay_be": "الليلويا فاي بي",
+        "kean_evran": "رشومات الحمل",
+        "esbatir_agious": [
+          {
+            "file": "اسباتير اجيوس",
+            "label": "اسباتير اجيوس"
+          },
+          {
+            "file": "اسباتير الكبيرة",
+            "label": "اسباتير الكبيرة"
+          }
+        ],
+        "Salat_AlShoakr": "صلاة الشكر - حضور الاسقف",
+        "sotis_amin": "سوتيس امين",
+        "ne_saviv": "ني صافيف",
+        "naiv_santy": "نيف سنتي",
+        "tahlil_alkhodam": "تحليل الخدام",
+        "te_shory": "انثو تي شوري",
+        "hetaniat": [
+          {
+            "file": "الهيتنيات",
+            "label": "الهيتنيات"
+          },
+          {
+            "file": "الهيتنيات مجمعة",
+            "label": "الهيتنيات مجمعة"
+          }
+        ],
+        "be_ehmot_ghar": "بي اهموت غار الصغير",
+        "pauline": {
+          "type": "lectionary"
+        },
+        "catholic": {
+          "type": "lectionary"
+        },
+        "marad_praxis": [
+          {
+            "file": "شيري ني ماريا",
+            "label": "شيري ني ماريا (سنوي)"
+          },
+          {
+            "file": "اري باميفي",
+            "label": "اري باميفي"
+          }
+        ],
+        "praxis": {
+          "type": "lectionary"
+        },
+        "synaxarium": {
+          "type": "lectionary"
+        },
+        "mi_ghalo": "لحن ميغالو",
+        "mohaier_abenshoais": "محير ابنشويس",
+        "agyous": "اجيوس",
+        "oshait_al_angeal": "اوشية الانجيل",
+        "maro_etshasf": "مارو اتشاسف",
+        "liturgy_psalm": {
+          "type": "lectionary"
+        },
+        "liturgy_gospel": {
+          "type": "lectionary"
+        },
+        "marad_alangel": "مرد إنجيل أحاد وسبوت الصوم الكبير",
+        "thalath_awashy_kobar": "الثلاث أواشي الكبار",
+        "osheait_alsalam": "اوشية السلام",
+        "osheait_alabaa": "اوشية الاباء",
+        "osheait_alagtmaat": "اوشية الاجتماعات",
+        "an_sofia": "ان صوفيا",
+        "kanon_al_eman": "قانون الايمان",
+        "into_alsoalh": "الثلاث أواشي الكبار",
+        "salat_alsoalh": [
+          {
+            "file": "يا الله العظيم الابدي",
+            "label": "صلاة الصلح باسيلي"
+          },
+          {
+            "file": "عال فوق كل قوة",
+            "label": "صلاة الصلح اخري"
+          },
+          {
+            "file": "ايها الكائن",
+            "label": "صلاة صلح للابن(القداس الغريغوري)"
+          },
+          {
+            "file": "ايها المسيح الهنا",
+            "label": "صلاة صلح للابن للبطريرك ساويرس"
+          },
+          {
+            "file": "يا رئيس الحياة وملك الدهور",
+            "label": "صلاة صلح للاب للبطريرك ساويرس"
+          },
+          {
+            "file": "يا إله المحبة",
+            "label": "صلاة صلح ليوحنا المثلث الطوبي"
+          }
+        ],
+        "esbasmos_adam": "اسبسمس ادام للصوم الكبير",
+        "khatemat_alsoalh": "قبلو بعضكم بعضا",
+        "falnaqif_hasanan": "فلنقف حسنا",
+        "be_shafaat_waledat_alelaah": "بشفاعات والدة الإله",
+        "mostahiq_w_adeel": [
+          {
+            "file": "مستحق و عادل",
+            "label": "باسيلي"
+          },
+          {
+            "file": "محبة الله الآب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 006 - مستحق وعادل",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "كيرلسي - الأنافورا كاملة بالترتيب",
+            "label": "كيرلسي كامل بالترتيب"
+          }
+        ],
+        "alaazy_yakif_amamh": [
+          {
+            "file": "الذي يقف أمامه الملائكة",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أيها الكائن السيد الرب",
+            "label": "غريغوري"
+          },
+          {
+            "file": "أنت الذي يقوم أمامك",
+            "label": "كيرلسي"
+          }
+        ],
+        "alsharobeam_yasgedon_lak": "الشاروبيم يسجدون لك",
+        "asbasmos_wates": [
+          {
+            "file": "اسبسمس واطس الصوم الكبير",
+            "label": "اسبسمس واطس"
+          },
+          {
+            "file": "اسبسمس واطس ثانى للصوم الكبير",
+            "label": "اسبسمس واطس ثاني"
+          }
+        ],
+        "agioas_agioas": [
+          {
+            "file": "اجيوس اجيوس اجيوس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - غريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "اجيوس اجيوس اجيوس - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "tagasad_w_tanas": [
+          {
+            "file": "تجسد و تأنس",
+            "label": "باسيلي"
+          },
+          {
+            "file": "أتيت إلى الذبح مثل حمل",
+            "label": "غريغوري"
+          }
+        ],
+        "alrshomat": [
+          {
+            "file": "الرشومات",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الرشومات-غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "amen_amen_amen": "امين امين امين",
+        "ffima_nahno_aidan": [
+          {
+            "file": "ففيما نحن أيضا نصنع",
+            "label": "باسيلي"
+          },
+          {
+            "file": "فإذا يا سيدنا",
+            "label": "غريغوري"
+          }
+        ],
+        "altalba_alawla": [
+          {
+            "file": "نعم نسألك أيها المسيح",
+            "label": "الطلبة الاولي"
+          },
+          {
+            "file": "لكي يكونا لنا",
+            "label": "كيرلسي"
+          },
+          {
+            "file": "الطلبة الأولى - غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "agelna_mostahkeen_kolna": "اجعلنا مستحقين كلنا",
+        "erhamna_thoma_erhamna": [
+          {
+            "file": "ارحمنا ثم اررحمنا",
+            "label": "باسيلي"
+          },
+          {
+            "file": "ارحمنا - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "althlath_awashy_alsoghar": [
+          {
+            "file": "اوشية اهوية السماء",
+            "label": "اهوية السماء"
+          },
+          {
+            "file": "الاواشي الصغار",
+            "label": "الثلاث اواشي معا"
+          }
+        ],
+        "aseadha_k_meqdriha": "أصعدها كمقدارها كنعمتك",
+        "el_magmaa": [
+          {
+            "file": "المجمع الباسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "المجمع الغريغوري",
+            "label": "غريغوري"
+          },
+          {
+            "file": "كيرلسي 012 - مجمع القديسين",
+            "label": "كيرلسي"
+          }
+        ],
+        "marad_alqareouan": [
+          {
+            "file": "مرد القارئون",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مرد القارئون - كيرلسي",
+            "label": "كيرلسي"
+          }
+        ],
+        "traheam": "تراحيم",
+        "barakathom_al_mpkadasa": "مرد بركاتهم المقدسة",
+        "intro_qisma": [
+          {
+            "file": "مقدمة القسمة باسيلي",
+            "label": "باسيلي"
+          },
+          {
+            "file": "مقدمة القسمة غريغوري",
+            "label": "غريغوري"
+          }
+        ],
+        "el_qisma": [
+          {
+            "file": "قسمة للآب في الصوم الكبير المقدس",
+            "label": "قسمة للآب في الصوم الكبير المقدس"
+          },
+          {
+            "file": "قسمة للإبن في أيام صوم الأربعين المقدس",
+            "label": "قسمة للإبن في أيام صوم الأربعين المقدس"
+          }
+        ],
+        "salat_khodoaa_llab": "صلاة خضوع للاب",
+        "alqodsat_llqediseen": "القدسات للقديسين",
+        "alaatraaf": [
+          {
+            "file": "الاعتراف",
+            "label": "باسيلي"
+          },
+          {
+            "file": "الاعتراف - غريغوري",
+            "label": "غريغوري"
+          }
+        ]
+      }
+    }
+  },
+  "prologues": [
+    {
+      "id": "annual-a",
+      "label": "السنوي (توت – هاتور)",
+      "season": "annual",
+      "dates": [],
+      "months": [
+        1,
+        2,
+        3
+      ],
+      "deck": "00 القداس السنوى/توت،بابه،هاتور/03 القداس السنوى (توت بابه هاتور).pptx",
+      "files": [
+        "annual-a/001-alkdas-alsnwa-twt-babh-hatw-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "annual-a/009-alkdas-alsnwa-twt-babh-hatw-rba-llsydh-alathraa.json",
+        "annual-a/010-alkdas-alsnwa-twt-babh-hatw-rba-lryysa-almlaykh.json",
+        "annual-a/011-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llmlaykh.json",
+        "annual-a/012-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llabaa-alrsl.json",
+        "annual-a/013-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llkdys-marmrks.json",
+        "annual-a/014-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhyd-margrgs.json",
+        "annual-a/015-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llshhdaa.json",
+        "annual-a/016-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llanba-antwnyws.json",
+        "annual-a/017-alkdas-alsnwa-twt-babh-hatw-htha-alrba-labaa-albryh.json",
+        "annual-a/018-alkdas-alsnwa-twt-babh-hatw-htha-alrba-llab-albtryrk.json"
+      ],
+      "hours": null
+    },
+    {
+      "id": "annual-b",
+      "label": "السنوي (طوبة – أمشير)",
+      "season": "annual",
+      "dates": [],
+      "months": [
+        5,
+        6
+      ],
+      "deck": "00 القداس السنوى/شهرى طوبه و أمشير/03 القداس السنوى (طوبه و أمشير).pptx",
+      "files": [
+        "annual-b/001-alkdas-alsnwa-twbh-w-amshyr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "annual-b/009-alkdas-alsnwa-twbh-w-amshyr-rba-llsydh-alathraa.json",
+        "annual-b/010-alkdas-alsnwa-twbh-w-amshyr-rba-lryysa-almlaykh.json",
+        "annual-b/011-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llmlaykh.json",
+        "annual-b/012-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llabaa-alrsl.json",
+        "annual-b/013-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llkdys-marmrks.json",
+        "annual-b/014-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhyd-margrgs.json",
+        "annual-b/015-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llshhdaa.json",
+        "annual-b/016-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llanba-antwnyws.json",
+        "annual-b/017-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-labaa-albryh.json",
+        "annual-b/018-alkdas-alsnwa-twbh-w-amshyr-htha-alrba-llab-albtryrk.json"
+      ],
+      "hours": null
+    },
+    {
+      "id": "annual-c",
+      "label": "السنوي (أبيب – النسيء)",
+      "season": "annual",
+      "dates": [],
+      "months": [
+        11,
+        12,
+        13
+      ],
+      "deck": "00 القداس السنوى/أبيب مسرى و نسئ/القداس السنوى (أبيب مسرى و نسئ) .pptx",
+      "files": [
+        "annual-c/001-alkdas-alsnwa-abyb-msra-w-nsy-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "annual-c/009-alkdas-alsnwa-abyb-msra-w-nsy-rba-llsydh-alathraa.json",
+        "annual-c/010-alkdas-alsnwa-abyb-msra-w-nsy-rba-lryysa-almlaykh.json",
+        "annual-c/011-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llmlaykh.json",
+        "annual-c/012-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llabaa-alrsl.json",
+        "annual-c/013-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llkdys-marmrks.json",
+        "annual-c/014-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhyd-margrgs.json",
+        "annual-c/015-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llshhdaa.json",
+        "annual-c/016-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llanba-antwnyws.json",
+        "annual-c/017-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-labaa-albryh.json",
+        "annual-c/018-alkdas-alsnwa-abyb-msra-w-nsy-htha-alrba-llab-albtryrk.json"
+      ],
+      "hours": null
+    },
+    {
+      "id": "nayrouz",
+      "label": "عيد النيروز",
+      "season": "annual",
+      "dates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "months": [],
+      "deck": "01 عيد النيروز إلى 16 توت/03- قداس عيد النيروز.pptx",
+      "files": [
+        "nayrouz/001-kdas-ayd-alnyrwz-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "nayrouz/002-kdas-ayd-alnyrwz-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "nayrouz/003-kdas-ayd-alnyrwz-khtam-allhn.json",
+        "nayrouz/004-kdas-ayd-alnyrwz-baralks-arby-llsydh-alathraa-mrym.json",
+        "nayrouz/006-kdas-ayd-alnyrwz-tkdym-alhml.json",
+        "nayrouz/007-kdas-ayd-alnyrwz-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "nayrouz/008-kdas-ayd-alnyrwz-abynaf-shwby.json",
+        "nayrouz/009-kdas-ayd-alnyrwz-rba-llsydh-alathraa.json",
+        "nayrouz/010-kdas-ayd-alnyrwz-rba-lryysa-almlaykh.json",
+        "nayrouz/011-kdas-ayd-alnyrwz-htha-alrba-llmlaykh.json",
+        "nayrouz/012-kdas-ayd-alnyrwz-htha-alrba-llabaa-alrsl.json",
+        "nayrouz/013-kdas-ayd-alnyrwz-htha-alrba-llkdys-marmrks.json",
+        "nayrouz/014-kdas-ayd-alnyrwz-htha-alrba-llshhyd-margrgs.json",
+        "nayrouz/015-kdas-ayd-alnyrwz-htha-alrba-llshhdaa.json",
+        "nayrouz/016-kdas-ayd-alnyrwz-htha-alrba-llanba-antwnyws.json",
+        "nayrouz/017-kdas-ayd-alnyrwz-htha-alrba-labaa-albryh.json",
+        "nayrouz/018-kdas-ayd-alnyrwz-htha-alrba-llab-albtryrk.json",
+        "nayrouz/019-kdas-ayd-alnyrwz-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "cross",
+      "label": "عيد الصليب",
+      "season": "annual",
+      "dates": [
+        [
+          1,
+          17
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "months": [],
+      "deck": "02 عيد الصليب/03 قداس عيد الصليب.pptx",
+      "files": [
+        "cross/001-kdas-ayd-alslyb-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "cross/002-kdas-ayd-alslyb-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "cross/003-kdas-ayd-alslyb-khtam-allhn.json",
+        "cross/004-kdas-ayd-alslyb-baralks-arby-llsydh-alathraa-mrym.json",
+        "cross/006-kdas-ayd-alslyb-tkdym-alhml.json",
+        "cross/007-kdas-ayd-alslyb-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "cross/008-kdas-ayd-alslyb-abynaf-shwby.json",
+        "cross/009-kdas-ayd-alslyb-rba-llsydh-alathraa.json",
+        "cross/010-kdas-ayd-alslyb-rba-lryysa-almlaykh.json",
+        "cross/011-kdas-ayd-alslyb-htha-alrba-llmlaykh.json",
+        "cross/012-kdas-ayd-alslyb-htha-alrba-llabaa-alrsl.json",
+        "cross/013-kdas-ayd-alslyb-htha-alrba-llkdys-marmrks.json",
+        "cross/014-kdas-ayd-alslyb-htha-alrba-llshhyd-margrgs.json",
+        "cross/015-kdas-ayd-alslyb-htha-alrba-llshhdaa.json",
+        "cross/016-kdas-ayd-alslyb-htha-alrba-llanba-antwnyws.json",
+        "cross/017-kdas-ayd-alslyb-htha-alrba-labaa-albryh.json",
+        "cross/018-kdas-ayd-alslyb-htha-alrba-llab-albtryrk.json",
+        "cross/019-kdas-ayd-alslyb-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "kiahk",
+      "label": "شهر كيهك",
+      "season": "kiahk",
+      "dates": [],
+      "months": [],
+      "deck": "03  شهر كيهك/03 القداس شهر كيهك.pptx",
+      "files": [
+        "kiahk/001-alkdas-shhr-kyhk-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "kiahk/002-alkdas-shhr-kyhk-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "kiahk/003-alkdas-shhr-kyhk-khtam-allhn.json",
+        "kiahk/004-alkdas-shhr-kyhk-baralks-arby-llsydh-alathraa-mrym.json",
+        "kiahk/006-alkdas-shhr-kyhk-tkdym-alhml.json",
+        "kiahk/007-alkdas-shhr-kyhk-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "kiahk/008-alkdas-shhr-kyhk-abynaf-shwby.json",
+        "kiahk/009-alkdas-shhr-kyhk-rba-llsydh-alathraa.json",
+        "kiahk/010-alkdas-shhr-kyhk-rba-lryysa-almlaykh.json",
+        "kiahk/011-alkdas-shhr-kyhk-htha-alrba-llmlaykh.json",
+        "kiahk/012-alkdas-shhr-kyhk-htha-alrba-llabaa-alrsl.json",
+        "kiahk/013-alkdas-shhr-kyhk-htha-alrba-llkdys-marmrks.json",
+        "kiahk/014-alkdas-shhr-kyhk-htha-alrba-llshhyd-margrgs.json",
+        "kiahk/015-alkdas-shhr-kyhk-htha-alrba-llshhdaa.json",
+        "kiahk/016-alkdas-shhr-kyhk-htha-alrba-llanba-antwnyws.json",
+        "kiahk/017-alkdas-shhr-kyhk-htha-alrba-labaa-albryh.json",
+        "kiahk/018-alkdas-shhr-kyhk-htha-alrba-llab-albtryrk.json",
+        "kiahk/019-alkdas-shhr-kyhk-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "nativity-eve",
+      "label": "برمون عيد الميلاد",
+      "season": "nativity_eve",
+      "dates": [
+        [
+          4,
+          28
+        ]
+      ],
+      "months": [],
+      "deck": "04 برمون عيد الميلاد/03 قداس برمون عيد الميلاد.pptx",
+      "files": [
+        "nativity-eve/001-kdas-brmwn-ayd-almylad-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "nativity-eve/002-kdas-brmwn-ayd-almylad-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "nativity-eve/003-kdas-brmwn-ayd-almylad-khtam-allhn.json",
+        "nativity-eve/004-kdas-brmwn-ayd-almylad-baralks-arby-llsydh-alathraa-mrym.json",
+        "nativity-eve/006-kdas-brmwn-ayd-almylad-tkdym-alhml.json",
+        "nativity-eve/007-kdas-brmwn-ayd-almylad-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "nativity-eve/008-kdas-brmwn-ayd-almylad-abynaf-shwby.json",
+        "nativity-eve/009-kdas-brmwn-ayd-almylad-rba-llsydh-alathraa.json",
+        "nativity-eve/010-kdas-brmwn-ayd-almylad-rba-lryysa-almlaykh.json",
+        "nativity-eve/011-kdas-brmwn-ayd-almylad-htha-alrba-llmlaykh.json",
+        "nativity-eve/012-kdas-brmwn-ayd-almylad-htha-alrba-llabaa-alrsl.json",
+        "nativity-eve/013-kdas-brmwn-ayd-almylad-htha-alrba-llkdys-marmrks.json",
+        "nativity-eve/014-kdas-brmwn-ayd-almylad-htha-alrba-llshhyd-margrgs.json",
+        "nativity-eve/015-kdas-brmwn-ayd-almylad-htha-alrba-llshhdaa.json",
+        "nativity-eve/016-kdas-brmwn-ayd-almylad-htha-alrba-llanba-antwnyws.json",
+        "nativity-eve/017-kdas-brmwn-ayd-almylad-htha-alrba-labaa-albryh.json",
+        "nativity-eve/018-kdas-brmwn-ayd-almylad-htha-alrba-llab-albtryrk.json",
+        "nativity-eve/019-kdas-brmwn-ayd-almylad-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "nativity",
+      "label": "عيد الميلاد",
+      "season": "nativity",
+      "dates": [
+        [
+          4,
+          29
+        ]
+      ],
+      "months": [],
+      "deck": "05 عيد الميلاد/05 قداس عيد الميلاد المجيد.pptx",
+      "files": [
+        "nativity/001-kdas-ayd-almylad-almgyd-bda-kdas-alklmh-kdas-almwawzyn.json",
+        "nativity/002-kdas-ayd-almylad-almgyd-tkdym-zfh-alhml.json",
+        "nativity/003-kdas-ayd-almylad-almgyd-lhn-abwrw.json",
+        "nativity/004-kdas-ayd-almylad-almgyd-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "nativity/005-kdas-ayd-almylad-almgyd-abynaf-shwby.json",
+        "nativity/006-kdas-ayd-almylad-almgyd-rba-llsydh-alathraa.json",
+        "nativity/007-kdas-ayd-almylad-almgyd-rba-lryysa-almlaykh.json",
+        "nativity/008-kdas-ayd-almylad-almgyd-htha-alrba-llmlaykh.json",
+        "nativity/009-kdas-ayd-almylad-almgyd-htha-alrba-llabaa-alrsl.json",
+        "nativity/010-kdas-ayd-almylad-almgyd-htha-alrba-llkdys-marmrks.json",
+        "nativity/011-kdas-ayd-almylad-almgyd-htha-alrba-llshhyd-margrgs.json",
+        "nativity/012-kdas-ayd-almylad-almgyd-htha-alrba-llshhdaa.json",
+        "nativity/013-kdas-ayd-almylad-almgyd-htha-alrba-llanba-antwnyws.json",
+        "nativity/014-kdas-ayd-almylad-almgyd-htha-alrba-labaa-albryh.json",
+        "nativity/015-kdas-ayd-almylad-almgyd-htha-alrba-llab-albtryrk.json",
+        "nativity/016-kdas-ayd-almylad-almgyd-thm-alkhtam.json"
+      ]
+    },
+    {
+      "id": "christmas-octave",
+      "label": "من عيد الميلاد إلى الختان",
+      "season": "nativity",
+      "dates": [
+        [
+          4,
+          30
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "months": [],
+      "deck": "06 من عيد الميلاد لعيد الختان/03 قداس من عيد الميلاد لعيد الختان.pptx",
+      "files": [
+        "christmas-octave/001-kdas-mn-ayd-almylad-layd-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "christmas-octave/002-kdas-mn-ayd-almylad-layd-al-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "christmas-octave/003-kdas-mn-ayd-almylad-layd-al-khtam-allhn.json",
+        "christmas-octave/004-kdas-mn-ayd-almylad-layd-al-baralks-arby-llsydh-alathraa-mrym.json",
+        "christmas-octave/006-kdas-mn-ayd-almylad-layd-al-tkdym-alhml.json",
+        "christmas-octave/007-kdas-mn-ayd-almylad-layd-al-lhn-abwrw.json",
+        "christmas-octave/008-kdas-mn-ayd-almylad-layd-al-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "christmas-octave/009-kdas-mn-ayd-almylad-layd-al-abynaf-shwby.json",
+        "christmas-octave/010-kdas-mn-ayd-almylad-layd-al-rba-llsydh-alathraa.json",
+        "christmas-octave/011-kdas-mn-ayd-almylad-layd-al-rba-lryysa-almlaykh.json",
+        "christmas-octave/012-kdas-mn-ayd-almylad-layd-al-htha-alrba-llmlaykh.json",
+        "christmas-octave/013-kdas-mn-ayd-almylad-layd-al-htha-alrba-llabaa-alrsl.json",
+        "christmas-octave/014-kdas-mn-ayd-almylad-layd-al-htha-alrba-llkdys-marmrks.json",
+        "christmas-octave/015-kdas-mn-ayd-almylad-layd-al-htha-alrba-llshhyd-margrgs.json",
+        "christmas-octave/016-kdas-mn-ayd-almylad-layd-al-htha-alrba-llshhdaa.json",
+        "christmas-octave/017-kdas-mn-ayd-almylad-layd-al-htha-alrba-llanba-antwnyws.json",
+        "christmas-octave/018-kdas-mn-ayd-almylad-layd-al-htha-alrba-labaa-albryh.json",
+        "christmas-octave/019-kdas-mn-ayd-almylad-layd-al-htha-alrba-llab-albtryrk.json",
+        "christmas-octave/020-kdas-mn-ayd-almylad-layd-al-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "circumcision",
+      "label": "عيد الختان",
+      "season": "annual",
+      "dates": [
+        [
+          5,
+          6
+        ]
+      ],
+      "months": [],
+      "deck": "07 عيد الختان 6 طوبه/03 قداس عيد الختان.pptx",
+      "files": [
+        "circumcision/001-kdas-ayd-alkhtan-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "circumcision/002-kdas-ayd-alkhtan-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "circumcision/003-kdas-ayd-alkhtan-khtam-allhn.json",
+        "circumcision/004-kdas-ayd-alkhtan-baralks-arby-llsydh-alathraa-mrym.json",
+        "circumcision/006-kdas-ayd-alkhtan-tkdym-alhml.json",
+        "circumcision/007-kdas-ayd-alkhtan-lhn-abwrw.json",
+        "circumcision/008-kdas-ayd-alkhtan-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "circumcision/009-kdas-ayd-alkhtan-abynaf-shwby.json",
+        "circumcision/010-kdas-ayd-alkhtan-rba-llsydh-alathraa.json",
+        "circumcision/011-kdas-ayd-alkhtan-rba-lryysa-almlaykh.json",
+        "circumcision/012-kdas-ayd-alkhtan-htha-alrba-llmlaykh.json",
+        "circumcision/013-kdas-ayd-alkhtan-htha-alrba-llabaa-alrsl.json",
+        "circumcision/014-kdas-ayd-alkhtan-htha-alrba-llkdys-marmrks.json",
+        "circumcision/015-kdas-ayd-alkhtan-htha-alrba-llshhyd-margrgs.json",
+        "circumcision/016-kdas-ayd-alkhtan-htha-alrba-llshhdaa.json",
+        "circumcision/017-kdas-ayd-alkhtan-htha-alrba-llanba-antwnyws.json",
+        "circumcision/018-kdas-ayd-alkhtan-htha-alrba-labaa-albryh.json",
+        "circumcision/019-kdas-ayd-alkhtan-htha-alrba-llab-albtryrk.json",
+        "circumcision/020-kdas-ayd-alkhtan-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "epiphany-eve",
+      "label": "برمون عيد الغطاس",
+      "season": "epiphany_eve",
+      "dates": [
+        [
+          5,
+          10
+        ]
+      ],
+      "months": [],
+      "deck": "08 برمون عيد الغطاس/03 قداس برمون عيد الغطاس.pptx",
+      "files": [
+        "epiphany-eve/001-kdas-brmwn-ayd-alghtas-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "epiphany-eve/002-kdas-brmwn-ayd-alghtas-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "epiphany-eve/003-kdas-brmwn-ayd-alghtas-khtam-allhn.json",
+        "epiphany-eve/004-kdas-brmwn-ayd-alghtas-baralks-arby-llsydh-alathraa-mrym.json",
+        "epiphany-eve/006-kdas-brmwn-ayd-alghtas-tkdym-alhml.json",
+        "epiphany-eve/007-kdas-brmwn-ayd-alghtas-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "epiphany-eve/008-kdas-brmwn-ayd-alghtas-abynaf-shwby.json",
+        "epiphany-eve/009-kdas-brmwn-ayd-alghtas-rba-llsydh-alathraa.json",
+        "epiphany-eve/010-kdas-brmwn-ayd-alghtas-rba-lryysa-almlaykh.json",
+        "epiphany-eve/011-kdas-brmwn-ayd-alghtas-htha-alrba-llmlaykh.json",
+        "epiphany-eve/012-kdas-brmwn-ayd-alghtas-htha-alrba-llabaa-alrsl.json",
+        "epiphany-eve/013-kdas-brmwn-ayd-alghtas-htha-alrba-llkdys-marmrks.json",
+        "epiphany-eve/014-kdas-brmwn-ayd-alghtas-htha-alrba-llshhyd-margrgs.json",
+        "epiphany-eve/015-kdas-brmwn-ayd-alghtas-htha-alrba-llshhdaa.json",
+        "epiphany-eve/016-kdas-brmwn-ayd-alghtas-htha-alrba-llanba-antwnyws.json",
+        "epiphany-eve/017-kdas-brmwn-ayd-alghtas-htha-alrba-labaa-albryh.json",
+        "epiphany-eve/018-kdas-brmwn-ayd-alghtas-htha-alrba-llab-albtryrk.json",
+        "epiphany-eve/019-kdas-brmwn-ayd-alghtas-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "cana",
+      "label": "عرس قانا الجليل",
+      "season": "annual",
+      "dates": [
+        [
+          5,
+          13
+        ]
+      ],
+      "months": [],
+      "deck": "10 عيد عرس قانا الجليل 13 طوبه/03 قداس عيد عرس قانا الجليل.pptx",
+      "files": [
+        "cana/001-kdas-ayd-ars-kana-alglyl-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "cana/002-kdas-ayd-ars-kana-alglyl-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "cana/003-kdas-ayd-ars-kana-alglyl-khtam-allhn.json",
+        "cana/004-kdas-ayd-ars-kana-alglyl-baralks-arby-llsydh-alathraa-mrym.json",
+        "cana/006-kdas-ayd-ars-kana-alglyl-tkdym-alhml.json",
+        "cana/007-kdas-ayd-ars-kana-alglyl-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "cana/008-kdas-ayd-ars-kana-alglyl-abynaf-shwby.json",
+        "cana/009-kdas-ayd-ars-kana-alglyl-rba-llsydh-alathraa.json",
+        "cana/010-kdas-ayd-ars-kana-alglyl-rba-lryysa-almlaykh.json",
+        "cana/011-kdas-ayd-ars-kana-alglyl-htha-alrba-llmlaykh.json",
+        "cana/012-kdas-ayd-ars-kana-alglyl-htha-alrba-llabaa-alrsl.json",
+        "cana/013-kdas-ayd-ars-kana-alglyl-htha-alrba-llkdys-marmrks.json",
+        "cana/014-kdas-ayd-ars-kana-alglyl-htha-alrba-llshhyd-margrgs.json",
+        "cana/015-kdas-ayd-ars-kana-alglyl-htha-alrba-llshhdaa.json",
+        "cana/016-kdas-ayd-ars-kana-alglyl-htha-alrba-llanba-antwnyws.json",
+        "cana/017-kdas-ayd-ars-kana-alglyl-htha-alrba-labaa-albryh.json",
+        "cana/018-kdas-ayd-ars-kana-alglyl-htha-alrba-llab-albtryrk.json",
+        "cana/019-kdas-ayd-ars-kana-alglyl-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "jonah",
+      "label": "صوم نينوى",
+      "season": "jonah_fast",
+      "dates": [],
+      "months": [],
+      "deck": "11 الصوم الكبير و صوم نينوى/01 صوم نينوى/03 قداس صوم نينوى.pptx",
+      "files": [
+        "jonah/001-kdas-swm-nynwa-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "jonah/002-kdas-swm-nynwa-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "jonah/003-kdas-swm-nynwa-khtam-allhn.json",
+        "jonah/004-kdas-swm-nynwa-baralks-arby-llsydh-alathraa-mrym.json",
+        "jonah/006-kdas-swm-nynwa-tkdym-alhml.json",
+        "jonah/007-kdas-swm-nynwa-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "jonah/008-kdas-swm-nynwa-abynaf-shwby.json",
+        "jonah/009-kdas-swm-nynwa-rba-llsydh-alathraa.json",
+        "jonah/010-kdas-swm-nynwa-rba-lryysa-almlaykh.json",
+        "jonah/011-kdas-swm-nynwa-htha-alrba-llmlaykh.json",
+        "jonah/012-kdas-swm-nynwa-htha-alrba-llabaa-alrsl.json",
+        "jonah/013-kdas-swm-nynwa-htha-alrba-llkdys-marmrks.json",
+        "jonah/014-kdas-swm-nynwa-htha-alrba-llshhyd-margrgs.json",
+        "jonah/015-kdas-swm-nynwa-htha-alrba-llshhdaa.json",
+        "jonah/016-kdas-swm-nynwa-htha-alrba-llanba-antwnyws.json",
+        "jonah/017-kdas-swm-nynwa-htha-alrba-labaa-albryh.json",
+        "jonah/018-kdas-swm-nynwa-htha-alrba-llab-albtryrk.json",
+        "jonah/019-kdas-swm-nynwa-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "prep-week",
+      "label": "أحد الرفاع",
+      "season": "prep_week",
+      "dates": [],
+      "months": [],
+      "deck": "11 الصوم الكبير و صوم نينوى/03 أحد الرفاع/03 قداس أحد الرفاع.pptx",
+      "files": [
+        "prep-week/001-kdas-ahd-alrfaa-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "prep-week/002-kdas-ahd-alrfaa-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "prep-week/003-kdas-ahd-alrfaa-khtam-allhn.json",
+        "prep-week/004-kdas-ahd-alrfaa-baralks-arby-llsydh-alathraa-mrym.json",
+        "prep-week/006-kdas-ahd-alrfaa-tkdym-alhml.json",
+        "prep-week/007-kdas-ahd-alrfaa-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "prep-week/008-kdas-ahd-alrfaa-abynaf-shwby.json",
+        "prep-week/009-kdas-ahd-alrfaa-rba-llsydh-alathraa.json",
+        "prep-week/010-kdas-ahd-alrfaa-rba-lryysa-almlaykh.json",
+        "prep-week/011-kdas-ahd-alrfaa-htha-alrba-llmlaykh.json",
+        "prep-week/012-kdas-ahd-alrfaa-htha-alrba-llabaa-alrsl.json",
+        "prep-week/013-kdas-ahd-alrfaa-htha-alrba-llkdys-marmrks.json",
+        "prep-week/014-kdas-ahd-alrfaa-htha-alrba-llshhyd-margrgs.json",
+        "prep-week/015-kdas-ahd-alrfaa-htha-alrba-llshhdaa.json",
+        "prep-week/016-kdas-ahd-alrfaa-htha-alrba-llanba-antwnyws.json",
+        "prep-week/017-kdas-ahd-alrfaa-htha-alrba-labaa-albryh.json",
+        "prep-week/018-kdas-ahd-alrfaa-htha-alrba-llab-albtryrk.json",
+        "prep-week/019-kdas-ahd-alrfaa-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "lent-weekend",
+      "label": "آحاد وسبوت الصوم الكبير",
+      "season": "great_lent",
+      "dates": [],
+      "months": [],
+      "deck": "11 الصوم الكبير و صوم نينوى/04  الأحاد و السبوت و جمعة ختام الصوم/03 قداس الأحاد و جمعة ختام الصوم.pptx",
+      "files": [
+        "lent-weekend/001-kdas-alahad-w-gmah-khtam-al-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "lent-weekend/002-kdas-alahad-w-gmah-khtam-al-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "lent-weekend/003-kdas-alahad-w-gmah-khtam-al-khtam-allhn.json",
+        "lent-weekend/004-kdas-alahad-w-gmah-khtam-al-baralks-arby-llsydh-alathraa-mrym.json",
+        "lent-weekend/006-kdas-alahad-w-gmah-khtam-al-tkdym-alhml.json",
+        "lent-weekend/007-kdas-alahad-w-gmah-khtam-al-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "lent-weekend/008-kdas-alahad-w-gmah-khtam-al-abynaf-shwby.json",
+        "lent-weekend/009-kdas-alahad-w-gmah-khtam-al-rba-llsydh-alathraa.json",
+        "lent-weekend/010-kdas-alahad-w-gmah-khtam-al-rba-lryysa-almlaykh.json",
+        "lent-weekend/011-kdas-alahad-w-gmah-khtam-al-htha-alrba-llmlaykh.json",
+        "lent-weekend/012-kdas-alahad-w-gmah-khtam-al-htha-alrba-llabaa-alrsl.json",
+        "lent-weekend/013-kdas-alahad-w-gmah-khtam-al-htha-alrba-llkdys-marmrks.json",
+        "lent-weekend/014-kdas-alahad-w-gmah-khtam-al-htha-alrba-llshhyd-margrgs.json",
+        "lent-weekend/015-kdas-alahad-w-gmah-khtam-al-htha-alrba-llshhdaa.json",
+        "lent-weekend/016-kdas-alahad-w-gmah-khtam-al-htha-alrba-llanba-antwnyws.json",
+        "lent-weekend/017-kdas-alahad-w-gmah-khtam-al-htha-alrba-labaa-albryh.json",
+        "lent-weekend/018-kdas-alahad-w-gmah-khtam-al-htha-alrba-llab-albtryrk.json",
+        "lent-weekend/019-kdas-alahad-w-gmah-khtam-al-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "lazarus",
+      "label": "سبت لعازر",
+      "season": "lazarus_saturday",
+      "dates": [],
+      "months": [],
+      "deck": "11 الصوم الكبير و صوم نينوى/06 سبت لعازر/03 قداس سبت لعازر .pptx",
+      "files": [
+        "lazarus/001-kdas-sbt-laazr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "lazarus/002-kdas-sbt-laazr-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "lazarus/003-kdas-sbt-laazr-khtam-allhn.json",
+        "lazarus/004-kdas-sbt-laazr-baralks-arby-llsydh-alathraa-mrym.json",
+        "lazarus/006-kdas-sbt-laazr-tkdym-alhml.json",
+        "lazarus/007-kdas-sbt-laazr-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "lazarus/008-kdas-sbt-laazr-abynaf-shwby.json",
+        "lazarus/009-kdas-sbt-laazr-rba-llsydh-alathraa.json",
+        "lazarus/010-kdas-sbt-laazr-rba-lryysa-almlaykh.json",
+        "lazarus/011-kdas-sbt-laazr-htha-alrba-llmlaykh.json",
+        "lazarus/012-kdas-sbt-laazr-htha-alrba-llabaa-alrsl.json",
+        "lazarus/013-kdas-sbt-laazr-htha-alrba-llkdys-marmrks.json",
+        "lazarus/014-kdas-sbt-laazr-htha-alrba-llshhyd-margrgs.json",
+        "lazarus/015-kdas-sbt-laazr-htha-alrba-llshhdaa.json",
+        "lazarus/016-kdas-sbt-laazr-htha-alrba-llanba-antwnyws.json",
+        "lazarus/017-kdas-sbt-laazr-htha-alrba-labaa-albryh.json",
+        "lazarus/018-kdas-sbt-laazr-htha-alrba-llab-albtryrk.json",
+        "lazarus/019-kdas-sbt-laazr-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "presentation",
+      "label": "دخول المسيح الهيكل",
+      "season": "annual",
+      "dates": [
+        [
+          6,
+          8
+        ]
+      ],
+      "months": [],
+      "deck": "12 عيد دخول المسيح الهيكل 8 أمشير/03 قداس عيد دخول المسيح الهيكل.pptx",
+      "files": [
+        "presentation/001-kdas-ayd-dkhwl-almsyh-alhyk-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "presentation/002-kdas-ayd-dkhwl-almsyh-alhyk-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "presentation/003-kdas-ayd-dkhwl-almsyh-alhyk-khtam-allhn.json",
+        "presentation/004-kdas-ayd-dkhwl-almsyh-alhyk-baralks-arby-llsydh-alathraa-mrym.json",
+        "presentation/006-kdas-ayd-dkhwl-almsyh-alhyk-tkdym-alhml.json",
+        "presentation/007-kdas-ayd-dkhwl-almsyh-alhyk-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "presentation/008-kdas-ayd-dkhwl-almsyh-alhyk-abynaf-shwby.json",
+        "presentation/009-kdas-ayd-dkhwl-almsyh-alhyk-rba-llsydh-alathraa.json",
+        "presentation/010-kdas-ayd-dkhwl-almsyh-alhyk-rba-lryysa-almlaykh.json",
+        "presentation/011-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llmlaykh.json",
+        "presentation/012-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llabaa-alrsl.json",
+        "presentation/013-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llkdys-marmrks.json",
+        "presentation/014-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llshhyd-margrgs.json",
+        "presentation/015-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llshhdaa.json",
+        "presentation/016-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llanba-antwnyws.json",
+        "presentation/017-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-labaa-albryh.json",
+        "presentation/018-kdas-ayd-dkhwl-almsyh-alhyk-htha-alrba-llab-albtryrk.json",
+        "presentation/019-kdas-ayd-dkhwl-almsyh-alhyk-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "annunciation",
+      "label": "عيد البشارة",
+      "season": "annual",
+      "dates": [
+        [
+          7,
+          29
+        ]
+      ],
+      "months": [],
+      "deck": "13 عيد البشارة 29 برمهات/03 قداس عيد البشارة.pptx",
+      "files": [
+        "annunciation/001-kdas-ayd-albsharh-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "annunciation/002-kdas-ayd-albsharh-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "annunciation/003-kdas-ayd-albsharh-khtam-allhn.json",
+        "annunciation/004-kdas-ayd-albsharh-baralks-arby-llsydh-alathraa-mrym.json",
+        "annunciation/006-kdas-ayd-albsharh-tkdym-alhml.json",
+        "annunciation/007-kdas-ayd-albsharh-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "annunciation/008-kdas-ayd-albsharh-abynaf-shwby.json",
+        "annunciation/009-kdas-ayd-albsharh-rba-llsydh-alathraa.json",
+        "annunciation/010-kdas-ayd-albsharh-rba-lryysa-almlaykh.json",
+        "annunciation/011-kdas-ayd-albsharh-htha-alrba-llmlaykh.json",
+        "annunciation/012-kdas-ayd-albsharh-htha-alrba-llabaa-alrsl.json",
+        "annunciation/013-kdas-ayd-albsharh-htha-alrba-llkdys-marmrks.json",
+        "annunciation/014-kdas-ayd-albsharh-htha-alrba-llshhyd-margrgs.json",
+        "annunciation/015-kdas-ayd-albsharh-htha-alrba-llshhdaa.json",
+        "annunciation/016-kdas-ayd-albsharh-htha-alrba-llanba-antwnyws.json",
+        "annunciation/017-kdas-ayd-albsharh-htha-alrba-labaa-albryh.json",
+        "annunciation/018-kdas-ayd-albsharh-htha-alrba-llab-albtryrk.json",
+        "annunciation/019-kdas-ayd-albsharh-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "covenant-thursday",
+      "label": "خميس العهد",
+      "season": "holy_week",
+      "dates": [],
+      "months": [],
+      "deck": "14 البصخة/03 خميس العهد/04 قداس خميس العهد.pptx",
+      "files": [
+        "covenant-thursday/001-kdas-khmys-alahd-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "covenant-thursday/002-kdas-khmys-alahd-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "covenant-thursday/003-kdas-khmys-alahd-khtam-allhn.json",
+        "covenant-thursday/004-kdas-khmys-alahd-baralks-arby-llsydh-alathraa-mrym.json",
+        "covenant-thursday/005-kdas-khmys-alahd-tkdym-alhml.json",
+        "covenant-thursday/006-kdas-khmys-alahd-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "covenant-thursday/007-kdas-khmys-alahd-abynaf-shwby.json",
+        "covenant-thursday/008-kdas-khmys-alahd-rba-llsydh-alathraa.json",
+        "covenant-thursday/009-kdas-khmys-alahd-rba-lryysa-almlaykh.json",
+        "covenant-thursday/010-kdas-khmys-alahd-htha-alrba-llmlaykh.json",
+        "covenant-thursday/011-kdas-khmys-alahd-htha-alrba-llabaa-alrsl.json",
+        "covenant-thursday/012-kdas-khmys-alahd-htha-alrba-llkdys-marmrks.json",
+        "covenant-thursday/013-kdas-khmys-alahd-htha-alrba-llshhyd-margrgs.json",
+        "covenant-thursday/014-kdas-khmys-alahd-htha-alrba-llshhdaa.json",
+        "covenant-thursday/015-kdas-khmys-alahd-htha-alrba-llanba-antwnyws.json",
+        "covenant-thursday/016-kdas-khmys-alahd-htha-alrba-labaa-albryh.json",
+        "covenant-thursday/017-kdas-khmys-alahd-htha-alrba-llab-albtryrk.json",
+        "covenant-thursday/018-kdas-khmys-alahd-thm-alkhtam.json"
+      ]
+    },
+    {
+      "id": "resurrection",
+      "label": "عيد القيامة",
+      "season": "resurrection",
+      "dates": [],
+      "months": [],
+      "deck": "15 عيد القيامة/03 القداس عيد القيامة المجيد.pptx",
+      "files": [
+        "resurrection/001-alkdas-ayd-alkyamh-almgyd-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "resurrection/002-alkdas-ayd-alkyamh-almgyd-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "resurrection/003-alkdas-ayd-alkyamh-almgyd-khtam-allhn.json",
+        "resurrection/004-alkdas-ayd-alkyamh-almgyd-baralks-arby-llsydh-alathraa-mrym.json",
+        "resurrection/005-alkdas-ayd-alkyamh-almgyd-bda-kdas-alklmh-kdas-almwawzyn.json",
+        "resurrection/006-alkdas-ayd-alkyamh-almgyd-tkdym-zfh-alhml.json",
+        "resurrection/007-alkdas-ayd-alkyamh-almgyd-lhn-abwrw.json",
+        "resurrection/008-alkdas-ayd-alkyamh-almgyd-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "resurrection/009-alkdas-ayd-alkyamh-almgyd-abynaf-shwby.json",
+        "resurrection/010-alkdas-ayd-alkyamh-almgyd-rba-llsydh-alathraa.json",
+        "resurrection/011-alkdas-ayd-alkyamh-almgyd-rba-lryysa-almlaykh.json",
+        "resurrection/012-alkdas-ayd-alkyamh-almgyd-htha-alrba-llmlaykh.json",
+        "resurrection/013-alkdas-ayd-alkyamh-almgyd-htha-alrba-llabaa-alrsl.json",
+        "resurrection/014-alkdas-ayd-alkyamh-almgyd-htha-alrba-llkdys-marmrks.json",
+        "resurrection/015-alkdas-ayd-alkyamh-almgyd-htha-alrba-llshhyd-margrgs.json",
+        "resurrection/016-alkdas-ayd-alkyamh-almgyd-htha-alrba-llshhdaa.json",
+        "resurrection/017-alkdas-ayd-alkyamh-almgyd-htha-alrba-llanba-antwnyws.json",
+        "resurrection/018-alkdas-ayd-alkyamh-almgyd-htha-alrba-labaa-albryh.json",
+        "resurrection/019-alkdas-ayd-alkyamh-almgyd-htha-alrba-llab-albtryrk.json",
+        "resurrection/020-alkdas-ayd-alkyamh-almgyd-thm-alkhtam.json"
+      ]
+    },
+    {
+      "id": "pentecost",
+      "label": "الخماسين حتى عيد الصعود",
+      "season": "pentecost",
+      "dates": [],
+      "months": [],
+      "deck": "16 الخماسين حتى عيد الصعود/03  قداس الخماسين المقدسة حتى عيد الصعود.pptx",
+      "files": [
+        "pentecost/001-kdas-alkhmasyn-almkdsh-hta-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "pentecost/002-kdas-alkhmasyn-almkdsh-hta-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "pentecost/003-kdas-alkhmasyn-almkdsh-hta-khtam-allhn.json",
+        "pentecost/004-kdas-alkhmasyn-almkdsh-hta-baralks-arby-llsydh-alathraa-mrym.json",
+        "pentecost/006-kdas-alkhmasyn-almkdsh-hta-tkdym-alhml.json",
+        "pentecost/007-kdas-alkhmasyn-almkdsh-hta-lhn-abwrw.json",
+        "pentecost/008-kdas-alkhmasyn-almkdsh-hta-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "pentecost/009-kdas-alkhmasyn-almkdsh-hta-abynaf-shwby.json",
+        "pentecost/010-kdas-alkhmasyn-almkdsh-hta-rba-llsydh-alathraa.json",
+        "pentecost/011-kdas-alkhmasyn-almkdsh-hta-rba-lryysa-almlaykh.json",
+        "pentecost/012-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llmlaykh.json",
+        "pentecost/013-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llabaa-alrsl.json",
+        "pentecost/014-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llkdys-marmrks.json",
+        "pentecost/015-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llshhyd-margrgs.json",
+        "pentecost/016-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llshhdaa.json",
+        "pentecost/017-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llanba-antwnyws.json",
+        "pentecost/018-kdas-alkhmasyn-almkdsh-hta-htha-alrba-labaa-albryh.json",
+        "pentecost/019-kdas-alkhmasyn-almkdsh-hta-htha-alrba-llab-albtryrk.json",
+        "pentecost/020-kdas-alkhmasyn-almkdsh-hta-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "ascension",
+      "label": "عيد الصعود",
+      "season": "pentecost",
+      "dates": [],
+      "months": [],
+      "deck": "17 عيد الصعود إلى العنصرة/03 قداس عيد الصعود.pptx",
+      "files": [
+        "ascension/001-kdas-ayd-alsawd-abynaf-shwby.json",
+        "ascension/002-kdas-ayd-alsawd-rba-lryysa-almlaykh.json",
+        "ascension/003-kdas-ayd-alsawd-allylwya-faa-ba-ba.json",
+        "ascension/004-kdas-ayd-alsawd-allylwya-yh-amyyy.json"
+      ]
+    },
+    {
+      "id": "feast-pentecost",
+      "label": "عيد العنصرة",
+      "season": "pentecost",
+      "dates": [],
+      "months": [],
+      "deck": "18 عيد العنصرة و صلاة السجدة/03 قداس عيد العنصرة.pptx",
+      "files": [
+        "feast-pentecost/001-kdas-ayd-alansrh-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "feast-pentecost/002-kdas-ayd-alansrh-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "feast-pentecost/003-kdas-ayd-alansrh-khtam-allhn.json",
+        "feast-pentecost/004-kdas-ayd-alansrh-baralks-arby-llsydh-alathraa-mrym.json",
+        "feast-pentecost/006-kdas-ayd-alansrh-tkdym-alhml.json",
+        "feast-pentecost/007-kdas-ayd-alansrh-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "feast-pentecost/008-kdas-ayd-alansrh-abynaf-shwby.json",
+        "feast-pentecost/009-kdas-ayd-alansrh-rba-llsydh-alathraa.json",
+        "feast-pentecost/010-kdas-ayd-alansrh-rba-lryysa-almlaykh.json",
+        "feast-pentecost/011-kdas-ayd-alansrh-htha-alrba-llmlaykh.json",
+        "feast-pentecost/012-kdas-ayd-alansrh-htha-alrba-llabaa-alrsl.json",
+        "feast-pentecost/013-kdas-ayd-alansrh-htha-alrba-llkdys-marmrks.json",
+        "feast-pentecost/014-kdas-ayd-alansrh-htha-alrba-llshhyd-margrgs.json",
+        "feast-pentecost/015-kdas-ayd-alansrh-htha-alrba-llshhdaa.json",
+        "feast-pentecost/016-kdas-ayd-alansrh-htha-alrba-llanba-antwnyws.json",
+        "feast-pentecost/017-kdas-ayd-alansrh-htha-alrba-labaa-albryh.json",
+        "feast-pentecost/018-kdas-ayd-alansrh-htha-alrba-llab-albtryrk.json",
+        "feast-pentecost/019-kdas-ayd-alansrh-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "egypt-entry",
+      "label": "دخول المسيح أرض مصر",
+      "season": "annual",
+      "dates": [
+        [
+          9,
+          24
+        ]
+      ],
+      "months": [],
+      "deck": "19 عيد دخول المسيح أرض مصر 24 بشنس/03 قداس دخول المسيح أرض مصر.pptx",
+      "files": [
+        "egypt-entry/001-kdas-dkhwl-almsyh-ard-msr-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "egypt-entry/002-kdas-dkhwl-almsyh-ard-msr-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "egypt-entry/003-kdas-dkhwl-almsyh-ard-msr-khtam-allhn.json",
+        "egypt-entry/004-kdas-dkhwl-almsyh-ard-msr-baralks-arby-llsydh-alathraa-mrym.json",
+        "egypt-entry/006-kdas-dkhwl-almsyh-ard-msr-tkdym-alhml.json",
+        "egypt-entry/007-kdas-dkhwl-almsyh-ard-msr-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "egypt-entry/008-kdas-dkhwl-almsyh-ard-msr-abynaf-shwby.json",
+        "egypt-entry/009-kdas-dkhwl-almsyh-ard-msr-rba-llsydh-alathraa.json",
+        "egypt-entry/010-kdas-dkhwl-almsyh-ard-msr-rba-lryysa-almlaykh.json",
+        "egypt-entry/011-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llmlaykh.json",
+        "egypt-entry/012-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llabaa-alrsl.json",
+        "egypt-entry/013-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llkdys-marmrks.json",
+        "egypt-entry/014-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llshhyd-margrgs.json",
+        "egypt-entry/015-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llshhdaa.json",
+        "egypt-entry/016-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llanba-antwnyws.json",
+        "egypt-entry/017-kdas-dkhwl-almsyh-ard-msr-htha-alrba-labaa-albryh.json",
+        "egypt-entry/018-kdas-dkhwl-almsyh-ard-msr-htha-alrba-llab-albtryrk.json",
+        "egypt-entry/019-kdas-dkhwl-almsyh-ard-msr-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "apostles",
+      "label": "صوم الرسل",
+      "season": "apostles_fast",
+      "dates": [],
+      "months": [],
+      "deck": "20 صوم الرسل/03 قداس صوم الرسل.pptx",
+      "files": [
+        "apostles/001-kdas-swm-alrsl-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "apostles/002-kdas-swm-alrsl-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "apostles/003-kdas-swm-alrsl-khtam-allhn.json",
+        "apostles/004-kdas-swm-alrsl-baralks-arby-llsydh-alathraa-mrym.json",
+        "apostles/006-kdas-swm-alrsl-tkdym-alhml.json",
+        "apostles/007-kdas-swm-alrsl-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "apostles/008-kdas-swm-alrsl-abynaf-shwby.json",
+        "apostles/009-kdas-swm-alrsl-rba-llsydh-alathraa.json",
+        "apostles/010-kdas-swm-alrsl-rba-lryysa-almlaykh.json",
+        "apostles/011-kdas-swm-alrsl-htha-alrba-llmlaykh.json",
+        "apostles/012-kdas-swm-alrsl-htha-alrba-llabaa-alrsl.json",
+        "apostles/013-kdas-swm-alrsl-htha-alrba-llkdys-marmrks.json",
+        "apostles/014-kdas-swm-alrsl-htha-alrba-llshhyd-margrgs.json",
+        "apostles/015-kdas-swm-alrsl-htha-alrba-llshhdaa.json",
+        "apostles/016-kdas-swm-alrsl-htha-alrba-llanba-antwnyws.json",
+        "apostles/017-kdas-swm-alrsl-htha-alrba-labaa-albryh.json",
+        "apostles/018-kdas-swm-alrsl-htha-alrba-llab-albtryrk.json",
+        "apostles/019-kdas-swm-alrsl-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "transfiguration",
+      "label": "عيد التجلي",
+      "season": "transfiguration",
+      "dates": [
+        [
+          12,
+          13
+        ]
+      ],
+      "months": [],
+      "deck": "22 عيد التجلى/03 قداس عيد التجلي.pptx",
+      "files": [
+        "transfiguration/001-kdas-ayd-altgly-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "transfiguration/002-kdas-ayd-altgly-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "transfiguration/003-kdas-ayd-altgly-khtam-allhn.json",
+        "transfiguration/004-kdas-ayd-altgly-baralks-arby-llsydh-alathraa-mrym.json",
+        "transfiguration/006-kdas-ayd-altgly-tkdym-alhml.json",
+        "transfiguration/007-kdas-ayd-altgly-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "transfiguration/008-kdas-ayd-altgly-abynaf-shwby.json",
+        "transfiguration/009-kdas-ayd-altgly-rba-llsydh-alathraa.json",
+        "transfiguration/010-kdas-ayd-altgly-rba-lryysa-almlaykh.json",
+        "transfiguration/011-kdas-ayd-altgly-htha-alrba-llmlaykh.json",
+        "transfiguration/012-kdas-ayd-altgly-htha-alrba-llabaa-alrsl.json",
+        "transfiguration/013-kdas-ayd-altgly-htha-alrba-llkdys-marmrks.json",
+        "transfiguration/014-kdas-ayd-altgly-htha-alrba-llshhyd-margrgs.json",
+        "transfiguration/015-kdas-ayd-altgly-htha-alrba-llshhdaa.json",
+        "transfiguration/016-kdas-ayd-altgly-htha-alrba-llanba-antwnyws.json",
+        "transfiguration/017-kdas-ayd-altgly-htha-alrba-labaa-albryh.json",
+        "transfiguration/018-kdas-ayd-altgly-htha-alrba-llab-albtryrk.json",
+        "transfiguration/019-kdas-ayd-altgly-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    },
+    {
+      "id": "29th",
+      "label": "تذكار 29 من كل شهر",
+      "season": "annual",
+      "dates": [
+        [
+          1,
+          29
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          3,
+          29
+        ],
+        [
+          4,
+          29
+        ],
+        [
+          7,
+          29
+        ],
+        [
+          8,
+          29
+        ],
+        [
+          9,
+          29
+        ],
+        [
+          10,
+          29
+        ],
+        [
+          11,
+          29
+        ],
+        [
+          12,
+          29
+        ],
+        [
+          13,
+          29
+        ]
+      ],
+      "months": [],
+      "deck": "23 تذكار البشارة و الميلاد و القيامة 29 من كل شهر قبطي عدا طوبة و أمشير/03 قداس 29 من كل شهر قبطي.pptx",
+      "files": [
+        "29th/001-kdas-29-mn-kl-shhr-kbty-lhn-albrkh-yrtl-kbl-slah-alswaayand-artd.json",
+        "29th/002-kdas-29-mn-kl-shhr-kbty-baralks-llsydh-alathraa-yrtl-kbl-slah-al.json",
+        "29th/003-kdas-29-mn-kl-shhr-kbty-khtam-allhn.json",
+        "29th/004-kdas-29-mn-kl-shhr-kbty-baralks-arby-llsydh-alathraa-mrym.json",
+        "29th/006-kdas-29-mn-kl-shhr-kbty-tkdym-alhml.json",
+        "29th/007-kdas-29-mn-kl-shhr-kbty-thm-yrtl-lhn-al-alhml-almarwfb-ally-alkr.json",
+        "29th/008-kdas-29-mn-kl-shhr-kbty-abynaf-shwby.json",
+        "29th/009-kdas-29-mn-kl-shhr-kbty-rba-llsydh-alathraa.json",
+        "29th/010-kdas-29-mn-kl-shhr-kbty-rba-lryysa-almlaykh.json",
+        "29th/011-kdas-29-mn-kl-shhr-kbty-htha-alrba-llmlaykh.json",
+        "29th/012-kdas-29-mn-kl-shhr-kbty-htha-alrba-llabaa-alrsl.json",
+        "29th/013-kdas-29-mn-kl-shhr-kbty-htha-alrba-llkdys-marmrks.json",
+        "29th/014-kdas-29-mn-kl-shhr-kbty-htha-alrba-llshhyd-margrgs.json",
+        "29th/015-kdas-29-mn-kl-shhr-kbty-htha-alrba-llshhdaa.json",
+        "29th/016-kdas-29-mn-kl-shhr-kbty-htha-alrba-llanba-antwnyws.json",
+        "29th/017-kdas-29-mn-kl-shhr-kbty-htha-alrba-labaa-albryh.json",
+        "29th/018-kdas-29-mn-kl-shhr-kbty-htha-alrba-llab-albtryrk.json",
+        "29th/019-kdas-29-mn-kl-shhr-kbty-thm-alkhtam.json"
+      ],
+      "hours": "auto"
+    }
+  ]
+}

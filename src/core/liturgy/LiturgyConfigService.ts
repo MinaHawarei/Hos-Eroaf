@@ -42,7 +42,12 @@ export class LiturgyConfigService {
     return seasonOrderLoader(key);
   }
 
-  public getConfig(season: string, dayName: string, bishopPresent = true, dayKey?: string): LiturgyConfigFile {
+  /**
+   * The order for a day. `sections` is the season's list from the order file
+   * (resources/content/liturgy/order/index.json) when the caller has it; the
+   * built-in configs are the fallback for callers that do not.
+   */
+  public getConfig(season: string, dayName: string, bishopPresent = true, dayKey?: string, sections?: LiturgyConfigFile): LiturgyConfigFile {
     const isWeekend = WEEKEND_DAYS.includes(dayName);
     // The week before Great Lent (أسبوع المرفاع/الاستعداد) uses the Lent base
     // config but is treated as ordinary (non-Lent) fast days: annual responses,
@@ -50,7 +55,9 @@ export class LiturgyConfigService {
     const isPrepWeek = typeof dayKey === 'string' && dayKey.startsWith('gl-99-');
     let fileConfigs: LiturgyConfigFile;
 
-    if (season === 'pentecost') {
+    if (sections) {
+      fileConfigs = { ...sections };
+    } else if (season === 'pentecost') {
       fileConfigs = { ...pentecostConfig };
     } else if (season === 'great_lent' || season === 'jonah_fast' || season === 'holy_week') {
       // Jonah's fast follows the Great Lent rite (St-Takla, Ritual Questions 94:
